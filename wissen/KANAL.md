@@ -1,7 +1,7 @@
 # KANAL
 
 - *Katastrophenprotokoll*, `UC1KCzLNlgGiYsLNQ7Z0HA-g`, gegründet 15.08.2026. Tonfall: nüchtern, respektvoll, kein Reißertum. Vorbild *Fascinating Horror*.
-- **Ziel:** YouTube-Partnerprogramm über Shorts: 1.000 Abos und 10 Mio. Shorts-Aufrufe in 90 Tagen.
+- **Ziel:** YouTube-Partnerprogramm. Neue Schwellen ab 01.02.2027 (am 25.12.2026 bei Google gelesen, support.google.com/youtube/answer/12843009): Werbung ab 1.000 Abos und 8.000 Stunden in 365 Tagen **oder** 20 Mio. Shorts-Aufrufen in 90 Tagen. Vorstufe (Mitgliedschaften, Trinkgeld, Shopping) ab 500 Abos und 3.000 Stunden oder 3 Mio. Shorts-Aufrufen.
 
 ## Publikum (gemessen 25.12.2026)
 56 % sind **55 oder älter** (65+: 32 %, 55–64: 24 %), nur 6 % unter 25. Quelle: 76 % Shorts-Feed, 22 % YouTube-Suche.
@@ -25,3 +25,14 @@ TikTok lädt der Nutzer selbst hoch: im August brachten automatisch geplante Vid
 
 ## Rhythmus (Vorgabe des Nutzers, 25.12.2026)
 Drei Videos pro Tag, Standard 12:30, 16:30 und 20:00 Uhr (eigene Zeiten im August und September). Andere Zeiten nur als Test, siehe E8. Instagram mit Test-Reels kommt später dazu.
+
+## Geld (Recherche 25.12.2026, 24 Felder; Vorgabe des Nutzers: nur Wege, die am Kanal hängen, alles kostenlos)
+- Belegt: Unter 500 Abos zahlt kein Weg verlässlich. Mitgliedschaften bei zehn ähnlichen Kanälen: Median 0,04 % der Abos. TikTok zahlt erst ab 10.000 Followern und 1 Minute Länge. Buchlinks: 5 % Provision.
+- Blog über Google: im ersten Jahr wenige Euro im Monat (Umfrage, 129 Blogger), KI-Antworten drücken die Klicks. Zurückgestellt.
+- Vermutet, nicht getestet: Langvideos (2–4 min, Vorgabe des Nutzers) sammeln Stunden schneller als Shorts Aufrufe. Bisher hatten sie nur 6–165 Aufrufe.
+- Vorgemerkt, nur mit Zustimmung: Förderprogramm Medienanstalt NRW (Frist 03.02.2027, braucht NRW-Bezug).
+
+## Instagram (Recherche 25.12.2026, nichts davon selbst gemessen)
+- Test-Reels zeigen einen Reel zuerst nur Nicht-Followern. Mehrere Anleitungen nennen 200 Follower als Schwelle für Creator- und Business-Konten; von Instagram selbst nicht bestätigt. Bis dahin normale Reels.
+- Aus zwei MIT-Repos (`sergebulaev/instagram-skills`, `social-media-skills/skills`), dort ohne Messbeleg: Suchwort ins Namensfeld · Suchwort im ersten Satz des Textes · 3–5 Hashtags · kein fremdes Wasserzeichen · Geschichte auch ohne Ton verständlich · eine Stelle, die man weiterschickt.
+- Bio-Vorschlag ohne Link: Name „Katastrophen & Überleben“, Text „Wahre Katastrophen. Animiert erzählt.“ Ein Vergleichstest zu Bios war nicht zu finden.

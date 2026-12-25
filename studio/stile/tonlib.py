@@ -67,6 +67,6 @@ def mische(MU,FX,stimme,bild,ziel,MV=.4):
     out=np.stack([vo*1.0+(MU.l[:N]*duck*MV+FX.l[:N]*(.35+.65*duck)*.62)*fd,vo*1.0+(MU.r[:N]*duck*MV+FX.r[:N]*(.35+.65*duck)*.62)*fd],1); out=np.tanh(out/np.abs(out).max()*1.35)*.7
     tmp=ziel+'.wav'; wavfile.write(tmp,SR,(out*32767).astype(np.int16))
     log=subprocess.run(['ffmpeg','-i',tmp,'-af','loudnorm=I=-14:TP=-1.5:print_format=json','-f','null','-'],capture_output=True,text=True).stderr; I=float(json.loads(re.search(r'\{[^{}]+\}\s*$',log).group())['input_i'])
-    subprocess.run(['ffmpeg','-v','error','-y','-i',bild,'-i',tmp,'-map','0:v','-map','1:a','-c:v','libx264','-crf','17','-preset',os.environ.get('PRESET','medium'),'-pix_fmt','yuv420p','-af',f'volume={-14-I:.2f}dB,aresample=192000,alimiter=limit=0.76:level=false','-ar','48000','-c:a','aac','-b:a','192k','-movflags','+faststart','-t',str(D),ziel],check=True)
+    subprocess.run(['ffmpeg','-v','error','-y','-i',bild,'-i',tmp,'-map','0:v','-map','1:a',*(['-c:v','copy'] if os.environ.get('BILD')=='fertig' else ['-c:v','libx264','-crf',os.environ.get('CRF','17'),'-preset',os.environ.get('PRESET','medium'),'-pix_fmt','yuv420p']),'-af',f'volume={-14-I:.2f}dB,aresample=192000,alimiter=limit=0.76:level=false','-ar','48000','-c:a','aac','-b:a','192k','-movflags','+faststart','-t',str(D),ziel],check=True)
     ak=np.repeat(env>.02,1); rm=lambda x:20*np.log10(np.sqrt((flt(x,'high',200)**2)[:N][ak].mean())+1e-9)
     print(ziel[-12:],'Stimme gegen Musik dB',round(rm(vo)-rm(MU.l[:N]*duck*MV),1),'LUFS roh',I)

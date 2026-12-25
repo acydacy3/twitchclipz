@@ -15,7 +15,7 @@
 | Hochladen | `python3 studio/upload.py serien/<name> <id>`; `--wirklich` nur nach Freigabe |
 
 ## Standards
-- **Umfang einer Reihe (Vorgabe des Nutzers):** nicht zwingend zehn Folgen, aber mehr als 2–3. Jede Folge hat eine logische Mindestlänge, die Abschnitte passen zusammen. Die ganze Geschichte kommt als normales Video auf den Kanal, **Ziel 2–3 Minuten** (5:41 war ihm zu lang).
+- **Umfang einer Reihe (Vorgabe des Nutzers):** nicht zwingend zehn Folgen, aber mehr als 2–3. Jede Folge hat eine logische Mindestlänge, die Abschnitte passen zusammen. Die ganze Geschichte kommt als normales Video auf den Kanal, **Ziel 2–4 Minuten** (5:41 war ihm zu lang, 8–10 hat er abgelehnt).
 - 1080×1920, 30 B/s, yuv420p, Shorts nach Test E6 etwa 40–60 s (YouTube erlaubt 180 s). Ton −14 LUFS, Spitze unter −1 dBTP.
 - Untertitel im unteren Drittel, Größe 104 (Hochformat) oder 76 (16:9), aktives Wort gold.
 - Dramaturgie: bewegte Gefahr 0–2 s · Ort und Zeit bis 5 s · Verschärfung mit räumlichem Schnittbild · Wendung · Auflösung. Etwa alle 1–2 s ändert sich etwas Sichtbares.
@@ -30,6 +30,7 @@
 - Schilder und Zähler nie über Augen; bei Nahaufnahmen ausblenden. Untertitel am Schnitt leeren.
 - **Weitere gelobte Bausteine:** tippender Textkasten (Pixel), einschlagende Panels mit Lautwort (Comic), Spielanzeige und Kamera (PS2). Alles in `studio/stile/`, themenneutral.
 - **Comic-Rezept, vom Nutzer als „perfekt“ freigegeben (Testclip Koepcke):** `serien/koepcke/szenen/` als Vorlage. `serie.js` Bausteine, je Folge `text.txt` und `scene.js`, `klang.py` Ton, `bash bauen.sh 01` rendert, vertont und prüft. Erstes Panel groß, das zweite schiebt sich hinein; nie eine leere Halbseite. Bei Toten kein Lautwort und kein Schlag.
+- **PS2-Rezept, Testszene vom Nutzer mit „sehr gut geworden“ freigegeben:** `serien/okene/szenen/`. `welt.js` hält Figuren und Orte (kabine, gang, grund, see, raum), je Folge `zeiten.js` und `scene.js`, Zeitpunkte über `ut('UNTERTITEL')`, `klang.py NN`, `bash bauen.sh 01`. Vor dem Rendern Kontaktbogen aller Einstellungen ansehen: Dort fielen verdeckte Welle, Beine durchs Auto und abgeschnittene Figuren auf.
 - **Langvideo aus den Folgen:** `folgelang/plan.txt` (Satz plus Verweis auf Folge.Szene, neue Szenen `@nN` in `neu.js`), dann `lang.py` und `bash bauen.sh lang`. `quer.js` legt die Hochformat-Szenen breit auf 1920×1080, `klang.py lang` setzt den Ton der Folgen neu zusammen. Kürzen: Zeilen aus `plan.txt` streichen, der Rest passt sich an. 1 min Film = rund 1¼ min Render mit 4 Prozessen.
 - Die Stimme ist dem Nutzer etwas zu **monoton**: Spannung über Pausen, kurze Sätze und Tempo je Zeile holen, nicht über eine andere KI-Stimme.
 - Muster aus zwei Ausreißer-Shorts und dem Stiltest: Gefahr im ersten Bild · laufender Zähler oder Maßstab · Querschnitt zeigt beide Seiten · kurze Stille vor dem Schlag · Kälte für Gefahr, Wärme für Rettung. Wirkung auf unserem Kanal noch **nicht gemessen**.

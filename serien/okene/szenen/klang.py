@@ -59,8 +59,8 @@ def F01():
     for x in np.arange(L[5]+.5,L[8],1.25): f(sq(69,.32,.5,3),x,.026,.3)
     puls(L[5],L[8],38,.52,.19); folgeM(L[5],L[8],MOLL[:3],.13); [f(slap(),U('FEST.')+x,.12,.5) for x in(-.7,-.45,.02,.25)]; [f(boom(.5,70,9),U('FEST.')+x,.25,.5) for x in(-.7,-.45,.02,.25)]
     for i,x in enumerate(np.arange(L[7]+.2,L[8]-.3,.52)): f(rausch(.35,300,1800,6),x,.12,(-.3,.3)[i%2])
-    w=U('DAS WASSER'); f(riser(.8,80,300),w-.85,.2); f(rausch(2.4,60,3500,.9),w,.8); f(boom(2,38,3),w,.7)
-    f(rausch(kab-L[9],80,1800,.3),L[9],.42); f(bubbles(kab-L[9],70,250,1300),L[9],.22); puls(L[9],kab,38,.36,.2); f(creak(1.6,60),31.6,.16,.5)
+    w=U('DAS WASSER'); f(riser(.8,80,300),w-.85,.2); f(rausch(1.9,60,3500,1.6),w,.72); f(boom(2,38,3),w,.7)
+    f(rausch(kab-L[9],80,900,.3),L[9]-.3,.24); f(bubbles(kab-L[9],50,250,900),L[9],.12); puls(L[9],kab,38,.36,.2); f(creak(1.6,60),31.6,.16,.5)
     f(rausch(.7,300,4000,5),kab+.02,.42); zug(kab+.1,.34,.6)
     f(riser(.5,60,160),st-.55,.12); rumms(st,1.35); f(creak(2.4,40),st+.5,.28); anzeige(U('DREISSIG METER TIEF.')+.1)
     f(rausch(3.4,90,700,.25),U('DAS WASSER STEIGT.'),.2); f(riser(3.2,55,150),U('DAS WASSER STEIGT.'),.16); herz(U('BIS ZUM BAUCH.'),L[12]-.4,.62,.24); folgeM(L[11],L[12]-.3,MOLL[:2],.14)
@@ -134,6 +134,7 @@ def F07():
     st=U('INS WASSER.'); b=U('SCHRECKT ER HOCH')
     szenen([(0,see,.5),(L[1],tief),(U('ELF KOLLEGEN NICHT.')-.12,still),(L[2],still),(U('ER FÜRCHTET'),still),(L[3],still),(L[4],kueche),(L[5],warm),(st+.4,gang),(L[7],gang),(L[8],gang),(L[9],see,.4),(L[10],gang),(L[11],warm),(L[12],tief),(L[13],gang,.6)])
     M(0,L[1],[50,57,62],.17); M(L[1],U('ELF KOLLEGEN NICHT.')-.3,[43,50,58],.15); M(U('ELF KOLLEGEN NICHT.')-.1,L[2],[50,53,57,65],.22,1300); folgeM(L[2],L[3],[[46,53,58],[45,52,57]],.18,1100)
+    f(rausch(1.5,70,3200,1.8),.08,.5); f(boom(1.4,42,3.4),.12,.5); zug(.3,.4,.4)
     zug(b-.05,.45,.6); f(boom(1.6,42,3.6),b,.6); f(slap(),b,.2); herz(b+.4,L[4]-.1,.5,.32); sk=U('„DAS BETT SINKT!“'); f(rausch(1.4,100,1500,1.5),sk-.35,.32); f(bubbles(1.3,40,250,900),sk,.22); M(b,L[4],[49,50,56],.15)
     M(L[4],L[5],[53,57,60,65],.18,1700); f(motor(U('VON EINER BRÜCKE.')-L[5]+.2,58),L[5],.17); M(L[5],U('STÜRZT SEIN AUTO'),[50,57,60],.14); f(creak(.5,200),U('STÜRZT SEIN AUTO')+.35,.2); f(slap(),U('VON EINER BRÜCKE.')-.05,.4); f(metal(.9,260),U('VON EINER BRÜCKE.')-.05,.3); f(whoosh(1.1,250,1600,False),U('VON EINER BRÜCKE.')+.1,.2)
     rumms(st,1.2); f(rausch(1.5,200,7000,3),st,.65); f(bubbles(2.0,90,220,1200),st+.4,.3)
@@ -141,4 +142,4 @@ def F07():
     M(L[9],L[10],[43,50,59],.18,1300); f(riser(1.4,110,420),L[10]-1.45,.10); f(boom(1.8,40,3),L[10],.5); M(L[10],L[11],[50,57,62,66],.32,2300,.15); puls(L[10],L[12],38,.46,.18); M(L[11],L[12],[45,52,61,64],.24,2000); f(paper(.4),U('ÜBERREICHT IHM'),.2)
     M(L[12],L[13],[46,53,62],.18,1400); M(L[13],D,[50,57,62,66],.3,2100,.5); M(L[13]+.2,D,[74,78],.07,3500); [f(breath(i%2==0,1.0),L[13]+.4+i*1.0,.14) for i in range(2)]
 globals()['F'+NR](); hall(MU,2.4,.28); hall(FX,1.6,.20)
-mische(MU,FX,sys.argv[2],sys.argv[3],sys.argv[4],float(os.environ.get('MV','1.0')))
+mische(MU,FX,sys.argv[2],sys.argv[3],sys.argv[4],float(os.environ.get('MV',{'01':1.4,'02':1.25,'03':1.25,'04':1.0,'05':.8,'06':.85,'07':.75}[NR])))
