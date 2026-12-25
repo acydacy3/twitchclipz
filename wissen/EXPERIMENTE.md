@@ -17,7 +17,7 @@
 | E3 | Welche Bildsprache passt zum Publikum 55+? | je Stil 1 ganzes Short, *geblieben* und Aufrufe an Tag 7 | Vortest fertig: Okene in 6, Koepcke in 5 Stilen. Nutzer lobt alle, am meisten PS2, Comic (Panels) und Pixel (Textkasten); für die Taucher-Story sind **Comic und PS2** seine Favoriten: Geschmacksurteil, keine Messung |
 | E4 | „Lebend gefunden, wo niemand mehr sucht“ ist das stärkste Thema (V4 und V5 führen) | nächste zwei Themen aus dieser Richtung, Serienmedian ab Tag 5 mindestens 1.400 | These aus Audit 25.12.2026 |
 | E5 | Suchnahe Titel (Name, Ort, Ereignis) bringen mehr Aufrufe aus der Suche, heute 22 % | Suchanteil 5 gegen 5 in einer Serie, ab +10 Punkten | These aus Audit 25.12.2026, nach E1 |
-| E6 | Weniger, längere und in sich geschlossene Folgen (Vorschlag 5–7 zu 40–60 s) schlagen zehn kurze Ausschnitte | Serienmedian der Aufrufe an Tag 7 gegen den alten Median desselben Stoffs (Koepcke 1.290), ab 2×. Stil und Zeitpunkt ändern sich mit, deshalb Urteil erst nach 3 Stoffen. Langvideo getrennt auswerten | Vorschlag für die erste Produktion, vor E1 |
+| E6 | Weniger, längere und in sich geschlossene Folgen (Vorschlag 5–7 zu 40–60 s) schlagen zehn kurze Ausschnitte | Serienmedian der Aufrufe an Tag 7 gegen den alten Median desselben Stoffs (Koepcke 1.290), ab 2×. Stil und Zeitpunkt ändern sich mit, deshalb Urteil erst nach 3 Stoffen. Langvideo getrennt auswerten | geplant mit Koepcke in 6 Folgen (`serien/koepcke/PLAN.md`), wartet auf Freigabe, vor E1 |
 | E7 | Mehr Betonung und Pausen in der Stimme halten besser | Haltewert bei 30 %, ab +0,10 | geplant, nach E6 |
 
 **Idee des Nutzers, geparkt:** zweiter Kanal oder andere Nische mit denselben Bausteinen, sobald ein Stil in Zahlen klar gewinnt.
