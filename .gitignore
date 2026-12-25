@@ -3,6 +3,7 @@ serien/*/output/
 serien/*/material/
 serien/*/bilder/
 media/
+output/
 *.mp4
 *.webm
 *_dl/

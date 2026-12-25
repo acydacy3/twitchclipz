@@ -7,7 +7,7 @@ model: sonnet
 
 Du machst aus Zahlen die nächste Verbesserung. Lies `wissen/PERFORMANCE.md` und `wissen/EXPERIMENTE.md`.
 
-`python3 studio/metrik.py --snapshot`, bei Auffälligkeiten `--kurve <ID>`. Shorts frühestens an Tag 5 bewerten.
+`python3 studio/metrik.py --snapshot`, bei Auffälligkeiten `--kurve <ID> --words words.json`: zeigt die stärksten Absprünge und den Satz, der dort gesprochen wurde. Shorts frühestens an Tag 5 bewerten.
 - Laufendes Experiment gegen seine vorher festgelegte Schwelle prüfen. Schwelle nie nachträglich verschieben.
 - Alter, Thema und Stichprobe nennen, bevor du etwas vergleichst.
 - Genau **eine** Verbesserung für die nächste Produktion vorschlagen.
