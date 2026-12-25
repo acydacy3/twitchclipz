@@ -3,7 +3,7 @@ python3 zeiten.py sprich NN ziel.txt        Sprechfassung fuer tts.py
 python3 zeiten.py pruef NN                  gleich dem Skript?
 python3 zeiten.py zeiten NN words.json      schreibt folgeNN/zeiten.js"""
 import json,os,re,sys
-H=os.path.dirname(os.path.abspath(__file__)); was,nn=sys.argv[1:3]; Z=[l.strip() for l in open(f'{H}/folge{nn}/text.txt',encoding='utf-8') if l.strip()]
+H=os.environ.get('SZENEN') or os.path.dirname(os.path.abspath(__file__)); was,nn=sys.argv[1:3]; Z=[l.strip() for l in open(f'{H}/folge{nn}/text.txt',encoding='utf-8') if l.strip()]
 ab=[re.split(r'\s+#',z) for z in Z]; grp=[[g.strip() for g in a[0].split('|')] for a in ab]
 rein=lambda g:re.sub(r'\*$','',g)
 if was=='sprich':

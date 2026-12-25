@@ -1,0 +1,14 @@
+In dem Wrack | schwebt | eine Hand.* #.5
+Der Taucher | Nico van Heerden | hält sie | für die | eines Toten.* #.4
+Drei Leichen* | hat sein Team | schon geborgen. #.5
+Über Funk | meldet er: | Eine Leiche.* #.6
+Dann greift er | nach der Hand.* #1.0
+Und die Hand | greift zu.* #.9 1.08
+„Er lebt!* | Er lebt!“* #.7
+Der Mann | im Wrack heißt | Harrison Okene.* | Er ist | der Schiffskoch. #.4
+Seit sechzig Stunden* | sitzt er | in einer Luftblase, | dreißig Meter tief.* #.5
+Einmal war | das Licht | schon da.* | Und verschwand | wieder. #.4
+Diesmal streckt er | nur die Hand aus.* | Ganz vorsichtig. | Er will den Taucher | nicht erschrecken.* #.6
+Dann taucht | vor ihm | ein Helm auf.* | Ein Gesicht. #.5
+Harrison weint.* #.8 1.08
+Er ist gefunden. | Aber wenn er | jetzt nach oben | schwimmt, | stirbt er.* #0 1.06

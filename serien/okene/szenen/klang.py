@@ -1,146 +1,144 @@
-"""Tonspuren fuer die drei Fassungen, vollstaendig erzeugt. python3 klang.py a|b|c bild.mp4 ziel.mp4"""
-import sys,subprocess,json,re,os,numpy as np
-from scipy.signal import butter,sosfilt,fftconvolve
-from scipy.io import wavfile
-W=os.path.dirname(os.path.abspath(__file__)); SR=48000; D=16.8; N=int(D*SR); G=11.08; rng=np.random.default_rng(5)
-T=lambda d:np.arange(int(d*SR))/SR
-def flt(x,k,f,o=2): return sosfilt(butter(o,f,k,fs=SR,output='sos'),x)
-nz=lambda d:rng.standard_normal(int(d*SR)); norm=lambda x,p=1:x*p/(np.abs(x).max()+1e-9); mid=lambda m:440*2**((m-69)/12)
-class Bus:
-    def __init__(s): s.l=np.zeros(N+SR*6); s.r=np.zeros(N+SR*6)
-    def add(s,x,t,g=1,p=0):
-        i=int(t*SR); s.l[i:i+len(x)]+=x*g*np.cos((p+1)*np.pi/4)*1.2; s.r[i:i+len(x)]+=x*g*np.sin((p+1)*np.pi/4)*1.2
-def hall(b,sec=1.8,wet=.25,lo=300,hi=5000):
-    for ch in('l','r'):
-        ir=flt(nz(sec)*np.exp(-T(sec)*5/sec),'band',[lo,hi]); ir/=np.sqrt((ir**2).sum()); x=getattr(b,ch); setattr(b,ch,x+wet*fftconvolve(x,ir)[:len(x)])
-def boom(d=2.2,f=34,k=3): t=T(d); return norm(np.sin(2*np.pi*(f*t+14*(1-np.exp(-t*16))))*np.exp(-t*k)+.5*flt(nz(d),'low',300)*np.exp(-t*14))
-def metal(d=2.6,f=190):
-    t=T(d); return norm(sum(np.sin(2*np.pi*f*r*t+i)*np.exp(-t*(1.6+r*.6))/(1+i*.4) for i,r in enumerate((1,1.52,2.31,2.94,4.17,5.41,7.03)))+.6*flt(nz(d),'band',[900,5000])*np.exp(-t*40))
-def creak(d=1.6,f=70):
-    t=T(d); fr=f*(1+.5*np.sin(2*np.pi*.6*t)+.25*np.cumsum(nz(d))/2200); ph=np.cumsum(fr)/SR; pul=(np.diff(np.floor(ph),prepend=0)>0)*1.0
-    return norm(flt(fftconvolve(pul,np.exp(-T(.05)*90)*np.sin(2*np.pi*430*T(.05)))[:len(t)],'band',[200,2600])*np.sin(np.pi*t/d)**.7)
-def bubbles(d,n,lo=350,hi=1300):
-    y=np.zeros(int((d+.3)*SR))
-    for _ in range(n):
-        s=rng.random()**1.6*d; L=.03+rng.random()*.07; t=T(L); f=rng.uniform(lo,hi); x=np.sin(2*np.pi*(f*t+f*3.5*t*t))*np.sin(np.pi*t/L)**.6*rng.uniform(.3,1); i=int(s*SR); y[i:i+len(x)]+=x
-    return norm(y)
-def breath(inh=True,d=1.3):
-    t=T(d); return norm(flt(nz(d),'band',[500,2600] if inh else [180,1100])*np.sin(np.pi*(t/d)**(.6 if inh else .45))**1.4*(1+.35*np.sin(2*np.pi*(26 if inh else 17)*t)))
-def heart(): t=T(.5); a=np.sin(2*np.pi*(48*t+3*(1-np.exp(-t*30))))*np.exp(-t*15); y=np.zeros(int(.8*SR)); y[:len(a)]+=a; i=int(.24*SR); y[i:i+len(a)]+=a*.65; return norm(y)
-def whoosh(d=.5,lo=300,hi=5000,up=True):
-    t=T(d); x=nz(d); y=np.zeros_like(x)
-    for k in range(6): u=k/5; c=lo*(hi/lo)**(u if up else 1-u); y+=flt(x,'band',[c*.7,min(c*1.4,22000)])*np.exp(-((t/d-u*.8-.1)/.13)**2)
-    return norm(y*np.sin(np.pi*t/d)**.6)
-def riser(d,f0,f1): t=T(d); f=f0*(f1/f0)**(t/d); ph=np.cumsum(f)/SR; return norm((np.sin(2*np.pi*ph)+.6*np.sin(2*np.pi*ph*1.5)+.5*np.sin(2*np.pi*ph*1.06)+.35*flt(nz(d),'high',2500))*(t/d)**2.4)
-def pluck(m,d=.5,br=.5):
-    f=mid(m); n=int(SR/f); b=flt(np.r_[rng.uniform(-1,1,n),0],'low',min(1500+6000*br,20000))[:n]; y=np.zeros(int(d*SR)); y[:n]=b
-    for i in range(n,len(y),n): e=min(i+n,len(y)); s=y[i-n:i]; y[i:e]=(.985*.5*(s+np.roll(s,1)))[:e-i]
-    return norm(y*np.exp(-T(d)*2.5))
-def bass(m,d=.42): t=T(d); f=mid(m); return norm((np.sin(2*np.pi*f*t)+.5*np.sin(4*np.pi*f*t)*np.exp(-t*7)+.25*np.sin(6*np.pi*f*t)*np.exp(-t*14))*np.exp(-t*4.2)*np.minimum(1,t*300)+.12*flt(nz(d),'band',[700,2500])*np.exp(-t*90))
-def brass(ms,d=.35,v=1):
-    t=T(d); y=0
-    for m in ms:
-        for dt in(-.06,.05): f=mid(m+dt); vib=1+.004*np.sin(2*np.pi*5.5*t); ph=np.cumsum(f*vib)/SR; y=y+sum(np.sin(2*np.pi*h*ph)/h**1.05*np.clip(t*60/h**.5,0,1) for h in range(1,12))
-    e=np.minimum(1,t*70)*np.exp(-t*2.2)*np.clip((d-t)*30,0,1); return norm(flt(y*e,'low',4200))*v
-def brush(d=.16,hi=7000): return norm(flt(nz(d),'band',[2500,hi+4000])*np.exp(-T(d)*24))
-def snap(): t=T(.12); return norm(flt(nz(.12),'band',[1500,4200])*np.exp(-t*70)+.5*np.sin(2*np.pi*1900*t)*np.exp(-t*90))
-def marim(m,d=.7): t=T(d); f=mid(m); return norm(np.sin(2*np.pi*f*t)*np.exp(-t*7)+.35*np.sin(2*np.pi*f*3.93*t)*np.exp(-t*22))
-def pop(f0=300,f1=1100,d=.09): t=T(d); return norm(np.sin(2*np.pi*np.cumsum(f0*(f1/f0)**(t/d))/SR)*np.sin(np.pi*t/d)**.5)
-def paper(d=.22): t=T(d); return norm(flt(nz(d),'band',[1200,9000])*(np.exp(-t*30)+.35*np.abs(np.sin(2*np.pi*37*t))*np.exp(-t*9)))
-def slap(): t=T(.18); return norm(flt(nz(.18),'band',[250,5000])*np.exp(-t*60)+.8*np.sin(2*np.pi*95*t)*np.exp(-t*28))
-def pad(ms,d,a=.8,cut=1400):
-    t=T(d); y=0
-    for m in ms:
-        for dt in(-.08,.0,.09): f=mid(m+dt); y=y+sum(np.sin(2*np.pi*h*f*t+m*h+dt*40)/h**1.6 for h in range(1,7))
-    return norm(flt(y,'low',cut)*np.minimum(1,t/a)*np.clip((d-t)/.7,0,1))
-MU,FX=Bus(),Bus(); v=sys.argv[1]
-if v in 'ae':   # Kino: Tiefe, Atem, Metall, Stille, Schlag
-    t=T(10.75); dr=norm(np.sin(2*np.pi*36.7*t)+.7*np.sin(2*np.pi*36.95*t)+.35*np.sin(2*np.pi*73.6*t)+.22*np.sin(2*np.pi*103.8*t)*(t/10.7)+.5*norm(flt(nz(10.75),'low',160)))*np.clip((10.72-t)*14,0,1)*np.minimum(1,.35+t*.5); MU.add(dr,0,.42)
-    MU.add(pad([50,53,57],6.6,1.6,900),4.2,.13); MU.add(pad([50,56,62],2.6,2.0,1300),8.1,.13); FX.add(riser(2.0,190,620),8.72,.20)
-    FX.add(boom(2.0,40,3),0.0,.6); FX.add(metal(2.4,150),0.0,.12,.4); FX.add(boom(2.4,30,2.2),4.25,.55); FX.add(whoosh(.7,200,2500),3.95,.22); FX.add(whoosh(.35,300,3500),1.5,.14)
-    for i,(a,b,g) in enumerate(((.55,1,.10),(1.95,0,.13),(3.2,1,.10),(8.5,1,.13),(9.75,1,.16))): FX.add(breath(b),a,g,.1)
-    FX.add(bubbles(1.1,26),1.95,.09,-.3); FX.add(bubbles(1.6,30,260,900),5.0,.07,.4); FX.add(bubbles(.6,8),.15,.06)
-    FX.add(creak(1.8,60),2.4,.09,-.5); FX.add(creak(2.2,48),6.1,.10,.5); FX.add(creak(1.2,85),9.0,.09,.6)
-    for t0,g in((8.5,.30),(9.3,.36),(9.95,.42),(10.45,.5)): FX.add(heart(),t0,g)
-    FX.add(boom(2.8,33,2.0),G,1.15); FX.add(metal(3.0,118),G,.36); FX.add(brass([38,44,50,51],1.1),G,.32); FX.add(slap(),G,.6); FX.add(bubbles(1.5,90,250,1500),G+.02,.30); FX.add(riser(.28,300,1900)[::-1],G+1.17,.10)
-    FX.add(boom(1.2,45,5),12.27,.45); FX.add(breath(True,.55),12.32,.32); FX.add(bubbles(1.0,50),12.35,.16)
-    FX.add(whoosh(.5,300,6000),13.15,.22); FX.add(norm(flt(nz(1.1),'band',[400,7000])*np.exp(-T(1.1)*4.5)),13.62,.30); FX.add(bubbles(1.8,34,500,1800),13.8,.10); FX.add(breath(True,.8),13.75,.26)
-    MU.add(pad([38,45,50,54,57,62],3.4,.9,2300),13.4,.34); MU.add(pad([66,69,74],2.6,.8,3500),14.2,.10); hall(MU,2.6,.3); hall(FX,2.2,.28)
-if v in 'bf':   # Zeichentrick: Bild darf verspielt sein, Musik bleibt ernst und leise (Rueckmeldung des Nutzers)
-    t=T(10.75); MU.add(norm(np.sin(2*np.pi*36.7*t)+.6*np.sin(2*np.pi*36.95*t)+.4*np.sin(2*np.pi*73.4*t)+.3*np.sin(2*np.pi*77.8*t)*(t/10.7)**2)*np.clip((10.6-t)*8,0,1)*np.minimum(1,.4+t*.4),0,.40)
-    for k,(t0,ms,d) in enumerate(((0,[50,57],4.4),(4.2,[46,53,58],4.4),(8.4,[45,52,56],2.35))): MU.add(pad(ms,d,.7,750+150*k),t0,.17)
-    for k in range(29):
-        t0=.05+k*.36
-        if t0>10.4: break
-        MU.add(pluck(38 if k%4 else 26,.45,.12),t0,.13+.004*k,-.1)
-        if k%2==0: MU.add(flt(brush(.05,9000),'high',5000),t0,.03+.001*k,.4)
-    MU.add(riser(1.9,147,311),8.75,.11)
-    FX.add(boom(1.4,46,4),0,.5); FX.add(bubbles(.7,9),.3,.08); FX.add(whoosh(.35,400,4000),1.48,.18,-.3); FX.add(pop(),2.37,.20,.2); FX.add(pop(420,1300,.07),2.47,.13,.3)
-    FX.add(whoosh(.95,250,3000,False),4.2,.28); FX.add(boom(1.6,34,3),4.35,.35)
-    for k in range(16): FX.add(snap(),4.42+1.05*(1-(1-k/16)**.6),.08+.003*k,-.2+.03*k)
-    FX.add(boom(.8,60,7),5.5,.22); FX.add(pop(500,1000),5.97,.18,.3); FX.add(creak(1.6,55),6.3,.07,.4); FX.add(whoosh(.8,250,3000),7.4,.20)
-    FX.add(bubbles(2.6,20),8.4,.07); FX.add(breath(True,.9),9.75,.12)
-    for t0,g in((8.6,.24),(9.35,.30),(9.98,.36),(10.45,.44)): FX.add(heart(),t0,g)
-    FX.add(slap(),G,.8); FX.add(boom(2.2,38,2.6),G,1.05); FX.add(metal(2.2,130),G,.20); FX.add(brass([38,50,56,59],.8),G,.22); FX.add(bubbles(1.7,80),G+.05,.26); FX.add(breath(True,.5),G+.4,.18)
-    FX.add(whoosh(.6,400,5000),13.4,.22); MU.add(pad([38,50,57,62,66],3.3,.7,1900),13.5,.30)
-    for k,m in enumerate((62,66,69,74)): MU.add(marim(m,1.2),14.98+k*.2,.09,(-1)**k*.3)
-    FX.add(bubbles(1.0,14),15.1,.06); hall(MU,2.0,.28); hall(FX,1.2,.16)
-if v=='c':   # Plakat: Kontrabass, Besen, Schnipser, Blechstoesse auf jedem Schnitt
-    b=60/132; walk=[38,41,43,44,45,44,43,41]; stop=[(10.5,11.7)]
-    for i in range(60):
-        t0=i*b
-        if t0>16.0: break
-        if any(x<=t0<y for x,y in stop): continue
-        MU.add(bass(walk[i%8]+(0 if t0<13.5 else 0)),t0,.50,-.1)
-        if i%2: MU.add(snap(),t0,.20,.35)
-        MU.add(brush(),t0,.085,.2); MU.add(brush(.08),t0+b*.66,.055,.3)
-    for t0,ms,d,g in((0,[50,57,60,65,69],.3,.50),(1.55,[48,56,60,63],.26,.40),(2.64,[62,63],.16,.26),(4.22,[50,57,62,65],.3,.42),(5.9,[53,59,62],.2,.28),(6.12,[52,58,61],.2,.28),(5.45,[38,45,50],.6,.40),(8.4,[50,56,62],.26,.36),(G,[38,50,56,59,62,68,74],1.0,.70),(12.0,[50,57,60],.14,.34),(12.46,[51,58,61],.14,.36),(12.86,[52,59,62],.2,.42),(13.5,[50,57,62,66],.24,.34),(14.98,[50,57,62,66,69,74],1.3,.55)): MU.add(brass(ms,d),max(0,t0-.008),g,.1)
-    for t0 in(0,.12,.56,1.62,2.68,4.86,5.0,5.95,6.62,7.3,8.5,9.0,11.72,12.36,14.34,14.98): FX.add(paper(),t0,.26,rng.uniform(-.5,.5)); FX.add(slap(),t0+.05,.18)
-    FX.add(boom(1.2,48,4.5),0,.55)
-    for k in range(12): FX.add(slap(),4.3+.65*(1-(1-k/12)**.5),.12+.008*k)
-    FX.add(whoosh(1.1,250,2500,False),4.3,.24); FX.add(boom(1.6,38,3),5.45,.65)
-    for t0 in(9.7,10.0,10.27,10.5,10.68,10.82): FX.add(norm(np.sin(2*np.pi*98*T(.2))*np.exp(-T(.2)*18)),t0,.34)
-    FX.add(boom(2.0,36,2.6),G,1.05); FX.add(slap(),G,.8); FX.add(slap(),G+.17,.4); FX.add(slap(),G+.33,.4)
-    for k in range(14): FX.add(paper(.12),G+.1+k*.05,.16*(1-k/16),rng.uniform(-.8,.8))
-    FX.add(whoosh(1.0,250,5000),13.45,.26); FX.add(whoosh(.55,300,5000),16.2,.28); hall(MU,1.1,.17,200,6000); hall(FX,.7,.10)
-def sq(m,d,du=.25,dec=6): t=T(d); f=mid(m); p=(f*t)%1; return (np.where(p<du,1.,-1.)-(2*du-1))*np.exp(-t*dec)*np.minimum(1,t*400)
-def tri(m,d,dec=3): t=T(d); p=(mid(m)*t)%1; return np.round((4*np.abs(p-.5)-1)*7)/7*np.exp(-t*dec)*np.minimum(1,t*400)*np.clip((d-t)*60,0,1)
-def nb(d,r,dec): n=int(d*SR); y=np.repeat(rng.choice([-1.,1.],n//r+1),r)[:n]; return y*np.exp(-T(d)*dec)
-def lauf(t0,t1,m0,m1,g,n=10):
-    for k in range(n): FX.add(sq(m0+(m1-m0)*k/n,.06,.5,20),t0+(t1-t0)*k/n,g)
-if v=='d':   # Pixel: alter Spielechip, aber duester. Kein Gedudel.
-    for k in range(30):
-        t0=.02+k*.355
-        if t0>10.5: break
-        MU.add(tri([26,26,29,26,25,25,28,25][(k//2)%8],.34,4),t0,.42)
-        if t0>4.2: MU.add(sq([50,53,57,56][k%4]+(12 if k%8>5 else 0),.3,.125,9),t0+.177,.055,.35 if k%2 else -.35)
-        if k%2==0: MU.add(nb(.05,3,70),t0+.177,.05)
-    FX.add(boom(1.4,44,4),0,.5); FX.add(nb(.5,30,8),0,.25)
-    for a,b,n in((.02,.5,9),(.58,1.0,9),(1.62,2.3,16),(2.3,2.75,11),(2.78,3.3,12),(4.3,5.1,15),(5.3,6.05,16),(6.14,6.8,16),(6.9,7.3,12),(8.52,8.95,9),(9.02,9.45,9),(11.7,12.3,12),(12.38,13.0,14),(14.4,14.95,15),(15.02,15.3,5)):
-        for k in range(n): FX.add(sq(74+(k%2),.022,.5,40),a+(b-a)*k/n,.055)
-    FX.add(nb(.3,6,9)*np.linspace(0,1,int(.3*SR)),1.4,.12); lauf(2.55,2.75,60,54,.10,4)
-    for k in range(14): FX.add(sq(62+k,.04,.25,30),4.4+k*.07,.06)
-    FX.add(np.sin(2*np.pi*np.cumsum(420*np.exp(-T(1.9)*.9))/SR)*np.exp(-T(1.9)*1.2),4.4,.10); FX.add(boom(1.6,36,3),6.25,.55); FX.add(nb(.6,24,7),6.25,.16)
-    for t0,g in((8.6,.26),(9.35,.32),(9.98,.38),(10.45,.46)): FX.add(heart(),t0,g)
-    FX.add(boom(2.2,36,2.6),G,1.05); FX.add(nb(.9,10,6),G,.42); FX.add(nb(.25,2,14),G,.3); lauf(G+.08,G+.24,74,86,.22,3); FX.add(sq(86,.35,.25,7),G+.24,.18); FX.add(bubbles(1.5,60),G+.1,.2)
-    FX.add(nb(.5,5,6)*np.linspace(0,1,int(.5*SR)),13.35,.14); FX.add(nb(.5,14,8),13.62,.12)
-    for ms,t0 in(([50,57,62],13.6),([53,60,65],14.35),([50,57,62,66],15.0)):
-        for m in ms: MU.add(tri(m,1.0 if t0<15 else 1.7,1.3),t0,.17)
-    for k,m in enumerate((74,78,81,86)): FX.add(sq(m,.3,.25,7),15.0+k*.09,.12)
-    for k in range(10): FX.add(nb(.04,8,50),16.36+k*.04,.10)
-    hall(MU,1.4,.12); hall(FX,1.0,.10)
-if v=='e':   # PS2: gleicher Ton wie Kino, dazu Bedienlaute
-    for t0 in(1.6,4.3,8.45): FX.add(sq(81,.07,.5,25),t0,.07); FX.add(sq(88,.09,.5,20),t0+.07,.07)
-    for k in range(9): FX.add(sq(76,.05,.5,30),9.7+k*.16-(k**2)*.002,.05+.008*k)
-    FX.add(sq(88,.12,.5,14),G,.14); FX.add(sq(93,.3,.5,9),G+.1,.12)
-if v=='f':   # Comic: Panels knallen auf die Seite
-    for t0 in(0,1.55,2.45,4.25,8.45,9.2,9.95,11.7,12.36,13.5): FX.add(paper(),t0,.26); FX.add(slap(),t0+.04,.26)
-sr,x=wavfile.read(W+'/vo/vo.wav'); x=x.astype(float)/32768; vo=np.zeros(N); vo[:min(N,len(x))]=x[:N]; vo=norm(vo,.8)
-env=np.sqrt(np.convolve(vo**2,np.ones(3600)/3600,'same')); duck=1/(1+ (np.convolve(np.clip(env*9,0,1),np.ones(7200)/7200,'same'))*(1.25 if v!='c' else 1.4))
-MV=float(os.environ.get('MV',{'a':.46,'b':.42,'c':.34,'d':.30,'e':.42,'f':.40}[v])); fd=np.clip((D-np.arange(N)/SR)/.35,0,1)**.7
-out=np.stack([vo*1.0+(MU.l[:N]*duck*MV+FX.l[:N]*(.35+.65*duck)*.62)*fd,vo*1.0+(MU.r[:N]*duck*MV+FX.r[:N]*(.35+.65*duck)*.62)*fd],1); out=np.tanh(out/np.abs(out).max()*1.35)*.7
-tmp=f'{W}/{v}/mix.wav'; wavfile.write(tmp,SR,(out*32767).astype(np.int16))
-log=subprocess.run(['ffmpeg','-i',tmp,'-af','loudnorm=I=-14:TP=-1.5:print_format=json','-f','null','-'],capture_output=True,text=True).stderr; I=float(json.loads(re.search(r'\{[^{}]+\}\s*$',log).group())['input_i'])
-if len(sys.argv)>3: subprocess.run(['ffmpeg','-v','error','-y','-i',sys.argv[2],'-i',tmp,'-map','0:v','-map','1:a','-c:v','libx264','-crf','17','-preset','medium','-pix_fmt','yuv420p','-af',f'volume={-14-I:.2f}dB,aresample=192000,alimiter=limit=0.76:level=false','-ar','48000','-c:a','aac','-b:a','192k','-movflags','+faststart','-t',str(D),sys.argv[3]],check=True)
-ak=np.repeat(env>.02,1); rm=lambda x:20*np.log10(np.sqrt((flt(x,'high',200)**2)[:N][ak].mean())+1e-9)
-print(v,'Stimme gegen Musik dB',round(rm(vo)-rm(MU.l[:N]*duck*MV),1),'LUFS roh',I)
+"""Ton der Okene-Folgen. DAUER=46.8 python3 klang.py 01 stimme48.wav bild.mp4 ziel.mp4
+Je Szene ein Raumklang (A), darueber Musikflaechen (M) und Einzelklaenge zu Untertitel-Zeiten U('...'). Fuer die Toten kein Schlag."""
+import os,sys,re,json
+H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,os.path.join(H,'../../../studio/stile'))
+from tonlib import *
+NR=sys.argv[1]; Q=open(f'{H}/folge{NR}/zeiten.js').read(); L=json.loads(re.search(r'L=(\[.*?\]),GR',Q)[1]); UT=json.loads(re.search(r'UT=(\[\[.*\]\]),ENDE',Q)[1])
+MU,FX=Bus(),Bus(); L=L+[D]
+def U(s,n=0): return [a for a,x,b,c in UT if x==s][n]
+f=FX.add; r=lambda a=-.7,b=.7:rng.uniform(a,b)
+def tropfen(): t=T(.16); return norm(np.sin(2*np.pi*np.cumsum(900+1500*t/.16)/SR)*np.exp(-t*30))
+def wind(d,lo=180,hi=900): t=T(d); return norm(flt(nz(d),'band',[lo,hi])*(.6+.4*np.sin(2*np.pi*.35*t+r(0,6)))*np.clip(t*3,0,1)*np.clip((d-t)*4,0,1))
+def regen(d): t=T(d); return norm(flt(nz(d),'band',[2500,9000])*np.clip(t*4,0,1)*np.clip((d-t)*4,0,1))
+def rausch(d,lo=90,hi=1800,k=1.6): t=T(d); return norm(flt(nz(d),'band',[lo,hi])*np.minimum(1,t*3)*np.exp(-np.maximum(0,t-d*.35)*k))
+def schluck(d=.7): t=T(d); return norm(flt(nz(d),'low',900)*np.exp(-t*7)+.7*np.sin(2*np.pi*np.cumsum(260*np.exp(-t*4)+60)/SR)*np.exp(-t*6))
+def motor(d,fq=46): t=T(d); return norm(flt(np.sign(np.sin(2*np.pi*fq*t))+.5*np.sin(2*np.pi*fq*2.02*t),'low',240)*np.clip(t*4,0,1)*np.clip((d-t)*4,0,1))
+def brummen(a,b,g=.40,m=36.7):
+    d=b-a+.25; t=T(d); MU.add(norm(np.sin(2*np.pi*m*t)+.7*np.sin(2*np.pi*(m+.25)*t)+.35*np.sin(2*np.pi*2*m*t)+.4*norm(flt(nz(d),'low',160)))*np.clip(t*3,0,1)*np.clip((d-t)*5,0,1),a,g)
+# Raumklaenge
+def innen(a,b,atem=1):
+    brummen(a,b); x=a+r(.2,.8)
+    while x<b-.2: f(tropfen(),x,.08,r()); x+=r(.7,1.6)
+    if atem:
+        x=a+.25;i=0
+        while x<b-.9: f(breath(i%2==0,1.05),x,.10*atem); x+=1.25;i+=1
+def gang(a,b,g=1): brummen(a,b,.34,41); f(wind(b-a,60,300),a,.13*g); f(bubbles(b-a,int(9*(b-a)),260,900),a,.10*g,.2)
+def tief(a,b): f(whoosh(.7,200,2500,False),max(0,a-.12),.17); f(boom(2.2,32,2.4),a,.38); f(bubbles(b-a,int(10*(b-a)),240,800),a,.07,.4); f(creak(min(2.0,b-a),48),a+(b-a)*.45,.09,-.4); brummen(a,b,.30)
+def see(a,b,sturm=1): f(wind(b-a),a,.17*sturm); f(regen(b-a),a,.05*sturm); f(rausch(min(2.6,b-a),70,700,.7),a+.1,.16,-.3)
+def still(a,b): brummen(a,b,.12)
+def warm(a,b): pass
+def kueche(a,b): f(regen(b-a),a,.035,.4); f(bubbles(b-a,int(16*(b-a)),200,500),a,.045,.5); f(metal(.5,520),a+.35,.05,.4)
+# Musikflaechen: a,b,Akkord,Lautstaerke,Helligkeit
+def M(a,b,ak,g=.15,cut=950,an=.9): MU.add(pad(ak,b-a+.5,min(an,(b-a)/2),cut),a,g)
+def folgeM(a,b,aks,g=.15,cut=950):
+    s=(b-a)/len(aks)
+    for i,x in enumerate(aks): M(a+i*s,a+(i+1)*s,x,g,cut)
+def puls(a,b,m=38,s=.52,g=.17,zu=0):
+    x=a;i=0
+    while x<b: MU.add(bass(m+(0,0,3,-2)[(i//8)%4],.4),x,g*(.6+.4*(x-a)/(b-a))); x+=s*(1-zu*(x-a)/(b-a)); i+=1
+def herz(a,b,s=.8,g=.26):
+    x=a
+    while x<b: f(heart(),x,g); x+=s
+def rumms(t,g=1): f(boom(1.8,40,3.4),t,.7*g); f(slap(),t,.35*g); f(rausch(1.0,80,900,3),t,.2*g)
+def schlag(t,g=1,m=142,p=0): f(metal(2.4,m),t,.38*g,p); f(boom(1.4,50,5),t,.75*g); f(slap(),t,.4*g); [f(tropfen(),t+.4+k*.07,.05,r()) for k in range(4)]
+def anzeige(t): f(sq(81,.07,.5,25),t,.045); f(sq(88,.09,.5,20),t+.07,.045)
+def alarm(t): f(sq(76,.10,.5,14),t,.05); f(sq(70,.14,.5,12),t+.11,.05)
+def zug(t,g=.24,d=.8): f(breath(True,d),t,g)
+MOLL=[[50,53,57],[46,53,58],[43,50,58],[45,52,57]]; HELL=[[50,57,62,66],[43,50,59,62],[45,52,61,64],[50,57,62,66]]
+def szenen(liste):
+    for i,(a,k,*o) in enumerate(liste): k(a,liste[i+1][0] if i+1<len(liste) else D,*o)
+def F01():
+    kab=U('IN EINE KLEINE KABINE.'); st=U('EIN STOSS.')
+    szenen([(0,still),(L[1],see),(L[2],kueche),(U('ZWÖLF MÄNNER'),see),(L[3],see,1.6),(L[4],still),(L[5],gang),(L[6],gang),(L[7],gang),(L[8],gang),(L[9],gang,1.8),(kab,innen),(st-.32,tief),(L[11],innen,.8),(L[12],innen,.5)])
+    f(creak(2.6,52),.05,.30); f(wind(3.3),0,.16); f(whoosh(.9,200,1800),1.0,.2); f(metal(.8,430),1.35,.12,.5); f(slap(),1.9,.2,-.5); f(metal(.6,610),2.3,.08,-.4); puls(.1,3.3,38,.5,.2)
+    anzeige(L[1]+.1); folgeM(L[1],L[3],MOLL,.15); [f(pop(300,800),U('ZWÖLF MÄNNER')+i*.045,.05,-.5+i/11) for i in range(12)]
+    # Welle: anlaufen, einen Moment still, dann der Schlag
+    f(riser(1.0,70,260),L[3]-.35,.22); f(rausch(2.6,60,2600,1.0),L[3]+.55,.75); rumms(L[3]+.72,1.25); f(creak(1.4,45),L[3]+1.1,.4); f(rausch(1.2,300,6000,3),L[3]+.75,.3)
+    f(whoosh(1.2,250,1600),L[4],.26); f(metal(1.2,300),L[4]+.5,.2,.4); rumms(L[4]+1.25,.6); [f(slap(),L[4]+x,.16,r()) for x in(.75,1.0,1.55)]
+    lic=U('GEHT AUS.'); [f(snap(),lic-.4+x,.12) for x in(0,.09,.22)]; f(boom(1.4,60,6),lic,.4); f(sq(45,.5,.5,9),lic,.10)
+    for x in np.arange(L[5]+.5,L[8],1.25): f(sq(69,.32,.5,3),x,.026,.3)
+    puls(L[5],L[8],38,.52,.19); folgeM(L[5],L[8],MOLL[:3],.13); [f(slap(),U('FEST.')+x,.12,.5) for x in(-.7,-.45,.02,.25)]; [f(boom(.5,70,9),U('FEST.')+x,.25,.5) for x in(-.7,-.45,.02,.25)]
+    for i,x in enumerate(np.arange(L[7]+.2,L[8]-.3,.52)): f(rausch(.35,300,1800,6),x,.12,(-.3,.3)[i%2])
+    w=U('DAS WASSER'); f(riser(.8,80,300),w-.85,.2); f(rausch(2.4,60,3500,.9),w,.8); f(boom(2,38,3),w,.7)
+    f(rausch(kab-L[9],80,1800,.3),L[9],.42); f(bubbles(kab-L[9],70,250,1300),L[9],.22); puls(L[9],kab,38,.36,.2); f(creak(1.6,60),31.6,.16,.5)
+    f(rausch(.7,300,4000,5),kab+.02,.42); zug(kab+.1,.34,.6)
+    f(riser(.5,60,160),st-.55,.12); rumms(st,1.35); f(creak(2.4,40),st+.5,.28); anzeige(U('DREISSIG METER TIEF.')+.1)
+    f(rausch(3.4,90,700,.25),U('DAS WASSER STEIGT.'),.2); f(riser(3.2,55,150),U('DAS WASSER STEIGT.'),.16); herz(U('BIS ZUM BAUCH.'),L[12]-.4,.62,.24); folgeM(L[11],L[12]-.3,MOLL[:2],.14)
+    zug(U('EINFACH AUF.')+.35,.16,1.1); M(U('EINFACH AUF.')+.1,D,[50,57,64],.12,1200)
+def F02():
+    ov,la,co,li=U('OVERALLS,'),U('ZWEI KLEINE LAMPEN'),U('UND EINE COLA.'),U('GEHT DAS LICHT AUS.')
+    szenen([(0,gang),(L[1],tief),(L[2],innen),(L[3],innen,.6),(L[4],innen,.5),(L[5],innen,.5),(L[6],innen,0),(L[7]-.45,gang),(L[8],gang),(L[9],gang),(L[10],gang),(L[11],innen,0),(L[12],innen,.7),(L[13],innen,.5)])
+    f(rausch(.6,200,1500,4),.02,.24); puls(0,3.5,38,.5,.2); M(0,3.6,[50,53,57],.14); anzeige(U('DREISSIG METER TIEF,')); folgeM(L[1],L[3],MOLL,.14); herz(L[2],L[3],.7,.24)
+    f(paper(.4),ov,.16); anzeige(ov+.1); f(snap(),la+.36,.2); f(snap(),la+.6,.2); f(pop(500,1300),la+.38,.08); M(la+.35,L[5],[53,57,62,65],.14,1600); anzeige(la+.4); f(metal(.4,760),co+.05,.12); anzeige(co+.15)
+    [f(paper(.35),U('REISST ER')+x,.26,(-.3,.3)[i%2]) for i,x in enumerate((0,.45,.85,1.25))]; [f(paper(.18),U('EIN SEIL',1)+x,.12) for x in(0,.3,.62)]
+    f(paper(.2),U('MACHT ER FEST.'),.16,-.4); f(creak(.5,120),U('MACHT ER FEST.')+.35,.14,-.4)
+    zug(U('DANN HOLT ER LUFT.')+.15,.42,1.0); tau=U('UND TAUCHT.'); f(rausch(.8,200,5000,5),tau+.42,.45); f(schluck(),tau+.45,.45); f(bubbles(1.2,50,300,1300),tau+.5,.25)
+    puls(L[7],L[10],38,.5,.19,.35); folgeM(L[7],L[10],MOLL,.13); [f(boom(.8,48,6),U(x),.3) for x in('TÜREN.','TREPPEN.','GÄNGE.')]
+    [f(boom(.6,64,8),U(x)+.05,.6) or f(slap(),U(x)+.05,.22) for x in('EINE WAND.','NOCH EINE WAND.','KEIN AUSGANG.')]; herz(U('EINE WAND.'),L[11]-.3,.6,.26); alarm(U('WIRD KNAPP.')); alarm(U('WIRD KNAPP.')+.4); alarm(37.2); alarm(38.3)
+    f(riser(2.6,90,340),L[11]-2.75,.15); [f(creak(.35,130),x,.10) for x in(36.8,37.35,37.9,38.4)]
+    f(rausch(.8,300,6000,5),L[11]+.05,.5); zug(L[11]+.2,.5,.8); f(breath(False,.8),L[11]+1.1,.26); zug(L[11]+1.9,.24,.8); f(breath(False,.9),L[11]+2.6,.16)
+    M(L[12],L[13],[45,52,57],.16); [f(snap(),li-.15+x,.14) for x in(0,.12,.3)]; f(sq(45,.5,.5,9),li+.55,.08); f(boom(1.6,44,4),li+.55,.45); M(li+.6,D,[38,45],.16,500)
+def F03():
+    kr,hoert=U('KNABBERN KREBSE'),U('ETWAS.')
+    szenen([(0,innen,1.4),(L[1],tief),(L[2],innen),(L[3],innen),(L[5],innen),(L[6],innen,.6),(L[7],innen,.4),(L[8],innen),(L[9],innen,.4),(U('ER DENKT')-.0,warm),(L[10],innen),(L[13]-.45,innen,0)])
+    zug(1.95,.34,.8); f(breath(False,1.0),2.75,.34); f(boom(1.8,38,3),2.26,.45); M(0,4.0,[50,53,57],.14); herz(.1,1.9,.75,.2)
+    folgeM(L[1],L[3],MOLL,.14); anzeige(U('SAUERSTOFF')); alarm(U('GIFTIGER.')); puls(U('ABER MIT JEDEM'),L[5]-.2,38,.52,.15)
+    [f(snap(),x,.05) for x in np.arange(L[3]+1.2,L[4]+1.6,.16)]; [f(boom(1.2,44,5),U(x)+.2,.4) for x in('NACH 56 STUNDEN','NACH 79 STUNDEN')]; folgeM(L[3],L[5]-.2,[[45,51,57],[44,50,56]],.15); f(sq(57,1.2,.5,3),U('BEWUSSTLOS.'),.04)
+    herz(U('WER ANGST HAT,'),L[6]-.1,.42,.32); [f(breath(i%2==0,.42),U('WER ANGST HAT,')+.1+i*.42,.2) for i in range(4)]
+    f(wind(3.4,300,1400),U('DAS WASSER'),.10); M(L[6],L[7],[50,56,57],.14); [f(slap(),L[7]+x,.12,.3) for x in(.5,.9,1.3)]; [f(boom(.4,90,10),L[7]+x,.25,.3) for x in(.5,.9,1.3)]; f(rausch(.7,300,3000,5),U('UM HÖHER ZU SITZEN.')-.05,.2); M(L[7],L[8],[48,55,60],.12)
+    M(L[8],L[9],[49,50,56],.13); [f(snap(),kr+x,.09,r()) for x in np.cumsum(rng.uniform(.06,.17,14))]; f(flt(nz(.5),'high',4000)*np.exp(-T(.5)*7),U('BRENNT'),.05)
+    M(L[9],L[10],[53,57,60,65],.24,1800); M(U('ER DENKT'),L[10],[72,77],.06,3000)
+    for x,m in((L[10],45),(L[11],44),(L[12],42)): f(boom(1.5,m,4),x,.55); f(snap(),x,.12); f(breath(False,1.0),x+.3,.13)
+    puls(L[10],L[13]-.5,36,.5,.17); alarm(L[12]+.05)
+    # Stille, dann Schlaege von aussen
+    schlag(hoert+.5,1.0,142,-.2); schlag(hoert+1.0,.9,142,.2)
+def F04():
+    H1=(.03,.52,1.02,1.45); H2=[L[2]+x for x in(.10,.55,1.0,1.45,1.9)]; lic=U('EIN LICHT!'); hin=U('UND SCHWIMMT')
+    szenen([(0,innen,0),(L[1],innen),(U('AM MEERESGRUND.')-.85,tief),(L[2],innen,0),(L[3],still),(L[4],tief),(U('SIE SIND HIER,'),gang),(L[5],innen,.4),(L[7],innen,0),(hin,gang),(L[8],gang),(L[9],still),(L[10],gang),(L[11],gang),(U('ZURÜCK'),innen,0),(L[12],tief),(L[13],innen,.6)])
+    [schlag(x,(1.1,.8,.85,.8)[i],142,(-.1,.3,-.3,.1)[i]) for i,x in enumerate(H1)]; zug(1.0,.2,.6); folgeM(L[1],L[2],MOLL[:3],.14); [schlag(x,.62,210,.3) for x in H2]; puls(L[2],L[3]-.1,38,.45,.18); herz(L[3]+.4,L[4]-.1,.72,.3)
+    folgeM(L[4],L[5],MOLL[:2],.13); f(riser(1.7,180,560),L[5]+.05,.13); f(bubbles(2.4,40,300,1100),L[5]+.2,.12); M(lic,U('WIEDER WEG.')-.7,[50,57,62,66],.30,2200,.3); M(lic+.1,U('EIN TAUCHER')+1.6,[74,78],.07,3500); f(boom(1.6,40,3),lic,.35)
+    f(rausch(.8,300,3500,4),U('EIN TAUCHER')+.1,.25); f(bubbles(1.4,60,250,1200),U('EIN TAUCHER')+.1,.2); f(whoosh(.9,300,2500,False),U('IST ER SCHON'),.24); f(boom(1.8,36,3),U('WIEDER WEG.')-.1,.4); f(bubbles(1.0,30,250,900),U('IST ER SCHON'),.18)
+    zug(L[7]+.15,.42,.95); f(rausch(.7,200,5000,5),hin-.05,.42); f(schluck(),hin,.42); f(bubbles(1.0,45,300,1300),hin+.05,.24)
+    puls(L[8],L[9]-.1,38,.48,.21,.3); folgeM(L[8],L[9]-.1,[[50,57,62],[46,53,58]],.17); f(boom(2.2,34,2.4),U('VERSCHWUNDEN.'),.5); herz(L[10],L[11],.55,.32); M(L[10],L[11],[49,50,56],.15); alarm(U('GEHT IHM AUS.')); alarm(U('GEHT IHM AUS.')+.45); alarm(L[11]+.3)
+    f(riser(1.4,100,380),L[11]-.1,.17); a=U('ZURÜCK')+.05; f(rausch(.8,300,6000,5),a,.48); zug(a+.12,.46,.7); f(breath(False,.7),a+.9,.22)
+    M(L[12],L[13],[45,52,57],.18); folgeM(L[13],D,[[46,53,58],[50,57,62]],.17,1300)
+def F05():
+    gr=U('GREIFT ZU.'); leb=(U('„ER LEBT!'),U('ER LEBT!“')); auf=U('EIN HELM AUF.')
+    szenen([(0,gang),(L[1],gang),(L[2],tief),(L[3],gang),(L[4],gang,.5),(L[5],still),(L[6],gang,.8),(L[7],innen,.6),(L[8],tief),(L[9],innen,.5),(L[10],innen,.4),(L[11],innen,0),(L[12],innen,.3),(L[13],tief),(U('ABER WENN ER'),gang)])
+    M(0,L[2],[50,53,57],.14); f(boom(2.0,34,2.6),.9,.36); [f(breath(i%2==0,1.0),L[1]+.1+i*1.15,.13) for i in range(3)]; M(L[2],L[3],[43,50,58],.14)
+    [f(flt(nz(.12),'band',[1200,3200])*np.exp(-T(.12)*20),x,.12) for x in(L[3]+.05,U('EINE LEICHE.')+1.05)]; f(flt(nz(1.9),'band',[1500,3000]),L[3]+.1,.018)
+    herz(L[4],gr-.55,.72,.24); f(riser(1.5,60,150),L[4]+.3,.10)
+    # Stille, dann greift die Hand zu
+    rumms(gr+.02,1.0); f(slap(),gr+.02,.5); f(bubbles(1.0,60,300,1500),gr+.05,.36); zug(gr+.15,.4,.45); f(riser(.9,300,900),gr+.45,.12)
+    for i,x in enumerate(leb): f(boom(1.3,46,4.5),x,.5); f(brass([50,57,62],.5),x,.08); f(bubbles(.8,30,300,1300),x+.1,.2)
+    puls(leb[0],L[7],38,.36,.2); M(leb[0],L[7],[50,57,62,66],.24,2000,.2); folgeM(L[7],L[9],HELL[:3],.15,1300); anzeige(U('HARRISON OKENE.')); anzeige(L[8]+.3)
+    M(L[9],U('UND VERSCHWAND'),[50,57,62,66],.2,1900); f(whoosh(.8,300,2200,False),U('UND VERSCHWAND'),.2); M(L[10],L[11],[53,57,62],.17,1300); [f(bubbles(.6,10,300,900),x,.1) for x in(L[10]+.8,L[10]+2.4,L[10]+4.0)]
+    f(riser(.8,120,420),L[11]+.05,.14); f(rausch(1.0,300,5000,4),auf-.02,.42); f(bubbles(1.0,40,300,1200),auf,.22); M(auf,L[13],[50,57,62,66],.32,2300,.3); M(L[12]-.2,L[13],[74,78,81],.09,3600); [f(breath(i%2==0,.5),L[12]+.1+i*.5,.12) for i in range(2)]
+    M(L[13],U('ABER WENN ER'),[50,57,62],.16); puls(U('ABER WENN ER'),D-1.3,38,.42,.2,.3); herz(U('JETZT NACH OBEN'),D-1.2,.5,.3); f(riser(1.5,90,420),U('STIRBT ER.')-1.55,.2); f(boom(2.4,32,2.2),U('STIRBT ER.'),.75); alarm(U('STIRBT ER.'))
+def F06():
+    zi=U('ZU SCHNELL ÖFFNET.'); helm=U('EINEN HELM AUF.')
+    szenen([(0,innen,0),(U('TROTZDEM NICHT')-.3,tief),(L[2],still),(L[3],still),(U('WIE IN'),still),(L[4],still),(L[5],innen,1.4),(L[6],innen,.3),(L[7],innen,.6),(L[8],gang),(U('HINAUS'),tief),(L[9],tief),(L[10],tief),(L[11],still),(L[12],still)])
+    M(0,1.35,[50,57,62,66],.32,2200,.15); f(bubbles(1.2,30,300,1200),.1,.15); no=U('NACH OBEN.'); f(whoosh(.5,300,1500),no-.35,.16); f(boom(1.6,38,3),no+.1,.55); alarm(no+.1); folgeM(L[1],L[2],MOLL[:3],.14); zug(L[1]+3.2,.2); f(breath(False,1),L[1]+4.4,.2)
+    herz(L[2],U('WIE IN'),.68,.36); puls(L[3],U('WIE IN'),38,.42,.19,.3); M(L[2],L[3],[45,51,57],.15); M(L[3],U('WIE IN'),[44,50,56],.16); f(bubbles(3.2,110,400,1800),L[3]+.3,.24); f(riser(2.2,90,330),L[3]+.8,.15)
+    # Flasche: Pause, Plopp, Zischen
+    f(pop(260,1200,.12),zi+.12,.7); f(boom(.6,80,9),zi+.12,.3); f(norm(flt(nz(1.5),'high',3000)*np.exp(-T(1.5)*2)),zi+.15,.30); f(bubbles(1.4,120,500,2400),zi+.15,.32)
+    f(bubbles(1.4,120,300,1600),L[4],.3); f(boom(2.0,34,2.5),L[4]+.45,.65); herz(L[4],L[5],.42,.3); alarm(U('IST FAST VERGIFTET.')); alarm(U('IST FAST VERGIFTET.')+.45); M(L[5],L[6],[49,50,56],.14); [f(breath(i%2==0,.42),U('ER KEUCHT.')+i*.33,.3) for i in range(3)]
+    fr=U('FRISCHE LUFT'); f(norm(flt(nz(2.6),'band',[700,5000])*np.clip(T(2.6)*4,0,1)*np.clip((2.6-T(2.6))*3,0,1)),U('BLASEN IHM'),.15,.3); f(bubbles(2.2,60,300,1300),U('BLASEN IHM')+.1,.16,.3); M(fr,L[7],[50,57,62,66],.24,1900); zug(fr+.3,.32,1.0)
+    f(whoosh(.4,300,1500),helm-.1,.14); f(metal(.6,240),helm+.55,.2); f(slap(),helm+.55,.24); [f(breath(i%2==0,1.0),L[7]+2.0+i*.95,.16) for i in range(2)]; M(L[7],L[8],MOLL[1],.13)
+    puls(L[8],L[9],38,.46,.21); folgeM(L[8],L[9],[[50,57,62],[46,53,58]],.17); f(riser(.9,100,300),U('OHNMÄCHTIG.')-.9,.12); f(sq(57,1.4,.5,2.5),U('OHNMÄCHTIG.')+.1,.035); f(boom(2,34,2.6),U('OHNMÄCHTIG.')+.1,.5); M(L[9],L[10],[45,51,57],.15)
+    f(motor(L[11]-L[10],52),L[10],.10); f(metal(1.4,120),L[10]+.05,.16); folgeM(L[10],L[11],HELL[:3],.2,1500); anzeige(L[10]+.2)
+    f(motor(L[12]-L[11],60),L[11],.05); [f(snap(),x,.05) for x in np.arange(L[11]+.4,L[11]+2.0,.13)]; M(L[11],L[12],[43,50,59],.15,1200)
+    [f(pop(300,800),L[12]+.05+i*.045,.05,-.5+i/11) for i in range(12)]; [f(snap(),U('NUR EINER')-.05+i*.03,.045) for i in range(11)]
+    f(metal(1.8,95),U('NUR EINER')+.05,.2); f(creak(1.2,60),U('NUR EINER')+.15,.14); M(U('NUR EINER'),D,[50,57,62,66],.32,2300,.5); M(U('STEIGT WIEDER AUS.'),D,[69,74],.08,3400)
+def F07():
+    st=U('INS WASSER.'); b=U('SCHRECKT ER HOCH')
+    szenen([(0,see,.5),(L[1],tief),(U('ELF KOLLEGEN NICHT.')-.12,still),(L[2],still),(U('ER FÜRCHTET'),still),(L[3],still),(L[4],kueche),(L[5],warm),(st+.4,gang),(L[7],gang),(L[8],gang),(L[9],see,.4),(L[10],gang),(L[11],warm),(L[12],tief),(L[13],gang,.6)])
+    M(0,L[1],[50,57,62],.17); M(L[1],U('ELF KOLLEGEN NICHT.')-.3,[43,50,58],.15); M(U('ELF KOLLEGEN NICHT.')-.1,L[2],[50,53,57,65],.22,1300); folgeM(L[2],L[3],[[46,53,58],[45,52,57]],.18,1100)
+    zug(b-.05,.45,.6); f(boom(1.6,42,3.6),b,.6); f(slap(),b,.2); herz(b+.4,L[4]-.1,.5,.32); sk=U('„DAS BETT SINKT!“'); f(rausch(1.4,100,1500,1.5),sk-.35,.32); f(bubbles(1.3,40,250,900),sk,.22); M(b,L[4],[49,50,56],.15)
+    M(L[4],L[5],[53,57,60,65],.18,1700); f(motor(U('VON EINER BRÜCKE.')-L[5]+.2,58),L[5],.17); M(L[5],U('STÜRZT SEIN AUTO'),[50,57,60],.14); f(creak(.5,200),U('STÜRZT SEIN AUTO')+.35,.2); f(slap(),U('VON EINER BRÜCKE.')-.05,.4); f(metal(.9,260),U('VON EINER BRÜCKE.')-.05,.3); f(whoosh(1.1,250,1600,False),U('VON EINER BRÜCKE.')+.1,.2)
+    rumms(st,1.2); f(rausch(1.5,200,7000,3),st,.65); f(bubbles(2.0,90,220,1200),st+.4,.3)
+    puls(L[6],L[9]-.2,38,.46,.2,.25); folgeM(L[6],L[8],MOLL,.14); [f(boom(.45,80,9),U('SITZT NOCH')+x,.3,.2) for x in(0,.28,.6,.85)]; herz(L[7],L[8],.6,.24); f(rausch(.8,200,4000,5),U('TAUCHT HINUNTER.')-1.4,.2); M(L[8],L[9],[50,57,62,66],.32,2200,.3); f(bubbles(1.4,50,300,1300),L[8],.2)
+    M(L[9],L[10],[43,50,59],.18,1300); f(riser(1.4,110,420),L[10]-1.45,.10); f(boom(1.8,40,3),L[10],.5); M(L[10],L[11],[50,57,62,66],.32,2300,.15); puls(L[10],L[12],38,.46,.18); M(L[11],L[12],[45,52,61,64],.24,2000); f(paper(.4),U('ÜBERREICHT IHM'),.2)
+    M(L[12],L[13],[46,53,62],.18,1400); M(L[13],D,[50,57,62,66],.3,2100,.5); M(L[13]+.2,D,[74,78],.07,3500); [f(breath(i%2==0,1.0),L[13]+.4+i*1.0,.14) for i in range(2)]
+globals()['F'+NR](); hall(MU,2.4,.28); hall(FX,1.6,.20)
+mische(MU,FX,sys.argv[2],sys.argv[3],sys.argv[4],float(os.environ.get('MV','1.0')))

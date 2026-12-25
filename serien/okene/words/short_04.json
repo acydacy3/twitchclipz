@@ -1,0 +1,704 @@
+[
+ {
+  "word": "Etwas",
+  "start": 0.0,
+  "end": 0.22,
+  "eos": false
+ },
+ {
+  "word": "hämmert",
+  "start": 0.22,
+  "end": 0.58,
+  "eos": false
+ },
+ {
+  "word": "gegen",
+  "start": 0.58,
+  "end": 0.74,
+  "eos": false
+ },
+ {
+  "word": "das",
+  "start": 0.74,
+  "end": 0.96,
+  "eos": false
+ },
+ {
+  "word": "Schiff",
+  "start": 0.96,
+  "end": 1.15,
+  "eos": true
+ },
+ {
+  "word": "Seit",
+  "start": 1.74,
+  "end": 1.9,
+  "eos": false
+ },
+ {
+  "word": "sechzig",
+  "start": 1.9,
+  "end": 2.36,
+  "eos": false
+ },
+ {
+  "word": "Stunden",
+  "start": 2.36,
+  "end": 2.8,
+  "eos": false
+ },
+ {
+  "word": "sitzt",
+  "start": 2.8,
+  "end": 3.1,
+  "eos": false
+ },
+ {
+  "word": "Harrison",
+  "start": 3.1,
+  "end": 3.59,
+  "eos": false
+ },
+ {
+  "word": "Okene",
+  "start": 3.59,
+  "end": 4.08,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 4.08,
+  "end": 4.36,
+  "eos": false
+ },
+ {
+  "word": "einem",
+  "start": 4.36,
+  "end": 4.54,
+  "eos": false
+ },
+ {
+  "word": "Wrack",
+  "start": 4.54,
+  "end": 4.9,
+  "eos": false
+ },
+ {
+  "word": "am",
+  "start": 4.9,
+  "end": 5.04,
+  "eos": false
+ },
+ {
+  "word": "Meeresgrund",
+  "start": 5.04,
+  "end": 5.48,
+  "eos": true
+ },
+ {
+  "word": "Allein",
+  "start": 5.94,
+  "end": 6.24,
+  "eos": false
+ },
+ {
+  "word": "im",
+  "start": 6.24,
+  "end": 6.74,
+  "eos": false
+ },
+ {
+  "word": "Dunkeln",
+  "start": 6.74,
+  "end": 7.08,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 7.86,
+  "end": 7.98,
+  "eos": false
+ },
+ {
+  "word": "hämmert",
+  "start": 7.98,
+  "end": 8.3,
+  "eos": false
+ },
+ {
+  "word": "zurück",
+  "start": 8.3,
+  "end": 8.58,
+  "eos": false
+ },
+ {
+  "word": "so",
+  "start": 8.96,
+  "end": 9.08,
+  "eos": false
+ },
+ {
+  "word": "fest",
+  "start": 9.08,
+  "end": 9.28,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 9.28,
+  "end": 9.46,
+  "eos": false
+ },
+ {
+  "word": "kann",
+  "start": 9.46,
+  "end": 9.66,
+  "eos": true
+ },
+ {
+  "word": "Dann",
+  "start": 10.42,
+  "end": 10.58,
+  "eos": false
+ },
+ {
+  "word": "wird",
+  "start": 10.58,
+  "end": 10.76,
+  "eos": false
+ },
+ {
+  "word": "es",
+  "start": 10.76,
+  "end": 10.92,
+  "eos": false
+ },
+ {
+  "word": "wieder",
+  "start": 10.92,
+  "end": 11.1,
+  "eos": false
+ },
+ {
+  "word": "still",
+  "start": 11.1,
+  "end": 11.4,
+  "eos": true
+ },
+ {
+  "word": "Die",
+  "start": 12.45,
+  "end": 12.54,
+  "eos": false
+ },
+ {
+  "word": "Taucher",
+  "start": 12.54,
+  "end": 12.88,
+  "eos": false
+ },
+ {
+  "word": "da",
+  "start": 12.88,
+  "end": 13.1,
+  "eos": false
+ },
+ {
+  "word": "draußen",
+  "start": 13.1,
+  "end": 13.44,
+  "eos": false
+ },
+ {
+  "word": "wissen",
+  "start": 13.44,
+  "end": 13.76,
+  "eos": false
+ },
+ {
+  "word": "nichts",
+  "start": 13.76,
+  "end": 13.98,
+  "eos": false
+ },
+ {
+  "word": "von",
+  "start": 13.98,
+  "end": 14.22,
+  "eos": false
+ },
+ {
+  "word": "ihm",
+  "start": 14.22,
+  "end": 14.36,
+  "eos": true
+ },
+ {
+  "word": "Sie",
+  "start": 14.94,
+  "end": 15.08,
+  "eos": false
+ },
+ {
+  "word": "sind",
+  "start": 15.08,
+  "end": 15.3,
+  "eos": false
+ },
+ {
+  "word": "hier",
+  "start": 15.3,
+  "end": 15.56,
+  "eos": false
+ },
+ {
+  "word": "um",
+  "start": 15.88,
+  "end": 15.96,
+  "eos": false
+ },
+ {
+  "word": "Tote",
+  "start": 15.96,
+  "end": 16.16,
+  "eos": false
+ },
+ {
+  "word": "zu",
+  "start": 16.16,
+  "end": 16.36,
+  "eos": false
+ },
+ {
+  "word": "bergen",
+  "start": 16.36,
+  "end": 16.6,
+  "eos": true
+ },
+ {
+  "word": "Plötzlich",
+  "start": 17.27,
+  "end": 17.64,
+  "eos": false
+ },
+ {
+  "word": "schimmert",
+  "start": 17.64,
+  "end": 17.98,
+  "eos": false
+ },
+ {
+  "word": "das",
+  "start": 17.98,
+  "end": 18.1,
+  "eos": false
+ },
+ {
+  "word": "Wasser",
+  "start": 18.1,
+  "end": 18.32,
+  "eos": true
+ },
+ {
+  "word": "Ein",
+  "start": 18.92,
+  "end": 19.06,
+  "eos": false
+ },
+ {
+  "word": "Licht",
+  "start": 19.06,
+  "end": 19.26,
+  "eos": true
+ },
+ {
+  "word": "Ein",
+  "start": 19.99,
+  "end": 20.1,
+  "eos": false
+ },
+ {
+  "word": "Taucher",
+  "start": 20.1,
+  "end": 20.46,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 20.46,
+  "end": 20.7,
+  "eos": false
+ },
+ {
+  "word": "im",
+  "start": 20.7,
+  "end": 20.86,
+  "eos": false
+ },
+ {
+  "word": "Raum",
+  "start": 20.86,
+  "end": 21.08,
+  "eos": true
+ },
+ {
+  "word": "Doch",
+  "start": 21.83,
+  "end": 21.94,
+  "eos": false
+ },
+ {
+  "word": "bevor",
+  "start": 21.94,
+  "end": 22.28,
+  "eos": false
+ },
+ {
+  "word": "Harrison",
+  "start": 22.28,
+  "end": 22.9,
+  "eos": false
+ },
+ {
+  "word": "ihn",
+  "start": 22.9,
+  "end": 23.0,
+  "eos": false
+ },
+ {
+  "word": "erreicht",
+  "start": 23.0,
+  "end": 23.38,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 23.83,
+  "end": 23.92,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 23.92,
+  "end": 24.04,
+  "eos": false
+ },
+ {
+  "word": "schon",
+  "start": 24.04,
+  "end": 24.18,
+  "eos": false
+ },
+ {
+  "word": "wieder",
+  "start": 24.18,
+  "end": 24.38,
+  "eos": false
+ },
+ {
+  "word": "weg",
+  "start": 24.38,
+  "end": 24.64,
+  "eos": true
+ },
+ {
+  "word": "Harrison",
+  "start": 25.25,
+  "end": 25.7,
+  "eos": false
+ },
+ {
+  "word": "holt",
+  "start": 25.7,
+  "end": 25.98,
+  "eos": false
+ },
+ {
+  "word": "Luft",
+  "start": 25.98,
+  "end": 26.18,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 26.57,
+  "end": 26.64,
+  "eos": false
+ },
+ {
+  "word": "schwimmt",
+  "start": 26.64,
+  "end": 26.82,
+  "eos": false
+ },
+ {
+  "word": "hinterher",
+  "start": 26.82,
+  "end": 27.38,
+  "eos": true
+ },
+ {
+  "word": "Das",
+  "start": 28.15,
+  "end": 28.26,
+  "eos": false
+ },
+ {
+  "word": "Licht",
+  "start": 28.26,
+  "end": 28.44,
+  "eos": false
+ },
+ {
+  "word": "wird",
+  "start": 28.44,
+  "end": 28.54,
+  "eos": false
+ },
+ {
+  "word": "kleiner",
+  "start": 28.54,
+  "end": 28.98,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 29.47,
+  "end": 29.58,
+  "eos": false
+ },
+ {
+  "word": "kleiner",
+  "start": 29.58,
+  "end": 30.04,
+  "eos": true
+ },
+ {
+  "word": "Dann",
+  "start": 30.72,
+  "end": 30.84,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 30.84,
+  "end": 31.02,
+  "eos": false
+ },
+ {
+  "word": "es",
+  "start": 31.02,
+  "end": 31.2,
+  "eos": false
+ },
+ {
+  "word": "verschwunden",
+  "start": 31.2,
+  "end": 31.7,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 32.69,
+  "end": 32.8,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 32.8,
+  "end": 33.0,
+  "eos": false
+ },
+ {
+  "word": "unter",
+  "start": 33.0,
+  "end": 33.24,
+  "eos": false
+ },
+ {
+  "word": "Wasser",
+  "start": 33.24,
+  "end": 33.56,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 33.94,
+  "end": 34.02,
+  "eos": false
+ },
+ {
+  "word": "sieht",
+  "start": 34.02,
+  "end": 34.2,
+  "eos": false
+ },
+ {
+  "word": "nichts",
+  "start": 34.2,
+  "end": 34.46,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 34.91,
+  "end": 34.96,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 34.96,
+  "end": 35.1,
+  "eos": false
+ },
+ {
+  "word": "Luft",
+  "start": 35.1,
+  "end": 35.26,
+  "eos": false
+ },
+ {
+  "word": "geht",
+  "start": 35.26,
+  "end": 35.46,
+  "eos": false
+ },
+ {
+  "word": "ihm",
+  "start": 35.46,
+  "end": 35.64,
+  "eos": false
+ },
+ {
+  "word": "aus",
+  "start": 35.64,
+  "end": 35.98,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 36.63,
+  "end": 36.7,
+  "eos": false
+ },
+ {
+  "word": "muss",
+  "start": 36.7,
+  "end": 36.86,
+  "eos": false
+ },
+ {
+  "word": "umkehren",
+  "start": 36.86,
+  "end": 37.46,
+  "eos": true
+ },
+ {
+  "word": "Zurück",
+  "start": 37.82,
+  "end": 38.06,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 38.06,
+  "end": 38.26,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 38.26,
+  "end": 38.36,
+  "eos": false
+ },
+ {
+  "word": "Blase",
+  "start": 38.36,
+  "end": 38.7,
+  "eos": true
+ },
+ {
+  "word": "Die",
+  "start": 39.57,
+  "end": 39.66,
+  "eos": false
+ },
+ {
+  "word": "Rettung",
+  "start": 39.66,
+  "end": 40.0,
+  "eos": false
+ },
+ {
+  "word": "war",
+  "start": 40.0,
+  "end": 40.12,
+  "eos": false
+ },
+ {
+  "word": "nur",
+  "start": 40.12,
+  "end": 40.24,
+  "eos": false
+ },
+ {
+  "word": "Meter",
+  "start": 40.24,
+  "end": 40.5,
+  "eos": false
+ },
+ {
+  "word": "entfernt",
+  "start": 40.5,
+  "end": 40.98,
+  "eos": true
+ },
+ {
+  "word": "Jetzt",
+  "start": 41.57,
+  "end": 41.74,
+  "eos": false
+ },
+ {
+  "word": "kann",
+  "start": 41.74,
+  "end": 42.02,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 42.02,
+  "end": 42.14,
+  "eos": false
+ },
+ {
+  "word": "nur",
+  "start": 42.14,
+  "end": 42.28,
+  "eos": false
+ },
+ {
+  "word": "hoffen",
+  "start": 42.28,
+  "end": 42.68,
+  "eos": false
+ },
+ {
+  "word": "dass",
+  "start": 42.84,
+  "end": 42.94,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 42.94,
+  "end": 43.04,
+  "eos": false
+ },
+ {
+  "word": "zurückkommt",
+  "start": 43.04,
+  "end": 43.58,
+  "eos": true
+ }
+]

@@ -1,0 +1,746 @@
+[
+ {
+  "word": "Ein",
+  "start": 0.0,
+  "end": 0.16,
+  "eos": false
+ },
+ {
+  "word": "Seil",
+  "start": 0.16,
+  "end": 0.5,
+  "eos": false
+ },
+ {
+  "word": "aus",
+  "start": 0.5,
+  "end": 0.66,
+  "eos": false
+ },
+ {
+  "word": "zerrissenen",
+  "start": 0.66,
+  "end": 1.2,
+  "eos": false
+ },
+ {
+  "word": "Kleidern",
+  "start": 1.2,
+  "end": 1.62,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 1.62,
+  "end": 1.84,
+  "eos": false
+ },
+ {
+  "word": "sein",
+  "start": 1.84,
+  "end": 2.04,
+  "eos": false
+ },
+ {
+  "word": "einziger",
+  "start": 2.04,
+  "end": 2.46,
+  "eos": false
+ },
+ {
+  "word": "Weg",
+  "start": 2.46,
+  "end": 2.66,
+  "eos": false
+ },
+ {
+  "word": "zurück",
+  "start": 2.66,
+  "end": 3.02,
+  "eos": true
+ },
+ {
+  "word": "Harrison",
+  "start": 3.65,
+  "end": 4.05,
+  "eos": false
+ },
+ {
+  "word": "Okene",
+  "start": 4.05,
+  "end": 4.52,
+  "eos": false
+ },
+ {
+  "word": "sitzt",
+  "start": 4.52,
+  "end": 4.64,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 4.64,
+  "end": 4.98,
+  "eos": false
+ },
+ {
+  "word": "einem",
+  "start": 4.98,
+  "end": 5.2,
+  "eos": false
+ },
+ {
+  "word": "gesunkenen",
+  "start": 5.2,
+  "end": 5.74,
+  "eos": false
+ },
+ {
+  "word": "Schiff",
+  "start": 5.74,
+  "end": 6.05,
+  "eos": true
+ },
+ {
+  "word": "Dreißig",
+  "start": 6.49,
+  "end": 6.76,
+  "eos": false
+ },
+ {
+  "word": "Meter",
+  "start": 6.76,
+  "end": 7.1,
+  "eos": false
+ },
+ {
+  "word": "tief",
+  "start": 7.1,
+  "end": 7.5,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 7.88,
+  "end": 7.96,
+  "eos": false
+ },
+ {
+  "word": "einer",
+  "start": 7.96,
+  "end": 8.16,
+  "eos": false
+ },
+ {
+  "word": "Luftblase",
+  "start": 8.16,
+  "end": 8.76,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 9.32,
+  "end": 9.48,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 9.48,
+  "end": 9.68,
+  "eos": false
+ },
+ {
+  "word": "will",
+  "start": 9.68,
+  "end": 9.82,
+  "eos": false
+ },
+ {
+  "word": "raus",
+  "start": 9.82,
+  "end": 10.06,
+  "eos": true
+ },
+ {
+  "word": "In",
+  "start": 10.74,
+  "end": 10.84,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 10.84,
+  "end": 10.94,
+  "eos": false
+ },
+ {
+  "word": "Kabine",
+  "start": 10.94,
+  "end": 11.34,
+  "eos": false
+ },
+ {
+  "word": "ertastet",
+  "start": 11.34,
+  "end": 11.92,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 11.92,
+  "end": 12.04,
+  "eos": false
+ },
+ {
+  "word": "Overalls",
+  "start": 12.04,
+  "end": 12.61,
+  "eos": false
+ },
+ {
+  "word": "zwei",
+  "start": 12.85,
+  "end": 13.02,
+  "eos": false
+ },
+ {
+  "word": "kleine",
+  "start": 13.02,
+  "end": 13.38,
+  "eos": false
+ },
+ {
+  "word": "Lampen",
+  "start": 13.38,
+  "end": 13.7,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 13.7,
+  "end": 14.12,
+  "eos": false
+ },
+ {
+  "word": "eine",
+  "start": 14.12,
+  "end": 14.34,
+  "eos": false
+ },
+ {
+  "word": "Cola",
+  "start": 14.34,
+  "end": 14.6,
+  "eos": true
+ },
+ {
+  "word": "Die",
+  "start": 15.25,
+  "end": 15.34,
+  "eos": false
+ },
+ {
+  "word": "Overalls",
+  "start": 15.34,
+  "end": 15.98,
+  "eos": false
+ },
+ {
+  "word": "reißt",
+  "start": 15.98,
+  "end": 16.22,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 16.22,
+  "end": 16.36,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 16.36,
+  "end": 16.46,
+  "eos": false
+ },
+ {
+  "word": "Streifen",
+  "start": 16.46,
+  "end": 16.88,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 17.38,
+  "end": 17.48,
+  "eos": false
+ },
+ {
+  "word": "knotet",
+  "start": 17.48,
+  "end": 17.94,
+  "eos": false
+ },
+ {
+  "word": "ein",
+  "start": 17.94,
+  "end": 18.12,
+  "eos": false
+ },
+ {
+  "word": "Seil",
+  "start": 18.12,
+  "end": 18.36,
+  "eos": false
+ },
+ {
+  "word": "daraus",
+  "start": 18.36,
+  "end": 18.62,
+  "eos": true
+ },
+ {
+  "word": "Ein",
+  "start": 19.18,
+  "end": 19.32,
+  "eos": false
+ },
+ {
+  "word": "Ende",
+  "start": 19.32,
+  "end": 19.58,
+  "eos": false
+ },
+ {
+  "word": "macht",
+  "start": 19.58,
+  "end": 19.78,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 19.78,
+  "end": 19.96,
+  "eos": false
+ },
+ {
+  "word": "fest",
+  "start": 19.96,
+  "end": 20.16,
+  "eos": true
+ },
+ {
+  "word": "Das",
+  "start": 20.67,
+  "end": 20.8,
+  "eos": false
+ },
+ {
+  "word": "andere",
+  "start": 20.8,
+  "end": 21.16,
+  "eos": false
+ },
+ {
+  "word": "nimmt",
+  "start": 21.16,
+  "end": 21.4,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 21.4,
+  "end": 21.56,
+  "eos": false
+ },
+ {
+  "word": "mit",
+  "start": 21.56,
+  "end": 21.76,
+  "eos": true
+ },
+ {
+  "word": "Dann",
+  "start": 22.48,
+  "end": 22.6,
+  "eos": false
+ },
+ {
+  "word": "holt",
+  "start": 22.6,
+  "end": 22.92,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 22.92,
+  "end": 23.0,
+  "eos": false
+ },
+ {
+  "word": "Luft",
+  "start": 23.0,
+  "end": 23.26,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 23.66,
+  "end": 23.76,
+  "eos": false
+ },
+ {
+  "word": "taucht",
+  "start": 23.76,
+  "end": 24.08,
+  "eos": true
+ },
+ {
+  "word": "Im",
+  "start": 24.94,
+  "end": 25.06,
+  "eos": false
+ },
+ {
+  "word": "Wrack",
+  "start": 25.06,
+  "end": 25.32,
+  "eos": false
+ },
+ {
+  "word": "steht",
+  "start": 25.32,
+  "end": 25.64,
+  "eos": false
+ },
+ {
+  "word": "alles",
+  "start": 25.64,
+  "end": 25.92,
+  "eos": false
+ },
+ {
+  "word": "auf",
+  "start": 25.92,
+  "end": 26.14,
+  "eos": false
+ },
+ {
+  "word": "dem",
+  "start": 26.14,
+  "end": 26.26,
+  "eos": false
+ },
+ {
+  "word": "Kopf",
+  "start": 26.26,
+  "end": 26.5,
+  "eos": true
+ },
+ {
+  "word": "Türen",
+  "start": 26.98,
+  "end": 27.3,
+  "eos": true
+ },
+ {
+  "word": "Treppen",
+  "start": 27.99,
+  "end": 28.26,
+  "eos": true
+ },
+ {
+  "word": "Gänge",
+  "start": 28.72,
+  "end": 28.9,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 29.41,
+  "end": 29.48,
+  "eos": false
+ },
+ {
+  "word": "tastet",
+  "start": 29.48,
+  "end": 29.8,
+  "eos": false
+ },
+ {
+  "word": "sich",
+  "start": 29.8,
+  "end": 29.96,
+  "eos": false
+ },
+ {
+  "word": "voran",
+  "start": 29.96,
+  "end": 30.44,
+  "eos": true
+ },
+ {
+  "word": "Eine",
+  "start": 30.88,
+  "end": 31.06,
+  "eos": false
+ },
+ {
+  "word": "Wand",
+  "start": 31.06,
+  "end": 31.3,
+  "eos": true
+ },
+ {
+  "word": "Noch",
+  "start": 31.74,
+  "end": 31.92,
+  "eos": false
+ },
+ {
+  "word": "eine",
+  "start": 31.92,
+  "end": 32.14,
+  "eos": false
+ },
+ {
+  "word": "Wand",
+  "start": 32.14,
+  "end": 32.42,
+  "eos": true
+ },
+ {
+  "word": "Kein",
+  "start": 33.03,
+  "end": 33.3,
+  "eos": false
+ },
+ {
+  "word": "Ausgang",
+  "start": 33.3,
+  "end": 33.7,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 34.17,
+  "end": 34.26,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 34.26,
+  "end": 34.44,
+  "eos": false
+ },
+ {
+  "word": "Luft",
+  "start": 34.44,
+  "end": 34.62,
+  "eos": false
+ },
+ {
+  "word": "wird",
+  "start": 34.62,
+  "end": 34.78,
+  "eos": false
+ },
+ {
+  "word": "knapp",
+  "start": 34.78,
+  "end": 35.0,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 35.72,
+  "end": 35.84,
+  "eos": false
+ },
+ {
+  "word": "dreht",
+  "start": 35.84,
+  "end": 36.08,
+  "eos": false
+ },
+ {
+  "word": "um",
+  "start": 36.08,
+  "end": 36.28,
+  "eos": true
+ },
+ {
+  "word": "Hand",
+  "start": 36.74,
+  "end": 36.9,
+  "eos": false
+ },
+ {
+  "word": "für",
+  "start": 36.9,
+  "end": 37.08,
+  "eos": false
+ },
+ {
+  "word": "Hand",
+  "start": 37.08,
+  "end": 37.24,
+  "eos": false
+ },
+ {
+  "word": "zieht",
+  "start": 37.24,
+  "end": 37.52,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 37.52,
+  "end": 37.62,
+  "eos": false
+ },
+ {
+  "word": "sich",
+  "start": 37.62,
+  "end": 37.74,
+  "eos": false
+ },
+ {
+  "word": "am",
+  "start": 37.74,
+  "end": 37.96,
+  "eos": false
+ },
+ {
+  "word": "Seil",
+  "start": 37.96,
+  "end": 38.18,
+  "eos": false
+ },
+ {
+  "word": "zurück",
+  "start": 38.18,
+  "end": 38.46,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 39.44,
+  "end": 39.54,
+  "eos": false
+ },
+ {
+  "word": "taucht",
+  "start": 39.54,
+  "end": 39.88,
+  "eos": false
+ },
+ {
+  "word": "auf",
+  "start": 39.88,
+  "end": 40.12,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 40.68,
+  "end": 40.78,
+  "eos": false
+ },
+ {
+  "word": "atmet",
+  "start": 40.78,
+  "end": 41.16,
+  "eos": true
+ },
+ {
+  "word": "Jetzt",
+  "start": 41.88,
+  "end": 42.04,
+  "eos": false
+ },
+ {
+  "word": "weiß",
+  "start": 42.04,
+  "end": 42.32,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 42.32,
+  "end": 42.62,
+  "eos": true
+ },
+ {
+  "word": "Allein",
+  "start": 42.86,
+  "end": 43.14,
+  "eos": false
+ },
+ {
+  "word": "kommt",
+  "start": 43.14,
+  "end": 43.32,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 43.32,
+  "end": 43.52,
+  "eos": false
+ },
+ {
+  "word": "hier",
+  "start": 43.52,
+  "end": 43.62,
+  "eos": false
+ },
+ {
+  "word": "nicht",
+  "start": 43.62,
+  "end": 43.8,
+  "eos": false
+ },
+ {
+  "word": "raus",
+  "start": 43.8,
+  "end": 44.1,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 45.03,
+  "end": 45.12,
+  "eos": false
+ },
+ {
+  "word": "dann",
+  "start": 45.12,
+  "end": 45.32,
+  "eos": false
+ },
+ {
+  "word": "geht",
+  "start": 45.32,
+  "end": 45.5,
+  "eos": false
+ },
+ {
+  "word": "das",
+  "start": 45.5,
+  "end": 45.66,
+  "eos": false
+ },
+ {
+  "word": "Licht",
+  "start": 45.66,
+  "end": 45.84,
+  "eos": false
+ },
+ {
+  "word": "aus",
+  "start": 45.84,
+  "end": 46.1,
+  "eos": true
+ }
+]

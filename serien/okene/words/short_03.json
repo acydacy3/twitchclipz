@@ -1,0 +1,698 @@
+[
+ {
+  "word": "Nicht",
+  "start": 0.0,
+  "end": 0.2,
+  "eos": false
+ },
+ {
+  "word": "das",
+  "start": 0.2,
+  "end": 0.4,
+  "eos": false
+ },
+ {
+  "word": "Wasser",
+  "start": 0.4,
+  "end": 0.66,
+  "eos": false
+ },
+ {
+  "word": "wird",
+  "start": 0.66,
+  "end": 0.9,
+  "eos": false
+ },
+ {
+  "word": "ihn",
+  "start": 0.9,
+  "end": 1.06,
+  "eos": false
+ },
+ {
+  "word": "töten",
+  "start": 1.06,
+  "end": 1.46,
+  "eos": true
+ },
+ {
+  "word": "Sondern",
+  "start": 1.99,
+  "end": 2.26,
+  "eos": false
+ },
+ {
+  "word": "sein",
+  "start": 2.26,
+  "end": 2.54,
+  "eos": false
+ },
+ {
+  "word": "eigener",
+  "start": 2.54,
+  "end": 3.04,
+  "eos": false
+ },
+ {
+  "word": "Atem",
+  "start": 3.04,
+  "end": 3.38,
+  "eos": true
+ },
+ {
+  "word": "Harrison",
+  "start": 4.04,
+  "end": 4.46,
+  "eos": false
+ },
+ {
+  "word": "Okene",
+  "start": 4.46,
+  "end": 4.88,
+  "eos": false
+ },
+ {
+  "word": "sitzt",
+  "start": 4.88,
+  "end": 5.1,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 5.1,
+  "end": 5.4,
+  "eos": false
+ },
+ {
+  "word": "einer",
+  "start": 5.4,
+  "end": 5.6,
+  "eos": false
+ },
+ {
+  "word": "Luftblase",
+  "start": 5.6,
+  "end": 6.14,
+  "eos": false
+ },
+ {
+  "word": "am",
+  "start": 6.14,
+  "end": 6.32,
+  "eos": false
+ },
+ {
+  "word": "Meeresgrund",
+  "start": 6.32,
+  "end": 6.82,
+  "eos": true
+ },
+ {
+  "word": "Sie",
+  "start": 7.38,
+  "end": 7.5,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 7.5,
+  "end": 7.64,
+  "eos": false
+ },
+ {
+  "word": "gut",
+  "start": 7.64,
+  "end": 7.78,
+  "eos": false
+ },
+ {
+  "word": "einen",
+  "start": 7.78,
+  "end": 8.02,
+  "eos": false
+ },
+ {
+  "word": "Meter",
+  "start": 8.02,
+  "end": 8.18,
+  "eos": false
+ },
+ {
+  "word": "hoch",
+  "start": 8.18,
+  "end": 8.5,
+  "eos": true
+ },
+ {
+  "word": "Sauerstoff",
+  "start": 9.02,
+  "end": 9.5,
+  "eos": false
+ },
+ {
+  "word": "hat",
+  "start": 9.5,
+  "end": 9.7,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 9.7,
+  "end": 9.82,
+  "eos": false
+ },
+ {
+  "word": "noch",
+  "start": 9.82,
+  "end": 9.98,
+  "eos": true
+ },
+ {
+  "word": "Aber",
+  "start": 10.53,
+  "end": 10.66,
+  "eos": false
+ },
+ {
+  "word": "mit",
+  "start": 10.66,
+  "end": 10.86,
+  "eos": false
+ },
+ {
+  "word": "jedem",
+  "start": 10.86,
+  "end": 11.06,
+  "eos": false
+ },
+ {
+  "word": "Atemzug",
+  "start": 11.06,
+  "end": 11.6,
+  "eos": false
+ },
+ {
+  "word": "wird",
+  "start": 11.6,
+  "end": 11.86,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 11.86,
+  "end": 11.96,
+  "eos": false
+ },
+ {
+  "word": "Luft",
+  "start": 11.96,
+  "end": 12.2,
+  "eos": false
+ },
+ {
+  "word": "giftiger",
+  "start": 12.2,
+  "end": 12.64,
+  "eos": true
+ },
+ {
+  "word": "Ein",
+  "start": 13.31,
+  "end": 13.46,
+  "eos": false
+ },
+ {
+  "word": "Forscher",
+  "start": 13.46,
+  "end": 13.94,
+  "eos": false
+ },
+ {
+  "word": "hat",
+  "start": 13.94,
+  "end": 14.14,
+  "eos": false
+ },
+ {
+  "word": "es",
+  "start": 14.14,
+  "end": 14.28,
+  "eos": false
+ },
+ {
+  "word": "später",
+  "start": 14.28,
+  "end": 14.56,
+  "eos": false
+ },
+ {
+  "word": "ausgerechnet",
+  "start": 14.56,
+  "end": 15.32,
+  "eos": true
+ },
+ {
+  "word": "Nach",
+  "start": 15.78,
+  "end": 15.9,
+  "eos": false
+ },
+ {
+  "word": "56",
+  "start": 15.9,
+  "end": 16.56,
+  "eos": false
+ },
+ {
+  "word": "Stunden",
+  "start": 16.56,
+  "end": 17.04,
+  "eos": false
+ },
+ {
+  "word": "beginnt",
+  "start": 17.04,
+  "end": 17.56,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 17.56,
+  "end": 17.66,
+  "eos": false
+ },
+ {
+  "word": "Vergiftung",
+  "start": 17.66,
+  "end": 18.15,
+  "eos": true
+ },
+ {
+  "word": "Nach",
+  "start": 18.58,
+  "end": 18.76,
+  "eos": false
+ },
+ {
+  "word": "79",
+  "start": 18.76,
+  "end": 19.42,
+  "eos": false
+ },
+ {
+  "word": "Stunden",
+  "start": 19.42,
+  "end": 19.96,
+  "eos": false
+ },
+ {
+  "word": "wird",
+  "start": 19.96,
+  "end": 20.26,
+  "eos": false
+ },
+ {
+  "word": "man",
+  "start": 20.26,
+  "end": 20.44,
+  "eos": false
+ },
+ {
+  "word": "bewusstlos",
+  "start": 20.44,
+  "end": 21.0,
+  "eos": true
+ },
+ {
+  "word": "Harrison",
+  "start": 21.79,
+  "end": 22.08,
+  "eos": false
+ },
+ {
+  "word": "weiß",
+  "start": 22.08,
+  "end": 22.3,
+  "eos": false
+ },
+ {
+  "word": "nur",
+  "start": 22.3,
+  "end": 22.6,
+  "eos": true
+ },
+ {
+  "word": "Keine",
+  "start": 22.96,
+  "end": 23.12,
+  "eos": false
+ },
+ {
+  "word": "Panik",
+  "start": 23.12,
+  "end": 23.58,
+  "eos": true
+ },
+ {
+  "word": "Wer",
+  "start": 24.21,
+  "end": 24.32,
+  "eos": false
+ },
+ {
+  "word": "Angst",
+  "start": 24.32,
+  "end": 24.58,
+  "eos": false
+ },
+ {
+  "word": "hat",
+  "start": 24.58,
+  "end": 24.82,
+  "eos": false
+ },
+ {
+  "word": "atmet",
+  "start": 25.14,
+  "end": 25.32,
+  "eos": false
+ },
+ {
+  "word": "schneller",
+  "start": 25.32,
+  "end": 25.62,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 26.31,
+  "end": 26.4,
+  "eos": false
+ },
+ {
+  "word": "trägt",
+  "start": 26.4,
+  "end": 26.7,
+  "eos": false
+ },
+ {
+  "word": "nur",
+  "start": 26.7,
+  "end": 26.88,
+  "eos": false
+ },
+ {
+  "word": "Unterwäsche",
+  "start": 26.88,
+  "end": 27.38,
+  "eos": true
+ },
+ {
+  "word": "Das",
+  "start": 27.91,
+  "end": 28.02,
+  "eos": false
+ },
+ {
+  "word": "Wasser",
+  "start": 28.02,
+  "end": 28.28,
+  "eos": false
+ },
+ {
+  "word": "zieht",
+  "start": 28.28,
+  "end": 28.62,
+  "eos": false
+ },
+ {
+  "word": "ihm",
+  "start": 28.62,
+  "end": 28.76,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 28.76,
+  "end": 28.9,
+  "eos": false
+ },
+ {
+  "word": "Wärme",
+  "start": 28.9,
+  "end": 29.18,
+  "eos": false
+ },
+ {
+  "word": "aus",
+  "start": 29.18,
+  "end": 29.4,
+  "eos": false
+ },
+ {
+  "word": "dem",
+  "start": 29.4,
+  "end": 29.54,
+  "eos": false
+ },
+ {
+  "word": "Körper",
+  "start": 29.54,
+  "end": 29.86,
+  "eos": true
+ },
+ {
+  "word": "Also",
+  "start": 30.43,
+  "end": 30.6,
+  "eos": false
+ },
+ {
+  "word": "baut",
+  "start": 30.6,
+  "end": 30.92,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 30.92,
+  "end": 31.12,
+  "eos": false
+ },
+ {
+  "word": "eine",
+  "start": 31.12,
+  "end": 31.34,
+  "eos": false
+ },
+ {
+  "word": "Plattform",
+  "start": 31.34,
+  "end": 31.96,
+  "eos": false
+ },
+ {
+  "word": "um",
+  "start": 32.16,
+  "end": 32.26,
+  "eos": false
+ },
+ {
+  "word": "höher",
+  "start": 32.26,
+  "end": 32.58,
+  "eos": false
+ },
+ {
+  "word": "zu",
+  "start": 32.58,
+  "end": 32.76,
+  "eos": false
+ },
+ {
+  "word": "sitzen",
+  "start": 32.76,
+  "end": 33.04,
+  "eos": true
+ },
+ {
+  "word": "Das",
+  "start": 33.62,
+  "end": 33.76,
+  "eos": false
+ },
+ {
+  "word": "Salz",
+  "start": 33.76,
+  "end": 34.06,
+  "eos": false
+ },
+ {
+  "word": "brennt",
+  "start": 34.06,
+  "end": 34.42,
+  "eos": false
+ },
+ {
+  "word": "auf",
+  "start": 34.42,
+  "end": 34.56,
+  "eos": false
+ },
+ {
+  "word": "seiner",
+  "start": 34.56,
+  "end": 34.78,
+  "eos": false
+ },
+ {
+  "word": "Zunge",
+  "start": 34.78,
+  "end": 35.1,
+  "eos": true
+ },
+ {
+  "word": "Im",
+  "start": 35.77,
+  "end": 35.86,
+  "eos": false
+ },
+ {
+  "word": "Dunkeln",
+  "start": 35.86,
+  "end": 36.22,
+  "eos": false
+ },
+ {
+  "word": "knabbern",
+  "start": 36.22,
+  "end": 36.66,
+  "eos": false
+ },
+ {
+  "word": "Krebse",
+  "start": 36.66,
+  "end": 37.18,
+  "eos": false
+ },
+ {
+  "word": "an",
+  "start": 37.18,
+  "end": 37.26,
+  "eos": false
+ },
+ {
+  "word": "seiner",
+  "start": 37.26,
+  "end": 37.44,
+  "eos": false
+ },
+ {
+  "word": "Haut",
+  "start": 37.44,
+  "end": 37.72,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 38.36,
+  "end": 38.46,
+  "eos": false
+ },
+ {
+  "word": "betet",
+  "start": 38.46,
+  "end": 38.76,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 39.44,
+  "end": 39.54,
+  "eos": false
+ },
+ {
+  "word": "denkt",
+  "start": 39.54,
+  "end": 39.76,
+  "eos": false
+ },
+ {
+  "word": "an",
+  "start": 39.76,
+  "end": 39.96,
+  "eos": false
+ },
+ {
+  "word": "seine",
+  "start": 39.96,
+  "end": 40.12,
+  "eos": false
+ },
+ {
+  "word": "Frau",
+  "start": 40.12,
+  "end": 40.42,
+  "eos": true
+ },
+ {
+  "word": "Zwanzig",
+  "start": 41.22,
+  "end": 41.6,
+  "eos": false
+ },
+ {
+  "word": "Stunden",
+  "start": 41.6,
+  "end": 42.02,
+  "eos": true
+ },
+ {
+  "word": "Vierzig",
+  "start": 42.66,
+  "end": 42.92,
+  "eos": false
+ },
+ {
+  "word": "Stunden",
+  "start": 42.92,
+  "end": 43.34,
+  "eos": true
+ },
+ {
+  "word": "Sechzig",
+  "start": 43.96,
+  "end": 44.2,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 45.57,
+  "end": 45.72,
+  "eos": false
+ },
+ {
+  "word": "dann",
+  "start": 45.72,
+  "end": 45.92,
+  "eos": false
+ },
+ {
+  "word": "hört",
+  "start": 45.92,
+  "end": 46.1,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 46.1,
+  "end": 46.28,
+  "eos": false
+ },
+ {
+  "word": "etwas",
+  "start": 46.28,
+  "end": 46.56,
+  "eos": true
+ }
+]
