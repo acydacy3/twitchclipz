@@ -34,7 +34,6 @@ Faustregel: Mensch und Gefahr `3d` · Ort, Akte, Technik `stile` · Karte, Maß,
 | Klasse | Was |
 |---|---|
 | Kostenlos, lokal | Engines oben, ffmpeg, Piper, faster-whisper, eigene Musik und Effekte |
-| Stimme mit mehr Ausdruck (im Test, 25.12.2026) | Chatterbox Multilingual (MIT, lokal, deutsch): `studio/material/stimme/sprechen.py`. Rund 20 s je Zeile; jede Zeile gegenhören, sie wiederholt sich manchmal. Referenz CC0 |
 | Kostenlos mit Grenzen | YouTube-API, Commons, Openverse, Hugging-Face-Bilder (Tageskontingent), Buffer |
 | Hardwareabhängig | KI-Video lokal: ohne Grafikkarte nicht sinnvoll |
 | Credits, nur nach Zustimmung | ElevenLabs, Higgsfield, vidIQ |
@@ -45,5 +44,6 @@ Faustregel: Mensch und Gefahr `3d` · Ort, Akte, Technik `stile` · Karte, Maß,
 
 ## Früher geprüft und abgelehnt
 - **youtube-agent-skill** (MIT, 25.12.2026): sauber, ohne Schlüssel. Für echte Reihen in `seo` und `analytics` eingebaut (Schritt 10 und 12 in `/video`): Titelprüfung `studio/titel.py`, Suchprobe, Einordnung der Absprünge. Absprung mit gesprochenem Satz (`metrik.py --kurve … --words`), Titelregeln in `seo`, zwei Hook-Muster in `viralitaet`. Der Hook-Zähler liest nur Englisch und trennt laut eigener Messung Hits kaum von Flops.
+- **Chatterbox-Stimme** (MIT, 25.12.2026): vom Nutzer nach dem Testclip abgelehnt („sehr unmenschlich, gedämpft“). Nicht erneut vorschlagen; Code im Git-Verlauf (`studio/material/stimme/`).
 - **MoneyPrinterTurbo** (MIT, 25.12.2026): nicht übernommen. Setzt Stockclips, Stimme und Untertitel zusammen, also die Machart, von der wir weg wollen; braucht für Skript und Clips fremde Dienste mit Schlüssel; die mitgelieferte Musik stammt laut Anleitung aus YouTube-Videos (Sperrgefahr).
 - ruflo, omniroute, claude-mem, claude-seo, Browser-Uploader.
