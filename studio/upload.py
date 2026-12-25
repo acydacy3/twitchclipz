@@ -1,0 +1,69 @@
+#!/usr/bin/env python3
+"""Einziger Weg nach YouTube. Ohne gruenes Gate laedt er nicht hoch.
+
+    python3 studio/upload.py serien/<serie> <id>              Probelauf
+    python3 studio/upload.py serien/<serie> <id> --wirklich   laedt hoch (NUR nach Freigabe durch den Nutzer)
+
+metadata.json: {"shorts": [{"id","title","description","tags","publish_at","file"}], "longform": {...}}
+<id> = Short-Nummer oder "longform". Protokoll: upload_log.json (verhindert Doppel-Uploads).
+"""
+import argparse
+import json
+import os
+import subprocess
+import sys
+from metrik import zugang
+
+HIER = os.path.dirname(os.path.abspath(__file__))
+
+
+def main():
+    a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter, allow_abbrev=False)
+    a.add_argument("serie")
+    a.add_argument("id")
+    a.add_argument("--wirklich", action="store_true")
+    a = a.parse_args()
+    a.id = a.id if a.id == "longform" else a.id.zfill(2)      # "1" und "01" sind derselbe Short
+    m = json.load(open(f"{a.serie}/metadata.json", encoding="utf-8"))
+    e = m.get("longform") if a.id == "longform" else next(
+        (s for s in m.get("shorts", []) if str(s["id"]).zfill(2) == a.id), None)
+    if not e:
+        sys.exit(f"Kein Eintrag '{a.id}' in {a.serie}/metadata.json")
+    logp = f"{a.serie}/upload_log.json"
+    log = json.load(open(logp, encoding="utf-8")) if os.path.exists(logp) else {}
+    alt = next((v for k, v in log.items() if k.zfill(2) == a.id), None)
+    if alt:
+        sys.exit(f"Schon hochgeladen: {alt}")
+    mp4 = os.path.join(a.serie, e["file"])
+    if not os.path.exists(mp4):
+        sys.exit(f"Datei fehlt: {mp4}")
+    print(f"{e['title']}\nTermin: {e.get('publish_at', 'privat')}\n{mp4}")
+    pruefen = []
+    if a.id != "longform":
+        nr = f"short_{a.id}"
+        for opt, rel in (("--stimme", f"voiceover/{nr}.mp3"), ("--words", f"words/{nr}.json"),
+                         ("--skript", f"skript/{nr}.txt")):
+            if not os.path.exists(os.path.join(a.serie, rel)):
+                sys.exit(f"ABBRUCH: {rel} fehlt, Untertitel nicht pruefbar.")
+            pruefen += [opt, os.path.join(a.serie, rel)]
+    if subprocess.run([sys.executable, f"{HIER}/gate.py", mp4, *pruefen]).returncode:
+        sys.exit("ABBRUCH: Gate rot, nichts hochgeladen.")
+    if not a.wirklich:
+        print("Probelauf. Mit --wirklich wird hochgeladen.")
+        return
+    from googleapiclient.http import MediaFileUpload
+    yt = zugang()[0]
+    st = {"privacyStatus": "private", "selfDeclaredMadeForKids": False}
+    if e.get("publish_at"):
+        st["publishAt"] = e["publish_at"]
+    r = yt.videos().insert(part="snippet,status", media_body=MediaFileUpload(mp4, resumable=True), body={
+        "snippet": {"title": e["title"], "description": e["description"], "tags": e.get("tags", []),
+                    "categoryId": "22", "defaultLanguage": "de", "defaultAudioLanguage": "de"},
+        "status": st}).execute()
+    log[a.id] = {"video_id": r["id"], "publish_at": e.get("publish_at")}
+    json.dump(log, open(logp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("hochgeladen:", r["id"])
+
+
+if __name__ == "__main__":
+    main()

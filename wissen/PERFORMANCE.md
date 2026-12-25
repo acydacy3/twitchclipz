@@ -1,0 +1,38 @@
+# PERFORMANCE — Stand 25.12.2026
+
+77 Abos · 92.852 Aufrufe · 91 Videos. Aktuell: `python3 studio/metrik.py`. Verlauf: `daten/snapshots/` (mit Alter, Quellen, Monaten, Haltewerten).
+
+| Serie | Aufrufe (Median) | geblieben % | gesehen % | Sekunden |
+|---|---|---|---|---|
+| V1 Tham Luang | 291 | 37,5 | 76,7 | 28 |
+| V2 San José | 739 | 33,3 | 61,9 | 27 |
+| V3 Koepcke | 1.290 | 44,5 | 72,6 | 26 |
+| **V4 Okene** | **2.214** | **46,7** | 64,1 | 27 |
+| V5 Lengede | 1.404 | 45,7 | 64,9 | 26 |
+| V6 Nutty Putty | 1.082 | 40,0 | 53,9 | 27 |
+| V7 Prosperi | 380 | 28,8 | 55,8 | 22 |
+| V8 Ralston | 40 | 29,7 | 57,8 | 36 |
+
+*geblieben* = nicht sofort weitergewischt (engagedViews ÷ views). *gesehen* = durchschnittlich gesehener Anteil.
+
+## Belegt
+- **53–71 % wischen sofort weiter** (Serienmediane): der größte einzelne Zuschauerverlust.
+- **Die Serie entscheidet, nicht der einzelne Short.** *geblieben* und Aufrufe: über alle Shorts 0,47, zwischen den Serien 0,88, **innerhalb der Serien nur 0,07** (Rangkorrelation, n = 84). Der meistgesehene Short (15.092) hat mit 37 % einen schwachen Wert.
+- *gesehen* hängt mit Aufrufen kaum zusammen (0,11). Als Erfolgszahl ungeeignet.
+- **Abfall bis 30 % Laufzeit:** V1–V5 halten im Median 74–86 %, V6–V8 nur 60–71 %.
+- Länge erklärt die Serienunterschiede nicht; V1–V6 liegen bei 26–28 s.
+- Langvideos: 6 bis 165 Aufrufe je Video. Sie tragen derzeit nicht.
+- Seit September erschien nichts Neues; seitdem 3.000–7.300 Aufrufe im Monat.
+
+## Vermutung — nicht als Regel behandeln
+- **Themenwahl ist der stärkste Hebel.** Passt zum Serienbefund, aber Zeitpunkt und Stil wechselten mit.
+- *geblieben* zu heben bringe mehr Aufrufe. Unbelegt; Diagnosewert, kein Erfolgsnachweis.
+- Standbilder seien der Grund für den Rückgang. V4 Okene war auch mit Standbildern stark.
+- Bewegung in Sekunde 1 hebt *geblieben*. Einziger eigener Versuch: 5 Ralston-Shorts mit Manim-Einstieg gegen 5 ohne, 29,4 zu 30,0 %. Kein Effekt sichtbar, zu wenig für ein Urteil.
+- „| Doku“ im Titel schade. Vier der fünf meistgesehenen Shorts tragen es, stammen aber aus den zwei stärksten Serien. Offen.
+- V8 brach auf 40 Aufrufe ein. Ursache offen: Thema, Ermüdung, gelöschte und neu hochgeladene Videos oder Verteilung.
+
+## Messfallen
+- Aufrufe nur bei gleichem Videoalter vergleichen. Unter etwa 1.000 Impressionen sagt eine Klickrate nichts.
+- Klickrate und Impressionen lieferte die API bisher nicht; Quelle ist ein Studio-Screenshot des Nutzers.
+- Serien unterscheiden sich in Thema, Zeit und Stil zugleich. Ein Serienvergleich beweist keine Ursache.

@@ -1,0 +1,119 @@
+#!/usr/bin/env python3
+"""Kanalzahlen aus der YouTube-API. Bricht ohne Zugang ab, statt zu schaetzen.
+
+    python3 studio/metrik.py             Serienbilanz + beste/schwaechste Shorts
+    python3 studio/metrik.py --snapshot  zusaetzlich daten/snapshots/<datum>.json
+    python3 studio/metrik.py --kurve ID  Haltekurve eines Videos
+
+geblieben%  = engagedViews/views: wer nicht sofort weiterwischt. Trennt starke von
+              schwachen SERIEN, sagt innerhalb einer Serie aber fast nichts (siehe PERFORMANCE.md).
+gesehen%    = averageViewPercentage. Zusammenhang mit Aufrufen nur 0,11 -> taugt
+              zur Diagnose der Erzaehlung, nicht als Erfolgszahl. Sinkt mit der Laenge.
+Beides sind Zusammenhaenge, keine Ursachenbelege.
+"""
+import argparse
+import datetime as dt
+import json
+import os
+import re
+import statistics as st
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+KANAL = "UC1KCzLNlgGiYsLNQ7Z0HA-g"
+START = "2026-08-15"
+SERIEN = [  # neue Serie = neue Zeile (Veroeffentlichungsfenster)
+    ("V1 Tham Luang", "2026-08-15", "2026-08-17"), ("V2 San Jose", "2026-08-18", "2026-08-20"),
+    ("V3 Koepcke", "2026-08-21", "2026-08-24"), ("V4 Okene", "2026-08-25", "2026-08-27"),
+    ("V5 Lengede", "2026-08-28", "2026-08-30"), ("V6 Nutty Putty", "2026-08-31", "2026-09-03"),
+    ("V7 Prosperi", "2026-09-04", "2026-09-07"), ("V8 Ralston", "2026-09-08", "2026-09-11"),
+]
+
+
+def zugang():
+    from google.oauth2.credentials import Credentials
+    from googleapiclient.discovery import build
+    try:
+        cr = Credentials(None, refresh_token=os.environ["YOUTUBE_REFRESH_TOKEN"],
+                         client_id=os.environ["YOUTUBE_CLIENT_ID"], client_secret=os.environ["YOUTUBE_CLIENT_SECRET"],
+                         token_uri="https://oauth2.googleapis.com/token")
+    except KeyError as e:
+        raise SystemExit(f"Umgebungsvariable fehlt: {e}")
+    return (build("youtube", "v3", credentials=cr, cache_discovery=False),
+            build("youtubeAnalytics", "v2", credentials=cr, cache_discovery=False))
+
+
+def videos(yt):
+    up = yt.channels().list(part="contentDetails", id=KANAL).execute()["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+    ids, tok = [], None
+    while True:
+        r = yt.playlistItems().list(part="contentDetails", playlistId=up, maxResults=50, pageToken=tok).execute()
+        ids += [i["contentDetails"]["videoId"] for i in r["items"]]
+        tok = r.get("nextPageToken")
+        if not tok:
+            break
+    out = []
+    for i in range(0, len(ids), 50):
+        for v in yt.videos().list(part="snippet,statistics,status,contentDetails", id=",".join(ids[i:i + 50])).execute()["items"]:
+            m = re.match(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", v["contentDetails"]["duration"])
+            h, mi, s = (int(x or 0) for x in m.groups())
+            out.append({"id": v["id"], "title": v["snippet"]["title"], "published": v["snippet"]["publishedAt"],
+                        "status": v["status"]["privacyStatus"], "sek": h * 3600 + mi * 60 + s,
+                        "views": int(v["statistics"].get("viewCount", 0))})
+    return sorted(out, key=lambda v: v["published"])
+
+
+def main():
+    a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    a.add_argument("--snapshot", action="store_true")
+    a.add_argument("--kurve")
+    a = a.parse_args()
+    yt, ya = zugang()
+    heute = dt.date.today().isoformat()
+    frage = lambda **k: ya.reports().query(ids="channel==MINE", startDate=START, endDate=heute, **k).execute().get("rows", [])
+    if a.kurve:
+        for x, y in frage(metrics="audienceWatchRatio", dimensions="elapsedVideoTimeRatio", filters=f"video=={a.kurve}")[::5]:
+            print(f"{x:4.0%} {y:5.2f} {'#' * int(y * 40)}")
+        return
+    V = videos(yt)
+    A = {r[0]: r[1:] for r in frage(metrics="views,engagedViews,averageViewPercentage,subscribersGained",
+                                    dimensions="video", sort="-views", maxResults=200)}
+    for v in V:
+        if v["id"] in A:
+            n, eng, avp, ab = A[v["id"]]
+            v.update(geblieben=round(100 * eng / n, 1) if n else None, gesehen=round(avp, 1), abos=ab)
+    k = yt.channels().list(part="statistics", id=KANAL).execute()["items"][0]["statistics"]
+    print(f"{heute}: {k['subscriberCount']} Abos, {k['viewCount']} Aufrufe, {len(V)} Videos")
+    if a.snapshot:
+        from concurrent.futures import ThreadPoolExecutor
+
+        def kurve(v):      # eigener Zugang je Aufruf: der Client ist nicht threadfest
+            r = zugang()[1].reports().query(ids="channel==MINE", startDate=START, endDate=heute, metrics="audienceWatchRatio",
+                                            dimensions="elapsedVideoTimeRatio", filters=f"video=={v['id']}").execute().get("rows", [])
+            if len(r) == 100:
+                v["haelt30"], v["haelt50"] = r[29][1], r[49][1]
+        with ThreadPoolExecutor(6) as ex:
+            list(ex.map(kurve, [v for v in V if v.get("geblieben") is not None]))
+        kanal = {"alter": frage(metrics="viewerPercentage", dimensions="ageGroup"),
+                 "quellen": frage(metrics="views", dimensions="insightTrafficSourceType", sort="-views"),
+                 "monate": ya.reports().query(ids="channel==MINE", startDate="2026-08-01", endDate=heute[:8] + "01",
+                                              metrics="views", dimensions="month").execute().get("rows", [])}
+        p = f"{ROOT}/daten/snapshots/{heute}.json"
+        json.dump({"snapshot_date": heute, "subscribers": int(k["subscriberCount"]), "total_views": int(k["viewCount"]),
+                   "video_count": len(V), "kanal": kanal, "videos": V}, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print("gesichert:", os.path.relpath(p, ROOT))
+    S = [v for v in V if v["sek"] <= 180 and v.get("geblieben") is not None]
+    print(f"{'Serie':<16}{'n':>3}{'Aufrufe':>9}{'geblieben%':>12}{'gesehen%':>10}{'Sek':>5}")
+    for name, von, bis in SERIEN:
+        s = [v for v in S if von <= v["published"][:10] <= bis]
+        if s:
+            md = lambda f: st.median(v[f] for v in s)
+            print(f"{name:<16}{len(s):>3}{md('views'):>9.0f}{md('geblieben'):>12.1f}{md('gesehen'):>10.1f}{md('sek'):>5.0f}")
+    S.sort(key=lambda v: -v["views"])
+    for t, x in (("BESTE", S[:5]), ("SCHWAECHSTE", S[-5:])):
+        print(t)
+        for v in x:
+            print(f"  {v['views']:>6} {v['geblieben']:>5}% {v['title'][:60]}")
+
+
+if __name__ == "__main__":
+    main()
