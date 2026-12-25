@@ -19,6 +19,7 @@ hole() { # name url commit
 basis() { python3 -c "import cv2" 2>/dev/null || pip install -q --root-user-action=ignore opencv-python-headless
           # faster-whisper 1.2.1 bricht mit av 19 (open() ohne metadata_errors)
           python3 -c "import av,sys; sys.exit(int(av.__version__.split(chr(46))[0]) > 16)" 2>/dev/null || pip install -q --root-user-action=ignore "av<17"
+          python3 -c "import scipy" 2>/dev/null || pip install -q --root-user-action=ignore scipy   # tonlib.py
           echo "ok basis"; }
 d3()    { hole animation-skills artemnovitckii/claude-animation-skills e225238a715e5533c0c8f1579eb159a2b849760a
           (cd "$ZIEL/animation-skills/kit" && npm install --silent --no-audit --no-fund && mkdir -p vendor
