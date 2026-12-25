@@ -15,11 +15,20 @@
 | Hochladen | `python3 studio/upload.py serien/<name> <id>`; `--wirklich` nur nach Freigabe |
 
 ## Standards
-- 1080×1920, 30 B/s, yuv420p, Shorts 19–39 s (bis ~47 s, wenn die Auflösung es braucht). Ton −14 LUFS, Spitze unter −1 dBTP.
+- 1080×1920, 30 B/s, yuv420p, Shorts 19–39 s, ganze Geschichte 60–100 s (Test E6; YouTube erlaubt 180 s). Ton −14 LUFS, Spitze unter −1 dBTP.
 - Untertitel im unteren Drittel, Größe 104 (Hochformat) oder 76 (16:9), aktives Wort gold.
 - Dramaturgie: bewegte Gefahr 0–2 s · Ort und Zeit bis 5 s · Verschärfung mit räumlichem Schnittbild · Wendung · Auflösung. Etwa alle 1–2 s ändert sich etwas Sichtbares.
 - KI-Bilder nur für Schlüsselszenen, sonst Quellen mit Lizenz (`HERKUNFT.json`).
-- Stimme: Piper „Thorsten“ (vom Nutzer als Endstimme akzeptiert).
+- Stimme: Piper „Thorsten“ (vom Nutzer als Endstimme akzeptiert); Stiltest mit der Stufe `high`.
+- Musik: ernst und leise, nie albern (Rückmeldung zum Zeichentrick). Messung über 200 Hz während der Sprache: 12 dB unter der Stimme war zu laut, Ziel 17–20 dB.
+- Arme und Hände in normaler Größe: „eine Hand ist nur eine Hand“.
+- **Baustein Berührung** (vom Nutzer ausdrücklich gelobt): kurze Stille davor, dann im selben Bild Kamerastoß, Blasen oder Splitter, Schlag im Ton; die Umgebung reagiert mit. Vorlage: `serien/okene/szenen/zeichentrick/scene.js` (`shake`, Blasen).
+- **Miniatur-Kino, Korrekturen des Nutzers für die nächste Szene:** Hand kleiner (höchstens Gesichtshöhe) · Arm kommt aus einer sichtbaren Öffnung, nie durch die geschlossene Tür · Ursache vor Wirkung: erst greift der Taucher sichtbar zu, dann schließt sich die andere Hand.
+- **Stile lernen mit** (Wunsch des Nutzers): Kritik je Stil hier eintragen und vor der nächsten Szene in diesem Stil lesen. Testszenen auf seine Anmerkung hin nicht neu rendern: vermerken und in der echten Produktion umsetzen.
+- Schilder und Zähler nie über Augen; bei Nahaufnahmen ausblenden. Untertitel am Schnitt leeren.
+- **Weitere gelobte Bausteine:** tippender Textkasten (Pixel), einschlagende Panels mit Lautwort (Comic), Spielanzeige und Kamera (PS2). Alles in `studio/stile/`, themenneutral und auch für andere Nischen nutzbar.
+- Offener Wunsch des Nutzers: Die Stimme klingt ihm zu **monoton**, vorerst geht es damit. Zuerst kostenlos: Tempo, Pausen und Betonung je Satz.
+- Muster aus zwei Ausreißer-Shorts und dem Stiltest: Gefahr im ersten Bild · laufender Zähler oder Maßstab · Querschnitt zeigt beide Seiten · kurze Stille vor dem Schlag · Kälte für Gefahr, Wärme für Rettung. Wirkung auf unserem Kanal noch **nicht gemessen**.
 
 ## Teure Fehler
 1. **Untertitel aus der Spracherkennung:** 10 Shorts gingen mit „Marathon des Apples“ live. Wörter kommen immer aus dem Skript.

@@ -9,6 +9,7 @@ Nichts davon läuft beim Start. `bash studio/setup.sh <name>` holt es nach `~/st
 | `stile` | explainer-video (MIT) | 132 Stile; Tatort-3D, Dossier, Schnittmodell, Kartenflug, Radar | Stilprüfung bestanden |
 | `lemo` | lemo-opuscar (Code MIT) | 99 Stile; Titelkarten, Typografie | Einzelbilder gerendert |
 | `hyperframes` | hyperframes 0.8.34 (Apache-2.0) | HTML zu MP4, Übergänge, Montage | Probe 1080×1920 gerendert |
+| `blender` | bpy 5.3.1 (GPL, für Filme frei) | Licht, Wasser, Tiefe, eigene 3D-Figuren; keine echten Menschen | Stiltest Okene gerendert |
 | `manim` | manim 0.22.1 (MIT) | exakte Karten, Querschnitte, Zahlen; Vorlagen `studio/manim_szenen.py` | installiert |
 
 **Nicht übernommen:** openmotion (setzt auf hyperframes auf, zielt auf einen Cloud-Dienst mit Anmeldung). remotion-dev/skills (nur Anleitungen, keine Engine, Repo ohne Lizenzdatei; Remotion selbst ist bis 3 Personen kostenlos).
@@ -24,6 +25,8 @@ Faustregel: Mensch und Gefahr `3d` · Ort, Akte, Technik `stile` · Karte, Maß,
 - `stile`: `CHROME_PATH=/opt/pw-browsers/chromium`; Prüfung `readcheck.mjs <stil> --aspect 9:16`.
 - `lemo`: `PLAYWRIGHT_CHROME` auf den Browser, `LEMO_ANGLE=swiftshader`.
 - `lemo`: `node core/render/still.mjs <demo> 2 6`; Schriften holt erst `build.sh` des Stils.
+- `blender`: Cycles auf der CPU, 540×960, 4 Proben, Entrauscher auf FAST: etwa 10 s je Bild und Prozess. Zuerst messen: Der gründliche Entrauscher brauchte allein rund 25 s. 17 s Film = 400 Bilder, also im Hintergrund.
+- **Eigene Stile** `studio/stile/` (`zeichentrick`, `scherenschnitt`, `pixel`, `comic`, `ps2`): 17 s Film in 2–5 Minuten. `node studio/stile/render.mjs index.html still 1,5 ordner` oder `video out.mp4 17 24 1`. Gemeinsame Figuren: `serien/koepcke/szenen/figuren.js`; Klänge: `tonlib.py`. PS2 braucht einmal `setup.sh ps2` (Three.js, MIT). Schriften alle OFL.
 - `hyperframes`: `HYPERFRAMES_BROWSER_PATH=/opt/pw-browsers/chromium npx hyperframes render <projekt>`; 10 s Leerszene in 13 s. Nutzungsdaten sind abgeschaltet. `cloud`, `lambda`, `cloudrun`, `publish` nie ohne Zustimmung.
 - Grafikkarte des Nutzers: Er hat sie für alles freigegeben, was hilft. Nutzbar, sobald sein Rechner verbunden ist.
 
@@ -36,7 +39,10 @@ Faustregel: Mensch und Gefahr `3d` · Ort, Akte, Technik `stile` · Karte, Maß,
 | Credits, nur nach Zustimmung | ElevenLabs, Higgsfield, vidIQ |
 
 ## Material
+`studio/konkurrenz.py`: fremde Kanäle über die YouTube-API, kostenlos.
 `studio/material/`: `commons.py` · `openverse.py` · `drive.py` · `upscale.py` · `suggest.py` (Suchvorschläge) · `trends.py` · `tts.py`.
 
 ## Früher geprüft und abgelehnt
-ruflo, omniroute, claude-mem, claude-seo, Browser-Uploader.
+- **youtube-agent-skill** (MIT, 25.12.2026): sauber, ohne Schlüssel. Für echte Reihen in `seo` und `analytics` eingebaut (Schritt 10 und 12 in `/video`): Titelprüfung `studio/titel.py`, Suchprobe, Einordnung der Absprünge. Absprung mit gesprochenem Satz (`metrik.py --kurve … --words`), Titelregeln in `seo`, zwei Hook-Muster in `viralitaet`. Der Hook-Zähler liest nur Englisch und trennt laut eigener Messung Hits kaum von Flops.
+- **MoneyPrinterTurbo** (MIT, 25.12.2026): nicht übernommen. Setzt Stockclips, Stimme und Untertitel zusammen, also die Machart, von der wir weg wollen; braucht für Skript und Clips fremde Dienste mit Schlüssel; die mitgelieferte Musik stammt laut Anleitung aus YouTube-Videos (Sperrgefahr).
+- ruflo, omniroute, claude-mem, claude-seo, Browser-Uploader.

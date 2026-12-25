@@ -1,0 +1,30 @@
+// Pixel-Art: 270x480 Bildpunkte, jeder Punkt vierfach vergroessert, keine Kantenglaettung. Animation auf 12 B/s.
+const cv=document.getElementById('c'),X=cv.getContext('2d'),w=270,h=480;
+const lo=document.createElement('canvas');lo.width=w;lo.height=h;const Lc=lo.getContext('2d',{willReadFrequently:true}),img=Lc.createImageData(w,h),B=new Uint32Array(img.data.buffer),E=new Float32Array(w*h);
+const hx=s=>{const n=parseInt(s,16);return(255<<24|(n&255)<<16|(n>>8&255)<<8|n>>16)>>>0};
+const P={k:'0b0d1a',n0:'10162b',n1:'172444',n2:'1d3a5f',n3:'27587a',n4:'3b8595',n5:'6fbdb0',n6:'c4ecd0',w:'f7f5e4',r0:'2f1424',r1:'5c2230',r2:'98362f',r3:'cf5b34',r4:'ee9a46',y0:'a8651f',y1:'e0a22c',y2:'ffd54a',y3:'fff2a8',s0:'3b1f1f',s1:'6a3a2a',s2:'94573a',s3:'bd7d50',f1:'c98a68',f2:'f0be94',g1:'4d5568',g2:'8790a0',g3:'c6cdd2',o0:'7c2620',o1:'c8432a',o2:'f07238',v:'1f7a5a',b1:'7a5230',b2:'b98a4c',b3:'e2bd78',b0:'4b3126',m:'7a1f2c'};for(const k in P)P[k]=hx(P[k]);
+const BY=[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5].map(v=>(v+.5)/16),by=(x,y)=>BY[(y&3)*4+(x&3)];
+const F=Math.floor,px=(x,y,c)=>{x=F(x);y=F(y);if(x>=0&&y>=0&&x<w&&y<h)B[y*w+x]=c};
+const R=(x,y,a,b,c)=>{x=F(x);y=F(y);const x1=Math.min(w,x+F(a)),y1=Math.min(h,y+F(b));for(let j=Math.max(0,y);j<y1;j++)for(let i=Math.max(0,x);i<x1;i++)B[j*w+i]=c};
+// schattierte Ellipse: drei bis vier Toene, gerasterte Uebergaenge
+const el=(cx,cy,rx,ry,C,{lx=-.5,ly=-.7,k=P.k,ol=1}={})=>{const A=Array.isArray(C)?C:[C];cx=F(cx);cy=F(cy);const a=rx+ol,b=ry+ol;for(let y=-Math.ceil(b);y<=b;y++)for(let x=-Math.ceil(a);x<=a;x++){const q=x*x/(rx*rx)+y*y/(ry*ry);if(q<=1){const nz=Math.sqrt(1-q),d=clamp((x/rx*lx+y/ry*ly+nz*.75)*.62+.36);px(cx+x,cy+y,A.length>1?A[Math.min(A.length-1,F(d*(A.length-.01)+(by(cx+x,cy+y)-.5)*.55)<0?0:F(d*(A.length-.01)+(by(cx+x,cy+y)-.5)*.55))]:A[0])}else if(ol&&x*x/(a*a)+y*y/(b*b)<=1)px(cx+x,cy+y,k)}};
+const pg=(p,c)=>{let y0=1e9,y1=-1e9;p.forEach(q=>{y0=Math.min(y0,q[1]);y1=Math.max(y1,q[1])});for(let y=Math.max(0,F(y0));y<=Math.min(h-1,y1);y++){const xs=[];for(let i=0;i<p.length;i++){const a=p[i],b=p[(i+1)%p.length];if((a[1]<=y+.5)!=(b[1]<=y+.5))xs.push(a[0]+(y+.5-a[1])/(b[1]-a[1])*(b[0]-a[0]))}xs.sort((a,b)=>a-b);for(let i=0;i+1<xs.length;i+=2)for(let x=Math.max(0,Math.round(xs[i]));x<Math.min(w,Math.round(xs[i+1]));x++)B[y*w+x]=c}};
+const cap=(a,b,r,f)=>{const dx=b[0]-a[0],dy=b[1]-a[1],L=dx*dx+dy*dy||1;for(let y=F(Math.min(a[1],b[1])-r-1);y<=Math.max(a[1],b[1])+r+1;y++)for(let x=F(Math.min(a[0],b[0])-r-1);x<=Math.max(a[0],b[0])+r+1;x++){const u=clamp(((x+.5-a[0])*dx+(y+.5-a[1])*dy)/L),qx=x+.5-a[0]-u*dx,qy=y+.5-a[1]-u*dy,d=Math.hypot(qx,qy);if(d<=r)px(x,y,typeof f=='function'?f(qx/r,qy/r,x,y):f)}};
+const tone=A=>(nx,ny,x,y)=>{const d=clamp(.62-ny*.38-nx*.22),i=F(d*(A.length-.01)+(by(x,y)-.5)*.5);return A[clamp(i,0,A.length-1)]};
+const limb=(pts,r,A,ol=1.2)=>{for(let i=1;i<pts.length;i++)cap(pts[i-1],pts[i],r+ol,P.k);for(let i=1;i<pts.length;i++)cap(pts[i-1],pts[i],r,A.length?tone(A):A)};
+const bz=(a,b,c,n=9)=>[...Array(n+1).keys()].map(i=>{const t=i/n,u=1-t;return[u*u*a[0]+2*u*t*b[0]+t*t*c[0],u*u*a[1]+2*u*t*b[1]+t*t*c[1]]});
+const SK=[P.s0,P.s1,P.s2,P.s3],YE=[P.y0,P.y1,P.y2,P.y3],SU=[P.o0,P.o1,P.o2],GR=[P.g1,P.g2,P.g3];
+function hand(x,y,dir,s,A,curl=.1,flip=1,part=3){const c=Math.cos(dir),n=Math.sin(dir),T=(u,v)=>[x+(u*c-v*flip*n)*s,y+(u*n+v*flip*c)*s];
+ const seg3=(bx,b0,L,a,cu)=>{const q=[[bx,b0]];let ang=a;for(const l of[.42,.33,.27]){ang+=cu;const p=q[q.length-1];q.push([p[0]+Math.cos(ang)*L*l,p[1]+Math.sin(ang)*L*l])}return q.map(p=>T(...p))};
+ const fi=[[24,-15,40,-.24],[28,-5,46,-.07],[27,6,42,.10],[23,15,33,.28]].map(([a,b,l,g],i)=>seg3(a,b,l,g*(1-curl*.7),curl*(1.05+.05*i))),th=seg3(4,-15,34,-.95+curl*.5,curl*.55+.12),r=5.2*s;
+ const ol=Math.max(1,1.3*Math.min(1,s));for(const f of[...fi,th])for(let i=1;i<f.length;i++)cap(f[i-1],f[i],r+ol,P.k);cap(T(2,0),T(20,0),17*s+ol,P.k);
+ cap(T(2,0),T(20,0),17*s,tone(A));fi.forEach((f,j)=>{for(let i=1;i<f.length;i++)cap(f[i-1],f[i],r+(s>.9?.9:.4),A[0]);for(let i=1;i<f.length;i++)cap(f[i-1],f[i],r,tone(A.slice(1)))});for(let i=1;i<th.length;i++)cap(th[i-1],th[i],r+.4,A[0]);for(let i=1;i<th.length;i++)cap(th[i-1],th[i],r,tone(A.slice(1)))}
+// Text
+const TX=document.createElement('canvas');TX.width=w;TX.height=40;const tc=TX.getContext('2d',{willReadFrequently:true});
+function text(s,x,y,z,c,{al='l',sh=P.k}={}){tc.clearRect(0,0,w,40);tc.font=z+'px F';tc.textBaseline='top';tc.fillStyle='#fff';const W=Math.round(tc.measureText(s).width);if(al=='c')x-=W>>1;if(al=='r')x-=W;const pl=s.replace(/Ü/g,'U').replace(/Ä/g,'A').replace(/Ö/g,'O');tc.fillText(pl,0,4);[...s].forEach((q,i)=>{if('ÄÖÜ'.includes(q)){const u=z/8,a=tc.measureText(pl.slice(0,i)).width;tc.fillRect(Math.round(a+u*1.2),0,Math.ceil(u*1.6),2);tc.fillRect(Math.round(a+u*4.4),0,Math.ceil(u*1.6),2)}});const d=tc.getImageData(0,0,Math.min(w,W+2),40).data,ww=Math.min(w,W+2);for(let j=0;j<40;j++)for(let i=0;i<ww;i++)if(d[(j*ww+i)*4+3]>120){if(sh!==null){px(x+i+z/8,y+j-4+z/8,sh)}}for(let j=0;j<40;j++)for(let i=0;i<ww;i++)if(d[(j*ww+i)*4+3]>120)px(x+i,y+j-4,c)}
+function light(fn){for(let y=0;y<h;y++)for(let x=0;x<w;x++)E[y*w+x]=fn(x,y)}
+// Dunkelheit in Stufen mit Raster: Farbe Richtung Nachtblau
+function shade(steps=5){for(let i=0;i<w*h;i++){const y=i/w|0,x=i-y*w,q=clamp(Math.floor(clamp(E[i])*steps+by(x,y)*.95)/steps),c=B[i],r=c&255,g=c>>8&255,b=c>>16&255;B[i]=(255<<24|(12+(b-12)*q+14*(1-q)&255)<<16|(8+(g-8)*q+4*(1-q)&255)<<8|(6+(r-6)*q&255))>>>0}}
+const cone=(x,y,ax,ay,a,wd=.33,len=230)=>{const f=Math.atan2(ay,ax),d=Math.atan2(y,x)-f,r=Math.hypot(x,y),da=Math.abs(Math.atan2(Math.sin(d),Math.cos(d)));return da<wd?a*clamp(1.5-1.1*da/wd)*clamp(1.35-r/len):0};
+const motes=(t,n=40,y0=0,y1=h)=>{for(let i=0;i<n;i++){const x=(hash(i)*w+t*(3+hash(i+9)*7))%w,y=y0+(hash(i+3)*(y1-y0)+t*(2+4*hash(i+5)))%(y1-y0);px(x,y,hash(i+7)>.6?P.n6:P.n5)}};
+const bub=(x,y,r)=>{if(r<1.2){px(x,y,P.n6);return}for(let a=0;a<26;a++){const q=a/26*TAU;px(x+Math.cos(q)*r,y+Math.sin(q)*r,P.n6)}px(x-r*.4,y-r*.4,P.w)};

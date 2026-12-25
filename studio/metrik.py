@@ -66,13 +66,30 @@ def main():
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     a.add_argument("--snapshot", action="store_true")
     a.add_argument("--kurve")
+    a.add_argument("--words", help="mit --kurve: nennt, was an den staerksten Abspruengen gesagt wurde")
     a = a.parse_args()
     yt, ya = zugang()
     heute = dt.date.today().isoformat()
     frage = lambda **k: ya.reports().query(ids="channel==MINE", startDate=START, endDate=heute, **k).execute().get("rows", [])
     if a.kurve:
-        for x, y in frage(metrics="audienceWatchRatio", dimensions="elapsedVideoTimeRatio", filters=f"video=={a.kurve}")[::5]:
+        R = frage(metrics="audienceWatchRatio", dimensions="elapsedVideoTimeRatio", filters=f"video=={a.kurve}")
+        if not R:
+            raise SystemExit("keine Kurve: Video zu jung, zu wenig Aufrufe oder ID falsch")
+        for x, y in R[::5]:
             print(f"{x:4.0%} {y:5.2f} {'#' * int(y * 40)}")
+        # Abspruenge: groesster Verlust je 3 % Laufzeit, Fenster ueberlappen nicht
+        sek = next((v["sek"] for v in videos(yt) if v["id"] == a.kurve), 0)
+        W = json.load(open(a.words, encoding="utf-8")) if a.words else []
+        W = W.get("words", []) if isinstance(W, dict) else W
+        weg = []
+        for i in sorted(range(len(R) - 3), key=lambda i: R[i + 3][1] - R[i][1]):
+            if len(weg) < 4 and all(abs(i - j) > 3 for j in weg):
+                weg.append(i)
+        print("STAERKSTE ABSPRUENGE")
+        for i in sorted(weg):
+            t0, t1 = R[i][0] * sek, R[i + 3][0] * sek
+            text = " ".join(w.get("word", w.get("w", "")).strip() for w in W if w["start"] < t1 + .5 and w["end"] > t0 - 1.5)
+            print(f"  {t0:5.1f}-{t1:4.1f} s  {R[i + 3][1] - R[i][1]:+.2f}  {text}")
         return
     V = videos(yt)
     A = {r[0]: r[1:] for r in frage(metrics="views,engagedViews,averageViewPercentage,subscribersGained",
