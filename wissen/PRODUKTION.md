@@ -15,7 +15,8 @@
 | Hochladen | `python3 studio/upload.py serien/<name> <id>`; `--wirklich` nur nach Freigabe |
 
 ## Standards
-- 1080×1920, 30 B/s, yuv420p, Shorts 19–39 s, ganze Geschichte 60–100 s (Test E6; YouTube erlaubt 180 s). Ton −14 LUFS, Spitze unter −1 dBTP.
+- **Umfang einer Reihe (Vorgabe des Nutzers):** nicht zwingend zehn Folgen, aber mehr als 2–3. Jede Folge hat eine logische Mindestlänge, die Abschnitte passen zusammen. Die ganze Geschichte kommt als normales Video auf den Kanal, nicht als Short. Folgen und Langvideo von Anfang an gemeinsam planen (Hochformat und 16:9).
+- 1080×1920, 30 B/s, yuv420p, Shorts nach Test E6 etwa 40–60 s (YouTube erlaubt 180 s). Ton −14 LUFS, Spitze unter −1 dBTP.
 - Untertitel im unteren Drittel, Größe 104 (Hochformat) oder 76 (16:9), aktives Wort gold.
 - Dramaturgie: bewegte Gefahr 0–2 s · Ort und Zeit bis 5 s · Verschärfung mit räumlichem Schnittbild · Wendung · Auflösung. Etwa alle 1–2 s ändert sich etwas Sichtbares.
 - KI-Bilder nur für Schlüsselszenen, sonst Quellen mit Lizenz (`HERKUNFT.json`).
