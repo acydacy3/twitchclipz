@@ -3,7 +3,7 @@ const CAP=[[0,'EINE HAND',1],[.58,'IM WRACK.'],[1.62,'DER TAUCHER'],[2.16,'HÄLT
 const amber='#ffb84a',teal='#8fe6e6';
 function txt(s,x,y,z,f,col,al='center'){X.font=z+'px '+f;X.textAlign=al;X.lineJoin='round';X.shadowColor='rgba(0,8,12,.85)';X.shadowBlur=26;X.fillStyle=col;X.fillText(s,x,y);X.shadowBlur=8;X.fillText(s,x,y);X.shadowBlur=0}
 function cap(t){let i=-1;CAP.forEach((c,k)=>{if(t>=c[0])i=k});if(i<0||!CAP[i][1])return;const[a,s,h]=CAP[i],u=eo(seg(t,a,a+.18));X.save();X.globalAlpha=u;X.translate(W/2,h==2?1500:1455+18*(1-u));
- let z=h==2?250:112;X.font=z+'px A';while(X.measureText(s).width>900){z-=3;X.font=z+'px A'}if(h==2)X.scale(1.25-.25*u,1.25-.25*u);X.beginPath();X.rect(-560,-z*1.15,1120*(h==2?1:u*1.2),z*1.6);X.clip();txt(s,0,0,z,'A',h?amber:'#f4f8f7');X.restore()}
+ let z=h==2?250:112;X.font=z+'px A';while(X.measureText(s).width>820){z-=3;X.font=z+'px A'}if(h==2)X.scale(1.25-.25*u,1.25-.25*u);X.beginPath();X.rect(-560,-z*1.15,1120*(h==2?1:u*1.2),z*1.6);X.clip();txt(s,0,0,z,'A',h?amber:'#f4f8f7');X.restore()}
 function uhr(t){const a=4.3,b=7.9;if(t<a||t>b)return;const f=ss(seg(t,a,a+.25))*(1-ss(seg(t,b-.3,b)));X.save();X.globalAlpha=f;
  const n=Math.round(60*eo(seg(t,4.4,5.25))),pu=1+.10*Math.exp(-Math.max(0,t-5.25)*9)*(t>5.25);X.save();X.translate(W/2,520);X.scale(pu,pu);txt(n,0,0,330,'A',t>5.25?amber:'#f4f8f7');txt('STUNDEN',0,92,84,'F','#f4f8f7');X.restore();
  // Tiefenlineal faehrt mit dem Wort "Meeresgrund" bis 30 m

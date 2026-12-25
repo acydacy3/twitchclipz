@@ -53,7 +53,7 @@ function world(t){
  const g=X.createLinearGradient(0,-2600,0,1300);g.addColorStop(0,'#38bcc9');g.addColorStop(.45,'#127c93');g.addColorStop(1,'#07394d');X.fillStyle=g;X.fillRect(-6000,-5000,12000,7000);
  X.save();X.globalAlpha=.13;X.fillStyle='#e9ffff';for(let i=0;i<6;i++){const a=-1900+i*760+40*Math.sin(t*.5+i);X.beginPath();X.moveTo(a,-3200);X.lineTo(a+230,-3200);X.lineTo(a-260,1100);X.lineTo(a-760,1100);X.fill()}X.restore();
  // Meeresgrund
- poly([[-6000,1010],[-3200,1000],[-1800,960],[-600,1000],[700,985],[1900,955],[3300,1005],[6000,990],[6000,3000],[-6000,3000]],{f:'#c79a55',w:16});
+ poly([[-6000,1010],[-3200,1000],[-1800,960],[-600,1000],[700,985],[1900,955],[3300,1005],[6000,990],[12000,990],[12000,12000],[-12000,12000],[-12000,1010]],{f:'#c79a55',w:16});
  for(let i=0;i<26;i++){const x=-3000+i*245,y=1080+hash(i)*330;poly([[x,y],[x+45,y-12],[x+95,y]],{c:false,s:'#93682f',w:9})}
  // Aufbau (steckt unten im Sand)
  poly([[-900,560],[700,560],[660,900],[430,920],[400,1080],[-520,1080],[-560,900],[-860,890]],{f:'#e8e3d2',w:16,sm:false});
@@ -95,7 +95,7 @@ const CAM=[
 function shake(t){const u=t-G;if(u<0||u>1)return[0,0,0];const a=46*Math.exp(-u*5);return[a*vn(u*34),a*vn(u*34+50),.03*Math.exp(-u*5)*vn(u*30+9)]}
 // ---------- Untertitel
 const CAP=[[-.2,'EINE HAND',1],[.62,'IM WRACK.'],[1.62,'DER TAUCHER'],[2.2,'HÄLT SIE FÜR DIE'],[2.76,'EINES TOTEN.',1],[4.28,'SEIT 60 STUNDEN',1],[5.32,'LIEGT DAS SCHIFF'],[6.12,'KOPFÜBER',1],[6.58,'AUF DEM MEERESGRUND.'],[8.5,'ER GREIFT'],[9.02,'NACH IHR.'],[9.8,''],[11.72,'UND DIE HAND'],[12.36,'GREIFT ZURÜCK!',1],[13.6,''],[14.34,'DER SCHIFFSKOCH'],[15.0,'LEBT!',1]];
-function caption(t){let i=-1;CAP.forEach((c,k)=>{if(t>=c[0])i=k});if(i<0||!CAP[i][1])return;const[a,s,hot]=CAP[i],u=back(clamp((t-a)/.16)),big=s=='LEBT!';X.save();X.translate(W/2,1452);X.scale(.8+.2*u,.8+.2*u);let z=big?190:104;X.font=z+'px F';while(X.measureText(s).width>900){z-=3;X.font=z+'px F'}X.textAlign='center';X.lineJoin='round';X.strokeStyle=INK;X.lineWidth=30;X.strokeText(s,0,0);X.fillStyle=hot?'#ffcf33':'#fff';X.fillText(s,0,0);X.restore()}
+function caption(t){let i=-1;CAP.forEach((c,k)=>{if(t>=c[0])i=k});if(i<0||!CAP[i][1])return;const[a,s,hot]=CAP[i],u=back(clamp((t-a)/.16)),big=s=='LEBT!';X.save();X.translate(W/2,1452);X.scale(.8+.2*u,.8+.2*u);let z=big?190:104;X.font=z+'px F';while(X.measureText(s).width>820){z-=3;X.font=z+'px F'}X.textAlign='center';X.lineJoin='round';X.strokeStyle=INK;X.lineWidth=30;X.strokeText(s,0,0);X.fillStyle=hot?'#ffcf33':'#fff';X.fillText(s,0,0);X.restore()}
 // ---------- Bild
 window.render=t=>{T=t;tw=Math.floor(t*8);sid=0;X.setTransform(1,0,0,1,0,0);
  let[cx,cy,z,r]=kf(t,CAM);const sh=shake(t);const hb=t<G?.004*Math.sin(t*2.2):0;z*=1+hb;
@@ -107,7 +107,7 @@ window.render=t=>{T=t;tw=Math.floor(t*8);sid=0;X.setTransform(1,0,0,1,0,0);
  dv[1]+=8*Math.sin(t*2.3);dv[0]+=after&&u<1.6?J(9,7):0;
  // Koch-Arm haengt durch die Luke
  const handP=kf(t,[[0,[236,92]],[G-.5,[236,94]],[G-.14,[244,80],eio],[G,[190,98],ei],[G+.16,[172,112],eo],[G+.5,[184,94],eio],[13.4,[184,96]]]);
- const sway=after?0:Math.sin(t*1.5)*10;handP[0]+=sway;const dir=kf(t,[[0,1.62],[G-.14,1.5],[G,2.75],[13.4,2.75]])-sway*.006,curl=kf(t,[[0,.22],[G-.5,.2],[G-.14,-.05],[G,.95,ei],[13.4,.95]]);
+ const sway=after?0:Math.sin(t*1.5)*10;handP[0]+=sway;const dir=kf(t,[[0,1.62],[G-.14,1.5],[G,2.5],[13.4,2.5]])-sway*.006,curl=kf(t,[[0,.22],[G-.5,.2],[G-.14,-.05],[G,.95,ei],[13.4,.95]]);
  const chead=kf(t,[[0,[285,-232]],[G-.4,[285,-232]],[G,[272,-212],ei],[13.4,[275,-220]],[14.2,[285,-240],eio]]);chead[1]+=(WL(t)+112)*.8;
  // Luftblase
  {const o=t<8.3?{open:t%2.6<.12?.05:.5,look:[-.1,.5],mouth:'chat',brow:.9,shiver:3}:t<9.6?{open:t%2.6<.12?.05:.62,look:[-.4,.7],mouth:'chat',brow:.9,shiver:3}:t<G-.14?{open:ss(seg(t,9.6,9.75))*.5+.6,look:[-.7,.9],mouth:'o',brow:1,pup:.34}:t<13.5?{open:1.12,look:[-.5,.95],mouth:'o',brow:1,pup:.3}:t<14.3?{open:1.05,look:[lerp(-.5,0,seg(t,13.6,14)),lerp(.9,-.1,seg(t,13.6,14))],mouth:'o',brow:.9}:{open:(t%1.3<.1)?.05:1,look:[0,-.1],mouth:'smile',brow:.5,tear:seg(t,14.8,15.9),rot:.05*Math.sin(t*5)};
@@ -116,15 +116,16 @@ window.render=t=>{T=t;tw=Math.floor(t*8);sid=0;X.setTransform(1,0,0,1,0,0);
  const wv=seg(t,14.3,14.6);limb(bez([chead[0]+70,chead[1]+150],[chead[0]+130,chead[1]+170],[lerp(430,436,wv),lerp(-150,chead[1]+20+10*Math.sin(t*13),wv)]),SK,24);hand(lerp(430,436,wv),lerp(-156,chead[1]+8+10*Math.sin(t*13),wv),lerp(-.5,-1.45+.3*Math.sin(t*13),wv),.62,SK,.1,-1);
  pocketWater(t,after?Math.exp(-u*1.6):0)}
  hatch();
- const A=[chead[0]-68,chead[1]+146];limb(bez(A,[lerp(chead[0]-68,handP[0],.5)-10,lerp(chead[1]+146,handP[1],.5)],[handP[0]-Math.cos(dir)*12,handP[1]-Math.sin(dir)*12],14),SK,25);
+ const A=[chead[0]-68,chead[1]+146];const arm=()=>limb(bez(A,after?[handP[0]+34,lerp(A[1],handP[1],.62)]:[lerp(chead[0]-68,handP[0],.5)-10,lerp(chead[1]+146,handP[1],.5)],[handP[0]-Math.cos(dir)*12,handP[1]-Math.sin(dir)*12],14),SK,25);if(!after)arm();
  // Taucher
  const reach=kf(t,[[0,0],[8.5,0],[9.1,.45,eio],[10.7,.9,x=>x],[G-.06,1,eio],[13.4,1]]);
  const fr=after&&t<13.3,ph=t<1.5?0:t<4.2?1:t<G?2:3;
  const dro=ph==0?{look:[.85,-.05],open:1,mouth:'flat'}:ph==1?{look:[.8,0],open:t>2.7?.52:t%1.7<.1?.05:.95,brow:t>2.7?.3:0,mouth:'flat'}:ph==2?{look:[.9,.05],open:.95,mouth:t>9.8?'o':'flat',brow:.6}:{look:[u<.5?.2:.9,.1],open:u<1?1.25:1.1,pup:u<1.2?.2:.34,brow:1,mouth:u<1.5?'scream':'o'};
  diver(dv[0],dv[1],after?-.12*Math.exp(-u*2)+.04*Math.sin(t*9)*Math.exp(-u):.03*Math.sin(t*1.7),{...dro,kick:t*(after&&u<1.4?22:5),sq:after?.22*Math.exp(-u*6)*Math.cos(u*30):0});
- const sho=[dv[0]-66,dv[1]+84],rest=[dv[0]+34,dv[1]+158],goal=after?[handP[0]-26,handP[1]+12]:[handP[0]-74,handP[1]+44],dh=[lerp(rest[0],goal[0],reach),lerp(rest[1],goal[1],reach)];
- const ang=after?-.05:lerp(.5,-.5,reach);limb(bez(sho,[lerp(sho[0],dh[0],.5),Math.max(sho[1],dh[1])+34],[dh[0]-Math.cos(ang)*16,dh[1]-Math.sin(ang)*16]),'#e2572b',26);hand(dh[0],dh[1],ang,.62,'#ffbf1f',after?.35:.12,1);
- hand(handP[0],handP[1],dir,.62,SK,curl,after?1:-1);
+ const sho=[dv[0]-66,dv[1]+84],rest=[dv[0]+34,dv[1]+158],goal=after?[handP[0]-20,handP[1]+6]:[handP[0]-74,handP[1]+44],dh=[lerp(rest[0],goal[0],reach),lerp(rest[1],goal[1],reach)];
+ const ang=after?-.62:lerp(.5,-.5,reach);limb(bez(sho,[lerp(sho[0],dh[0],.5),Math.max(sho[1],dh[1])+34],[dh[0]-Math.cos(ang)*16,dh[1]-Math.sin(ang)*16]),'#e2572b',26);hand(dh[0],dh[1],ang,.62,'#ffbf1f',after?.35:.12,1);
+ if(after)arm(); // Arm liegt vorn: sonst sitzt die Hand scheinbar nicht am Arm
+ hand(handP[0],handP[1],dir,.62,SK,after?.5:curl,-1);
  // Blasen
  for(let i=0;i<9;i++){const p=(t*.55+hash(i)*5)%1.7,x=dv[0]+30+hash(i+5)*50+Math.sin(p*8+i)*10,y=dv[1]-150-p*190;if(y>24&&p<1.2)bubble(x,y,8+hash(i+2)*13)}
  if(after)for(let i=0;i<46;i++){const a=hash(i)*TAU,v=160+hash(i+9)*520,k=1-Math.exp(-u*3.2),x=handP[0]-40+Math.cos(a)*v*k*.6,y=handP[1]+Math.sin(a)*v*k*.35-u*u*46,rr=(7+hash(i+4)*22)*clamp(1.9-u,0,1);if(rr>2&&y>30&&y<320)bubble(x,y,rr)}
@@ -146,11 +147,13 @@ window.render=t=>{T=t;tw=Math.floor(t*8);sid=0;X.setTransform(1,0,0,1,0,0);
  const th=back(seg(t,2.35,2.6))*(1-seg(t,3.95,4.1));if(th>.01){X.save();X.translate(420,470);X.scale(th*1.5,th*1.5);for(const[a,b,c]of[[40,150,13],[14,118,20]])ell(a,b,c,c,{f:'#fff',w:8});poly([[-130,10],[-140,-60],[-70,-104],[0,-116],[78,-104],[142,-52],[128,24],[70,76],[-10,88],[-88,66]],{f:'#fff',w:10});ell(0,-26,48,44,{f:'#fff',w:9});rect(-24,8,48,30,{f:'#fff',w:8});ell(-18,-22,13,15,{f:INK,s:null});ell(18,-22,13,15,{f:INK,s:null});for(const q of[-8,8])poly([[q,14],[q,36]],{c:false,w:5});X.restore()}
  // Weitblick: Tiefenlineal, Uhr, Pfeil auf die Luftblase
  const wd=seg(t,4.75,5.1)*(1-seg(t,7.35,7.6));if(wd>0){X.save();X.globalAlpha=wd;const hrs=Math.round(60*eo(seg(t,4.4,5.5)));X.font='170px F';X.textAlign='center';X.lineJoin='round';X.strokeStyle=INK;X.lineWidth=30;X.strokeText(hrs+' STD.',540,360);X.fillStyle='#ffcf33';X.fillText(hrs+' STD.',540,360);
-  const L=eo(seg(t,5.0,5.7));poly([[96,470],[96,470+520*L]],{c:false,w:11,s:'#fff',sm:false});for(let i=0;i<=6;i++)if(i/6<=L)poly([[96,470+i*86],[i%3?122:142,470+i*86]],{c:false,w:9,s:'#fff',sm:false});X.font='88px F';X.textAlign='left';X.lineWidth=22;X.strokeStyle=INK;if(L>.95){X.strokeText('30 m',158,1012);X.fillStyle='#fff';X.fillText('30 m',158,1012)}
-  const pr=back(seg(t,5.95,6.2)),px=W/2+(270-cx)*z,py=H*.44+(-250-cy)*z;if(pr>0){X.save();X.translate(px,py);X.scale(pr,pr);ell(0,0,112+5*Math.sin(t*9),88+4*Math.sin(t*9),{s:'#ffcf33',w:14,j:3});poly([[190,-215],[165,-140],[96,-88]],{c:false,s:'#ffcf33',w:16});poly([[92,-134],[90,-82],[142,-84]],{c:false,s:'#ffcf33',w:16,sm:false});X.font='92px F';X.textAlign='center';X.lineWidth=24;X.strokeStyle=INK;X.strokeText('LUFT!',215,-238);X.fillStyle='#ffcf33';X.fillText('LUFT!',215,-238);X.restore()}X.restore()}
+  const L=eo(seg(t,5.0,5.7));const ys=(H*.44+(985-cy)*z-470);poly([[96,470],[96,470+ys*L]],{c:false,w:11,s:'#fff',sm:false});for(let i=0;i<=6;i++)if(i/6<=L)poly([[96,470+i*ys/6],[i%3?122:142,470+i*ys/6]],{c:false,w:9,s:'#fff',sm:false});X.font='88px F';X.textAlign='left';X.lineWidth=22;X.strokeStyle=INK;if(L>.95){X.strokeText('30 m',84,565+ys);X.fillStyle='#fff';X.fillText('30 m',84,565+ys)}
+  const pr=back(seg(t,5.95,6.2)),px=W/2+(270-cx)*z,py=H*.44+(-250-cy)*z;if(pr>0){X.save();X.translate(px,py);X.scale(pr,pr);ell(0,0,112+5*Math.sin(t*9),88+4*Math.sin(t*9),{s:'#ffcf33',w:14,j:3});poly([[190,-215],[165,-140],[96,-88]],{c:false,s:'#ffcf33',w:16});poly([[92,-134],[90,-82],[142,-84]],{c:false,s:'#ffcf33',w:16,sm:false});X.font='92px F';X.textAlign='center';X.lineWidth=24;X.strokeStyle=INK;X.strokeText('LUFT!',185,-238);X.fillStyle='#ffcf33';X.fillText('LUFT!',185,-238);X.restore()}X.restore()}
  // Treffer
  if(after&&u<.55){const e=1-u/.55,hx=W/2+(handP[0]-30-cx)*z,hy=H*.44+(handP[1]-cy)*z;X.save();X.translate(hx,hy);X.globalAlpha=e;for(let i=0;i<18;i++){const a=i/18*TAU+J(i,.05),r0=lerp(230,420,eo(u/.55)),r1=r0+lerp(420,160,u/.55);X.beginPath();X.moveTo(Math.cos(a-.035)*r0,Math.sin(a-.035)*r0);X.lineTo(Math.cos(a)*r1,Math.sin(a)*r1);X.lineTo(Math.cos(a+.035)*r0,Math.sin(a+.035)*r0);X.fillStyle=i%2?'#ffcf33':'#fff';X.fill()}X.restore();if(u<.07){X.fillStyle='rgba(255,255,255,.8)';X.fillRect(0,0,W,H)}}
  // Spannung: Raender ziehen zu vor dem Griff
  const tn=ss(seg(t,8.8,G))*(t<G?1:0);g=X.createRadialGradient(W/2,H*.44,lerp(900,420,tn),W/2,H*.44,1250);g.addColorStop(0,'rgba(0,6,14,0)');g.addColorStop(1,`rgba(0,6,14,${lerp(.55,.92,tn)})`);X.fillStyle=g;X.fillRect(0,0,W,H);
- caption(t)};
+ caption(t);
+ // Schleife: Blende schliesst sich um die Haende, das naechste Bild ist wieder die Hand im Dunkeln
+ const ir=ei(seg(t,16.3,16.78));if(ir>0){const hx=W/2+(handP[0]-cx)*z,hy=H*.44+(handP[1]-cy)*z;X.fillStyle='#06141c';X.beginPath();X.rect(-9,-9,W+18,H+18);X.arc(hx,hy,Math.max(0,lerp(1750,0,ir)),0,TAU,true);X.fill()}};
 document.fonts.load('40px F').then(()=>{window.READY=true});
