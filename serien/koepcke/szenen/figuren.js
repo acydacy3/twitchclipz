@@ -22,7 +22,7 @@ function bank(A,p,t,{wind=-Math.PI/2,girl=1,open=1,look=[0,0],mouth=1,fl=1}={}){
  A.ell(x,-184,58,62,p.skin);A.poly([[x-60,-186],[x-56,-226],[x-22,-252],[x+24,-252],[x+57,-226],[x+60,-186],[x+34,-214],[x+4,-210],[x-30,-216]],p.hair);
  for(const k of[-1,1]){if(open<.15)A.ink([[x+k*23-13,-178],[x+k*23,-172],[x+k*23+13,-178]],6);else{A.ell(x+k*23,-180,15,16*open,p.white);A.ell(x+k*23+look[0]*6,-180+look[1]*6,6.5,6.5,p.ink)}}if(mouth==1)A.ell(x,-146,11,12,p.mund);else A.ink([[x-12,-146],[x,-149],[x+12,-146]],6)}
 // Portraet, Kopfradius etwa 200
-function kopf(A,p,t,{open=1.1,look=[0,0],mouth=1,wind=-1.2,brow=1,neck=1}={}){haar(A,0,-20,200,wind,t,p.hair,11,1.15);
+function kopf(A,p,t,{open=1.1,look=[0,0],mouth=1,wind=-1.2,brow=1,neck=1,lang=1}={}){if(lang)haar(A,0,-20,200,wind,t,p.hair,11,1.15);
  if(neck){A.limb([[0,150],[0,300]],p.skin,112);A.poly([[-300,1100],[-250,520],[-190,340],[-70,286],[0,350],[70,286],[190,340],[250,520],[300,1100]],p.dress);A.ink([[0,360],[4,570],[0,1000]],10)}
  for(const k of[-1,1])A.ell(k*190,20,30,46,p.skin);A.poly([[-192,-40],[-176,-150],[-96,-216],[0,-226],[96,-216],[176,-150],[192,-40],[178,70],[120,168],[50,218],[0,228],[-50,218],[-120,168],[-178,70]],p.skin);
  if(p.blush)for(const k of[-1,1])A.flat?A.flat(k*122,78,36,22,p.blush):0;
