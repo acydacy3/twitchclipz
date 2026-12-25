@@ -15,7 +15,7 @@ Folge für die Gestaltung (Schluss, noch nicht getestet): große ruhige Schrift,
 
 ## Titel
 - Ein ganzer Satz, Kernaussage bis Zeichen 35, höchstens 60 Zeichen. Der Ausgang bleibt offen.
-- Beste Klickraten (Studio, 08/2026): „Ein Damm bricht. Dann passiert das ..“ 8,4 %, „Eine Welle – und das Schiff war weg“ 4,6 %.
+- Klickraten (Studio, 08/2026): belastbar „Er erstickt an seiner eigenen Atemluft“ 4,5 % bei 4.710 Impressionen. Nur Hinweis: „Ein Damm bricht. Dann passiert das“ 8,4 % bei 262.
 - Suchwörter wie „Doku“ in Beschreibung und Tags. Im Titel strittig, siehe `PERFORMANCE.md`.
 - Tags nur für Vorkommendes. Beschreibung bei Shorts 50–90 Wörter. `.srt` mit hochladen.
 

@@ -5,7 +5,7 @@
     ],
     "PreToolUse": [
       {
-        "matcher": "Bash|mcp__Buffer__.*|mcp__vidiq__.*|mcp__higgsfield__.*|mcp__ElevenLabs__.*",
+        "matcher": "Bash|mcp__Buffer__.*|mcp__vidiq__.*|mcp__higgsfield__.*|mcp__ElevenLabs__.*|mcp__huggingface__.*",
         "hooks": [ { "type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/riegel.py\"", "timeout": 10 } ]
       }
     ]

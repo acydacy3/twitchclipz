@@ -1,6 +1,6 @@
 # PERFORMANCE — Stand 25.12.2026
 
-77 Abos · 92.766 Aufrufe · 91 Videos. Aktuell: `python3 studio/metrik.py`. Verlauf: `daten/snapshots/`.
+77 Abos · 92.852 Aufrufe · 91 Videos. Aktuell: `python3 studio/metrik.py`. Verlauf: `daten/snapshots/` (mit Alter, Quellen, Monaten, Haltewerten).
 
 | Serie | Aufrufe (Median) | geblieben % | gesehen % | Sekunden |
 |---|---|---|---|---|
@@ -16,17 +16,20 @@
 *geblieben* = nicht sofort weitergewischt (engagedViews ÷ views). *gesehen* = durchschnittlich gesehener Anteil.
 
 ## Belegt
-- **53–71 % wischen sofort weiter** (Serienmediane). Der erste Moment ist die größte Verlustquelle.
-- *geblieben* hängt mit Aufrufen zusammen (Rangkorrelation 0,47; n = 84), *gesehen* kaum (0,11). Die frühere Leitgröße AVP war als Erfolgszahl ungeeignet.
-- **Zweiter Verlust nach dem Einstieg:** Bei 30 % Laufzeit sind bei V1–V5 noch 73–84 % dabei, bei V6–V8 nur 55–66 %.
+- **53–71 % wischen sofort weiter** (Serienmediane): der größte einzelne Zuschauerverlust.
+- **Die Serie entscheidet, nicht der einzelne Short.** *geblieben* und Aufrufe: über alle Shorts 0,47, zwischen den Serien 0,88, **innerhalb der Serien nur 0,07** (Rangkorrelation, n = 84). Der meistgesehene Short (15.092) hat mit 37 % einen schwachen Wert.
+- *gesehen* hängt mit Aufrufen kaum zusammen (0,11). Als Erfolgszahl ungeeignet.
+- **Abfall bis 30 % Laufzeit:** V1–V5 halten im Median 74–86 %, V6–V8 nur 60–71 %.
 - Länge erklärt die Serienunterschiede nicht; V1–V6 liegen bei 26–28 s.
 - Langvideos: 6 bis 165 Aufrufe je Video. Sie tragen derzeit nicht.
-- Seit September erschien nichts Neues; der Kanal lief mit 3.000–7.300 Aufrufen im Monat weiter.
+- Seit September erschien nichts Neues; seitdem 3.000–7.300 Aufrufe im Monat.
 
 ## Vermutung — nicht als Regel behandeln
-- Standbilder seien der Grund für den Rückgang. Plausibel, aber V4 Okene war auch mit Standbildern stark. **Thema und Einstieg können den größeren Anteil haben.**
-- Bewegung in Sekunde 1 hebt *geblieben*. Nur an Fremdkanälen beobachtet, nie bei uns getestet.
-- „| Doku“ im Titel schade. Dagegen spricht: Vier unserer fünf meistgesehenen Shorts tragen es.
+- **Themenwahl ist der stärkste Hebel.** Passt zum Serienbefund, aber Zeitpunkt und Stil wechselten mit.
+- *geblieben* zu heben bringe mehr Aufrufe. Unbelegt; Diagnosewert, kein Erfolgsnachweis.
+- Standbilder seien der Grund für den Rückgang. V4 Okene war auch mit Standbildern stark.
+- Bewegung in Sekunde 1 hebt *geblieben*. Einziger eigener Versuch: 5 Ralston-Shorts mit Manim-Einstieg gegen 5 ohne, 29,4 zu 30,0 %. Kein Effekt sichtbar, zu wenig für ein Urteil.
+- „| Doku“ im Titel schade. Vier der fünf meistgesehenen Shorts tragen es, stammen aber aus den zwei stärksten Serien. Offen.
 - V8 brach auf 40 Aufrufe ein. Ursache offen: Thema, Ermüdung, gelöschte und neu hochgeladene Videos oder Verteilung.
 
 ## Messfallen

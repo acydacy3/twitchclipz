@@ -10,7 +10,7 @@ Du orchestrierst. Agent nur einsetzen, wenn der Schritt es verlangt; vorhandene 
 | 1 | Thema und Blickwinkel | `research`, bei Bedarf `konkurrenz` | Fakten belegt |
 | 2 | Hook-Varianten | `viralitaet` | eine gewählt, begründet |
 | 3 | Storyline, Skript, Szenen | `story` | jeder Satz hat Funktion und Bild |
-| 4 | N+1 festlegen | du | genau eine Zeile in `wissen/EXPERIMENTE.md`, mit Messgröße und Schwelle |
+| 4 | N+1 festlegen | du | N+1-Standard in `wissen/EXPERIMENTE.md` erfüllt |
 | 5 | Stil und Storyboard | `regie` | **Nutzer gibt Skript und Stil frei** |
 | 6 | Stimme und Wortzeiten | du (`tts.py`, `worte.py`) | Untertitel gleich Skript |
 | 7 | Szenen bauen und schneiden | `animation` | Einzelbilder angesehen |

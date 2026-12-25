@@ -30,7 +30,8 @@ Vollständiger alter Stand: Commit **`bfc209e`**. Einzelnes zurückholen: `git s
 | Reste | ohne Funktion | `katastrophenprotokollupdate (1).zip`, `short_02.txt`, `audit-videos.csv` |
 
 ## 5. Was wurde bewusst beibehalten?
-- Skripte, Sprachaufnahmen, Metadaten, Upload-Protokolle der Serien und alle Messpunkte.
+- Skripte und Sprachaufnahmen von Nutty Putty, Prosperi und Ralston; für die übrigen Serien lagen keine im Repo.
+- Metadaten, vorhandene Upload-Protokolle und alle Messpunkte.
 - Bewährte Bausteine: Wortabgleich, Untertitel, Musik, Manim-Szenen, Bildsuche mit Lizenznachweis, Drive-Import.
 - Cloud-Umgebung samt Zugangsdaten: unverändert.
 - `index.html`: fremde Seite „Clip Drops“ mit Werbeplatzhalter, Zweck ungeklärt, Entscheidung beim Nutzer.

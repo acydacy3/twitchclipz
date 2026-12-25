@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Openverse CC-Bildsuche + Download. Nutzung: python3 studio/material/openverse.py "cave rescue rope" out_dir [n]
 
-BEFUND 08.09.2026 (F-V9-R): Dieses Werkzeug hat monatelang NICHTS geliefert und
+BEFUND 08.09.2026: Dieses Werkzeug hat monatelang NICHTS geliefert und
 das nicht gesagt. Es legte die Datei als `ov_1.raw` ab; ImageMagick liest die
 Endung `.raw` als Kamera-RAW (DNG) und bricht ab. Der Fehler wurde verschluckt,
 die Zeile "Openverse: 0 Bilder" ging als Ergebnis durch, Exit-Code 0.

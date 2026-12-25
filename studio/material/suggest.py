@@ -12,4 +12,6 @@ def suggest(q, hl="de"):
     except Exception: return []
 if __name__=="__main__":
     q=" ".join(sys.argv[1:]) or "katastrophe doku"
-    for s in suggest(q)[:12]: print(s)
+    s=suggest(q)[:12]
+    if not s: sys.exit("Keine Vorschlaege: Begriff zu speziell oder Abruf gescheitert")
+    print(*s, sep="\n")

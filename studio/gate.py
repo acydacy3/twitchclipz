@@ -3,6 +3,8 @@
 
     python3 studio/gate.py video.mp4 [--stimme vo.mp3] [--words words.json --skript s.txt]
 
+Eine MINDESTPRUEFUNG, kein Qualitaetsurteil: Flackern oder ein wandernder Kasten
+taeuschen sie. Untertitel prueft sie an words.json, nicht an den Bildpunkten.
 Misst die Datei, nicht die Absicht; kennt keine Engine. upload.py ruft es auf.
 Was ein Programm nicht messen kann (passt das Bild zum Satz?), bleibt der
 Kontaktabzug: python3 studio/videoblick.py video.mp4 --jede 2
@@ -86,7 +88,7 @@ def main():
     if ton:
         e = ff("-i", a.video, "-af", "ebur128=peak=true", "-f", "null", "-").split("Summary:")[-1]
         i, tp = float(re.search(r"I:\s+(-?[\d.]+)", e)[1]), float(re.search(r"Peak:\s+(-?[\d.]+)", e)[1])
-        p("Lautheit", -16 <= i <= -12.5 and tp <= -0.5, f"{i:.1f} LUFS, Spitze {tp:.1f} dBTP")
+        p("Lautheit", -16 <= i <= -12.5 and tp <= -1.0, f"{i:.1f} LUFS, Spitze {tp:.1f} dBTP")
     else:
         p("Lautheit", False, "keine Tonspur")
     m = bewegung(a.video)

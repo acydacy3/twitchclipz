@@ -1,47 +1,74 @@
 #!/usr/bin/env python3
 """PreToolUse: Veroeffentlichen und Bezahltes immer erst beim Nutzer nachfragen.
 
-Wenige Regeln, die treffen. Bei jeder Aenderung: python3 .claude/hooks/riegel.py --test
+Bezahldienste laufen ueber eine POSITIVLISTE: Nur reines Lesen geht ohne Frage.
+Schutz vor Versehen, nicht vor Absicht. Nach Aenderungen: python3 .claude/hooks/riegel.py --test
 """
 import json
 import re
 import sys
 
-UPLOAD = re.compile(r"(python3?|py)\s+\S*upload\.py\b[^\n;|&]*--wirklich")
-CLOUD = re.compile(r"hyperframes\s+(cloud|lambda|cloudrun|publish)\b")
-OEFFENTLICH = re.compile(r"^mcp__(Buffer__(create|edit)_post$|vidiq__vidiq_(social_post_publish|video_upload|update_video|link_publish|reply_to_comment)"
-                         r"|higgsfield__(publish_|tiktok_prepare_publish|deploy_website))")
-CREDITS = re.compile(r"^mcp__(ElevenLabs__creative_(generate|edit_image|design_voice|run_|transcribe)"
-                     r"|higgsfield__(\w*generate|execute_preset|canvas_run|upscale|gpu_(rent$|job_start)|motion_control|reframe|outpaint)"
-                     r"|vidiq__vidiq_(\w*generate|compose$|edit_media|media_upscale|motion_graphics|script_film_start))")
+START = r"(?:^|[\n;&|(]\s*)(?:\w+=\S+\s+)*"
+UPLOAD = re.compile(START + r"(?:(?:python[\d.]*|py|uv run)\s+(?:-\S+\s+)*)?[\"']?[^\s;&|\"']*upload\.py\b[^\n;|&]*\s--w")
+CLOUD = re.compile(START + r"(?:npx\s+(?:-\S+\s+)*)?\S*hyperframes(?:@\S+)?\s+(?:cloud|lambda|cloudrun|publish)\b")
+LESEN = re.compile(r"^(?:vidiq_|creative_|agents_|account_|voices_|workspace_)?"
+                   r"(?:get|list|show|search|find|balance|estimate|explore|models|jobs?_|before|status|query|read|inspect"
+                   r"|\w+_(?:list|get|status|stats|balance|search|poll|quote|explore|display)$"
+                   r"|channel_|user_(?:channels|videos)|video_(?:stats|comments|performance|transcript)|transactions)")
+# Lesend dem Namen nach, kostet oder aendert aber doch etwas
+DOCH = re.compile(r"get_more_tools|find_broll|generate|execute|publish")
 TIKTOK_KANAL = "6a8369bcccaf649a67c4b82e"
 
 
 def pruefe(d):
     n, e = d.get("tool_name", ""), d.get("tool_input") or {}
-    roh = json.dumps(e, ensure_ascii=False)
-    if n == "mcp__Buffer__create_post" and (TIKTOK_KANAL in roh or "tiktok" in roh.lower()):
-        return "deny", "TikTok laedt der Nutzer selbst hoch. Datei an ihn geben."
-    if OEFFENTLICH.match(n) or (n == "Bash" and UPLOAD.search(e.get("command", ""))):
-        return "ask", "Veroeffentlichung: braucht die Freigabe des Nutzers."
-    if CREDITS.match(n) or (n == "Bash" and CLOUD.search(e.get("command", ""))):
-        return "ask", "Kann Credits kosten: braucht die Zustimmung des Nutzers."
+    if n == "Bash":
+        c = e.get("command", "").replace("\\\n", " ")
+        c = re.sub(r"<<-?\s*['\"]?(\w+)['\"]?.*?\n\s*\1(?=\n|$)", "", c, flags=re.S)      # Heredoc-Text ist kein Befehl
+        if UPLOAD.search(c):
+            return "ask", "Veroeffentlichung: braucht die Freigabe des Nutzers."
+        if CLOUD.search(c):
+            return "ask", "Cloud-Dienst: braucht die Zustimmung des Nutzers."
+        return None
+    m = re.match(r"mcp__(\w+?)__(.+)", n)
+    if not m:
+        return None
+    dienst, werkzeug = m.groups()
+    if dienst == "Buffer":
+        roh = json.dumps(e, ensure_ascii=False).lower()
+        if werkzeug == "create_post" and (TIKTOK_KANAL in roh or "tiktok" in roh):
+            return "deny", "TikTok laedt der Nutzer selbst hoch. Datei an ihn geben."
+        if not re.match(r"get_|list_|search_", werkzeug):
+            return "ask", "Aendert etwas in Buffer: braucht die Freigabe des Nutzers."
+    elif dienst == "huggingface":
+        if re.match(r"hf_jobs|hf_sandbox|create_repo|hf_fs_write", werkzeug):
+            return "ask", "Kann kosten oder veroeffentlichen: braucht die Zustimmung des Nutzers."
+    elif dienst in ("vidiq", "higgsfield", "ElevenLabs"):
+        if DOCH.search(werkzeug) or not LESEN.match(werkzeug):
+            return "ask", "Kann Credits kosten oder veroeffentlichen: braucht die Zustimmung des Nutzers."
+    return None
 
 
 def test():
-    f = [("deny", "mcp__Buffer__create_post", {"channelId": TIKTOK_KANAL}),
-         ("ask", "mcp__Buffer__create_post", {"channelId": "x"}),
-         ("ask", "Bash", {"command": "cd x && python3 studio/upload.py serien/a 1 --wirklich"}),
-         ("ask", "mcp__higgsfield__generate_video", {}), ("ask", "mcp__higgsfield__gpu_generate", {}),
-         ("ask", "mcp__ElevenLabs__creative_generate_speech", {}), ("ask", "mcp__vidiq__vidiq_generate_video", {}),
-         ("ask", "mcp__vidiq__vidiq_voiceover_generate", {}), ("ask", "mcp__vidiq__vidiq_update_video", {}),
-         (None, "Bash", {"command": "python3 studio/upload.py serien/a 1"}),
-         ("ask", "Bash", {"command": "npx hyperframes cloud render x"}),
-         (None, "Bash", {"command": "npx hyperframes render x"}),
-         (None, "Bash", {"command": "grep -n wirklich studio/upload.py"}),
-         (None, "mcp__higgsfield__show_generations", {}), (None, "mcp__higgsfield__balance", {}),
-         (None, "mcp__Buffer__list_posts", {}), (None, "mcp__vidiq__vidiq_channel_stats", {})]
-    schlecht = [x for x in f if (pruefe({"tool_name": x[1], "tool_input": x[2]}) or (None,))[0] != x[0]]
+    B = lambda c: ("Bash", {"command": c})
+    M = lambda n, **k: ("mcp__" + n, k)
+    u = "studio/upload.py serien/a 1"
+    f = [("deny", M("Buffer__create_post", channelId=TIKTOK_KANAL)), ("ask", M("Buffer__create_post", channelId="x")),
+         ("ask", M("Buffer__delete_post")), (None, M("Buffer__list_posts"))]
+    f += [("ask", B(c)) for c in (f"cd x && python3 {u} --wirklich", f"python3 -u {u} --wirklich", f"python3 {u} --wirk",
+                                  f"python3 {u} \\\n  --wirklich", f"./{u} --wirklich", f"FOO=1 python3 {u} --wirklich",
+                                  "npx hyperframes cloud render x")]
+    f += [(None, B(c)) for c in (f"python3 {u}", "grep -n 'upload.py --wirklich' wissen/*.md", "npx hyperframes render x",
+                                 f"cat > a.md <<'E'\npython3 {u} --wirklich\nE\nls", "git commit -m 'upload.py x --wirklich'")]
+    f += [("ask", M(n)) for n in ("higgsfield__generate_video", "higgsfield__gpu_generate", "higgsfield__voice_change",
+                                  "higgsfield__apps_invoke", "ElevenLabs__creative_generate_speech", "ElevenLabs__agents_outbound_call",
+                                  "vidiq__vidiq_generate_video", "vidiq__vidiq_voiceover_generate", "vidiq__vidiq_update_video",
+                                  "vidiq__vidiq_social_post_publish", "huggingface__hf_jobs")]
+    f += [(None, M(n)) for n in ("higgsfield__show_generations", "higgsfield__balance", "higgsfield__models_explore",
+                                 "ElevenLabs__creative_list_voices", "ElevenLabs__account_get_usage", "vidiq__vidiq_channel_stats",
+                                 "vidiq__vidiq_balance", "vidiq__vidiq_job_poll", "huggingface__hf_whoami",
+                                 "huggingface__gr1_z_image_turbo_generate", "memory__memory_list")]
+    schlecht = [x for x in f if (pruefe({"tool_name": x[1][0], "tool_input": x[1][1]}) or (None,))[0] != x[0]]
     print(f"{len(f) - len(schlecht)}/{len(f)} richtig", *schlecht, sep="\n")
     return bool(schlecht)
 

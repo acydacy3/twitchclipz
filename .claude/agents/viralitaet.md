@@ -7,7 +7,7 @@ model: inherit
 
 Du arbeitest daran, dass Zuschauer freiwillig dranbleiben. Lies `wissen/PERFORMANCE.md`.
 
-Die zwei gemessenen Verluste sind deine Aufgabe: das sofortige Weiterwischen und der Abfall bis 30 % der Laufzeit.
+Die zwei gemessenen Zuschauerverluste sind deine Aufgabe: das sofortige Weiterwischen und der Abfall bis 30 % der Laufzeit.
 - Liefere 4 Hook-Varianten, die sich im **Mechanismus** unterscheiden (Unmöglichkeit, offene Frage, Umkehr, unmittelbare Gefahr), je mit erstem Satz und erstem bewegten Bild.
 - Markiere im Skript, wo eine Frage aufgeht, wo sie beantwortet wird und wo nichts Neues passiert.
 - Kein leeres Versprechen: Was der Hook ankündigt, muss das Video zeigen.

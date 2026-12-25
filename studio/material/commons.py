@@ -4,8 +4,7 @@
 WARUM ES DIESES WERKZEUG GIBT
 -----------------------------
 CLAUDE.md Kernregel 8 verlangt seit Wochen "Broll autonom sourcing:
-Commons-Kategorien + Openverse". Fuer Openverse gab es ein Werkzeug (kaputt,
-s. F-V9-R), fuer Commons-Kategorien gar keins. Eine Regel ohne Werkzeug ist
+Commons-Kategorien + Openverse". Fuer Openverse gab es ein Werkzeug (kaputt), fuer Commons-Kategorien gar keins. Eine Regel ohne Werkzeug ist
 dasselbe wie eine Regel ohne Pruefpunkt: sie wird nicht befolgt. Ergebnis waren
 themenfremde Bilder in fertigen Videos (Schrein, Soldaten, Zeltlager im
 Nutty-Putty-Langvideo).
@@ -37,7 +36,7 @@ def api(**p):
 
     Commons drosselt (HTTP-Text statt JSON: "You are making too many requests").
     Die alte Fassung verschluckte das mit `except: return {}` und meldete
-    stattdessen "0 Bilder" — derselbe Fehler wie F-V9-R: ein Werkzeug, das
+    stattdessen "0 Bilder" — derselbe Fehler: ein Werkzeug, das
     schweigend nichts liefert. Deshalb: warten, wiederholen, und wenn es
     endgueltig nicht geht, den Grund sagen.
     """

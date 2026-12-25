@@ -4,7 +4,7 @@
     python3 studio/worte.py stimme.mp3 skript.txt words.json
 
 Nie den Text der Spracherkennung einblenden: so gingen 10 Shorts mit
-"Marathon des Apples" statt "Marathon des Sables" live (F-V9-A).
+"Marathon des Apples" statt "Marathon des Sables" live.
 """
 import json
 import re

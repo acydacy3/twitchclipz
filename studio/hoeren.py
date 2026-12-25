@@ -6,7 +6,7 @@ das originale openai-whisper zieht PyTorch mit (~2,5 GB), faster-whisper
 macht dasselbe ueber CTranslate2 in einem Bruchteil und laeuft auf der CPU
 schneller. Gleiches Modell, gleiche Qualitaet.
 
-VERHAELTNIS ZU VOSK: Vosk (transcribe_vosk.py) bleibt das Arbeitspferd der
+VERHAELTNIS ZU VOSK: Vosk (frueher transcribe_vosk.py) bleibt das Arbeitspferd der
 Pipeline, weil es Wortzeiten fuer die Karaoke-Untertitel liefert und weil
 die ganze Pipeline darauf aufgebaut ist. Whisper ist fuer das gedacht, was
 Vosk nicht kann:

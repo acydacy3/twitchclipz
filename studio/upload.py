@@ -18,27 +18,29 @@ HIER = os.path.dirname(os.path.abspath(__file__))
 
 
 def main():
-    a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter, allow_abbrev=False)
     a.add_argument("serie")
     a.add_argument("id")
     a.add_argument("--wirklich", action="store_true")
     a = a.parse_args()
+    a.id = a.id if a.id == "longform" else a.id.zfill(2)      # "1" und "01" sind derselbe Short
     m = json.load(open(f"{a.serie}/metadata.json", encoding="utf-8"))
     e = m.get("longform") if a.id == "longform" else next(
-        (s for s in m.get("shorts", []) if str(s["id"]).zfill(2) == a.id.zfill(2)), None)
+        (s for s in m.get("shorts", []) if str(s["id"]).zfill(2) == a.id), None)
     if not e:
         sys.exit(f"Kein Eintrag '{a.id}' in {a.serie}/metadata.json")
     logp = f"{a.serie}/upload_log.json"
     log = json.load(open(logp, encoding="utf-8")) if os.path.exists(logp) else {}
-    if isinstance(log.get(a.id), dict) and log[a.id].get("video_id"):
-        sys.exit(f"Schon hochgeladen: {log[a.id]['video_id']}")
+    alt = next((v for k, v in log.items() if k.zfill(2) == a.id), None)
+    if alt:
+        sys.exit(f"Schon hochgeladen: {alt}")
     mp4 = os.path.join(a.serie, e["file"])
     if not os.path.exists(mp4):
         sys.exit(f"Datei fehlt: {mp4}")
     print(f"{e['title']}\nTermin: {e.get('publish_at', 'privat')}\n{mp4}")
     pruefen = []
     if a.id != "longform":
-        nr = f"short_{a.id.zfill(2)}"
+        nr = f"short_{a.id}"
         for opt, rel in (("--stimme", f"voiceover/{nr}.mp3"), ("--words", f"words/{nr}.json"),
                          ("--skript", f"skript/{nr}.txt")):
             if not os.path.exists(os.path.join(a.serie, rel)):

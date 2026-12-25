@@ -5,8 +5,8 @@
     python3 studio/metrik.py --snapshot  zusaetzlich daten/snapshots/<datum>.json
     python3 studio/metrik.py --kurve ID  Haltekurve eines Videos
 
-geblieben%  = engagedViews/views: wer nicht sofort weiterwischt. Haengt von allem
-              Gemessenen am staerksten mit den Aufrufen zusammen (Spearman 0,47; n=84).
+geblieben%  = engagedViews/views: wer nicht sofort weiterwischt. Trennt starke von
+              schwachen SERIEN, sagt innerhalb einer Serie aber fast nichts (siehe PERFORMANCE.md).
 gesehen%    = averageViewPercentage. Zusammenhang mit Aufrufen nur 0,11 -> taugt
               zur Diagnose der Erzaehlung, nicht als Erfolgszahl. Sinkt mit der Laenge.
 Beides sind Zusammenhaenge, keine Ursachenbelege.
@@ -84,9 +84,22 @@ def main():
     k = yt.channels().list(part="statistics", id=KANAL).execute()["items"][0]["statistics"]
     print(f"{heute}: {k['subscriberCount']} Abos, {k['viewCount']} Aufrufe, {len(V)} Videos")
     if a.snapshot:
+        from concurrent.futures import ThreadPoolExecutor
+
+        def kurve(v):      # eigener Zugang je Aufruf: der Client ist nicht threadfest
+            r = zugang()[1].reports().query(ids="channel==MINE", startDate=START, endDate=heute, metrics="audienceWatchRatio",
+                                            dimensions="elapsedVideoTimeRatio", filters=f"video=={v['id']}").execute().get("rows", [])
+            if len(r) == 100:
+                v["haelt30"], v["haelt50"] = r[29][1], r[49][1]
+        with ThreadPoolExecutor(6) as ex:
+            list(ex.map(kurve, [v for v in V if v.get("geblieben") is not None]))
+        kanal = {"alter": frage(metrics="viewerPercentage", dimensions="ageGroup"),
+                 "quellen": frage(metrics="views", dimensions="insightTrafficSourceType", sort="-views"),
+                 "monate": ya.reports().query(ids="channel==MINE", startDate="2026-08-01", endDate=heute[:8] + "01",
+                                              metrics="views", dimensions="month").execute().get("rows", [])}
         p = f"{ROOT}/daten/snapshots/{heute}.json"
         json.dump({"snapshot_date": heute, "subscribers": int(k["subscriberCount"]), "total_views": int(k["viewCount"]),
-                   "video_count": len(V), "videos": V}, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+                   "video_count": len(V), "kanal": kanal, "videos": V}, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print("gesichert:", os.path.relpath(p, ROOT))
     S = [v for v in V if v["sek"] <= 180 and v.get("geblieben") is not None]
     print(f"{'Serie':<16}{'n':>3}{'Aufrufe':>9}{'geblieben%':>12}{'gesehen%':>10}{'Sek':>5}")

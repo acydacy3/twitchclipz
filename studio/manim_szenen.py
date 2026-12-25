@@ -145,7 +145,7 @@ class Timeline(Scene):
 
     Anpassen: TITLE, MARKS = [(x, "Label", "Ereignis")]. Ohne Ereignis-Text
     bleibt der Marker unbeschriftet -- aber ein Marker ohne Label ist laut
-    Failure-Memory F-V8-D ein Fehler, also moeglichst immer beschriften.
+    fruehere Fehler ein Fehler, also moeglichst immer beschriften.
     """
     TITLE = None
     MARKS = [(-4, "0 h", ""), (-1, "3 h", ""), (2, "19 h", ""), (4.5, "27 h", "")]
@@ -557,7 +557,7 @@ def _felswand(links, oben_x, unten_x, hoehe=16.0, farbe=SAND_TIEF, opak=1.0):
     """Eine Schluchtwand als Flaeche — enger werdend nach unten.
 
     Kein Ornament: die Enge IST die Geschichte. Ein Punkt vor schwarzem
-    Hintergrund erzaehlt sie nicht (Failure-Memory F-V8-D).
+    Hintergrund erzaehlt sie nicht (fruehere Fehler).
     """
     rand = -4.6 if links else 4.6
     pts = [[rand, hoehe / 2, 0], [oben_x, hoehe / 2, 0],
@@ -801,7 +801,7 @@ class StundenBogen(Scene):
     Ein Bogen fuellt sich auf 127 Stunden, blitzt auf und oeffnet sich dann
     nach vorn in eine Linie mit drei beschrifteten Marken. Bewusst nuechtern:
     keine Effekte ohne Aussage, jede Form traegt eine Beschriftung
-    (Failure-Memory F-V8-D: keine anonymen Punkte).
+    (fruehere Fehler: keine anonymen Punkte).
 
     Render: manim -qh -r 1080,1920 studio/manim_szenen.py StundenBogen
     """
@@ -943,7 +943,7 @@ class Ralston65Minuten(Scene):
 
     Ersetzt RockTrap fuer diesen Short. RockTrap zeigte einen gelben Punkt
     namens "Arm" zwischen zwei Balken und nutzte 14 % der Bildbreite — beides
-    ist genau das, was Failure-Memory F-V8-D verbietet.
+    ist genau das, was fruehere Fehler verbietet.
 
     Hier laeuft ein Balken ueber 65 Minuten mit drei benannten Marken. Nichts
     Blutiges: die Zahlen tragen die Szene.

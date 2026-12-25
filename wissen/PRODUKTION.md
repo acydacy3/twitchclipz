@@ -41,4 +41,4 @@ Gemessen: was sich im Bild bewegt, nachdem die Kamerabewegung herausgerechnet is
 | Animierter Querschnitt | 27,8 |
 | 8 fremde Animationsclips | 41–123 |
 
-Grenze: Ein ruhiger Moment einer echten Animation fällt ebenfalls unter die Schwelle. Erlaubt sind 25 % und höchstens 2,5 s am Stück. Noch an keiner eigenen neuen Produktion erprobt.
+Grenze: Ein ruhiger Moment einer echten Animation fällt ebenfalls unter die Schwelle. Erlaubt sind 25 % und höchstens 2,5 s am Stück. Flackern oder ein wandernder Kasten über einem Standbild täuschen die Prüfung. Sie ist eine Mindestprüfung; das Urteil fällt `qualitaet` am Kontaktabzug. Noch an keiner eigenen neuen Produktion erprobt.

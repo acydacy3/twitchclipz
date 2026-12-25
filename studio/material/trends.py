@@ -4,7 +4,7 @@ import sys
 try:
     from pytrends.request import TrendReq
 except Exception:
-    print("pytrends nicht installiert (setup-tools.sh)"); sys.exit(0)
+    sys.exit("pytrends fehlt -> pip install pytrends")
 kws=sys.argv[1:] or ["katastrophe"]
 p=TrendReq(hl="de-DE", tz=60)
 p.build_payload(kws[:5], geo="DE", timeframe="today 3-m")
@@ -20,4 +20,4 @@ try:
         if top is not None and not top.empty:
             print(f"Verwandt zu '{k}':", ", ".join(top['query'].head(8)))
 except Exception as e:
-    print("Trends-Abruf gedrosselt/fehlgeschlagen:", str(e)[:80])
+    sys.exit(f"Trends-Abruf fehlgeschlagen: {str(e)[:120]}")
