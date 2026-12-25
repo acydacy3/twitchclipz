@@ -9,7 +9,7 @@ description: Auswertung nach Veröffentlichung und Sichern von Erkenntnissen (fr
 4. Neue Regel oder Erfolgsbehauptung: `contrary` prüfen lassen.
 5. Ergebnis in die passende Datei unter `wissen/` eintragen: **vorhandene Zeile ändern statt anhängen**, Widerlegtes streichen, Belegstärke nennen. Keine Tagesberichte.
 6. Jede Wissensdatei bleibt unter 6 KB. Wird sie größer, zuerst kürzen.
-7. `wissen/STAND.md` überschreiben (höchstens 15 Zeilen, der Start zeigt sie): was fertig ist, was als Nächstes kommt, offene Wünsche.
-8. Committen, nach `main` bringen, pushen.
+7. **Übergabe, so dass ein leerer Container weitermachen kann:** Freigegebene Videos in der vidIQ-Ablage, Stimmen in `voiceover/` (siehe PRODUKTION, Fehler 9). Dann `wissen/STAND.md` überschreiben (höchstens 15 Zeilen, der Start zeigt sie): was fertig und geprüft ist, was genau als Nächstes kommt, offene Wünsche, erledigte Zeilen raus.
+8. Committen, nach `main` bringen, pushen. Neue Container klonen nur `main`: Danach prüfen, dass `git log origin/main..HEAD` leer ist.
 
 Nichts Neues gelernt? Dann nichts schreiben und das sagen.

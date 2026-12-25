@@ -1,7 +1,6 @@
-# Renderergebnisse und Rohmaterial (in Drive sichern, nicht in Git)
+# Renderergebnisse und Rohmaterial (fertige Videos: vidIQ-Ablage, siehe PRODUKTION.md). Stimmen gehoeren in Git, ohne sie ist kein Video wiederholbar.
 serien/*/output/
 serien/*/material/
-serien/*/voiceover/
 serien/*/bilder/
 media/
 output/

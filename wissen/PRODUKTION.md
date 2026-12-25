@@ -21,20 +21,18 @@
 - Dramaturgie: bewegte Gefahr 0–2 s · Ort und Zeit bis 5 s · Verschärfung mit räumlichem Schnittbild · Wendung · Auflösung. Etwa alle 1–2 s ändert sich etwas Sichtbares.
 - KI-Bilder nur für Schlüsselszenen, sonst Quellen mit Lizenz (`HERKUNFT.json`).
 - Stimme: Piper „Thorsten“, Stufe `high`. Vom Nutzer bestätigt, auch gegen eine neue KI-Stimme. `tts.py` spricht Zeile für Zeile; Pausen je Zeile mit `|0.7` am Zeilenende.
-- Jahreszahlen: 1971 wird „neunzehnhundert einundsiebzig“ gesprochen, `tts.py` wandelt das selbst um. Im Koepcke-Short 1 sagt die Stimme noch „eintausendneunhundert…“. Aussprache von Zahlen und Namen vor dem Render mit vosk nachhören, Whisper verdeckt sie.
+- Jahreszahlen: 1971 wird „neunzehnhundert einundsiebzig“ gesprochen, `tts.py` wandelt das selbst um. Koepcke 1 ist auf Instagram richtig, auf YouTube noch falsch. Aussprache von Zahlen und Namen vor dem Render mit vosk nachhören, Whisper verdeckt sie.
 - Musik: ernst und leise, nie albern (Rückmeldung zum Zeichentrick). Messung über 200 Hz während der Sprache: 12 dB unter der Stimme war zu laut, Ziel 17–20 dB.
 - Arme und Hände in normaler Größe: „eine Hand ist nur eine Hand“. Hände, die sich halten, müssen wirklich greifen: Finger um die andere Hand, nie Handrücken an Handrücken.
-- **Baustein Berührung** (vom Nutzer ausdrücklich gelobt): kurze Stille davor, dann im selben Bild Kamerastoß, Blasen oder Splitter, Schlag im Ton; die Umgebung reagiert mit..
-- **Miniatur-Kino, Korrekturen des Nutzers für die nächste Szene:** Hand kleiner (höchstens Gesichtshöhe) · Arm kommt aus einer sichtbaren Öffnung, nie durch die geschlossene Tür · Ursache vor Wirkung: erst greift der Taucher sichtbar zu, dann schließt sich die andere Hand.
-- **Stile lernen mit:** Kritik je Stil hier eintragen und vor der nächsten Szene lesen. Testszenen nicht neu rendern, sondern in der echten Produktion umsetzen.
+- **Kleine grafische Elemente, vom Nutzer gelobt, gern in Vielfalt statt als feste Regel:** Ausrufezeichen kurz vor der Berührung (kein Muss), tippender Textkasten (Pixel), einschlagende Panels mit Lautwort (Comic), Spielanzeige und Balken (PS2). Zur Berührung: kurze Stille davor, dann im selben Bild Kamerastoß, Blasen oder Splitter, Schlag im Ton.
+- **Miniatur-Kino, noch umzusetzen:** Hand höchstens so groß wie das Gesicht · Arm nur durch eine sichtbare Öffnung · erst greift der Taucher, dann schließt sich die andere Hand.
 - Schilder und Zähler nie über Augen; bei Nahaufnahmen ausblenden. Untertitel am Schnitt leeren.
-- **Weitere gelobte Bausteine:** tippender Textkasten (Pixel), einschlagende Panels mit Lautwort (Comic), Spielanzeige und Kamera (PS2). Alles in `studio/stile/`, themenneutral.
 - **Comic-Rezept, vom Nutzer als „perfekt“ freigegeben (Testclip Koepcke):** `serien/koepcke/szenen/` als Vorlage. `serie.js` Bausteine, je Folge `text.txt` und `scene.js`, `klang.py` Ton, `bash bauen.sh 01` rendert, vertont und prüft. Erstes Panel groß, das zweite schiebt sich hinein; nie eine leere Halbseite. Bei Toten kein Lautwort und kein Schlag.
-- **PS2-Look, Urteil des Nutzers:** Der Stiltest war „hundert mal besser animiert“ als die erste Folge 5. Unterschied: Texturen statt glatter Farben, dunkles warmes Licht, Kamera über der Schulter, Zugriff in Nahaufnahme, danach die Reaktion im Gesicht. Einen gelobten Stiltest als Code übernehmen, nicht nachbauen.
+- **PS2-Look, Urteil des Nutzers:** Der Stiltest war „hundert mal besser animiert“ als die erste Folge 5: Texturen, dunkles warmes Licht, Kamera über der Schulter, Zugriff in Nahaufnahme, dann das Gesicht. Einen gelobten Stiltest als Code übernehmen, nicht nachbauen.
 - **PS2-Rezept, Testszene vom Nutzer mit „sehr gut geworden“ freigegeben:** `serien/okene/szenen/`. `welt.js` hält Figuren und Orte (kabine, gang, grund, see, raum), je Folge `zeiten.js` und `scene.js`, Zeitpunkte über `ut('UNTERTITEL')`, `klang.py NN`, `bash bauen.sh 01`. Vor dem Rendern Kontaktbogen aller Einstellungen ansehen: Dort fielen verdeckte Welle, Beine durchs Auto und abgeschnittene Figuren auf.
 - **Langvideo aus den Folgen:** `folgelang/plan.txt` (Satz plus Verweis auf Folge.Szene, neue Szenen `@nN` in `neu.js`), dann `lang.py` und `bash bauen.sh lang`. `quer.js` legt die Hochformat-Szenen breit auf 1920×1080, `klang.py lang` setzt den Ton der Folgen neu zusammen. Kürzen: Zeilen aus `plan.txt` streichen, der Rest passt sich an. 1 min Film = rund 1¼ min Render mit 4 Prozessen.
 - Die Stimme ist dem Nutzer etwas zu **monoton**: Spannung über Pausen, kurze Sätze und Tempo je Zeile holen, nicht über eine andere KI-Stimme.
-- Muster aus zwei Ausreißer-Shorts und dem Stiltest: Gefahr im ersten Bild · laufender Zähler oder Maßstab · Querschnitt zeigt beide Seiten · kurze Stille vor dem Schlag · Kälte für Gefahr, Wärme für Rettung. Wirkung auf unserem Kanal noch **nicht gemessen**.
+- Muster aus zwei Ausreißer-Shorts, bei uns **nicht gemessen**: laufender Zähler oder Maßstab · Querschnitt zeigt beide Seiten · Kälte für Gefahr, Wärme für Rettung.
 
 ## Teure Fehler
 1. **Untertitel aus der Spracherkennung:** 10 Shorts gingen mit „Marathon des Apples“ live. Wörter kommen immer aus dem Skript.
@@ -45,16 +43,8 @@
 6. **Riegel mit Fehlalarm** wird abgeschaltet. Lieber wenige, die treffen.
 7. **Mehrteiliges abgebrochen**, Rest vergessen: Element für Element protokollieren.
 8. YouTube begrenzt Uploads pro Tag; Thumbnails brachen nach etwa 9 Stück mit Fehler 429 ab.
-9. **Update zerbrach Werkzeuge** (Stimme, Spracherkennung, 25.12.2026). Versionen in `studio/setup.sh` festnageln.
+9. **Fertiges ging mit dem Container verloren** (25.12.2026): Videos und Stimmen lagen nur in `output/` und `material/`, der Nutzer musste sie selbst wieder hochladen. Freigegebenes nie neu bauen. Direkt nach der Freigabe: Stimme nach `voiceover/` (Git), fertige Datei in die vidIQ-Ablage (`vidiq_video_upload`, localFile, 0 Credits, Dauer der Aufbewahrung ungeprüft), `uploadId` in `serien/<serie>/instagram_log.json`. Drive nimmt über den Zugang nur rund 7 MB. Öffentliche YouTube-Videos holt vidIQ per Link zurück, aber stärker komprimiert.
+10. **Update zerbrach Werkzeuge** (Stimme, Spracherkennung, 25.12.2026). Versionen in `studio/setup.sh` festnageln.
 
 ## Eichung der Bewegungsprüfung (25.12.2026)
-Gemessen: was sich im Bild bewegt, nachdem die Kamerabewegung herausgerechnet ist. Schwelle 2,5.
-| Material | Median |
-|---|---|
-| Zoom, Schwenk, Rauschen über Standbild (5 Clips) | 0,6–1,4 |
-| Alter Diashow-Short | 1,4 |
-| Animierter Querschnitt | 27,8 |
-| 8 fremde Animationsclips | 41–123 |
-
-Grenze: Ein ruhiger Moment einer echten Animation fällt ebenfalls unter die Schwelle. Erlaubt sind 25 % und höchstens 2,5 s am Stück. Flackern oder ein wandernder Kasten über einem Standbild täuschen die Prüfung. Das Urteil fällt `qualitaet` am Kontaktabzug.
-- **Fertige Shorts aufheben:** Der Container vergisst `output/`. Jede fertige Datei mit `vidiq_video_upload` (localFile, 0 Credits) ablegen und die `uploadId` in `serien/<serie>/instagram_log.json` schreiben; damit gibt es jederzeit einen neuen Download-Link. Der Drive-Zugang nimmt nur Dateien bis etwa 7 MB. Wie lange vidIQ Dateien behält, ist nicht geprüft.
+Bildbewegung ohne Kamerabewegung, Schwelle 2,5, Median: Zoom oder Rauschen über Standbild 0,6–1,4 · Diashow 1,4 · animierter Querschnitt 27,8 · fremde Animationen 41–123. Ruhige Momente fallen auch darunter: erlaubt 25 % und höchstens 2,5 s am Stück. Flackern täuscht die Prüfung, das Urteil fällt am Kontaktabzug.
