@@ -24,7 +24,7 @@ Kein fremdes Nachrichten- oder Pressematerial, keine Gewaltdarstellung (Andeutun
 TikTok lädt der Nutzer selbst hoch: im August brachten automatisch geplante Videos etwa 1 Aufruf, von Hand hochgeladene Tausende. Einen direkten TikTok-Zugang gibt es nicht. Wir liefern Datei und Text.
 
 ## Rhythmus (Vorgabe des Nutzers, 25.12.2026)
-Drei Videos pro Tag, Standard 12:30, 16:30 und 20:00 Uhr (eigene Zeiten im August und September). Andere Zeiten nur als Test, siehe E8. Instagram mit Test-Reels kommt später dazu.
+Drei Videos pro Tag, Standard 12:30, 16:30 und 20:00 Uhr (eigene Zeiten im August und September). Andere Zeiten nur als Test, siehe E8. Instagram: vier Reels am Tag ab 26.12.2026.
 
 ## Geld (Recherche 25.12.2026, 24 Felder; Vorgabe des Nutzers: nur Wege, die am Kanal hängen, alles kostenlos)
 - Belegt: Unter 500 Abos zahlt kein Weg verlässlich. Mitgliedschaften bei zehn ähnlichen Kanälen: Median 0,04 % der Abos. TikTok zahlt erst ab 10.000 Followern und 1 Minute Länge. Buchlinks: 5 % Provision.

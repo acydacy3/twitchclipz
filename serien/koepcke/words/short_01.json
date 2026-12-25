@@ -2,751 +2,751 @@
  {
   "word": "Sie",
   "start": 0.0,
-  "end": 0.16,
+  "end": 0.18,
   "eos": false
  },
  {
   "word": "fällt",
-  "start": 0.16,
-  "end": 0.38,
+  "start": 0.18,
+  "end": 0.42,
   "eos": true
  },
  {
   "word": "Und",
-  "start": 1.29,
-  "end": 1.4,
+  "start": 0.98,
+  "end": 1.06,
   "eos": false
  },
  {
   "word": "sitzt",
-  "start": 1.4,
-  "end": 1.58,
+  "start": 1.06,
+  "end": 1.26,
   "eos": false
  },
  {
   "word": "dabei",
-  "start": 1.58,
-  "end": 1.94,
+  "start": 1.26,
+  "end": 1.6,
   "eos": false
  },
  {
   "word": "noch",
-  "start": 1.94,
-  "end": 2.1,
+  "start": 1.6,
+  "end": 1.78,
   "eos": false
  },
  {
   "word": "angeschnallt",
-  "start": 2.1,
-  "end": 2.74,
+  "start": 1.78,
+  "end": 2.44,
   "eos": false
  },
  {
   "word": "in",
-  "start": 2.74,
-  "end": 2.84,
+  "start": 2.44,
+  "end": 2.52,
   "eos": false
  },
  {
   "word": "ihrem",
-  "start": 2.84,
-  "end": 3.06,
+  "start": 2.52,
+  "end": 2.72,
   "eos": false
  },
  {
   "word": "Sitz",
-  "start": 3.06,
-  "end": 3.34,
+  "start": 2.72,
+  "end": 3.04,
   "eos": true
  },
  {
   "word": "Drei",
-  "start": 3.97,
-  "end": 4.24,
+  "start": 3.66,
+  "end": 3.9,
   "eos": false
  },
  {
   "word": "Kilometer",
-  "start": 4.24,
-  "end": 4.76,
+  "start": 3.9,
+  "end": 4.44,
   "eos": false
  },
  {
   "word": "unter",
-  "start": 4.76,
-  "end": 5.06,
+  "start": 4.44,
+  "end": 4.74,
   "eos": false
  },
  {
   "word": "ihr",
-  "start": 5.06,
-  "end": 5.32,
+  "start": 4.74,
+  "end": 4.96,
   "eos": true
  },
  {
   "word": "Regenwald",
-  "start": 5.76,
-  "end": 6.2,
+  "start": 5.24,
+  "end": 5.64,
   "eos": true
  },
  {
   "word": "Das",
-  "start": 6.92,
-  "end": 7.04,
+  "start": 6.14,
+  "end": 6.28,
   "eos": false
  },
  {
   "word": "Flugzeug",
-  "start": 7.04,
-  "end": 7.54,
+  "start": 6.28,
+  "end": 6.7,
   "eos": false
  },
  {
   "word": "um",
-  "start": 7.54,
-  "end": 7.68,
+  "start": 6.76,
+  "end": 6.88,
   "eos": false
  },
  {
   "word": "sie",
-  "start": 7.68,
-  "end": 7.82,
+  "start": 6.88,
+  "end": 7.02,
   "eos": false
  },
  {
   "word": "herum",
-  "start": 7.82,
-  "end": 8.1,
+  "start": 7.02,
+  "end": 7.26,
   "eos": false
  },
  {
   "word": "ist",
-  "start": 8.1,
-  "end": 8.36,
+  "start": 7.36,
+  "end": 7.48,
   "eos": false
  },
  {
   "word": "weg",
-  "start": 8.36,
-  "end": 8.6,
+  "start": 7.48,
+  "end": 7.72,
   "eos": true
  },
  {
   "word": "Kurz",
-  "start": 9.42,
-  "end": 9.6,
+  "start": 8.54,
+  "end": 8.72,
   "eos": false
  },
  {
   "word": "vorher",
-  "start": 9.6,
-  "end": 9.94,
+  "start": 8.72,
+  "end": 9.16,
   "eos": true
  },
  {
   "word": "Heiligabend",
-  "start": 10.48,
-  "end": 11.04,
+  "start": 9.66,
+  "end": 10.26,
   "eos": false
  },
  {
   "word": "1971",
-  "start": 11.04,
-  "end": 13.54,
+  "start": 10.26,
+  "end": 11.2,
   "eos": false
  },
  {
   "word": "über",
-  "start": 13.54,
-  "end": 13.9,
+  "start": 11.2,
+  "end": 12.02,
   "eos": false
  },
  {
   "word": "Peru",
-  "start": 13.9,
-  "end": 14.3,
+  "start": 12.02,
+  "end": 12.44,
   "eos": true
  },
  {
   "word": "Juliane",
-  "start": 14.64,
-  "end": 15.02,
+  "start": 12.76,
+  "end": 13.15,
   "eos": false
  },
  {
   "word": "Koepcke",
-  "start": 15.02,
-  "end": 15.38,
+  "start": 13.15,
+  "end": 13.58,
   "eos": false
  },
  {
   "word": "ist",
-  "start": 15.38,
-  "end": 15.54,
+  "start": 13.58,
+  "end": 13.74,
   "eos": false
  },
  {
   "word": "siebzehn",
-  "start": 15.54,
-  "end": 15.86,
+  "start": 13.74,
+  "end": 14.1,
   "eos": true
  },
  {
   "word": "Neben",
-  "start": 16.64,
-  "end": 16.88,
+  "start": 14.72,
+  "end": 14.94,
   "eos": false
  },
  {
   "word": "ihr",
-  "start": 16.88,
-  "end": 17.1,
+  "start": 14.94,
+  "end": 15.16,
   "eos": false
  },
  {
   "word": "sitzt",
-  "start": 17.1,
-  "end": 17.3,
+  "start": 15.16,
+  "end": 15.38,
   "eos": false
  },
  {
   "word": "ihre",
-  "start": 17.3,
-  "end": 17.64,
+  "start": 15.38,
+  "end": 15.72,
   "eos": false
  },
  {
   "word": "Mutter",
-  "start": 17.64,
-  "end": 17.88,
+  "start": 15.72,
+  "end": 15.96,
   "eos": true
  },
  {
   "word": "Dann",
-  "start": 18.38,
-  "end": 18.52,
+  "start": 16.48,
+  "end": 16.62,
   "eos": false
  },
  {
   "word": "wird",
-  "start": 18.52,
-  "end": 18.68,
+  "start": 16.62,
+  "end": 16.8,
   "eos": false
  },
  {
   "word": "es",
-  "start": 18.68,
-  "end": 18.82,
+  "start": 16.8,
+  "end": 16.96,
   "eos": false
  },
  {
   "word": "draußen",
-  "start": 18.82,
-  "end": 19.06,
+  "start": 16.96,
+  "end": 17.18,
   "eos": false
  },
  {
   "word": "schwarz",
-  "start": 19.06,
-  "end": 19.46,
+  "start": 17.18,
+  "end": 17.66,
   "eos": true
  },
  {
   "word": "Geschenke",
-  "start": 20.0,
-  "end": 20.54,
+  "start": 18.2,
+  "end": 18.68,
   "eos": false
  },
  {
   "word": "und",
-  "start": 20.54,
-  "end": 20.86,
+  "start": 18.68,
+  "end": 18.96,
   "eos": false
  },
  {
   "word": "Weihnachtskuchen",
-  "start": 20.86,
-  "end": 21.6,
+  "start": 18.96,
+  "end": 19.72,
   "eos": false
  },
  {
   "word": "fliegen",
-  "start": 21.6,
-  "end": 21.96,
+  "start": 19.72,
+  "end": 20.06,
   "eos": false
  },
  {
   "word": "durch",
-  "start": 21.96,
-  "end": 22.14,
+  "start": 20.06,
+  "end": 20.24,
   "eos": false
  },
  {
   "word": "die",
-  "start": 22.14,
-  "end": 22.3,
+  "start": 20.24,
+  "end": 20.4,
   "eos": false
  },
  {
   "word": "Kabine",
-  "start": 22.3,
-  "end": 22.64,
+  "start": 20.4,
+  "end": 20.76,
   "eos": true
  },
  {
   "word": "Die",
-  "start": 23.04,
-  "end": 23.16,
+  "start": 21.22,
+  "end": 21.32,
   "eos": false
  },
  {
   "word": "beiden",
-  "start": 23.16,
-  "end": 23.42,
+  "start": 21.32,
+  "end": 21.58,
   "eos": false
  },
  {
   "word": "halten",
-  "start": 23.42,
-  "end": 23.72,
+  "start": 21.58,
+  "end": 21.92,
   "eos": false
  },
  {
   "word": "sich",
-  "start": 23.72,
-  "end": 24.0,
+  "start": 21.92,
+  "end": 22.18,
   "eos": false
  },
  {
   "word": "an",
-  "start": 24.0,
-  "end": 24.16,
+  "start": 22.18,
+  "end": 22.4,
   "eos": false
  },
  {
   "word": "den",
-  "start": 24.16,
-  "end": 24.26,
+  "start": 22.4,
+  "end": 22.5,
   "eos": false
  },
  {
   "word": "Händen",
-  "start": 24.26,
-  "end": 24.66,
+  "start": 22.5,
+  "end": 22.96,
   "eos": true
  },
  {
   "word": "Ein",
-  "start": 25.19,
-  "end": 25.32,
+  "start": 23.45,
+  "end": 23.6,
   "eos": false
  },
  {
   "word": "Blitz",
-  "start": 25.32,
-  "end": 25.58,
+  "start": 23.6,
+  "end": 23.86,
   "eos": false
  },
  {
   "word": "trifft",
-  "start": 25.58,
-  "end": 25.88,
+  "start": 23.86,
+  "end": 24.16,
   "eos": false
  },
  {
   "word": "die",
-  "start": 25.88,
-  "end": 26.02,
+  "start": 24.16,
+  "end": 24.28,
   "eos": false
  },
  {
   "word": "Tragfläche",
-  "start": 26.02,
-  "end": 26.54,
+  "start": 24.28,
+  "end": 24.76,
   "eos": true
  },
  {
   "word": "Ihre",
-  "start": 27.15,
-  "end": 27.28,
+  "start": 25.39,
+  "end": 25.54,
   "eos": false
  },
  {
   "word": "Mutter",
-  "start": 27.28,
-  "end": 27.5,
+  "start": 25.54,
+  "end": 25.76,
   "eos": false
  },
  {
   "word": "sagt",
-  "start": 27.5,
-  "end": 27.86,
+  "start": 25.76,
+  "end": 26.08,
   "eos": false
  },
  {
   "word": "ganz",
-  "start": 27.86,
-  "end": 28.26,
+  "start": 26.38,
+  "end": 26.5,
   "eos": false
  },
  {
   "word": "ruhig",
-  "start": 28.26,
-  "end": 28.65,
+  "start": 26.5,
+  "end": 26.88,
   "eos": true
  },
  {
   "word": "Jetzt",
-  "start": 28.88,
-  "end": 29.0,
+  "start": 27.16,
+  "end": 27.3,
   "eos": false
  },
  {
   "word": "ist",
-  "start": 29.0,
-  "end": 29.2,
+  "start": 27.3,
+  "end": 27.5,
   "eos": false
  },
  {
   "word": "alles",
-  "start": 29.2,
-  "end": 29.44,
+  "start": 27.5,
+  "end": 27.74,
   "eos": false
  },
  {
   "word": "aus",
-  "start": 29.44,
-  "end": 29.74,
+  "start": 27.74,
+  "end": 28.02,
   "eos": true
  },
  {
   "word": "Das",
-  "start": 30.48,
-  "end": 30.6,
+  "start": 28.81,
+  "end": 28.92,
   "eos": false
  },
  {
   "word": "Flugzeug",
-  "start": 30.6,
-  "end": 31.08,
+  "start": 28.92,
+  "end": 29.4,
   "eos": false
  },
  {
   "word": "kippt",
-  "start": 31.08,
-  "end": 31.3,
+  "start": 29.4,
+  "end": 29.76,
   "eos": false
  },
  {
   "word": "nach",
-  "start": 31.3,
-  "end": 31.5,
+  "start": 29.76,
+  "end": 29.86,
   "eos": false
  },
  {
   "word": "vorn",
-  "start": 31.5,
-  "end": 31.84,
+  "start": 29.86,
+  "end": 30.24,
   "eos": true
  },
  {
   "word": "Und",
-  "start": 32.29,
-  "end": 32.38,
+  "start": 30.66,
+  "end": 30.74,
   "eos": false
  },
  {
   "word": "zerbricht",
-  "start": 32.38,
-  "end": 32.84,
+  "start": 30.74,
+  "end": 31.16,
   "eos": true
  },
  {
   "word": "Plötzlich",
-  "start": 33.77,
-  "end": 34.1,
+  "start": 32.06,
+  "end": 32.44,
   "eos": false
  },
  {
   "word": "ist",
-  "start": 34.1,
-  "end": 34.28,
+  "start": 32.44,
+  "end": 32.62,
   "eos": false
  },
  {
   "word": "es",
-  "start": 34.28,
-  "end": 34.46,
+  "start": 32.62,
+  "end": 32.78,
   "eos": false
  },
  {
   "word": "still",
-  "start": 34.46,
-  "end": 34.66,
+  "start": 32.78,
+  "end": 33.02,
   "eos": true
  },
  {
   "word": "Nur",
-  "start": 35.15,
-  "end": 35.28,
+  "start": 33.54,
+  "end": 33.66,
   "eos": false
  },
  {
   "word": "noch",
-  "start": 35.28,
-  "end": 35.46,
+  "start": 33.66,
+  "end": 33.84,
   "eos": false
  },
  {
   "word": "Wind",
-  "start": 35.46,
-  "end": 35.62,
+  "start": 33.84,
+  "end": 34.0,
   "eos": true
  },
  {
   "word": "Juliane",
-  "start": 36.31,
-  "end": 36.74,
+  "start": 34.68,
+  "end": 34.92,
   "eos": false
  },
  {
   "word": "hängt",
-  "start": 36.74,
-  "end": 36.96,
+  "start": 34.92,
+  "end": 35.26,
   "eos": false
  },
  {
   "word": "kopfüber",
-  "start": 36.96,
-  "end": 37.44,
+  "start": 35.26,
+  "end": 35.74,
   "eos": false
  },
  {
   "word": "im",
-  "start": 37.44,
-  "end": 37.6,
+  "start": 35.74,
+  "end": 35.9,
   "eos": false
  },
  {
   "word": "Gurt",
-  "start": 37.6,
-  "end": 37.82,
+  "start": 35.9,
+  "end": 36.1,
   "eos": true
  },
  {
   "word": "Die",
-  "start": 38.32,
-  "end": 38.42,
+  "start": 36.54,
+  "end": 36.66,
   "eos": false
  },
  {
   "word": "Sitzbank",
-  "start": 38.42,
-  "end": 38.9,
+  "start": 36.66,
+  "end": 37.04,
   "eos": false
  },
  {
   "word": "dreht",
-  "start": 38.9,
-  "end": 39.2,
+  "start": 37.04,
+  "end": 37.42,
   "eos": false
  },
  {
   "word": "sich",
-  "start": 39.2,
-  "end": 39.38,
+  "start": 37.42,
+  "end": 37.62,
   "eos": false
  },
  {
   "word": "wie",
-  "start": 39.38,
-  "end": 39.56,
+  "start": 37.62,
+  "end": 37.82,
   "eos": false
  },
  {
   "word": "ein",
-  "start": 39.56,
-  "end": 39.74,
+  "start": 37.82,
+  "end": 37.98,
   "eos": false
  },
  {
   "word": "Ahornsamen",
-  "start": 39.74,
-  "end": 40.22,
+  "start": 37.98,
+  "end": 38.46,
   "eos": true
  },
  {
   "word": "Die",
-  "start": 40.8,
-  "end": 40.88,
+  "start": 39.02,
+  "end": 39.12,
   "eos": false
  },
  {
   "word": "Baumkronen",
-  "start": 40.88,
-  "end": 41.48,
+  "start": 39.12,
+  "end": 39.72,
   "eos": false
  },
  {
   "word": "kommen",
-  "start": 41.48,
-  "end": 41.72,
+  "start": 39.72,
+  "end": 39.92,
   "eos": false
  },
  {
   "word": "näher",
-  "start": 41.72,
-  "end": 42.1,
+  "start": 39.92,
+  "end": 40.3,
   "eos": true
  },
  {
   "word": "Und",
-  "start": 42.39,
-  "end": 42.5,
+  "start": 40.61,
+  "end": 40.7,
   "eos": false
  },
  {
   "word": "näher",
-  "start": 42.5,
-  "end": 42.96,
+  "start": 40.7,
+  "end": 41.16,
   "eos": true
  },
  {
   "word": "Dann",
-  "start": 43.66,
-  "end": 43.82,
+  "start": 41.87,
+  "end": 42.0,
   "eos": false
  },
  {
   "word": "reißt",
-  "start": 43.82,
-  "end": 44.12,
+  "start": 42.0,
+  "end": 42.32,
   "eos": false
  },
  {
   "word": "der",
-  "start": 44.12,
-  "end": 44.26,
+  "start": 42.32,
+  "end": 42.46,
   "eos": false
  },
  {
   "word": "Film",
-  "start": 44.26,
-  "end": 44.46,
+  "start": 42.46,
+  "end": 42.64,
   "eos": true
  },
  {
   "word": "Am",
-  "start": 45.48,
-  "end": 45.6,
+  "start": 43.63,
+  "end": 43.76,
   "eos": false
  },
  {
   "word": "nächsten",
-  "start": 45.6,
-  "end": 45.9,
+  "start": 43.76,
+  "end": 44.02,
   "eos": false
  },
  {
   "word": "Morgen",
-  "start": 45.9,
-  "end": 46.34,
+  "start": 44.02,
+  "end": 44.5,
   "eos": false
  },
  {
   "word": "liegt",
-  "start": 46.34,
-  "end": 46.64,
+  "start": 44.5,
+  "end": 44.82,
   "eos": false
  },
  {
   "word": "sie",
-  "start": 46.64,
-  "end": 46.86,
+  "start": 44.82,
+  "end": 45.02,
   "eos": false
  },
  {
   "word": "unter",
-  "start": 46.86,
-  "end": 47.06,
+  "start": 45.02,
+  "end": 45.28,
   "eos": false
  },
  {
   "word": "der",
-  "start": 47.06,
-  "end": 47.22,
+  "start": 45.28,
+  "end": 45.46,
   "eos": false
  },
  {
   "word": "Sitzbank",
-  "start": 47.22,
-  "end": 47.68,
+  "start": 45.46,
+  "end": 45.94,
   "eos": false
  },
  {
   "word": "im",
-  "start": 47.68,
-  "end": 47.88,
+  "start": 45.94,
+  "end": 46.16,
   "eos": false
  },
  {
   "word": "Schlamm",
-  "start": 47.88,
-  "end": 48.24,
+  "start": 46.16,
+  "end": 46.58,
   "eos": true
  },
  {
   "word": "Sie",
-  "start": 48.72,
-  "end": 48.84,
+  "start": 46.98,
+  "end": 47.08,
   "eos": false
  },
  {
   "word": "lebt",
-  "start": 48.84,
-  "end": 49.18,
+  "start": 47.08,
+  "end": 47.42,
   "eos": true
  },
  {
   "word": "Aber",
-  "start": 49.89,
-  "end": 50.0,
+  "start": 48.09,
+  "end": 48.2,
   "eos": false
  },
  {
   "word": "der",
-  "start": 50.0,
-  "end": 50.16,
+  "start": 48.2,
+  "end": 48.38,
   "eos": false
  },
  {
   "word": "Platz",
-  "start": 50.16,
-  "end": 50.46,
+  "start": 48.38,
+  "end": 48.64,
   "eos": false
  },
  {
   "word": "neben",
-  "start": 50.46,
-  "end": 50.72,
+  "start": 48.64,
+  "end": 48.92,
   "eos": false
  },
  {
   "word": "ihr",
-  "start": 50.72,
-  "end": 50.98,
+  "start": 48.92,
+  "end": 49.16,
   "eos": false
  },
  {
   "word": "ist",
-  "start": 50.98,
-  "end": 51.18,
+  "start": 49.16,
+  "end": 49.38,
   "eos": false
  },
  {
   "word": "leer",
-  "start": 51.18,
-  "end": 51.42,
+  "start": 49.38,
+  "end": 49.6,
   "eos": true
  }
 ]

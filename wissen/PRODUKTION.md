@@ -57,3 +57,4 @@ Gemessen: was sich im Bild bewegt, nachdem die Kamerabewegung herausgerechnet is
 | 8 fremde Animationsclips | 41–123 |
 
 Grenze: Ein ruhiger Moment einer echten Animation fällt ebenfalls unter die Schwelle. Erlaubt sind 25 % und höchstens 2,5 s am Stück. Flackern oder ein wandernder Kasten über einem Standbild täuschen die Prüfung. Das Urteil fällt `qualitaet` am Kontaktabzug.
+- **Fertige Shorts aufheben:** Der Container vergisst `output/`. Jede fertige Datei mit `vidiq_video_upload` (localFile, 0 Credits) ablegen und die `uploadId` in `serien/<serie>/instagram_log.json` schreiben; damit gibt es jederzeit einen neuen Download-Link. Der Drive-Zugang nimmt nur Dateien bis etwa 7 MB. Wie lange vidIQ Dateien behält, ist nicht geprüft.
