@@ -22,6 +22,7 @@
 - Stimme: Piper „Thorsten“ (vom Nutzer als Endstimme akzeptiert); Stiltest mit der Stufe `high`.
 - Musik: ernst und leise, nie albern (Rückmeldung zum Zeichentrick). Messung über 200 Hz während der Sprache: 12 dB unter der Stimme war zu laut, Ziel 17–20 dB.
 - Arme und Hände in normaler Größe: „eine Hand ist nur eine Hand“.
+- **Baustein Berührung** (vom Nutzer ausdrücklich gelobt): kurze Stille davor, dann im selben Bild Kamerastoß, Blasen oder Splitter, Schlag im Ton; die Umgebung reagiert mit. Vorlage: `serien/okene/szenen/zeichentrick/scene.js` (`shake`, Blasen).
 - Muster aus zwei Ausreißer-Shorts und dem Stiltest: Gefahr im ersten Bild · laufender Zähler oder Maßstab · Querschnitt zeigt beide Seiten · kurze Stille vor dem Schlag · Kälte für Gefahr, Wärme für Rettung. Wirkung auf unserem Kanal noch **nicht gemessen**.
 
 ## Teure Fehler
