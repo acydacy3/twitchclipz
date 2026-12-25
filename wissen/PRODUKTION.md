@@ -1,0 +1,44 @@
+# PRODUKTION
+
+## Aufbau einer Serie: `serien/<name>/`
+`skript/short_XX.txt` (nur gesprochener Text) · `voiceover/short_XX.mp3` · `words/short_XX.json` · `storyboard_XX.md` · `szenen/` · `metadata.json` · `upload_log.json`. Fertige Videos in `output/` (nicht in Git): vor dem Upload zusätzlich sichern, der Container ist flüchtig.
+
+## Befehle
+| Schritt | Befehl |
+|---|---|
+| Stimme lokal | `python3 studio/material/tts.py skript.txt out.mp3` |
+| Wortzeiten | `python3 studio/worte.py stimme.mp3 skript.txt words.json` |
+| Untertitel | `python3 studio/karaoke.py words.json ut.ass` (`--wide` für 16:9) |
+| Ton mischen | `python3 studio/ton.py bild.mp4 stimme.mp3 fertig.mp4 --sfx sfx.json --ass ut.ass` |
+| Prüfen | `python3 studio/gate.py fertig.mp4 --stimme … --words … --skript …` |
+| Ansehen, Anhören | `studio/videoblick.py`, `studio/hoeren.py` |
+| Hochladen | `python3 studio/upload.py serien/<name> <id>`; `--wirklich` nur nach Freigabe |
+
+## Standards
+- 1080×1920, 30 B/s, yuv420p, Shorts 19–39 s (bis ~47 s, wenn die Auflösung es braucht). Ton −14 LUFS, Spitze unter −1 dBTP.
+- Untertitel im unteren Drittel, Größe 104 (Hochformat) oder 76 (16:9), aktives Wort gold.
+- Dramaturgie: bewegte Gefahr 0–2 s · Ort und Zeit bis 5 s · Verschärfung mit räumlichem Schnittbild · Wendung · Auflösung. Etwa alle 1–2 s ändert sich etwas Sichtbares.
+- KI-Bilder nur für Schlüsselszenen, sonst Quellen mit Lizenz (`HERKUNFT.json`).
+- Stimme: Piper „Thorsten“ (vom Nutzer als Endstimme akzeptiert).
+
+## Teure Fehler
+1. **Untertitel aus der Spracherkennung:** 10 Shorts gingen mit „Marathon des Apples“ live. Wörter kommen immer aus dem Skript.
+2. **Themenfremde Bilder** bestanden alle automatischen Prüfungen. Kontaktabzug immer selbst ansehen.
+3. **Musik bei −25 dB** war unhörbar. Mischung messen und anhören.
+4. **Werkzeug liefert still nichts** und gilt als erfolgreich. Leeres Ergebnis muss ein Fehler sein.
+5. **Regel stand geschrieben, der Riegel lief nie:** Jede Sperre einmal absichtlich auslösen.
+6. **Riegel mit Fehlalarm** wird abgeschaltet. Lieber wenige, die treffen.
+7. **Mehrteiliges abgebrochen**, Rest vergessen: Element für Element protokollieren.
+8. YouTube begrenzt Uploads pro Tag; Thumbnails brachen nach etwa 9 Stück mit Fehler 429 ab.
+9. **Update zerbrach Werkzeuge** (Stimme, Spracherkennung, 25.12.2026). Versionen in `studio/setup.sh` festnageln.
+
+## Eichung der Bewegungsprüfung (25.12.2026)
+Gemessen: was sich im Bild bewegt, nachdem die Kamerabewegung herausgerechnet ist. Schwelle 2,5.
+| Material | Median |
+|---|---|
+| Zoom, Schwenk, Rauschen über Standbild (5 Clips) | 0,6–1,4 |
+| Alter Diashow-Short | 1,4 |
+| Animierter Querschnitt | 27,8 |
+| 8 fremde Animationsclips | 41–123 |
+
+Grenze: Ein ruhiger Moment einer echten Animation fällt ebenfalls unter die Schwelle. Erlaubt sind 25 % und höchstens 2,5 s am Stück. Noch an keiner eigenen neuen Produktion erprobt.
