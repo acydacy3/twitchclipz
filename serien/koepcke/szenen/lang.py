@@ -33,6 +33,7 @@ if os.path.exists(D+'/zeiten.js'):
             if m: k[int(m[1])]=(j,int(m[2] or 0))
         out.append(f'TEIL[{f}]=(()=>{{const MA={json.dumps(k)},L=[],GR=[];for(let i=0,l=0;i<20;i++){{const m=MA[i];if(m){{l=m[0];L[i]=LANG_L[l];GR[i]=[LANG_GR[l][0],...LANG_GR[l].slice(1+m[1])]}}else{{L[i]=LANG_L[l+1]??ENDE;GR[i]=[1e6]}}}}const ENDE_=ENDE;')
         out.append(quer(open(f'{H}/folge0{f}/scene.js',encoding='utf-8').read())+'\n})();')
+    out.append('const NI='+json.dumps([next((j for j,(w,_) in enumerate(W) if w==f'n{k}'),0) for k in range(8)])+';   // Zeile je neuer Szene')
     out.append(quer(open(D+'/neu.js',encoding='utf-8').read()))
     r=[]
     for j,(w,_) in enumerate(W):
@@ -42,7 +43,7 @@ if os.path.exists(D+'/zeiten.js'):
             r.append(f'(t)=>TEIL[{f}][{i}](t,t-L[{j}],j=>GR[{j}][Math.min(j?j+{s}:0,GR[{j}].length-1)])')
     kap={}
     for j,(w,_) in enumerate(W):
-        for a,n in (('n1','LIMA, 1971'),('1.2','DER FLUG'),('1.13','DER ERSTE TAG'),('3.2','DER BACH'),('4.3','DER FLUSS'),('5.0','DIE HÜTTE'),('6.0','DIE RETTUNG'),('6.6','DANACH')):
+        for a,n in (('n1','LIMA, 1971'),('1.2','DER FLUG'),('1.13','DER ERSTE TAG'),('3.3+1','DER VIERTE TAG'),('4.9','DER FLUSS'),('5.2','DIE HÜTTE'),('6.0','DIE RETTUNG'),('6.6','DANACH')):
             if w==a: kap[j]=n
     out.append('starteQuer(['+',\n'.join(r)+'],'+json.dumps(kap,ensure_ascii=False)+');')
     open(D+'/szenen.js','w',encoding='utf-8').write('\n'.join(out)); print('szenen.js',len(r),'Szenen, Kapitel',kap)

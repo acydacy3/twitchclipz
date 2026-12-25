@@ -5,7 +5,12 @@ H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,os.path.join(H,'
 from tonlib import *
 NR,vo,bild,ziel=sys.argv[1:]; NR0=NR; s=open(f'{H}/folge{NR}/zeiten.js').read(); SG=json.load(open(f'{H}/folge{NR}/signale.json'))
 L=json.loads(re.search(r'L=(\[.*?\]),GR',s)[1])+[D]; GR=json.loads(re.search(r'GR=(\[\[.*?\]\]),UT',s)[1]); g=lambda i,j=0:GR[i][min(j,len(GR[i])-1)]
-MU,FX=Bus(),Bus(); huelle=lambda d,a=.4,b=.5:np.clip(T(d)/a,0,1)*np.clip((d-T(d))/b,0,1)
+MU,FX=Bus(),Bus(); 
+class Weg(float):   # Beginn eines weggelassenen Satzes: Klaenge dort fallen aus
+    def __add__(s,o): return Weg(float(s)+o)
+    __radd__=__add__
+add0=Bus.add; Bus.add=lambda s,x,t,g=1,p=0: None if isinstance(t,Weg) else add0(s,x,t,g,p)
+huelle=lambda d,a=.4,b=.5:np.clip(T(d)/a,0,1)*np.clip((d-T(d))/b,0,1)
 # --- Geraeusche
 def wind(d,lo,hi): t=T(d); return norm(flt(nz(d),'band',[lo,hi])*(1+.4*np.sin(2*np.pi*.6*t)+.25*np.sin(2*np.pi*2.1*t+1))*huelle(d,.2,.3))
 def donner(): t=T(2.6); return norm(flt(nz(2.6),'low',900)*np.exp(-t*1.8)*(1+.6*np.sin(2*np.pi*7*t))+1.2*flt(nz(2.6),'band',[1500,9000])*np.exp(-t*22))
@@ -22,6 +27,7 @@ def giessen(d): t=T(d); return norm(flt(nz(d),'band',[700,3200])*huelle(d,.1,.2)
 def schmatz(d=.4): return bubbles(d,9,120,420)
 # --- Teppiche
 def bett(a,b,art,gg=1):
+    a=float(a); b=float(b)
     if b<=a or b>1e5: return
     d=max(.6,b-a+.35)
     if art=='wald':
@@ -33,12 +39,12 @@ def bett(a,b,art,gg=1):
     if art=='wind': FX.add(wind(d,400,1800),a,.13*gg)
 # --- Musik: ernst, Viertonmotiv als roter Faden der Reihe
 def puls(a,b,gr,step=.30):
-    k=0
+    a=float(a); k=0
     while a+k*step<b: MU.add(bass(gr+(12 if k%8 in(3,6) else 0),.26),a+k*step,.26); k+=1
 def motiv(a,ms,gg=.16,st=.6):
     for k,m in enumerate(ms): MU.add(pluck(m,1.6,.25),a+k*st,gg)
 def musik(i,j,art):
-    a,b=L[i],L[j]; d=b-a+.3
+    a,b=float(L[i]),float(L[j]); d=b-a+.3
     if art=='spannung':
         MU.add(pad([26,38,45],d,.4,700),a,.55); puls(a,b-.3,26); v=[[62,69,70,65],[62,69,72,70]]; t=a+.3; k=0
         while t<b-2: motiv(t,v[k%2]); t+=4.8; k+=1
@@ -79,7 +85,7 @@ def folge(NR):
         FX.add(paper(.35),L[12]+1.0,.5); schlag(L[12]+1.02,.6); bett(L[13],D,'wald'); FX.add(pop(500,900),g(13,4),.2); herz(L[14]+.3,3,1.0,.35)
         musik(0,2,'spannung'); musik(2,4,'warm') if len(L)<17 and NR0!='lang' else musik(2,3,'warm'); MU.add(pad([25,37,44],h-du,.3,700),du,.6); puls(L[5],h-.35,25,.24); MU.add(pad([26,38,41],L[7]-h+.2,.1,800),h,.55); puls(L[8],kr-.12,27,.17); musik(9,10,'still'); musik(10,12,'treiben'); musik(13,14,'still'); musik(14,15,'trauer')
     if NR=='02':
-        FX.add(motor(L[1]),0,.17,-.4); FX.add(motor(2.2,1,.85),L[0]+1.6,.10,.6); bett(0,L[5],'wald'); fall(1); schlag(g(1,3),.6)
+        FX.add(motor(L[1]-L[0]),L[0]+0,.17,-.4); FX.add(motor(2.2,1,.85),L[0]+1.6,.10,.6); bett(0,L[5],'wald'); fall(1); schlag(g(1,3),.6)
         FX.add(creak(.4,120),g(2,1),.3); FX.add(snap(),g(2,4)+.1,.4); FX.add(metal(.4,1900),g(2,4)+.12,.12); FX.add(whoosh(.6,200,1500),L[3],.18); herz(g(3,2),2,1.0,.3)
         FX.add(motor(L[5]-L[4],1,.8),L[4],.17); bett(L[5],L[6],'nacht',1.3); herz(L[5]+.4,3,.95,.35); bett(L[6],D,'wald')
         for k in range(4): FX.add(pop(420+k*70,900+k*90),g(6,2)+.12*k,.28)
@@ -112,7 +118,7 @@ def folge(NR):
         for k in range(9): FX.add(pop(700,1300,.05),g(13,2)+k/3,.10,(-1)**k*.4)
         musik(0,2,'spannung'); musik(2,3,'treiben'); musik(3,5,'hoffnung'); musik(5,8,'spannung'); musik(8,10,'trauer'); musik(10,12,'still'); musik(13,14,'spannung')
     if NR=='05':
-        FX.add(whoosh(.45,300,3000),.02,.25); FX.add(flt(slap(),'low',1600),.5,.5); schlag(g(0,1),.7); FX.add(flt(slap(),'low',1600),g(0,1)+.02,.7); bett(0,L[2],'fluss'); bett(0,D,'wald',.7)
+        FX.add(whoosh(.45,300,3000),L[0]+.02,.25); FX.add(flt(slap(),'low',1600),L[0]+.5,.5); schlag(g(0,1),.7); FX.add(flt(slap(),'low',1600),g(0,1)+.02,.7); bett(0,L[2],'fluss'); bett(0,D,'wald',.7)
         schritte(L[1]+.1,g(1,4),.42); fall_=g(1,5); FX.add(wind(g(1,6)-fall_,300,2600),fall_,.24); FX.add(whoosh(.4,200,1500),L[2],.12); FX.add(metal(.8,240),g(2,4)+.05,.2); FX.add(metal(.6,330),g(2,5)+.05,.24); FX.add(giessen(.5),g(2,5)+.2,.09)
         herz(L[3]+.3,2,.9,.35); FX.add(boom(2,32,2),L[4],.45)
         for k in range(6): FX.add(schmatz(),L[4]+.5+k*.42,.20,(-1)**k*.4)
@@ -122,7 +128,7 @@ def folge(NR):
         schlag(L[9],1.1); FX.add(metal(2.2,170),L[9]+.02,.32); herz(L[9]+.5,3,.5,.5)
         for k in range(6): FX.add(schmatz(.3),g(9,2)+.2+k*.3,.2,(-1)**k*.4)
         t=L[10]
-        while t<g(10,2): FX.add(pop(380,820,.06),t+.2,.22); FX.add(schmatz(.15),t,.12); t+=1/3
+        while t<g(10,2)<1e5: FX.add(pop(380,820,.06),t+.2,.22); FX.add(schmatz(.15),t,.12); t+=1/3
         t=g(10,2)
         while t<g(10,3): FX.add(pop(420,900,.05),t,.18,rng.uniform(-.5,.5)); t+=.085
         bett(L[11],g(11,1),'nacht',1.4); FX.add(creak(.8,50),g(11,2),.16); FX.add(breath(False,1.2),g(11,3)-.2,.14)
@@ -154,30 +160,40 @@ else:   # Langfassung: jede Folge mit eigener Sicht auf L und g, Zeiten relativ 
         MA={int(m[1]):(k,int(m[2] or 0)) for k,w in enumerate(W) if (m:=re.match(rf'{F}\.(\d+)(?:\+(\d))?$',w))}; n=max(MA)+1; l=min(v[0] for v in MA.values())-1; L=[]; GR=[]
         for i in range(max(n,15)):
             if i in MA: l,v=MA[i]; L.append(LL[l]); GR.append([GG[l][0]]+GG[l][1+v:])
-            else: L.append(LL[l+1]); GR.append([1e6])
-        E0=LL[max(v[0] for v in MA.values())+1]; Bus.off=A0=L[0]; L=[x-A0 for x in L]+[E0-A0]; GR=[[x if x==1e6 else x-A0 for x in q] for q in GR]; D=E0-A0; STILL=[]; folge(f'0{F}')
+            else: L.append(Weg(LL[l+1])); GR.append([1e6])
+        E0=LL[max(v[0] for v in MA.values())+1]; Bus.off=A0=float(L[0]); L=[type(x)(x-A0) for x in L]+[E0-A0]; GR=[[x if x==1e6 else x-A0 for x in q] for q in GR]; D=E0-A0; STILL=[]; folge(f'0{F}')
         still+=[(LL[MA[i][0]]-.1,LL[MA[i][0]+1]-.1) for i in STILL if i in MA]
     Bus.off=0; L,GR,D,musik=LL,GG,E,musik0
     # neue Szenen n0-n7
     stempel=lambda t:(FX.add(slap(),t,.5),FX.add(boom(1.0,52,6),t,.4))
-    musik(2,3,'spannung'); bett(L[2],L[3],'wald'); schritte(L[2]+.2,L[3],.45)
-    for k in range(11): FX.add(pop(380+k*45,800+k*60,.06),L[2]+.35+k*.16,.16)
-    musik(3,5,'warm'); FX.add(whoosh(.6,400,5000),L[3],.2)
-    for k,m in enumerate((74,78,81,86)): FX.add(marim(m,1.1),g(3,1)+k*.11,.12)
-    for t in(g(4,2),g(4,2)+.3,g(4,3)): FX.add(paper(.3),t,.25)
-    musik(5,7,'spannung'); FX.add(paper(.35),g(5,1),.3)
-    for k in range(3): FX.add(flt(slap(),'low',2400),g(5,3)+k*.3,.32,(-1)**k*.3)
-    for k,m in enumerate((74,81)): FX.add(marim(m,1.2),g(5,4)+.1+k*.14,.14)
-    FX.add(donner(),g(6,2)+.3,.16,.5); stempel(g(6,5)+.8); herz(L[6]+.5,2,1.0,.25)
-    musik(9,10,'spannung'); FX.add(donner(),g(9,1)+.2,.30,.6); FX.add(riser(L[10]-g(9,3),90,360),g(9,3),.16); FX.add(donner(),g(9,4),.55); schlag(g(9,4),.7); bett(g(9,3),L[10],'regen',.9)
-    FX.add(pop(300,900),g(20,0)+.4,.2); FX.add(pop(340,980),g(20,1)+.2,.2); FX.add(wind(max(.5,g(20,6)-g(20,3)),300,2200),g(20,3),.22); FX.add(whoosh(.7,250,2500,False),g(20,4),.25)
-    for k in range(16): FX.add(snap(),g(20,6)+k*.07,.12,rng.uniform(-.6,.6))
-    FX.add(boom(1.6,44,4),g(20,7),.35); musik(22,23,'spannung'); bett(L[22],L[24],'wald')
-    bett(L[77],L[78],'wald',.9); FX.add(boom(1.8,38,3),g(77,3),.3); FX.add(whoosh(.5,300,2500),g(77,5)-.2,.15); stempel(g(77,7))
-if NR=='lang': SG['wort']['!?']=L[68]+.35   # Zeit in Folge 06 absolut
+    nz_=lambda k:W.index(f'n{k}') if f'n{k}' in W else None
+    if (z:=nz_(0)) is not None:
+        musik(z,z+1,'spannung'); bett(L[z],L[z+1],'wald'); schritte(L[z]+.2,L[z+1],.45)
+        for k in range(11): FX.add(pop(380+k*45,800+k*60,.06),L[z]+.35+k*.16,.16)
+    if (z:=nz_(1)) is not None:
+        musik(z,z+1,'warm'); FX.add(whoosh(.6,400,5000),L[z],.2)
+        for k,m in enumerate((74,78,81,86)): FX.add(marim(m,1.1),g(z,1)+k*.11,.12)
+    if (z:=nz_(2)) is not None:
+        musik(z,z+1,'warm')
+        for t in(g(z,2),g(z,2)+.3,g(z,3)): FX.add(paper(.3),t,.25)
+    if (z:=nz_(3)) is not None:
+        musik(z,z+1,'spannung'); FX.add(paper(.35),g(z,1),.3)
+        for k in range(3): FX.add(flt(slap(),'low',2400),g(z,3)+k*.3,.32,(-1)**k*.3)
+        for k,m in enumerate((74,81)): FX.add(marim(m,1.2),g(z,4)+.1+k*.14,.14)
+    if (z:=nz_(4)) is not None: musik(z,z+1,'spannung'); FX.add(donner(),g(z,2)+.3,.16,.5); stempel(g(z,5)+.8); herz(L[z]+.5,2,1.0,.25)
+    if (z:=nz_(5)) is not None: musik(z,z+1,'spannung'); FX.add(donner(),g(z,1)+.2,.30,.6); FX.add(riser(L[z+1]-g(z,3),90,360),g(z,3),.16); FX.add(donner(),g(z,4),.55); schlag(g(z,4),.7); bett(g(z,3),L[z+1],'regen',.9)
+    if (z:=nz_(6)) is not None:
+        FX.add(pop(300,900),g(z,0)+.4,.2); FX.add(pop(340,980),g(z,1)+.2,.2); FX.add(wind(max(.5,g(z,6)-g(z,3)),300,2200),g(z,3),.22); FX.add(whoosh(.7,250,2500,False),g(z,4),.25)
+        for k in range(16): FX.add(snap(),g(z,6)+k*.07,.12,rng.uniform(-.6,.6))
+        FX.add(boom(1.6,44,4),g(z,7),.35)
+    if (z:=nz_(7)) is not None: bett(L[z],L[z+1],'wald',.9); FX.add(boom(1.8,38,3),g(z,3),.3); FX.add(whoosh(.5,300,2500),g(z,5)-.2,.15); stempel(g(z,7))
+    # Musikluecken fuellen, die durch weggelassene Saetze entstehen
+    n=int(.25*SR); leer=[i for i in range(len(W)) if np.sqrt((MU.l[int((L[i]+.3)*SR):int((L[i+1]-.2)*SR)]**2).mean())<.012]; print('ohne Musik:',[W[i] for i in leer])
+    for i in leer: musik(i,i+1,{'1.3':'warm','1.12':'still'}.get(W[i],'still' if W[i][:4] in ('3.6','3.7','3.8','3.9') else 'spannung'))
+if NR=='lang': SG['wort']['!?']=L[W.index('6.0')]+.35   # Zeit in Folge 06 absolut
 leise=lambda t:any(a<=t<b for a,b in still)
 for t in SG['panel']:
     if not leise(t): FX.add(paper(),t,.24); FX.add(slap(),t+.04,.24)
 for w,t in SG['wort'].items():
     if not leise(t): FX.add(slap(),t,.22); FX.add(whoosh(.22),max(0,t-.14),.12)
-hall(MU,2.0,.22); hall(FX,1.4,.16); mische(MU,FX,vo,bild,ziel,.42)
+hall(MU,2.0,.22); hall(FX,1.4,.16); mische(MU,FX,vo,bild,ziel,.48 if NR=='lang' else .42)

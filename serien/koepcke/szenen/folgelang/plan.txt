@@ -2,81 +2,43 @@
 @1.1 Drei Kilometer* | unter ihr: | Regenwald.* | Das Flugzeug | um sie herum | ist weg.* #.6
 @n0 Elf Tage lang* | kämpft sie sich | durch diesen Wald. | Allein.* | Und das | ist ihre Geschichte.* #.7
 @n1 Einen Tag vorher. | Juliane Koepcke,* | siebzehn, | feiert in Lima | ihren Schulabschluss.* #.4
-@n2 Ihre Mutter | wollte schon | Tage früher fliegen.* | Aber Juliane | will die Feier | nicht verpassen.* #.45
-@n3 Also bleibt nur | Heiligabend.* | Alle Flüge | sind ausgebucht.* | Nur LANSA* | hat noch Plätze. #.45
-@n4 Ihr Vater | rät davon ab.* | Die Airline | hat einen | schlechten Ruf.* | Sie buchen trotzdem.* #.6
 @1.2 Mittags. | Heiligabend 1971* | über Peru. #.3
 @1.3 Juliane | sitzt am Fenster.* | Neben ihr | sitzt ihre Mutter.* #.35
 @n5 Kurz vor dem Ziel | steht vor ihnen | ein Gewitter.* | Die Crew | fliegt hinein.* #.5
-@1.4 Dann wird es draußen | schwarz.* #.35
-@1.5 Geschenke | und Weihnachtskuchen* | fliegen durch | die Kabine. | Die beiden | halten sich | an den Händen.* #.4
 @1.6 Ein Blitz* | trifft die Tragfläche. #.45
 @1.7 Ihre Mutter sagt, | ganz ruhig: | „Jetzt ist alles aus.“* #.6 1.06
 @1.8 Das Flugzeug kippt | nach vorn. | Und zerbricht.* #.75 .95
 @1.9 Plötzlich ist es still.* | Nur noch Wind. #.5 1.08
-@1.10 Juliane hängt | kopfüber* | im Gurt. | Die Sitzbank | dreht sich | wie ein Ahornsamen.* #.35
 @1.11 Die Baumkronen* | kommen näher. | Und näher.* #.6
 @1.12 Dann reißt der Film.* #.8 1.05
 @1.13 Am nächsten Morgen | liegt sie | unter der Sitzbank | im Schlamm. | Sie lebt.* #.6
 @n6 Wie kann man | das überleben?* | Fachleute vermuten: | Die Sitzreihe | hat gebremst,* | wie ein Fallschirm. | Und die Baumkronen | haben sie aufgefangen.* #.55
 @1.14 Aber der Platz | neben ihr | ist leer.* #.8 1.08
 @2.2 Ihr Schlüsselbein | ist gebrochen.* | Ein Auge ist | zugeschwollen.* | Die Brille ist weg, | ein Schuh auch. #.45
-@2.3 Sie ruft | nach ihrer Mutter.* | Nur der Wald | antwortet. #.6 1.05
-@2.0 Suchflugzeuge* | kreisen über ihr. | Und keines | kann sie sehen.* #.45
-@2.5 Hier unten | findet sie niemand.* #.6 1.06
-@2.6 Neben den Trümmern | liegt eine Tüte Bonbons.* | Vier am Tag* | erlaubt sie sich. | Mehr hat sie nicht. #.5
-@2.7 Dann merkt sie etwas.* | Die Frösche, | die Vögel: | Diese Stimmen | kennt sie.* #.4
-@2.8 Ihre Eltern | sind Biologen.* | Anderthalb Jahre | hat sie mit ihnen | im Regenwald gelebt.* | Nur fünfzig Kilometer* | von hier. #.5
-@2.9 Da tropft es.* | Zwischen den Pflanzen | läuft ein | winziges Rinnsal. #.4
 @2.10 Und ihr fällt ein, | was ihr Vater | gesagt hat: | Folge dem Wasser.* | Es führt dich | zu Menschen.* #.45
 @2.11 Also geht sie los.* | Verletzt, | fast blind, | mit einem Schuh. #.5 .97
-@3.2 Sie läuft im Bach. | Den einen Schuh* | setzt sie immer | zuerst auf, | denn im Schlamm können | Stachelrochen liegen.* #.6
 @3.3+1 Am vierten Tag* | dieses Geräusch. | Schwere Flügel. | Ein Königsgeier.* #.4
-@3.4 Sie kennt ihn | von der Forschungsstation | ihrer Eltern. | Er landet nur, | wo viel Aas ist.* #.45
 @3.5 Hinter der | nächsten Biegung | steckt eine Sitzbank* | in der Erde. #.5
 @3.6 Drei Menschen.* | Noch angeschnallt. #.6 1.06
 @3.7 Juliane ist | wie gelähmt.* | Eine von ihnen | ist eine Frau. #.5
 @3.8 Ist es ihre Mutter?* #.8 1.08
 @3.9 Sie nimmt einen Stock. | Vorsichtig | dreht sie einen Fuß.* #.5
 @3.10 Die Zehennägel | sind lackiert.* | Ihre Mutter | hat das nie getan.* #.55
-@3.11 Sie ist erleichtert.* | Und schämt sich* | im selben Moment | dafür. #.5
-@3.12 Dann geht sie weiter, | dem Wasser nach.* #.45
-@3.13 Ihre Mutter | ist noch irgendwo | in diesem Wald.* | Und die Bonbons | gehen zu Ende.* #.7 1.04
-@4.3 Den Fluss | hört sie,* | bevor sie ihn sieht. | Am Ruf | eines Vogels,* | der an großen Flüssen | brütet. #.4
-@4.4 Am Fluss | leben Menschen. | Das ist ihre | ganze Hoffnung.* #.5
-@4.0 Doch Kaimane* | gleiten ins Wasser, | sobald sie kommt. | Und das ist | ein schlechtes Zeichen.* #.4
-@4.1 Denn wo so viele | wilde Tiere leben, | leben keine Menschen.* #.5
-@4.6 Die Bonbons | sind leer.* | Früchte findet sie keine, | es ist Regenzeit. #.35
-@4.7 Ihr bleibt nur | das trübe Flusswasser.* #.45
-@4.8 Am Tag ist es | glühend heiß.* | In der Nacht | friert sie* | in ihrem | dünnen Kleid. #.45
 @4.9 Irgendwann kann sie | kaum noch stehen.* #.5 1.05
 @4.10 Also legt sie sich | in den Fluss.* | Und lässt sich treiben. | Vorbei an | den Kaimanen.* #.55
 @4.11 Am zehnten Tag* | ruht sie am Ufer. | Da liegt etwas | im Wasser.* #.7
 @4.12 Ein Boot.* #.7 1.1
-@4.13 Und Juliane denkt: | Jetzt bin ich | verrückt geworden.* #.7 1.03
-@5.0 Sie fasst das Boot an. | Es ist echt.* | Aber es ist | niemand da.* #.5
 @5.2 Vom Ufer führt | ein Pfad hinauf | zu einer Hütte.* | Ein Dach aus Palmblättern. | Ein Bootsmotor.* | Und Benzin.* #.45
 @5.3 Und da ist noch | die Wunde* | an ihrem Arm. #.45
 @5.4 In der Wunde | bewegt sich etwas.* #.7 1.08
 @5.5 Maden.* | Jede einen | Zentimeter lang.* #.5
-@5.6 Da erinnert sie sich | an ihren Hund.* | Er hatte das auch. | Ihr Vater goss ihm | Petroleum* | in die Wunde. #.45
-@5.7 Petroleum | hat sie nicht. | Aber Benzin.* #.5
-@5.8 Sie saugt es an. | Und lässt es | in die offene Wunde | laufen.* #.5 1.04
+@5.8 Sie saugt | das Benzin an. | Und lässt es | in die offene Wunde | laufen.* #.5 1.04
 @5.9 Der Schmerz | ist gewaltig.* | Denn die Maden | fliehen. | Nach innen.* #.55
-@5.10 Eine nach der anderen* | zieht sie heraus. | Dutzende.* | Später sagt sie: | Darauf war ich | sehr stolz.* #.5
-@5.11 Sie bleibt über Nacht. | Am nächsten Tag | ist sie zu schwach,* | um weiterzugehen. #.7
 @5.12 Dann hört sie | Stimmen.* #.7 1.1
 @6.0 Die Männer verstummen.* | Sie halten Juliane | für ein Wasserwesen.* #.45
-@6.1 Halb Flussdelfin,* | halb blonde Frau. | So erzählt es | die Legende. #.4
 @6.2 Aber vor ihnen steht | eine Siebzehnjährige.* | Elf Tage* | nach dem | Flugzeugabsturz. #.45
-@6.3 Auf Spanisch* | sagt sie, | wer sie ist. #.4
-@6.4 Die Männer | versorgen ihre Wunden,* | geben ihr | zu essen | und bringen sie | mit dem Boot zurück.* #.45
 @6.5 Dann sieht sie | ihren Vater.* | Er bringt | kaum ein Wort heraus. | Sie halten sich | einfach fest.* #.7 1.04
 @6.6 Zweiundneunzig Menschen* | waren an Bord. | Einundneunzig | sind tot.* #.6
 @6.7 Auch ihre Mutter.* | Sie hatte den Absturz | vermutlich überlebt. | Aber sie war | schwer verletzt. | Und niemand | fand sie.* #.7 1.06
-@6.8 Warum nur ich?* | Diese Frage | lässt Juliane | nie wieder los. #.6 1.05
-@n7 Jahrzehnte später | kehrt sie | an die Absturzstelle zurück.* | Mit dem Regisseur | Werner Herzog.* | Auch er | wollte damals | in dieses Flugzeug.* #.6
-@6.9 Eine Antwort | findet sie nicht. | Aber eine Aufgabe.* #.45
 @6.10 Sie wird Biologin* | und kehrt zurück | in diesen Wald. #.4
-@6.11 Sie übernimmt | die Station | ihrer Eltern.* | Und sorgt dafür, | dass der Wald | geschützt wird.* #.5
 @6.12 Über ihn sagt sie: | Der Dschungel* | hat mich aufgefangen. | Und gerettet.* #0 1.06
