@@ -1,0 +1,896 @@
+[
+ {
+  "word": "Am",
+  "start": 0.0,
+  "end": 0.14,
+  "eos": false
+ },
+ {
+  "word": "vierten",
+  "start": 0.14,
+  "end": 0.52,
+  "eos": false
+ },
+ {
+  "word": "Tag",
+  "start": 0.52,
+  "end": 0.76,
+  "eos": false
+ },
+ {
+  "word": "hört",
+  "start": 0.76,
+  "end": 0.98,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 0.98,
+  "end": 1.12,
+  "eos": false
+ },
+ {
+  "word": "einen",
+  "start": 1.12,
+  "end": 1.34,
+  "eos": false
+ },
+ {
+  "word": "Vogel",
+  "start": 1.34,
+  "end": 1.66,
+  "eos": false
+ },
+ {
+  "word": "landen",
+  "start": 1.66,
+  "end": 2.12,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 2.5,
+  "end": 2.58,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 2.58,
+  "end": 2.76,
+  "eos": false
+ },
+ {
+  "word": "weiß",
+  "start": 2.76,
+  "end": 2.98,
+  "eos": false
+ },
+ {
+  "word": "sofort",
+  "start": 2.98,
+  "end": 3.36,
+  "eos": true
+ },
+ {
+  "word": "Hier",
+  "start": 3.74,
+  "end": 3.88,
+  "eos": false
+ },
+ {
+  "word": "liegen",
+  "start": 3.88,
+  "end": 4.1,
+  "eos": false
+ },
+ {
+  "word": "Tote",
+  "start": 4.1,
+  "end": 4.44,
+  "eos": true
+ },
+ {
+  "word": "Juliane",
+  "start": 5.15,
+  "end": 5.58,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 5.58,
+  "end": 5.78,
+  "eos": false
+ },
+ {
+  "word": "siebzehn",
+  "start": 5.78,
+  "end": 6.16,
+  "eos": true
+ },
+ {
+  "word": "Sie",
+  "start": 6.85,
+  "end": 6.98,
+  "eos": false
+ },
+ {
+  "word": "hat",
+  "start": 6.98,
+  "end": 7.14,
+  "eos": false
+ },
+ {
+  "word": "einen",
+  "start": 7.14,
+  "end": 7.36,
+  "eos": false
+ },
+ {
+  "word": "Flugzeugabsturz",
+  "start": 7.36,
+  "end": 8.34,
+  "eos": false
+ },
+ {
+  "word": "überlebt",
+  "start": 8.34,
+  "end": 8.84,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 8.84,
+  "end": 9.14,
+  "eos": false
+ },
+ {
+  "word": "sucht",
+  "start": 9.14,
+  "end": 9.5,
+  "eos": false
+ },
+ {
+  "word": "allein",
+  "start": 9.5,
+  "end": 9.74,
+  "eos": false
+ },
+ {
+  "word": "den",
+  "start": 9.74,
+  "end": 9.9,
+  "eos": false
+ },
+ {
+  "word": "Weg",
+  "start": 9.9,
+  "end": 10.12,
+  "eos": false
+ },
+ {
+  "word": "aus",
+  "start": 10.12,
+  "end": 10.38,
+  "eos": false
+ },
+ {
+  "word": "dem",
+  "start": 10.38,
+  "end": 10.5,
+  "eos": false
+ },
+ {
+  "word": "Regenwald",
+  "start": 10.5,
+  "end": 10.94,
+  "eos": true
+ },
+ {
+  "word": "Sie",
+  "start": 11.49,
+  "end": 11.62,
+  "eos": false
+ },
+ {
+  "word": "läuft",
+  "start": 11.62,
+  "end": 11.86,
+  "eos": false
+ },
+ {
+  "word": "im",
+  "start": 11.86,
+  "end": 12.08,
+  "eos": false
+ },
+ {
+  "word": "Bach",
+  "start": 12.08,
+  "end": 12.3,
+  "eos": true
+ },
+ {
+  "word": "Den",
+  "start": 12.7,
+  "end": 12.78,
+  "eos": false
+ },
+ {
+  "word": "einen",
+  "start": 12.78,
+  "end": 13.0,
+  "eos": false
+ },
+ {
+  "word": "Schuh",
+  "start": 13.0,
+  "end": 13.2,
+  "eos": false
+ },
+ {
+  "word": "setzt",
+  "start": 13.2,
+  "end": 13.46,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 13.46,
+  "end": 13.68,
+  "eos": false
+ },
+ {
+  "word": "immer",
+  "start": 13.68,
+  "end": 13.9,
+  "eos": false
+ },
+ {
+  "word": "zuerst",
+  "start": 13.9,
+  "end": 14.24,
+  "eos": false
+ },
+ {
+  "word": "auf",
+  "start": 14.24,
+  "end": 14.58,
+  "eos": false
+ },
+ {
+  "word": "denn",
+  "start": 14.9,
+  "end": 14.96,
+  "eos": false
+ },
+ {
+  "word": "im",
+  "start": 14.96,
+  "end": 15.1,
+  "eos": false
+ },
+ {
+  "word": "Schlamm",
+  "start": 15.1,
+  "end": 15.58,
+  "eos": false
+ },
+ {
+  "word": "können",
+  "start": 15.58,
+  "end": 15.7,
+  "eos": false
+ },
+ {
+  "word": "Stachelrochen",
+  "start": 15.7,
+  "end": 16.42,
+  "eos": false
+ },
+ {
+  "word": "liegen",
+  "start": 16.42,
+  "end": 16.66,
+  "eos": true
+ },
+ {
+  "word": "Dann",
+  "start": 17.29,
+  "end": 17.4,
+  "eos": false
+ },
+ {
+  "word": "dieses",
+  "start": 17.4,
+  "end": 17.64,
+  "eos": false
+ },
+ {
+  "word": "Geräusch",
+  "start": 17.64,
+  "end": 18.2,
+  "eos": true
+ },
+ {
+  "word": "Schwere",
+  "start": 18.52,
+  "end": 18.74,
+  "eos": false
+ },
+ {
+  "word": "Flügel",
+  "start": 18.74,
+  "end": 19.18,
+  "eos": true
+ },
+ {
+  "word": "Ein",
+  "start": 19.62,
+  "end": 19.76,
+  "eos": false
+ },
+ {
+  "word": "Königsgeier",
+  "start": 19.76,
+  "end": 20.44,
+  "eos": true
+ },
+ {
+  "word": "Sie",
+  "start": 20.92,
+  "end": 21.08,
+  "eos": false
+ },
+ {
+  "word": "kennt",
+  "start": 21.08,
+  "end": 21.32,
+  "eos": false
+ },
+ {
+  "word": "ihn",
+  "start": 21.32,
+  "end": 21.54,
+  "eos": false
+ },
+ {
+  "word": "von",
+  "start": 21.54,
+  "end": 21.76,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 21.76,
+  "end": 21.88,
+  "eos": false
+ },
+ {
+  "word": "Forschungsstation",
+  "start": 21.88,
+  "end": 22.76,
+  "eos": false
+ },
+ {
+  "word": "ihrer",
+  "start": 22.76,
+  "end": 23.16,
+  "eos": false
+ },
+ {
+  "word": "Eltern",
+  "start": 23.16,
+  "end": 23.42,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 24.15,
+  "end": 24.24,
+  "eos": false
+ },
+ {
+  "word": "landet",
+  "start": 24.24,
+  "end": 24.58,
+  "eos": false
+ },
+ {
+  "word": "nur",
+  "start": 24.58,
+  "end": 24.78,
+  "eos": false
+ },
+ {
+  "word": "wo",
+  "start": 25.08,
+  "end": 25.2,
+  "eos": false
+ },
+ {
+  "word": "viel",
+  "start": 25.2,
+  "end": 25.4,
+  "eos": false
+ },
+ {
+  "word": "Aas",
+  "start": 25.4,
+  "end": 25.58,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 25.58,
+  "end": 25.88,
+  "eos": true
+ },
+ {
+  "word": "Hinter",
+  "start": 26.44,
+  "end": 26.62,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 26.62,
+  "end": 26.82,
+  "eos": false
+ },
+ {
+  "word": "nächsten",
+  "start": 26.82,
+  "end": 27.06,
+  "eos": false
+ },
+ {
+  "word": "Biegung",
+  "start": 27.06,
+  "end": 27.54,
+  "eos": false
+ },
+ {
+  "word": "steckt",
+  "start": 27.54,
+  "end": 27.8,
+  "eos": false
+ },
+ {
+  "word": "eine",
+  "start": 27.8,
+  "end": 28.06,
+  "eos": false
+ },
+ {
+  "word": "Sitzbank",
+  "start": 28.06,
+  "end": 28.56,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 28.56,
+  "end": 28.76,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 28.76,
+  "end": 28.86,
+  "eos": false
+ },
+ {
+  "word": "Erde",
+  "start": 28.86,
+  "end": 29.12,
+  "eos": true
+ },
+ {
+  "word": "Drei",
+  "start": 29.79,
+  "end": 29.96,
+  "eos": false
+ },
+ {
+  "word": "Menschen",
+  "start": 29.96,
+  "end": 30.3,
+  "eos": true
+ },
+ {
+  "word": "Noch",
+  "start": 30.81,
+  "end": 30.96,
+  "eos": false
+ },
+ {
+  "word": "angeschnallt",
+  "start": 30.96,
+  "end": 31.6,
+  "eos": true
+ },
+ {
+  "word": "Juliane",
+  "start": 32.3,
+  "end": 32.8,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 32.8,
+  "end": 33.06,
+  "eos": false
+ },
+ {
+  "word": "wie",
+  "start": 33.06,
+  "end": 33.24,
+  "eos": false
+ },
+ {
+  "word": "gelähmt",
+  "start": 33.24,
+  "end": 33.6,
+  "eos": true
+ },
+ {
+  "word": "Eine",
+  "start": 34.18,
+  "end": 34.36,
+  "eos": false
+ },
+ {
+  "word": "von",
+  "start": 34.36,
+  "end": 34.54,
+  "eos": false
+ },
+ {
+  "word": "ihnen",
+  "start": 34.54,
+  "end": 34.78,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 34.78,
+  "end": 35.04,
+  "eos": false
+ },
+ {
+  "word": "eine",
+  "start": 35.04,
+  "end": 35.24,
+  "eos": false
+ },
+ {
+  "word": "Frau",
+  "start": 35.24,
+  "end": 35.52,
+  "eos": true
+ },
+ {
+  "word": "Ist",
+  "start": 36.17,
+  "end": 36.26,
+  "eos": false
+ },
+ {
+  "word": "es",
+  "start": 36.26,
+  "end": 36.48,
+  "eos": false
+ },
+ {
+  "word": "ihre",
+  "start": 36.48,
+  "end": 36.7,
+  "eos": false
+ },
+ {
+  "word": "Mutter",
+  "start": 36.7,
+  "end": 36.98,
+  "eos": true
+ },
+ {
+  "word": "Sie",
+  "start": 38.01,
+  "end": 38.12,
+  "eos": false
+ },
+ {
+  "word": "nimmt",
+  "start": 38.12,
+  "end": 38.3,
+  "eos": false
+ },
+ {
+  "word": "einen",
+  "start": 38.3,
+  "end": 38.52,
+  "eos": false
+ },
+ {
+  "word": "Stock",
+  "start": 38.52,
+  "end": 38.76,
+  "eos": true
+ },
+ {
+  "word": "Vorsichtig",
+  "start": 39.36,
+  "end": 39.78,
+  "eos": false
+ },
+ {
+  "word": "dreht",
+  "start": 39.78,
+  "end": 40.08,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 40.08,
+  "end": 40.16,
+  "eos": false
+ },
+ {
+  "word": "einen",
+  "start": 40.16,
+  "end": 40.32,
+  "eos": false
+ },
+ {
+  "word": "Fuß",
+  "start": 40.32,
+  "end": 40.58,
+  "eos": true
+ },
+ {
+  "word": "Die",
+  "start": 41.37,
+  "end": 41.48,
+  "eos": false
+ },
+ {
+  "word": "Zehennägel",
+  "start": 41.48,
+  "end": 41.96,
+  "eos": false
+ },
+ {
+  "word": "sind",
+  "start": 41.96,
+  "end": 42.16,
+  "eos": false
+ },
+ {
+  "word": "lackiert",
+  "start": 42.16,
+  "end": 42.62,
+  "eos": true
+ },
+ {
+  "word": "Ihre",
+  "start": 43.26,
+  "end": 43.4,
+  "eos": false
+ },
+ {
+  "word": "Mutter",
+  "start": 43.4,
+  "end": 43.62,
+  "eos": false
+ },
+ {
+  "word": "hat",
+  "start": 43.62,
+  "end": 43.86,
+  "eos": false
+ },
+ {
+  "word": "das",
+  "start": 43.86,
+  "end": 44.0,
+  "eos": false
+ },
+ {
+  "word": "nie",
+  "start": 44.0,
+  "end": 44.12,
+  "eos": false
+ },
+ {
+  "word": "getan",
+  "start": 44.12,
+  "end": 44.4,
+  "eos": true
+ },
+ {
+  "word": "Sie",
+  "start": 45.2,
+  "end": 45.32,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 45.32,
+  "end": 45.5,
+  "eos": false
+ },
+ {
+  "word": "erleichtert",
+  "start": 45.5,
+  "end": 46.04,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 46.44,
+  "end": 46.52,
+  "eos": false
+ },
+ {
+  "word": "schämt",
+  "start": 46.52,
+  "end": 46.8,
+  "eos": false
+ },
+ {
+  "word": "sich",
+  "start": 46.8,
+  "end": 46.94,
+  "eos": false
+ },
+ {
+  "word": "im",
+  "start": 46.94,
+  "end": 47.08,
+  "eos": false
+ },
+ {
+  "word": "selben",
+  "start": 47.08,
+  "end": 47.34,
+  "eos": false
+ },
+ {
+  "word": "Moment",
+  "start": 47.34,
+  "end": 47.56,
+  "eos": false
+ },
+ {
+  "word": "dafür",
+  "start": 47.56,
+  "end": 47.96,
+  "eos": true
+ },
+ {
+  "word": "Dann",
+  "start": 48.64,
+  "end": 48.78,
+  "eos": false
+ },
+ {
+  "word": "geht",
+  "start": 48.78,
+  "end": 48.98,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 48.98,
+  "end": 49.14,
+  "eos": false
+ },
+ {
+  "word": "weiter",
+  "start": 49.14,
+  "end": 49.44,
+  "eos": false
+ },
+ {
+  "word": "dem",
+  "start": 49.84,
+  "end": 49.94,
+  "eos": false
+ },
+ {
+  "word": "Wasser",
+  "start": 49.94,
+  "end": 50.2,
+  "eos": false
+ },
+ {
+  "word": "nach",
+  "start": 50.2,
+  "end": 50.48,
+  "eos": true
+ },
+ {
+  "word": "Ihre",
+  "start": 51.06,
+  "end": 51.16,
+  "eos": false
+ },
+ {
+  "word": "Mutter",
+  "start": 51.16,
+  "end": 51.42,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 51.42,
+  "end": 51.68,
+  "eos": false
+ },
+ {
+  "word": "noch",
+  "start": 51.68,
+  "end": 51.86,
+  "eos": false
+ },
+ {
+  "word": "irgendwo",
+  "start": 51.86,
+  "end": 52.32,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 52.32,
+  "end": 52.52,
+  "eos": false
+ },
+ {
+  "word": "diesem",
+  "start": 52.52,
+  "end": 52.74,
+  "eos": false
+ },
+ {
+  "word": "Wald",
+  "start": 52.74,
+  "end": 53.06,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 53.62,
+  "end": 53.68,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 53.68,
+  "end": 53.86,
+  "eos": false
+ },
+ {
+  "word": "Bonbons",
+  "start": 53.86,
+  "end": 54.38,
+  "eos": false
+ },
+ {
+  "word": "gehen",
+  "start": 54.38,
+  "end": 54.64,
+  "eos": false
+ },
+ {
+  "word": "zu",
+  "start": 54.64,
+  "end": 54.82,
+  "eos": false
+ },
+ {
+  "word": "Ende",
+  "start": 54.82,
+  "end": 55.02,
+  "eos": true
+ }
+]

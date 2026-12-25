@@ -1,12 +1,177 @@
 {
- "_stand": "Entwurf 25.12.2026, nicht hochgeladen. title = Empfehlung, alternativen = Reserve. Keine Folgennummer im Titel.",
- "_suchprobe": ["flugzeugabsturz dschungel überlebt", "juliane koepcke", "flugzeugabsturz überlebt doku"],
- "01": {"title": "Das Flugzeug war weg. Sie saß noch angeschnallt.", "alternativen": ["Sie fiel 3.000 Meter, angeschnallt im Sitz"], "bild": "FREIER FALL", "desc": "Heiligabend 1971: Ein Flugzeug zerbricht über dem Regenwald von Peru. Juliane Koepcke, 17, fällt drei Kilometer tief, angeschnallt an ihre Sitzbank. Am nächsten Morgen wacht sie im Dschungel auf. Sie ist die einzige Überlebende des LANSA-Flugs 508.\n\nWahre Geschichte, animiert erzählt. Quellen: Interviews mit Juliane Diller (geb. Koepcke) bei BBC, Guardian und Irish Times.\n\n#flugzeugabsturz #julianekoepcke #wahregeschichte"},
- "02": {"title": "Suchflugzeuge über ihr. Keines sah sie.", "alternativen": ["Die Retter flogen über sie hinweg"], "bild": "UNSICHTBAR", "desc": "Flugzeugabsturz im Dschungel, überlebt mit gebrochenem Schlüsselbein, ohne Brille, mit einem Schuh. Juliane Koepcke hört die Suchflugzeuge über sich. Doch das Blätterdach des Regenwalds ist fast geschlossen. Dann erinnert sie sich an einen Rat ihres Vaters.\n\nWahre Geschichte aus Peru, 1971, animiert erzählt. Quellen: Interviews mit Juliane Diller (geb. Koepcke) bei BBC, Guardian und Irish Times.\n\n#dschungel #julianekoepcke #wahregeschichte"},
- "03": {"title": "Ein Geier landet. Sie weiß, was das heißt.", "alternativen": ["Der Geier zeigte ihr, wo die Toten lagen", "Am 4. Tag kam der Geier. Da wusste sie es."], "bild": "4. TAG", "desc": "Vier Tage nach dem Flugzeugabsturz im Dschungel hört Juliane Koepcke, 17, einen Königsgeier landen. Sie kennt das Geräusch und weiß, was es bedeutet. Hinter der nächsten Biegung steht sie vor einer Sitzbank. Und vor einer Frage: Ist das ihre Mutter?\n\nWahre Geschichte aus Peru, 1971, animiert und ohne drastische Bilder erzählt. Quellen: BBC, Guardian, Irish Times.\n\n#dschungel #julianekoepcke #wahregeschichte"},
- "04": {"title": "Kaimane weichen ihr aus. Ein böses Zeichen.", "alternativen": ["10 Tage im Dschungel. Dann lag da ein Boot.", "Kaimane am Ufer: Für sie ein böses Zeichen"], "bild": "KEIN MENSCH", "desc": "Nach dem Flugzeugabsturz im Dschungel hat Juliane Koepcke, 17, nichts mehr zu essen. Der Fluss sollte sie zu Menschen führen. Doch sie sieht nur Affen, Hirsche und Kaimane. Am Ende lässt sie sich treiben. Am zehnten Tag liegt da ein Boot, und sie traut ihren Augen nicht.\n\nWahre Geschichte aus Peru, 1971, animiert erzählt. Quellen: BBC, Guardian, Irish Times.\n\n#regenwald #julianekoepcke #wahregeschichte"},
- "05": {"title": "Sie goss Benzin in ihre offene Wunde", "alternativen": ["In ihrem Arm lebte etwas. Sie nahm Benzin."], "bild": "MADEN", "desc": "Zehn Tage nach dem Flugzeugabsturz findet Juliane Koepcke, 17, eine leere Hütte im Regenwald. In der Wunde an ihrem Arm leben Maden. Sie erinnert sich, wie ihr Vater einst den Hund behandelte, und findet einen Kanister Benzin.\n\nWahre Geschichte aus Peru, 1972, animiert erzählt. Bitte nicht nachmachen: Benzin schadet offenen Wunden. Quellen: BBC, Guardian, Irish Times.\n\n#dschungel #julianekoepcke #wahregeschichte"},
- "06": {"title": "Die Männer hielten sie für ein Wasserwesen", "alternativen": ["92 an Bord. Nur sie kam aus dem Wald zurück."], "bild": "11 TAGE", "desc": "Elf Tage nach dem Flugzeugabsturz im Dschungel stehen Männer vor Juliane Koepcke, 17, und halten sie für ein Wesen aus einer Legende. 91 Menschen sind tot, auch ihre Mutter. Warum gerade sie überlebte, fragt sie sich bis heute. Und sie kehrt in den Wald zurück.\n\nWahre Geschichte aus Peru, 1972, animiert erzählt. Quellen: BBC, Guardian, Irish Times.\n\n#flugzeugabsturz #julianekoepcke #wahregeschichte"},
- "lang": {"title": "Juliane Koepcke: 11 Tage allein im Regenwald | Doku", "alternativen": ["Flugzeugabsturz im Dschungel: 11 Tage allein | Doku"], "bild": "3000 METER", "desc": "Flugzeugabsturz im Dschungel, überlebt: Juliane Koepcke, 17, stürzt an Heiligabend 1971 drei Kilometer tief in den Regenwald von Peru und schlägt sich elf Tage allein durch.\n\nKapitel folgen mit dem fertigen Langvideo."},
- "tags": ["juliane koepcke", "juliane diller", "flugzeugabsturz dschungel überlebt", "flugzeugabsturz überlebt", "flugzeugabsturz überlebt doku", "lansa 508", "einzige überlebende flugzeugabsturz", "überleben im dschungel", "regenwald peru", "wahre geschichte", "animierte doku"]
+ "_stand": "Freigabe 25.12.2026 durch den Nutzer; Stand der Uploads: upload_log.json. alternativen = Reserve.",
+ "_suchprobe": [
+  "flugzeugabsturz dschungel überlebt",
+  "juliane koepcke",
+  "flugzeugabsturz überlebt doku"
+ ],
+ "shorts": [
+  {
+   "id": "01",
+   "title": "Das Flugzeug war weg. Sie saß noch angeschnallt.",
+   "description": "Heiligabend 1971: Ein Flugzeug zerbricht über dem Regenwald von Peru. Juliane Koepcke, 17, fällt drei Kilometer tief, angeschnallt an ihre Sitzbank. Am nächsten Morgen wacht sie im Dschungel auf. Sie ist die einzige Überlebende des LANSA-Flugs 508.\n\nWahre Geschichte, animiert erzählt. Quellen: Interviews mit Juliane Diller (geb. Koepcke) bei BBC, Guardian und Irish Times.\n\n#flugzeugabsturz #julianekoepcke #wahregeschichte",
+   "tags": [
+    "juliane koepcke",
+    "juliane diller",
+    "flugzeugabsturz dschungel überlebt",
+    "flugzeugabsturz überlebt",
+    "flugzeugabsturz überlebt doku",
+    "lansa 508",
+    "einzige überlebende flugzeugabsturz",
+    "überleben im dschungel",
+    "regenwald peru",
+    "wahre geschichte",
+    "animierte doku"
+   ],
+   "publish_at": "2026-12-25T20:00:00Z",
+   "file": "../../output/koepcke/koepcke_01.mp4",
+   "alternativen": [
+    "Sie fiel 3.000 Meter, angeschnallt im Sitz"
+   ],
+   "bild": "FREIER FALL"
+  },
+  {
+   "id": "02",
+   "title": "Suchflugzeuge über ihr. Keines sah sie.",
+   "description": "Flugzeugabsturz im Dschungel, überlebt mit gebrochenem Schlüsselbein, ohne Brille, mit einem Schuh. Juliane Koepcke hört die Suchflugzeuge über sich. Doch das Blätterdach des Regenwalds ist fast geschlossen. Dann erinnert sie sich an einen Rat ihres Vaters.\n\nWahre Geschichte aus Peru, 1971, animiert erzählt. Quellen: Interviews mit Juliane Diller (geb. Koepcke) bei BBC, Guardian und Irish Times.\n\n#dschungel #julianekoepcke #wahregeschichte",
+   "tags": [
+    "juliane koepcke",
+    "juliane diller",
+    "flugzeugabsturz dschungel überlebt",
+    "flugzeugabsturz überlebt",
+    "flugzeugabsturz überlebt doku",
+    "lansa 508",
+    "einzige überlebende flugzeugabsturz",
+    "überleben im dschungel",
+    "regenwald peru",
+    "wahre geschichte",
+    "animierte doku"
+   ],
+   "publish_at": "2026-12-25T21:30:00Z",
+   "file": "../../output/koepcke/koepcke_02.mp4",
+   "alternativen": [
+    "Die Retter flogen über sie hinweg"
+   ],
+   "bild": "UNSICHTBAR"
+  },
+  {
+   "id": "03",
+   "title": "Ein Geier landet. Sie weiß, was das heißt.",
+   "description": "Vier Tage nach dem Flugzeugabsturz im Dschungel hört Juliane Koepcke, 17, einen Königsgeier landen. Sie kennt das Geräusch und weiß, was es bedeutet. Hinter der nächsten Biegung steht sie vor einer Sitzbank. Und vor einer Frage: Ist das ihre Mutter?\n\nWahre Geschichte aus Peru, 1971, animiert und ohne drastische Bilder erzählt. Quellen: BBC, Guardian, Irish Times.\n\n#dschungel #julianekoepcke #wahregeschichte",
+   "tags": [
+    "juliane koepcke",
+    "juliane diller",
+    "flugzeugabsturz dschungel überlebt",
+    "flugzeugabsturz überlebt",
+    "flugzeugabsturz überlebt doku",
+    "lansa 508",
+    "einzige überlebende flugzeugabsturz",
+    "überleben im dschungel",
+    "regenwald peru",
+    "wahre geschichte",
+    "animierte doku"
+   ],
+   "publish_at": "2026-12-26T11:30:00Z",
+   "file": "../../output/koepcke/koepcke_03.mp4",
+   "alternativen": [
+    "Der Geier zeigte ihr, wo die Toten lagen",
+    "Am 4. Tag kam der Geier. Da wusste sie es."
+   ],
+   "bild": "4. TAG"
+  },
+  {
+   "id": "04",
+   "title": "Kaimane weichen ihr aus. Ein böses Zeichen.",
+   "description": "Nach dem Flugzeugabsturz im Dschungel hat Juliane Koepcke, 17, nichts mehr zu essen. Der Fluss sollte sie zu Menschen führen. Doch sie sieht nur Affen, Hirsche und Kaimane. Am Ende lässt sie sich treiben. Am zehnten Tag liegt da ein Boot, und sie traut ihren Augen nicht.\n\nWahre Geschichte aus Peru, 1971, animiert erzählt. Quellen: BBC, Guardian, Irish Times.\n\n#regenwald #julianekoepcke #wahregeschichte",
+   "tags": [
+    "juliane koepcke",
+    "juliane diller",
+    "flugzeugabsturz dschungel überlebt",
+    "flugzeugabsturz überlebt",
+    "flugzeugabsturz überlebt doku",
+    "lansa 508",
+    "einzige überlebende flugzeugabsturz",
+    "überleben im dschungel",
+    "regenwald peru",
+    "wahre geschichte",
+    "animierte doku"
+   ],
+   "publish_at": "2026-12-26T15:30:00Z",
+   "file": "../../output/koepcke/koepcke_04.mp4",
+   "alternativen": [
+    "10 Tage im Dschungel. Dann lag da ein Boot.",
+    "Kaimane am Ufer: Für sie ein böses Zeichen"
+   ],
+   "bild": "KEIN MENSCH"
+  },
+  {
+   "id": "05",
+   "title": "Sie goss Benzin in ihre offene Wunde",
+   "description": "Zehn Tage nach dem Flugzeugabsturz findet Juliane Koepcke, 17, eine leere Hütte im Regenwald. In der Wunde an ihrem Arm leben Maden. Sie erinnert sich, wie ihr Vater einst den Hund behandelte, und findet einen Kanister Benzin.\n\nWahre Geschichte aus Peru, 1972, animiert erzählt. Bitte nicht nachmachen: Benzin schadet offenen Wunden. Quellen: BBC, Guardian, Irish Times.\n\n#dschungel #julianekoepcke #wahregeschichte",
+   "tags": [
+    "juliane koepcke",
+    "juliane diller",
+    "flugzeugabsturz dschungel überlebt",
+    "flugzeugabsturz überlebt",
+    "flugzeugabsturz überlebt doku",
+    "lansa 508",
+    "einzige überlebende flugzeugabsturz",
+    "überleben im dschungel",
+    "regenwald peru",
+    "wahre geschichte",
+    "animierte doku"
+   ],
+   "publish_at": "2026-12-26T19:00:00Z",
+   "file": "../../output/koepcke/koepcke_05.mp4",
+   "alternativen": [
+    "In ihrem Arm lebte etwas. Sie nahm Benzin."
+   ],
+   "bild": "MADEN"
+  },
+  {
+   "id": "06",
+   "title": "Die Männer hielten sie für ein Wasserwesen",
+   "description": "Elf Tage nach dem Flugzeugabsturz im Dschungel stehen Männer vor Juliane Koepcke, 17, und halten sie für ein Wesen aus einer Legende. 91 Menschen sind tot, auch ihre Mutter. Warum gerade sie überlebte, fragt sie sich bis heute. Und sie kehrt in den Wald zurück.\n\nWahre Geschichte aus Peru, 1972, animiert erzählt. Quellen: BBC, Guardian, Irish Times.\n\n#flugzeugabsturz #julianekoepcke #wahregeschichte",
+   "tags": [
+    "juliane koepcke",
+    "juliane diller",
+    "flugzeugabsturz dschungel überlebt",
+    "flugzeugabsturz überlebt",
+    "flugzeugabsturz überlebt doku",
+    "lansa 508",
+    "einzige überlebende flugzeugabsturz",
+    "überleben im dschungel",
+    "regenwald peru",
+    "wahre geschichte",
+    "animierte doku"
+   ],
+   "publish_at": "2026-12-27T19:00:00Z",
+   "file": "../../output/koepcke/koepcke_06.mp4",
+   "alternativen": [
+    "92 an Bord. Nur sie kam aus dem Wald zurück."
+   ],
+   "bild": "11 TAGE"
+  }
+ ],
+ "lang": {
+  "title": "Juliane Koepcke: 11 Tage allein im Regenwald | Doku",
+  "alternativen": [
+   "Flugzeugabsturz im Dschungel: 11 Tage allein | Doku"
+  ],
+  "bild": "3000 METER",
+  "desc": "Flugzeugabsturz im Dschungel, überlebt: Juliane Koepcke, 17, stürzt an Heiligabend 1971 drei Kilometer tief in den Regenwald von Peru und schlägt sich elf Tage allein durch.\n\nKapitel folgen mit dem fertigen Langvideo."
+ },
+ "tags": [
+  "juliane koepcke",
+  "juliane diller",
+  "flugzeugabsturz dschungel überlebt",
+  "flugzeugabsturz überlebt",
+  "flugzeugabsturz überlebt doku",
+  "lansa 508",
+  "einzige überlebende flugzeugabsturz",
+  "überleben im dschungel",
+  "regenwald peru",
+  "wahre geschichte",
+  "animierte doku"
+ ]
 }

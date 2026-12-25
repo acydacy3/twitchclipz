@@ -17,8 +17,11 @@ Folge für die Gestaltung (Schluss, noch nicht getestet): große ruhige Schrift,
 - Ein ganzer Satz, Kernaussage bis Zeichen 35, höchstens 60 Zeichen. Der Ausgang bleibt offen.
 - Klickraten (Studio, 08/2026): belastbar „Er erstickt an seiner eigenen Atemluft“ 4,5 % bei 4.710 Impressionen. Nur Hinweis: „Ein Damm bricht. Dann passiert das“ 8,4 % bei 262.
 - Suchwörter wie „Doku“ in Beschreibung und Tags. Im Titel strittig, siehe `PERFORMANCE.md`.
-- Tags nur für Vorkommendes. Beschreibung bei Shorts 50–90 Wörter. `.srt` mit hochladen.
+- Tags nur für Vorkommendes. Beschreibung bei Shorts 50–90 Wörter. `.srt` mitliefern (unser YouTube-Schlüssel darf keine Untertitel hochladen).
 
 ## Grenzen
 Kein fremdes Nachrichten- oder Pressematerial, keine Gewaltdarstellung (Andeutung reicht), Leid nie als Pointe.
-TikTok lädt der Nutzer selbst hoch.
+TikTok lädt der Nutzer selbst hoch: im August brachten automatisch geplante Videos etwa 1 Aufruf, von Hand hochgeladene Tausende. Einen direkten TikTok-Zugang gibt es nicht. Wir liefern Datei und Text.
+
+## Rhythmus (Vorgabe des Nutzers, 25.12.2026)
+Drei Videos pro Tag, Standard 12:30, 16:30 und 20:00 Uhr (eigene Zeiten im August und September). Andere Zeiten nur als Test, siehe E8. Instagram mit Test-Reels kommt später dazu.

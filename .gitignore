@@ -1,6 +1,7 @@
 # Renderergebnisse und Rohmaterial (in Drive sichern, nicht in Git)
 serien/*/output/
 serien/*/material/
+serien/*/voiceover/
 serien/*/bilder/
 media/
 output/
