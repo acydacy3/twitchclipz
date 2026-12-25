@@ -13,6 +13,17 @@ Banerjee/Urminsky, Marketing Science 2025, Zufallstests von Upworthy (englisch, 
 
 Negative Wörter: eine Auswertung derselben Daten fand mehr Klicks (+2,3 % je Wort, Nature Human Behaviour 2023), die oben genannte keinen Effekt. Also offen.
 
+## Belegt für Texte und Filme, nicht für Shorts (Wharton, 2021–2023)
+| Befund | Für uns |
+|---|---|
+| Einfache Sätze halten Leser länger; Anspannung, Hoffnung und **Ungewissheit** auch. Gewissheit und reine Traurigkeit bremsen ([600.000 Lesesitzungen](https://www.ama.org/2023/03/21/the-challenge-of-keeping-an-audience-engaged-how-language-shapes-attention/)) | Ausgang offen halten, nach einem traurigen Moment sofort wieder eine Gefahr oder Hoffnung |
+| **Wechsel** von gut und schlecht hält, vor allem bei Thrillern ([4.000 Filme, 30.000 Artikel, Experimente](https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/Emotional-Volatility-1.pdf)) | je Folge mindestens drei Umschwünge |
+| Anfangs bei **einer** Sache bleiben, zum Ende schneller werden ([40.000 Drehbücher](https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/Speed-of-Stories-1.pdf)) | erst eine Lage klar zeigen, Schnitte und Ortswechsel zum Schluss dichter |
+
+**Untertitel:** Für „Wort für Wort hält besser“ fand sich nur Werbung von Untertitel-Anbietern. Gehörlose Zuschauer bevorzugten Zeilen mit 6 oder 12 Wörtern vor Einzelwörtern; mitlaufende Markierung half beim Lernen, lenkte aber ab ([Studie](https://arxiv.org/abs/2307.05870)). Daher: Sinngruppen aus 2–5 Wörtern, genau mit dem ersten Laut, ein Schlüsselwort farbig.
+
+**YouTube:** Seit Oktober 2026 sollen Shorts mit **eigenständigem Inhalt** bevorzugt, Zusammenschnitte und Schablonen gebremst werden ([Bericht](https://ppc.land/re-uploaded-shorts-lose-reach-as-youtube-favours-original-clips/), Originalbeitrag nicht selbst gelesen). Schwellen und Gewichte veröffentlicht YouTube nicht.
+
 ## Beobachtet (Auswahl von Gewinnern, keine Ursache)
 - **Ganze Geschichte in einem Short.** Koepcke am Stück: 521.000 (86 s, 2.840 Abos) und 177.000 Aufrufe (134 s, 244 Abos), beide deutsch. Von den 21 meistgesehenen Treffern sind 17 länger als 57 s. Wir teilten sie in 10 Shorts zu 23–34 s, Median 1.290. Gegenprobe: viele deutsche Kleinkanäle mit ganzer Geschichte blieben bei 1.000–3.000.
 - **Titel als ruhige Tatsache mit Lücke:** „Five Divers Swam Into This Cave. None of Them Came Back“ (6,4 Mio.), „Sie war zehn – und erkannte den Tsunami als Einzige“ (2,3 Mio.). Derselbe Kanal liegt im Median bei 2.057: Einzelausreißer.
