@@ -3,11 +3,13 @@ name: video
 description: Kompletter Ablauf für ein Katastrophenprotokoll-Video, vom Thema bis zur Freigabe. Nur bei ausdrücklichem Produktionsauftrag.
 ---
 
+**Alle Schritte laufen ohne Erinnerung des Nutzers.** Er wird nur gefragt bei Skript und Stil (5), fertigem Video (11), Kosten oder Credits, Löschen. Zwischenergebnisse in den Scratch-Ordner; im Repo je Serie nur `PLAN.md`, `skript/`, `metadata.json`, Szenen.
+
 Du orchestrierst. Agent nur einsetzen, wenn der Schritt es verlangt; vorhandene Ergebnisse nicht neu erzeugen.
 
 | # | Schritt | Wer | Weiter, wenn |
 |---|---|---|---|
-| 1 | Thema und Blickwinkel | `research`, bei Bedarf `konkurrenz` | Fakten belegt |
+| 1 | Thema, Blickwinkel, aktuelle Gewinner und Flops | `research`; `konkurrenz` prüft vor **jeder** Produktion Trends, Gewinner und Flops und gibt das Muster an Hook (2) und Titel (10) weiter | Fakten belegt, Muster notiert |
 | 2 | Hook-Varianten | `viralitaet` | eine gewählt, begründet |
 | 3 | Storyline, Skript, Szenen | `story` | jeder Satz hat Funktion und Bild |
 | 4 | N+1 festlegen | du | N+1-Standard in `wissen/EXPERIMENTE.md` erfüllt |
@@ -16,7 +18,7 @@ Du orchestrierst. Agent nur einsetzen, wenn der Schritt es verlangt; vorhandene 
 | 7 | Szenen bauen und schneiden | `animation` | Einzelbilder angesehen |
 | 8 | Ton | `sound` | gemessen |
 | 9 | Kontrolle | `qualitaet` | freigabereif |
-| 10 | Titel, Bildtext, Beschreibung, Tags | `seo` mit den letzten Befunden von `analytics` | `titel.py` gelaufen, `metadata.json` vollständig |
+| 10 | Titel, Bildtext, Beschreibung, Tags | `seo` mit `wissen/HOOKS.md`, eigenen besten Titeln (`daten/snapshots/`), Gewinnern aus Schritt 1, Skill `youtube` | `titel.py` gelaufen, `metadata.json` vollständig |
 | 11 | Vorlage an den Nutzer | du | **Nutzer gibt frei**, dann `upload.py … --wirklich` |
 | 12 | Auswertung ab Tag 5 | Skill `/n1` | |
 

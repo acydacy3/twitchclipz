@@ -1,13 +1,13 @@
-# Folgenplan Koepcke (Neuauflage) — Entwurf vom 25.12.2026
+# Folgenplan Koepcke (Neuauflage) — freigegeben am 25.12.2026
 
 **Leitfrage der Reihe:** Wie kommt eine verletzte 17-Jährige allein aus dem Regenwald?
 **Umfang:** 6 Shorts zu etwa 40–60 s, dazu die ganze Geschichte als normales Video in 16:9, etwa 5 Minuten.
-**Stil (Vorschlag):** Comic für die ganze Reihe. Panels können Rückblick, Karte und Nahaufnahme nebeneinander zeigen und lassen sich fürs Querformat neu anordnen. Lautwörter nur bei Technik und Natur, nie bei Toten.
+**Stil (vom Nutzer gewählt):** Comic für die ganze Reihe. Panels können Rückblick, Karte und Nahaufnahme nebeneinander zeigen und lassen sich fürs Querformat neu anordnen. Lautwörter nur bei Technik und Natur, nie bei Toten.
 **Test:** E6 (weniger, längere, in sich geschlossene Folgen).
 
 | Folge | Erster Satz (Entwurf) | Was passiert | Ende, das weiterzieht |
 |---|---|---|---|
-| 1 · Der Sturz | „Sie fällt. Und sitzt dabei noch in ihrem Sitz.“ | Heiligabend 1971, Flug nach Pucallpa mit der Mutter. Gewitter, Blitz an der Tragfläche, das Flugzeug zerbricht. 3.000 Meter bis zu den Baumkronen | Sie öffnet die Augen. Der Platz neben ihr ist leer |
+| 1 · Der Sturz | „Sie fällt. Und sitzt dabei noch angeschnallt in ihrem Sitz.“ | Heiligabend 1971, Flug nach Pucallpa mit der Mutter. Gewitter, Blitz an der Tragfläche, das Flugzeug zerbricht. 3.000 Meter bis zu den Baumkronen | Sie öffnet die Augen. Der Platz neben ihr ist leer |
 | 2 · Allein | „Ein Auge ist zu. Die Brille ist weg. Und niemand antwortet.“ | Schlüsselbein gebrochen, ein Schuh, Bonbons. Suchflugzeuge kreisen über ihr und können sie nicht sehen. Sie erkennt die Tierstimmen: Es ist der Wald, den sie von der Station ihrer Eltern kennt | Sie hört Wasser. Der Rat des Vaters: Dem Wasser folgen, dort leben Menschen |
 | 3 · Der Bach | „Am vierten Tag hört sie einen Vogel, den sie fürchtet.“ | Schuh voran, wegen der Stachelrochen. Königsgeier landen nur, wo Totes liegt. Hinter der Biegung: eine Sitzbank mit drei Passagieren. Ist eine davon ihre Mutter? Die lackierten Zehennägel sagen nein | Erleichterung, dann Scham. Und die Bonbons gehen zu Ende |
 | 4 · Der Fluss | „Kaimane gleiten ins Wasser, sobald sie kommt.“ | Der Ruf des Hoatzins führt sie zum großen Fluss. Die Tiere sind scheu: Hier leben keine Menschen. Kein Essen mehr, sie lässt sich treiben | Abends am Ufer liegt ein Boot. Sie glaubt, sie bildet es sich ein |
@@ -20,6 +20,8 @@
 ## Was die alten Folgen zeigen (Messpunkt 25.12.2026)
 - Am meisten Aufrufe hatten der Sturz (1.363) und die Rettung (1.275), dazwischen fiel es ab (255, 177, 19). Folgen 2 bis 5 brauchen deshalb je eine eigene offene Frage im ersten Satz. Das ist eine These, kein Beleg.
 - Das alte Langvideo (4:29) kam auf 165 Aufrufe, im Schnitt 41 % gesehen.
+
+- Vorbild und Warnung aus der Konkurrenz (25.12.2026): Dieselbe Geschichte lief im August bis Dezember auf kleinen deutschen Kanälen mehrfach stark, am besten am Stück mit 78–134 s. „Sie fiel 3 Kilometer … und überlebte“ steht in über zehn Titeln, unsere Titel nehmen deshalb je ein anderes Detail. Ein Kanal mit „1/11“ und „11/11“ im Titel kam auf 256 und 204 Aufrufe: keine Folgennummern.
 
 ## Fakten, die nicht schiefgehen dürfen
 | Punkt | Stand | So sagen wir es |
