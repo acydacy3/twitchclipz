@@ -34,6 +34,9 @@
 | Tod der Mutter | Nach ihren Angaben Tage später gestorben; Schätzung des Vaters 6. oder 7. Januar | „vermutlich“, ohne Ausmalen |
 | Andere Überlebende des Aufpralls | „bis zu 14“, nur aus Anzeichen erschlossen | weglassen oder „es gibt Anzeichen“ |
 | Weg der Rettung | Zeitpunkt der Weiterfahrt je nach Quelle verschieden | keine Uhrzeiten nennen |
+| Vorgeschichte (Langvideo) | Schulabschluss 23.12., Mutter wollte am 19./20. fliegen, nur LANSA hatte Plätze, Vater riet ab, Crew flog ins Gewitter | so gesagt; Flugnummern auf der Anzeigetafel außer 508 sind Bildschmuck |
+| Warum überlebt | Sitzreihe, Aufwind, Baumkronen als Vermutung | „Fachleute vermuten“ |
+| Werner Herzog | wollte denselben Flug nehmen, drehte 1998 mit ihr „Wings of Hope“ an der Absturzstelle | so gesagt |
 
 Juliane Koepcke (heute Diller) lebt. Sachlich bleiben, keine erfundenen Gedanken oder Zitate.
 
@@ -41,7 +44,7 @@ Juliane Koepcke (heute Diller) lebt. Sachlich bleiben, keine erfundenen Gedanken
 - BBC, eigener Bericht: https://www.bbc.com/news/magazine-17476615
 - Guardian 2024, Interview: https://www.theguardian.com/lifeandstyle/article/2024/aug/06/a-bolt-of-lightning-struck-my-plane-and-i-plunged-3000m-into-a-rainforest
 - Irish Times 2021, Interview: https://www.irishtimes.com/life-and-style/people/she-fell-3km-out-of-the-sky-and-walked-away-1.4600329
-- Wikipedia: https://de.wikipedia.org/wiki/LANSA-Flug_508 und https://de.wikipedia.org/wiki/Juliane_Koepcke
+- Wikipedia: https://de.wikipedia.org/wiki/LANSA-Flug_508, https://en.wikipedia.org/wiki/LANSA_Flight_508, https://en.wikipedia.org/wiki/Juliane_Koepcke und https://de.wikipedia.org/wiki/Juliane_Koepcke
 
 ## Reihenfolge der Arbeit
 1. Nutzer gibt Plan und Stil frei

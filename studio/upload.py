@@ -4,7 +4,7 @@
     python3 studio/upload.py serien/<serie> <id>              Probelauf
     python3 studio/upload.py serien/<serie> <id> --wirklich   laedt hoch (NUR nach Freigabe durch den Nutzer)
 
-metadata.json: {"shorts": [{"id","title","description","tags","publish_at","file"}], "longform": {...}}
+metadata.json: {"shorts": [{"id","title","description","tags","publish_at","file"}], "longform" (dort auch "thumbnail"): {...}}
 <id> = Short-Nummer oder "longform". Protokoll: upload_log.json (verhindert Doppel-Uploads).
 """
 import argparse
@@ -63,6 +63,13 @@ def main():
     log[a.id] = {"video_id": r["id"], "publish_at": e.get("publish_at")}
     json.dump(log, open(logp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("hochgeladen:", r["id"])
+    bild = e.get("thumbnail") and os.path.join(a.serie, e["thumbnail"])
+    if bild:
+        try:
+            yt.thumbnails().set(videoId=r["id"], media_body=MediaFileUpload(bild)).execute()
+            print("Vorschaubild gesetzt")
+        except Exception as x:      # Video ist da, nur das Bild fehlt
+            print("Vorschaubild NICHT gesetzt:", x)
 
 
 if __name__ == "__main__":

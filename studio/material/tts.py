@@ -8,6 +8,7 @@ Pausen nur in eine eigene Sprechfassung schreiben; worte.py und gate.py bekommen
 """
 import os
 import pathlib
+import re
 import subprocess
 import sys
 import tempfile
@@ -19,7 +20,19 @@ BIN, STIMME, SR = P / "piper" / "piper", P / "de_DE-thorsten-high.onnx", 22050
 AUSSPRACHE = {"Koepcke": "Köpke"}  # nur fuers Sprechen, Untertitel nehmen das Skript
 
 
+EINER = " ein zwei drei vier fünf sechs sieben acht neun zehn elf zwölf dreizehn vierzehn fünfzehn sechzehn siebzehn achtzehn neunzehn".split(" ")
+ZEHNER = " . zwanzig dreißig vierzig fünfzig sechzig siebzig achtzig neunzig".split(" ")
+
+
+def jahr(m):
+    """1971 -> neunzehnhundert einundsiebzig, Piper sagt sonst "eintausendneunhundert…". Nur 1100-1999 ohne Tausenderpunkt."""
+    h, r = divmod(int(m[0]), 100)
+    e = "" if not r else "eins" if r == 1 else EINER[r] if r < 20 else (EINER[r % 10] + "und" if r % 10 else "") + ZEHNER[r // 10]
+    return (EINER[h] + "hundert " + e).strip()   # Leerzeichen: sonst klingt 71 wie 79
+
+
 def zeile(text, tempo):
+    text = re.sub(r"(?<![\d.,])1[1-9]\d\d(?![\d.,]\d|\d|\s*(?:Meter|Kilometer|Menschen|Euro|Mark|Tonnen)\b)", jahr, text)
     for a, b in AUSSPRACHE.items():
         text = text.replace(a, b)
     wav = tempfile.mktemp(suffix=".wav")

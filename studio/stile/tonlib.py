@@ -2,14 +2,18 @@
 import sys,subprocess,json,re,os,numpy as np
 from scipy.signal import butter,sosfilt,fftconvolve
 from scipy.io import wavfile
+from scipy.ndimage import uniform_filter1d as glatt
 SR=48000; D=float(os.environ.get('DAUER','17.2')); N=int(D*SR); rng=np.random.default_rng(5)
-T=lambda d:np.arange(int(d*SR))/SR
+T=lambda d:np.arange(int(max(d,.02)*SR))/SR
 def flt(x,k,f,o=2): return sosfilt(butter(o,f,k,fs=SR,output='sos'),x)
-nz=lambda d:rng.standard_normal(int(d*SR)); norm=lambda x,p=1:x*p/(np.abs(x).max()+1e-9); mid=lambda m:440*2**((m-69)/12)
+nz=lambda d:rng.standard_normal(int(max(d,.02)*SR)); norm=lambda x,p=1:x*p/(np.abs(x).max()+1e-9); mid=lambda m:440*2**((m-69)/12)
 class Bus:
+    off=0
     def __init__(s): s.l=np.zeros(N+SR*6); s.r=np.zeros(N+SR*6)
     def add(s,x,t,g=1,p=0):
-        i=int(t*SR); s.l[i:i+len(x)]+=x*g*np.cos((p+1)*np.pi/4)*1.2; s.r[i:i+len(x)]+=x*g*np.sin((p+1)*np.pi/4)*1.2
+        i=int((t+s.off)*SR)
+        if i>=N: return
+        i=max(0,i); x=x[:len(s.l)-i]; s.l[i:i+len(x)]+=x*g*np.cos((p+1)*np.pi/4)*1.2; s.r[i:i+len(x)]+=x*g*np.sin((p+1)*np.pi/4)*1.2
 def hall(b,sec=1.8,wet=.25,lo=300,hi=5000):
     for ch in('l','r'):
         ir=flt(nz(sec)*np.exp(-T(sec)*5/sec),'band',[lo,hi]); ir/=np.sqrt((ir**2).sum()); x=getattr(b,ch); setattr(b,ch,x+wet*fftconvolve(x,ir)[:len(x)])
@@ -58,11 +62,11 @@ def tri(m,d,dec=3): t=T(d); p=(mid(m)*t)%1; return np.round((4*np.abs(p-.5)-1)*7
 def nb(d,r,dec): n=int(d*SR); y=np.repeat(rng.choice([-1.,1.],n//r+1),r)[:n]; return y*np.exp(-T(d)*dec)
 def mische(MU,FX,stimme,bild,ziel,MV=.4):
     sr,x=wavfile.read(stimme); x=x.astype(float)/32768; vo=np.zeros(N); vo[:min(N,len(x))]=x[:N]; vo=norm(vo,.8)
-    env=np.sqrt(np.convolve(vo**2,np.ones(3600)/3600,'same')); duck=1/(1+ (np.convolve(np.clip(env*9,0,1),np.ones(7200)/7200,'same'))*1.25)
+    env=np.sqrt(np.maximum(glatt(vo**2,3600),0)); duck=1/(1+ (glatt(np.clip(env*9,0,1),7200))*1.25)
     fd=np.clip((D-np.arange(N)/SR)/.35,0,1)**.7
     out=np.stack([vo*1.0+(MU.l[:N]*duck*MV+FX.l[:N]*(.35+.65*duck)*.62)*fd,vo*1.0+(MU.r[:N]*duck*MV+FX.r[:N]*(.35+.65*duck)*.62)*fd],1); out=np.tanh(out/np.abs(out).max()*1.35)*.7
     tmp=ziel+'.wav'; wavfile.write(tmp,SR,(out*32767).astype(np.int16))
     log=subprocess.run(['ffmpeg','-i',tmp,'-af','loudnorm=I=-14:TP=-1.5:print_format=json','-f','null','-'],capture_output=True,text=True).stderr; I=float(json.loads(re.search(r'\{[^{}]+\}\s*$',log).group())['input_i'])
-    subprocess.run(['ffmpeg','-v','error','-y','-i',bild,'-i',tmp,'-map','0:v','-map','1:a','-c:v','libx264','-crf','17','-preset','medium','-pix_fmt','yuv420p','-af',f'volume={-14-I:.2f}dB,aresample=192000,alimiter=limit=0.76:level=false','-ar','48000','-c:a','aac','-b:a','192k','-movflags','+faststart','-t',str(D),ziel],check=True)
+    subprocess.run(['ffmpeg','-v','error','-y','-i',bild,'-i',tmp,'-map','0:v','-map','1:a','-c:v','libx264','-crf','17','-preset',os.environ.get('PRESET','medium'),'-pix_fmt','yuv420p','-af',f'volume={-14-I:.2f}dB,aresample=192000,alimiter=limit=0.76:level=false','-ar','48000','-c:a','aac','-b:a','192k','-movflags','+faststart','-t',str(D),ziel],check=True)
     ak=np.repeat(env>.02,1); rm=lambda x:20*np.log10(np.sqrt((flt(x,'high',200)**2)[:N][ak].mean())+1e-9)
     print(ziel[-12:],'Stimme gegen Musik dB',round(rm(vo)-rm(MU.l[:N]*duck*MV),1),'LUFS roh',I)

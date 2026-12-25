@@ -23,6 +23,7 @@ Der Nutzer arbeitet nicht mit der Kommandozeile: Ergebnisse als Datei oder Artif
 | `wissen/PRODUKTION.md` | Ablauf, technische Standards, teure Fehler |
 | `wissen/WERKZEUGE.md` | Engines, Befehle, Lizenzen, Kosten |
 | `wissen/EXPERIMENTE.md` | laufende und abgeschlossene Tests |
+| `wissen/STAND.md` | wo wir stehen und was als Nächstes kommt (steht schon im Startbericht) |
 | `wissen/ARCHIV.md` | was entfernt wurde und wie man es zurückholt |
 
 Produktion: Skill `/video`. Auswertung und Sichern: Skill `/n1`.
