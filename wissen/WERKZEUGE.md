@@ -34,6 +34,7 @@ Faustregel: Mensch und Gefahr `3d` · Ort, Akte, Technik `stile` · Karte, Maß,
 | Klasse | Was |
 |---|---|
 | Kostenlos, lokal | Engines oben, ffmpeg, Piper, faster-whisper, eigene Musik und Effekte |
+| Stimme mit mehr Ausdruck (im Test, 25.12.2026) | Chatterbox Multilingual (MIT, lokal, deutsch): `studio/material/stimme/sprechen.py`. Rund 20 s je Zeile; jede Zeile gegenhören, sie wiederholt sich manchmal. Referenz CC0 |
 | Kostenlos mit Grenzen | YouTube-API, Commons, Openverse, Hugging-Face-Bilder (Tageskontingent), Buffer |
 | Hardwareabhängig | KI-Video lokal: ohne Grafikkarte nicht sinnvoll |
 | Credits, nur nach Zustimmung | ElevenLabs, Higgsfield, vidIQ |

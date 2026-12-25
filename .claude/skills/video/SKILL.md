@@ -14,7 +14,7 @@ Du orchestrierst. Agent nur einsetzen, wenn der Schritt es verlangt; vorhandene 
 | 3 | Storyline, Skript, Szenen | `story` | jeder Satz hat Funktion und Bild |
 | 4 | N+1 festlegen | du | N+1-Standard in `wissen/EXPERIMENTE.md` erfüllt |
 | 5 | Stil und Storyboard | `regie` | Vor jeder neuen Reihe: kurze Stiltest-Szenen (10–20 s, 2–3 Stile, keine ganzen Reels). **Nutzer gibt Skript und Stil frei** |
-| 5b | Finaler Testclip, 15–30 s, zusammenhängend, mit endgültiger Stimme, Musik und Optik | du | **Nutzer prüft Logik, Stimme, Musik, Optik.** Vorher keine volle Produktion |
+| 5b | Finaler Testclip, 15–45 s, zusammenhängend, mit endgültiger Stimme, Musik und Optik | du | **Nutzer prüft Logik, Stimme, Musik, Optik.** Vorher keine volle Produktion |
 | 6 | Stimme und Wortzeiten | du (`tts.py`, `worte.py`) | Untertitel gleich Skript |
 | 7 | Szenen bauen und schneiden | `animation` | Einzelbilder angesehen |
 | 8 | Ton | `sound` | gemessen |
