@@ -19,6 +19,7 @@ Der Nutzer arbeitet nicht mit der Kommandozeile: Ergebnisse als Datei oder Artif
 |---|---|
 | `wissen/KANAL.md` | Identität, Zielgruppe, Themen, Titel |
 | `wissen/PERFORMANCE.md` | was Zahlen belegen und was nicht |
+| `wissen/HOOKS.md` | Hook, Spannung, Abschluss, Neuauflagen: was belegt ist |
 | `wissen/PRODUKTION.md` | Ablauf, technische Standards, teure Fehler |
 | `wissen/WERKZEUGE.md` | Engines, Befehle, Lizenzen, Kosten |
 | `wissen/EXPERIMENTE.md` | laufende und abgeschlossene Tests |

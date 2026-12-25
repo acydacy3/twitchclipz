@@ -16,7 +16,7 @@ Du orchestrierst. Agent nur einsetzen, wenn der Schritt es verlangt; vorhandene 
 | 7 | Szenen bauen und schneiden | `animation` | Einzelbilder angesehen |
 | 8 | Ton | `sound` | gemessen |
 | 9 | Kontrolle | `qualitaet` | freigabereif |
-| 10 | Titel, Beschreibung, Tags | `seo` | `metadata.json` vollständig |
+| 10 | Titel, Bildtext, Beschreibung, Tags | `seo` mit den letzten Befunden von `analytics` | `titel.py` gelaufen, `metadata.json` vollständig |
 | 11 | Vorlage an den Nutzer | du | **Nutzer gibt frei**, dann `upload.py … --wirklich` |
 | 12 | Auswertung ab Tag 5 | Skill `/n1` | |
 

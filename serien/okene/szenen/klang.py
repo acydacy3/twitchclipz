@@ -54,7 +54,7 @@ def pad(ms,d,a=.8,cut=1400):
         for dt in(-.08,.0,.09): f=mid(m+dt); y=y+sum(np.sin(2*np.pi*h*f*t+m*h+dt*40)/h**1.6 for h in range(1,7))
     return norm(flt(y,'low',cut)*np.minimum(1,t/a)*np.clip((d-t)/.7,0,1))
 MU,FX=Bus(),Bus(); v=sys.argv[1]
-if v=='a':   # Kino: Tiefe, Atem, Metall, Stille, Schlag
+if v in 'ae':   # Kino: Tiefe, Atem, Metall, Stille, Schlag
     t=T(10.75); dr=norm(np.sin(2*np.pi*36.7*t)+.7*np.sin(2*np.pi*36.95*t)+.35*np.sin(2*np.pi*73.6*t)+.22*np.sin(2*np.pi*103.8*t)*(t/10.7)+.5*norm(flt(nz(10.75),'low',160)))*np.clip((10.72-t)*14,0,1)*np.minimum(1,.35+t*.5); MU.add(dr,0,.42)
     MU.add(pad([50,53,57],6.6,1.6,900),4.2,.13); MU.add(pad([50,56,62],2.6,2.0,1300),8.1,.13); FX.add(riser(2.0,190,620),8.72,.20)
     FX.add(boom(2.0,40,3),0.0,.6); FX.add(metal(2.4,150),0.0,.12,.4); FX.add(boom(2.4,30,2.2),4.25,.55); FX.add(whoosh(.7,200,2500),3.95,.22); FX.add(whoosh(.35,300,3500),1.5,.14)
@@ -66,7 +66,7 @@ if v=='a':   # Kino: Tiefe, Atem, Metall, Stille, Schlag
     FX.add(boom(1.2,45,5),12.27,.45); FX.add(breath(True,.55),12.32,.32); FX.add(bubbles(1.0,50),12.35,.16)
     FX.add(whoosh(.5,300,6000),13.15,.22); FX.add(norm(flt(nz(1.1),'band',[400,7000])*np.exp(-T(1.1)*4.5)),13.62,.30); FX.add(bubbles(1.8,34,500,1800),13.8,.10); FX.add(breath(True,.8),13.75,.26)
     MU.add(pad([38,45,50,54,57,62],3.4,.9,2300),13.4,.34); MU.add(pad([66,69,74],2.6,.8,3500),14.2,.10); hall(MU,2.6,.3); hall(FX,2.2,.28)
-if v=='b':   # Zeichentrick: Bild darf verspielt sein, Musik bleibt ernst und leise (Rueckmeldung des Nutzers)
+if v in 'bf':   # Zeichentrick: Bild darf verspielt sein, Musik bleibt ernst und leise (Rueckmeldung des Nutzers)
     t=T(10.75); MU.add(norm(np.sin(2*np.pi*36.7*t)+.6*np.sin(2*np.pi*36.95*t)+.4*np.sin(2*np.pi*73.4*t)+.3*np.sin(2*np.pi*77.8*t)*(t/10.7)**2)*np.clip((10.6-t)*8,0,1)*np.minimum(1,.4+t*.4),0,.40)
     for k,(t0,ms,d) in enumerate(((0,[50,57],4.4),(4.2,[46,53,58],4.4),(8.4,[45,52,56],2.35))): MU.add(pad(ms,d,.7,750+150*k),t0,.17)
     for k in range(29):
@@ -103,9 +103,41 @@ if v=='c':   # Plakat: Kontrabass, Besen, Schnipser, Blechstoesse auf jedem Schn
     FX.add(boom(2.0,36,2.6),G,1.05); FX.add(slap(),G,.8); FX.add(slap(),G+.17,.4); FX.add(slap(),G+.33,.4)
     for k in range(14): FX.add(paper(.12),G+.1+k*.05,.16*(1-k/16),rng.uniform(-.8,.8))
     FX.add(whoosh(1.0,250,5000),13.45,.26); FX.add(whoosh(.55,300,5000),16.2,.28); hall(MU,1.1,.17,200,6000); hall(FX,.7,.10)
+def sq(m,d,du=.25,dec=6): t=T(d); f=mid(m); p=(f*t)%1; return (np.where(p<du,1.,-1.)-(2*du-1))*np.exp(-t*dec)*np.minimum(1,t*400)
+def tri(m,d,dec=3): t=T(d); p=(mid(m)*t)%1; return np.round((4*np.abs(p-.5)-1)*7)/7*np.exp(-t*dec)*np.minimum(1,t*400)*np.clip((d-t)*60,0,1)
+def nb(d,r,dec): n=int(d*SR); y=np.repeat(rng.choice([-1.,1.],n//r+1),r)[:n]; return y*np.exp(-T(d)*dec)
+def lauf(t0,t1,m0,m1,g,n=10):
+    for k in range(n): FX.add(sq(m0+(m1-m0)*k/n,.06,.5,20),t0+(t1-t0)*k/n,g)
+if v=='d':   # Pixel: alter Spielechip, aber duester. Kein Gedudel.
+    for k in range(30):
+        t0=.02+k*.355
+        if t0>10.5: break
+        MU.add(tri([26,26,29,26,25,25,28,25][(k//2)%8],.34,4),t0,.42)
+        if t0>4.2: MU.add(sq([50,53,57,56][k%4]+(12 if k%8>5 else 0),.3,.125,9),t0+.177,.055,.35 if k%2 else -.35)
+        if k%2==0: MU.add(nb(.05,3,70),t0+.177,.05)
+    FX.add(boom(1.4,44,4),0,.5); FX.add(nb(.5,30,8),0,.25)
+    for a,b,n in((.02,.5,9),(.58,1.0,9),(1.62,2.3,16),(2.3,2.75,11),(2.78,3.3,12),(4.3,5.1,15),(5.3,6.05,16),(6.14,6.8,16),(6.9,7.3,12),(8.52,8.95,9),(9.02,9.45,9),(11.7,12.3,12),(12.38,13.0,14),(14.4,14.95,15),(15.02,15.3,5)):
+        for k in range(n): FX.add(sq(74+(k%2),.022,.5,40),a+(b-a)*k/n,.055)
+    FX.add(nb(.3,6,9)*np.linspace(0,1,int(.3*SR)),1.4,.12); lauf(2.55,2.75,60,54,.10,4)
+    for k in range(14): FX.add(sq(62+k,.04,.25,30),4.4+k*.07,.06)
+    FX.add(np.sin(2*np.pi*np.cumsum(420*np.exp(-T(1.9)*.9))/SR)*np.exp(-T(1.9)*1.2),4.4,.10); FX.add(boom(1.6,36,3),6.25,.55); FX.add(nb(.6,24,7),6.25,.16)
+    for t0,g in((8.6,.26),(9.35,.32),(9.98,.38),(10.45,.46)): FX.add(heart(),t0,g)
+    FX.add(boom(2.2,36,2.6),G,1.05); FX.add(nb(.9,10,6),G,.42); FX.add(nb(.25,2,14),G,.3); lauf(G+.08,G+.24,74,86,.22,3); FX.add(sq(86,.35,.25,7),G+.24,.18); FX.add(bubbles(1.5,60),G+.1,.2)
+    FX.add(nb(.5,5,6)*np.linspace(0,1,int(.5*SR)),13.35,.14); FX.add(nb(.5,14,8),13.62,.12)
+    for ms,t0 in(([50,57,62],13.6),([53,60,65],14.35),([50,57,62,66],15.0)):
+        for m in ms: MU.add(tri(m,1.0 if t0<15 else 1.7,1.3),t0,.17)
+    for k,m in enumerate((74,78,81,86)): FX.add(sq(m,.3,.25,7),15.0+k*.09,.12)
+    for k in range(10): FX.add(nb(.04,8,50),16.36+k*.04,.10)
+    hall(MU,1.4,.12); hall(FX,1.0,.10)
+if v=='e':   # PS2: gleicher Ton wie Kino, dazu Bedienlaute
+    for t0 in(1.6,4.3,8.45): FX.add(sq(81,.07,.5,25),t0,.07); FX.add(sq(88,.09,.5,20),t0+.07,.07)
+    for k in range(9): FX.add(sq(76,.05,.5,30),9.7+k*.16-(k**2)*.002,.05+.008*k)
+    FX.add(sq(88,.12,.5,14),G,.14); FX.add(sq(93,.3,.5,9),G+.1,.12)
+if v=='f':   # Comic: Panels knallen auf die Seite
+    for t0 in(0,1.55,2.45,4.25,8.45,9.2,9.95,11.7,12.36,13.5): FX.add(paper(),t0,.26); FX.add(slap(),t0+.04,.26)
 sr,x=wavfile.read(W+'/vo/vo.wav'); x=x.astype(float)/32768; vo=np.zeros(N); vo[:min(N,len(x))]=x[:N]; vo=norm(vo,.8)
 env=np.sqrt(np.convolve(vo**2,np.ones(3600)/3600,'same')); duck=1/(1+ (np.convolve(np.clip(env*9,0,1),np.ones(7200)/7200,'same'))*(1.25 if v!='c' else 1.4))
-MV=float(os.environ.get('MV',{'a':.46,'b':.42,'c':.34}[v])); fd=np.clip((D-np.arange(N)/SR)/.35,0,1)**.7
+MV=float(os.environ.get('MV',{'a':.46,'b':.42,'c':.34,'d':.30,'e':.42,'f':.40}[v])); fd=np.clip((D-np.arange(N)/SR)/.35,0,1)**.7
 out=np.stack([vo*1.0+(MU.l[:N]*duck*MV+FX.l[:N]*(.35+.65*duck)*.62)*fd,vo*1.0+(MU.r[:N]*duck*MV+FX.r[:N]*(.35+.65*duck)*.62)*fd],1); out=np.tanh(out/np.abs(out).max()*1.35)*.7
 tmp=f'{W}/{v}/mix.wav'; wavfile.write(tmp,SR,(out*32767).astype(np.int16))
 log=subprocess.run(['ffmpeg','-i',tmp,'-af','loudnorm=I=-14:TP=-1.5:print_format=json','-f','null','-'],capture_output=True,text=True).stderr; I=float(json.loads(re.search(r'\{[^{}]+\}\s*$',log).group())['input_i'])

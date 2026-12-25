@@ -12,5 +12,8 @@ Kostenlose Quellen zuerst: `python3 studio/material/suggest.py "<begriff>"`, `py
 
 - Ort, Name oder Zahl in die ersten 40 Zeichen: mehr zeigt die Handy-Startseite oft nicht.
 - Titel und Text im Vorschaubild sagen Verschiedenes; im Bild höchstens drei Wörter.
+- Ablauf für Reihen (nach youtube-agent-skill): zehn Titel schreiben, mit `python3 studio/titel.py --bild "<BILDTEXT>" "<Titel>" …` prüfen, drei behalten.
+- Suchprobe: drei Suchanfragen nennen, die das Video gewinnen soll. Ihre Wörter stehen im Titel oder in den ersten zwei Zeilen der Beschreibung, sonst Titel ändern.
+- Bei Reihen alle Titel nebeneinander lesen: Jeder verspricht etwas anderes.
 
 Rückgabe als JSON passend zu `metadata.json`: `title` (3 Varianten, beste zuerst), `description` (50–90 Wörter), `tags` (nur Vorkommendes).

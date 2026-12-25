@@ -1,0 +1,31 @@
+# HOOKS, SPANNUNG, ABSCHLUSS — Stand 25.12.2026
+
+Lesen vor Hook, Skript und Titel. Jede Zeile trägt ihre Belegstärke. Auf unserem Kanal **bewiesen ist davon noch nichts**; das leisten die Tests in `EXPERIMENTE.md`.
+
+## Belegt, aber nicht für Shorts (Überschriften, tausende Tests)
+Banerjee/Urminsky, Marketing Science 2025, Zufallstests von Upworthy (englisch, Klicks). Übertragung auf gesprochene Hooks ist Schluss, kein Beleg.
+| Wirkt eher | Wirkt eher nicht |
+|---|---|
+| offener Verweis: „er“, „das“, „eine Hand“, Auflösung später | Frage oder „so geht's“, die eine Antwort verspricht |
+| Zahl, konkretes Ding, etwas Sichtbares | direkte Ansprache „du“, „ihr“ |
+| **eine** Person statt Gruppe | fröhliche, positive Wörter |
+| starke Gefühlslage | — |
+
+Negative Wörter: eine Auswertung derselben Daten fand mehr Klicks (+2,3 % je Wort, Nature Human Behaviour 2023), die oben genannte keinen Effekt. Also offen.
+
+## Beobachtet (Auswahl von Gewinnern, keine Ursache)
+- **Ganze Geschichte in einem Short.** Koepcke am Stück: 521.000 (86 s, 2.840 Abos) und 177.000 Aufrufe (134 s, 244 Abos), beide deutsch. Von den 21 meistgesehenen Treffern sind 17 länger als 57 s. Wir teilten sie in 10 Shorts zu 23–34 s, Median 1.290. Gegenprobe: viele deutsche Kleinkanäle mit ganzer Geschichte blieben bei 1.000–3.000.
+- **Titel als ruhige Tatsache mit Lücke:** „Five Divers Swam Into This Cave. None of Them Came Back“ (6,4 Mio.), „Sie war zehn – und erkannte den Tsunami als Einzige“ (2,3 Mio.). Derselbe Kanal liegt im Median bei 2.057: Einzelausreißer.
+- **Höhlentauchen, animiert:** The Last Line, 48 Shorts seit 17.11., Median 271.000, 137 s. What Went Wrong, gleiches Thema: Median 3.003. Das Thema allein trägt nicht.
+- Eigene Titel mit Fragezeichen: *geblieben* in 5 von 6 Serien niedriger, aber nur 11 Titel. Nicht belegt.
+
+## Arbeitsregeln bis zum Beweis
+1. **Satz 1:** Person oder Ding in unmöglicher Lage, unter 8 Wörtern, das Bild zeigt es sofort. Aussage statt Frage.
+2. **Catch bis Sekunde 5:** der Widerspruch („Nur das Flugzeug ist weg“). Danach ist die Leitfrage offen, ohne sie auszusprechen.
+3. **Spannung:** immer genau eine offene Frage. Beantworten heißt, im selben Satz die nächste öffnen. Etwas läuft sichtbar ab (Höhe, Luft, Stunden).
+4. **Vor dem stärksten Moment** kurz Stille, dann der Schlag.
+5. **Abschluss:** Leitfrage beantworten, letztes Bild führt zum ersten zurück. Nichts versprechen, was nicht kommt.
+6. **CTA:** nie vor der Auflösung, höchstens ein kurzer Satz mit Grund („Morgen: …“). Wirkung ungetestet. Wir gewinnen netto 0,8 Abos je 1.000 Aufrufe, andere 0,7 bis 3,9: Aufrufe sind der größere Engpass, die Quote ist ausbaufähig.
+
+## Neuauflage alter Geschichten
+YouTube prüft Inhalte, die von der Schablone wirken oder ohne deutliche Änderung wiederverwendet sind; das betrifft die **Monetarisierung des ganzen Kanals** ([Richtlinie](https://support.google.com/youtube/answer/1311392)). Dieselbe Geschichte neu erzählt ist dort nicht als Verstoß genannt; ob Reichweite leidet, sagt die Seite nicht. Daher: neues Skript, neue Aufnahme, neue Bilder, neuer Titel; je Folge eigener Aufbau und Blickwinkel; alte Videos online lassen; nicht dieselbe Szene in fünf Stilen hochladen.

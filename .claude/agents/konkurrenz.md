@@ -7,6 +7,7 @@ model: sonnet
 
 Du findest heraus, was erfolgreiche Kanäle konkret anders machen.
 
+- Zahlen kostenlos: `python3 studio/konkurrenz.py suche "…"` findet Gewinner, danach immer `… kanal <Video-ID>`: Median, Flops und Längen desselben Kanals.
 - Suche Ausreißer: Videos, die weit über dem Schnitt des eigenen Kanals liegen. Große Kanäle allein beweisen nichts.
 - Beschreibe Beobachtbares mit Zeitmarken: erstes Bild, Schnittfolge, Kamerabewegung, Text, Ton, Wendepunkte.
 - Nenne auch Videos mit demselben Muster, die **nicht** liefen. Ohne Gegenprobe ist es Auswahlverzerrung.

@@ -26,7 +26,7 @@ Faustregel: Mensch und Gefahr `3d` · Ort, Akte, Technik `stile` · Karte, Maß,
 - `lemo`: `PLAYWRIGHT_CHROME` auf den Browser, `LEMO_ANGLE=swiftshader`.
 - `lemo`: `node core/render/still.mjs <demo> 2 6`; Schriften holt erst `build.sh` des Stils.
 - `blender`: Cycles auf der CPU, 540×960, 4 Proben, Entrauscher auf FAST: etwa 10 s je Bild und Prozess. Zuerst messen: Der gründliche Entrauscher brauchte allein rund 25 s. 17 s Film = 400 Bilder, also im Hintergrund.
-- Zeichentrick und Scherenschnitt: eigenes Canvas über den Browser, 17 s Film in 2–4 Minuten (`serien/okene/szenen/`).
+- **Eigene Stile** `studio/stile/` (`zeichentrick`, `scherenschnitt`, `pixel`, `comic`, `ps2`): 17 s Film in 2–5 Minuten. `node studio/stile/render.mjs index.html still 1,5 ordner` oder `video out.mp4 17 24 1`. Gemeinsame Figuren: `serien/koepcke/szenen/figuren.js`; Klänge: `tonlib.py`. PS2 braucht einmal `setup.sh ps2` (Three.js, MIT). Schriften alle OFL.
 - `hyperframes`: `HYPERFRAMES_BROWSER_PATH=/opt/pw-browsers/chromium npx hyperframes render <projekt>`; 10 s Leerszene in 13 s. Nutzungsdaten sind abgeschaltet. `cloud`, `lambda`, `cloudrun`, `publish` nie ohne Zustimmung.
 - Grafikkarte des Nutzers: Er hat sie für alles freigegeben, was hilft. Nutzbar, sobald sein Rechner verbunden ist.
 
@@ -39,9 +39,10 @@ Faustregel: Mensch und Gefahr `3d` · Ort, Akte, Technik `stile` · Karte, Maß,
 | Credits, nur nach Zustimmung | ElevenLabs, Higgsfield, vidIQ |
 
 ## Material
+`studio/konkurrenz.py`: fremde Kanäle über die YouTube-API, kostenlos.
 `studio/material/`: `commons.py` · `openverse.py` · `drive.py` · `upscale.py` · `suggest.py` (Suchvorschläge) · `trends.py` · `tts.py`.
 
 ## Früher geprüft und abgelehnt
-- **youtube-agent-skill** (MIT, 25.12.2026): sauber, ohne Schlüssel. Nur Ideen übernommen: Absprung mit gesprochenem Satz (`metrik.py --kurve … --words`), Titelregeln in `seo`, zwei Hook-Muster in `viralitaet`. Der Hook-Zähler liest nur Englisch und trennt laut eigener Messung Hits kaum von Flops.
+- **youtube-agent-skill** (MIT, 25.12.2026): sauber, ohne Schlüssel. Für echte Reihen in `seo` und `analytics` eingebaut (Schritt 10 und 12 in `/video`): Titelprüfung `studio/titel.py`, Suchprobe, Einordnung der Absprünge. Absprung mit gesprochenem Satz (`metrik.py --kurve … --words`), Titelregeln in `seo`, zwei Hook-Muster in `viralitaet`. Der Hook-Zähler liest nur Englisch und trennt laut eigener Messung Hits kaum von Flops.
 - **MoneyPrinterTurbo** (MIT, 25.12.2026): nicht übernommen. Setzt Stockclips, Stimme und Untertitel zusammen, also die Machart, von der wir weg wollen; braucht für Skript und Clips fremde Dienste mit Schlüssel; die mitgelieferte Musik stammt laut Anleitung aus YouTube-Videos (Sperrgefahr).
 - ruflo, omniroute, claude-mem, claude-seo, Browser-Uploader.
