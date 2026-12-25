@@ -11,11 +11,13 @@ const mod=(x,m)=>((x%m)+m)%m,pt=(p,a,l)=>[p[0]+Math.sin(a)*l,p[1]+Math.cos(a)*l]
 // --- Panels
 const VOLL=[[0,0],[W,0],[W,H],[0,H]],GROSS=[[50,130],[1030,130],[1030,1560],[50,1560]],OBEN=[[50,130],[1030,130],[1030,810],[50,900]],UNTEN=[[50,950],[1030,860],[1030,1560],[50,1560]],LI=[[50,130],[560,130],[500,1560],[50,1560]],RE=[[610,130],[1030,130],[1030,1560],[550,1560]];
 const voll=(t,fn)=>panel(VOLL,t,-1,[0,0],fn,0),VON={o:[0,-1300],u:[0,1700],l:[-1200,0],r:[1200,0]};
-const pa=(f,t,t0,v,fn)=>panel(f,t,t0,VON[v],fn);
+// SIG sammelt Einschlagzeiten fuer den Ton (signale.mjs)
+const SIG={p:new Set(),w:new Map()};
+const pa=(f,t,t0,v,fn)=>{if(t>=t0)SIG.p.add(+t0.toFixed(2));panel(f,t,t0,VON[v],fn)};
 // Kamera: Punkt x,y auf Mitte, Zoom z
 const kam=(c,x,y,z,fn,r=0)=>{c.save();c.translate(540,800);c.rotate(r);c.scale(z,z);c.translate(-x,-y);fn();c.restore()};
 const blitzweiss=(u,d=.07)=>{if(u>0&&u<d){X.fillStyle='#fff';X.fillRect(0,0,W,H)}};
-const wort=(s,x,y,z,f,r,t,t0)=>{if(t>=t0)laut(X,s,x,y,z,f,r,back(clamp((t-t0)/.13)))};
+const wort=(s,x,y,z,f,r,t,t0)=>{if(t>=t0)SIG.w.set(s,+t0.toFixed(2));if(t>=t0)laut(X,s,x,y,z,f,r,back(clamp((t-t0)/.13)))};
 const schild=(s,t,t0,y=225)=>kasten(X,s,84,y,84,t,t0,{f:'#fff'});
 const bonbon=(c,x,y,s,f,r=0)=>{c.save();c.translate(x,y);c.rotate(r);c.scale(s,s);for(const k of[-1,1])P(c,[[k*34,0],[k*72,-30],[k*64,0],[k*72,30]],f,K,7);ell(c,0,0,42,34,f,K,8);ink(c,[[-18,-14],[-4,-20],[12,-16]],8,'#fff');c.restore()};
 // Erstes von zwei Panels: fuellt die ganze Seite und zieht sich zusammen, wenn bei m das zweite kommt
@@ -44,6 +46,11 @@ const griff=(c,x,y,s,{fA='#f7c79c',fB='#ffd3ab',cA='#7a3f6b',cB=null,k=1,r=0}={}
  c.save();c.translate(-d,0);cap([[[-60,-60],[40,-116],[120,-122]],fA,46]);P(c,[[-900,-150],[-240,-84],[-240,78],[-900,110]],cA||fA,K,w*2);P(c,[[-250,-70],[-120,-84],[0,-92],[84,-74],[100,0],[84,84],[-20,100],[-130,78],[-250,62]],fA,K,w*2);P(c,[[-900,-150],[-240,-84],[-240,78],[-900,110]],cA||fA);if(cA)P(c,[[-300,-96],[-236,-90],[-236,84],[-300,90]],cA,K,w);else P(c,[[-300,-70],[-200,-66],[-200,60],[-300,66]],fA);
  for(let i=0;i<4;i++)cap([[[66,-50+i*39],[178,-40+i*36],[236-i*8,-12+i*30]],fA,41]);P(c,[[-20,-72],[78,-64],[82,72],[-20,80]],fA);for(let i=0;i<4;i++){ink(c,bz([60,-62+i*39],[82,-50+i*39],[66,-34+i*39],6),8);ink(c,[[168,-54+i*36],[180,-42+i*36],[176,-26+i*36]],6)}c.restore();
  c.save();c.translate(d,0);for(let i=0;i<4;i++){const u=-112+i*43;cap([[[u+16,122],[u+4,86],[u-4,44]],fB,38]);ell(c,u-5,38,11,14,'#ffe9d6',K,4)}cap([[[150,-104],[40,-108],[-44,-74]],fB,46]);ink(c,[[36,-124],[44,-108],[40,-92]],6);ell(c,-48,-70,15,12,'#ffe9d6',K,4,.5);c.restore();c.restore()};
+// Faust um einen Stab: Handflaeche, Stab, dann die Finger davor
+const faust=(c,x,y,s,f='#ffd3ab',lang=[-430,520])=>{c.save();c.translate(x,y);c.scale(s,s);
+ P(c,[[-900,-20],[-230,-62],[-60,-112],[60,-104],[84,0],[60,112],[-70,112],[-230,72],[-900,150]],f,K,20);c.lineCap='round';for(const[q,w]of[[K,50],['#8a5a34',28]]){c.strokeStyle=q;c.lineWidth=w;c.beginPath();c.moveTo(-46,lang[0]);c.lineTo(22,0);c.lineTo(84,lang[1]);c.stroke()}
+ for(let i=0;i<4;i++){const y=-72+i*48;for(const[q,g]of[[K,20],[f,0]]){c.strokeStyle=q;c.lineJoin='round';c.lineWidth=46+g;c.beginPath();c.moveTo(-44+i*4,y+4);c.lineTo(30+i*4,y-4);c.lineTo(76-i*3,y+6);c.stroke()}ell(c,-48+i*4,y+4,13,12,'#ffe9d6',K,4)}
+ for(const[q,g]of[[K,20],[f,0]]){c.strokeStyle=q;c.lineWidth=46+g;c.beginPath();c.moveTo(-150,-60);c.lineTo(-60,-124);c.lineTo(34,-128);c.stroke()}ell(c,38,-130,15,12,'#ffe9d6',K,4);c.restore()};
 // --- Kulissen
 const WF={tag:['#14614a','#1b7a55','#0f4a34','#2c9455','#8a5a34'],nacht:['#0e2438','#143350','#0a1a2a','#1d4a63','#2b3a4a'],hell:['#7cc9a0','#4db45c','#1f7f4a','#8fd46a','#a06a3c']};
 const stamm=(c,x,b,f,o,y1=1500)=>{P(c,[[x-b*.8,-60],[x+b*.8,-60],[x+b*.9,900],[x+b*1.7,y1],[x-b*1.7,y1],[x-b*.9,900]],f,K,12);for(let i=0;i<4;i++)ink(c,[[x-b*.3+i*7,120+i*270],[x-b*.1+i*5,200+i*270],[x-b*.35+i*8,290+i*270]],9)};
@@ -83,7 +90,7 @@ const fenster=(c,x,y,s,t,hell)=>{c.save();c.translate(x,y);c.scale(s,s);rund(c,-
 // Rueckblick in einem Satz: Sitzbank im freien Fall
 const rueck=(c,t,x=540,y=520,s=.8)=>{himmel(c,'#5cc0d4','#5cc0d4');speed(c,x,y,34,300,1500,'#fff',.03,Math.floor(t*10));F(c,()=>{const r=t*1.3;AD.push(x,y,r,s);AD.push(-60,20,0,1);bank(AD,PL,t,{wind:-Math.PI/2-r});AD.pop();AD.pop()},{dx:-12,dy:-10})};
 // --- Ablauf und Untertitel
-const starte=SZ=>{window.DUR=ENDE;const ruf=(i,t)=>{const a=L[i],b=i<L.length-1?L[i+1]:ENDE;SZ[i](t,t-a,j=>GR[i][Math.min(j,GR[i].length-1)],b-a)};
+const starte=SZ=>{window.DUR=ENDE;window.SIG=SIG;const ruf=(i,t)=>{const a=L[i],b=i<L.length-1?L[i+1]:ENDE;SZ[i](t,t-a,j=>GR[i][Math.min(j,GR[i].length-1)],b-a)};
  window.render=t=>{tw=Math.floor(t*10);X.setTransform(1,0,0,1,0,0);X.globalCompositeOperation='source-over';X.globalAlpha=1;let i=0;while(i<L.length-1&&t>=L[i+1]-.06)i++;
  if(i&&t<L[i]+.19){ruf(i-1,L[i]-.07);LEER=true}ruf(i,Math.max(t,L[i]));LEER=false;X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;
  const q=UT.filter(u=>t>=u[0]&&t<u[2]).pop();if(q&&!q[1].startsWith('„'))kasten(X,q[1],540,1450,124,t,q[0]-.06,{al:'c',f:q[3]?YL:'#fff',rot:q[3]?-.03:0});

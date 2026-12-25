@@ -22,12 +22,13 @@
 - KI-Bilder nur für Schlüsselszenen, sonst Quellen mit Lizenz (`HERKUNFT.json`).
 - Stimme: Piper „Thorsten“, Stufe `high`. Vom Nutzer bestätigt, auch gegen eine neue KI-Stimme. `tts.py` spricht Zeile für Zeile; Pausen je Zeile mit `|0.7` am Zeilenende.
 - Musik: ernst und leise, nie albern (Rückmeldung zum Zeichentrick). Messung über 200 Hz während der Sprache: 12 dB unter der Stimme war zu laut, Ziel 17–20 dB.
-- Arme und Hände in normaler Größe: „eine Hand ist nur eine Hand“.
+- Arme und Hände in normaler Größe: „eine Hand ist nur eine Hand“. Hände, die sich halten, müssen wirklich greifen: Finger um die andere Hand, nie Handrücken an Handrücken.
 - **Baustein Berührung** (vom Nutzer ausdrücklich gelobt): kurze Stille davor, dann im selben Bild Kamerastoß, Blasen oder Splitter, Schlag im Ton; die Umgebung reagiert mit. Vorlage: `serien/okene/szenen/zeichentrick/scene.js` (`shake`, Blasen).
 - **Miniatur-Kino, Korrekturen des Nutzers für die nächste Szene:** Hand kleiner (höchstens Gesichtshöhe) · Arm kommt aus einer sichtbaren Öffnung, nie durch die geschlossene Tür · Ursache vor Wirkung: erst greift der Taucher sichtbar zu, dann schließt sich die andere Hand.
 - **Stile lernen mit** (Wunsch des Nutzers): Kritik je Stil hier eintragen und vor der nächsten Szene in diesem Stil lesen. Testszenen auf seine Anmerkung hin nicht neu rendern: vermerken und in der echten Produktion umsetzen.
 - Schilder und Zähler nie über Augen; bei Nahaufnahmen ausblenden. Untertitel am Schnitt leeren.
 - **Weitere gelobte Bausteine:** tippender Textkasten (Pixel), einschlagende Panels mit Lautwort (Comic), Spielanzeige und Kamera (PS2). Alles in `studio/stile/`, themenneutral und auch für andere Nischen nutzbar.
+- **Comic-Rezept, vom Nutzer als „perfekt“ freigegeben (Testclip Koepcke):** `serien/koepcke/szenen/` als Vorlage. `serie.js` Bausteine, je Folge `text.txt` und `scene.js`, `klang.py` Ton, `bash bauen.sh 01` rendert, vertont und prüft. Erstes Panel groß, das zweite schiebt sich hinein; nie eine leere Halbseite. Bei Toten kein Lautwort und kein Schlag.
 - Die Stimme ist dem Nutzer etwas zu **monoton**: Spannung über Pausen, kurze Sätze und Tempo je Zeile holen, nicht über eine andere KI-Stimme.
 - Muster aus zwei Ausreißer-Shorts und dem Stiltest: Gefahr im ersten Bild · laufender Zähler oder Maßstab · Querschnitt zeigt beide Seiten · kurze Stille vor dem Schlag · Kälte für Gefahr, Wärme für Rettung. Wirkung auf unserem Kanal noch **nicht gemessen**.
 
