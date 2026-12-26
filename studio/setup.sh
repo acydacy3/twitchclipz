@@ -46,7 +46,7 @@ stimme() { local p="$ZIEL/piper" q s v
           done
           echo "ok stimme"; }
 erzaehler() { # Stimme 3 und 4 (Qwen3-TTS, Apache-2.0), rund 6 GB, braucht 9 GB Arbeitsspeicher
-          local q="$ZIEL/stimmen/qwen"; command -v uv >/dev/null || pip install -q --root-user-action=ignore uv
+          local q="$ZIEL/stimmen/qwen"; python3 -c "import soundfile" 2>/dev/null || pip install -q --root-user-action=ignore soundfile==0.14.0; command -v uv >/dev/null || pip install -q --root-user-action=ignore uv
           [ -x "$q/bin/python" ] || uv venv -q -p 3.12 "$q"
           "$q/bin/python" -c "import qwen_tts" 2>/dev/null || {
             uv pip install -q -p "$q/bin/python" torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
