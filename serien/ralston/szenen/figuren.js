@@ -21,7 +21,7 @@ function haltung(t){const zug=Math.sin(t*17),R=RUHE,
  for(let i=1;i<K.length;i++)if(t<K[i][0]){const u=clamp((t-K[i-1][0])/(K[i][0]-K[i-1][0]));return mix(K[i-1][1],K[i][1],eio(u))}return hoch_}
 const ik=(a,b,l1,l2,s)=>{const dx=b[0]-a[0],dy=b[1]-a[1],d=Math.max(1,Math.hypot(dx,dy));if(d>=l1+l2)return[a[0]+dx*l1/(l1+l2),a[1]+dy*l1/(l1+l2)];const c=(d*d+l1*l1-l2*l2)/(2*d),h=Math.sqrt(Math.max(0,l1*l1-c*c));return[a[0]+dx/d*c-dy/d*h*s,a[1]+dy/d*c+dx/d*h*s]};
 function gelenke(q){const c=Math.cos(q.l),s=Math.sin(q.l),C=[q.h[0]+s*205,q.h[1]-c*205],rS=[C[0]-64*c,C[1]-64*s+8],lS=[C[0]+64*c,C[1]+64*s+8],rh=[q.h[0]-30,q.h[1]+14],lh=[q.h[0]+30,q.h[1]+14];
- return{C,rS,lS,rh,lh,rE:ik(rS,q.rH,132,124,q.rH[1]<rS[1]?-1:-1),lE:ik(lS,q.lH,132,124,1),rK:ik(rh,q.rF,148,150,q.fuss?1:.9),lK:ik(lh,q.lF,148,150,-1),kopf:[C[0]+s*88+q.k*46,C[1]-c*88]}}
+ return{C,rS,lS,rh,lh,rE:ik(rS,q.rH,132,124,q.rH[1]<rS[1]?-1:-1),lE:ik(lS,q.lH,132,124,q.lH[0]<lS[0]-30?-1:1),rK:ik(rh,q.rF,148,150,q.fuss?1:.9),lK:ik(lh,q.lF,148,150,-1),kopf:[C[0]+s*88+q.k*46,C[1]-c*88]}}
 // ---------- Zeichnen
 function handA(A,p,x,y,r,art,k=1){A.push(x,y,r,1);const f=art=='platt'?[[-.55,40],[-.2,48],[.15,46],[.5,38]]:art=='auf'?[[-.6,42],[-.2,50],[.18,48],[.55,38]]:[[-.3,30],[-.1,34],[.1,33],[.3,28]];
  if(art=='griff'){A.ell(4,0,25,23,p.skin);for(let i=0;i<4;i++)A.limb([[-13+i*11,-20],[-11+i*11,4],[-8+i*11,20]],p.skin,11);A.pop();return}
@@ -57,7 +57,7 @@ function szene(A,p,t,V,L=f=>f(),o={}){const q=haltung(t),s=stein(t);let g;L(()=>
 // Kamera je Einstellung: [x,y,zoom,drehung], Bildmitte liegt bei (540,800)
 const SCHNITT=()=>[0,Z.krach-.08,Z.aron,Z.drueckt-.12,Z.tritt-.12,Z.nichts-.1,Z.rund-.05,Z.ueber-.05,Z.und2-.02];
 const einst=t=>{let i=0;SCHNITT().forEach((s,k)=>{if(t>=s)i=k});return i};
-function kamera(t){const i=einst(t),S=[...SCHNITT(),Z.ende],k=seg(t,S[i],S[i+1]);return[()=>[545,lerp(790,880,ss(k)),lerp(.88,.98,k),.0],()=>[lerp(480,540,k),lerp(955,930,k),lerp(1.42,1.28,eo(k)),-.03],()=>[575,1010,lerp(1.18,1.3,k),.03],()=>[570,985,lerp(1.35,1.45,k),-.04],()=>[600,1070,lerp(1.2,1.12,k),.05],()=>[lerp(655,640,k),lerp(905,925,k),lerp(2.1,1.9,k),0],()=>[lerp(470,440,k),lerp(1010,985,k),lerp(1.75,2.05,k),-.02],()=>{const e=eio(clamp(k*1.08)),z=Math.exp(lerp(Math.log(1.0),Math.log(.128),e));return[540,lerp(1000,-3900,(1/z-1)/(1/.128-1)),z,0]},()=>[540,800,1,0]][i]()}
+function kamera(t){const i=einst(t),S=[...SCHNITT(),Z.ende],k=seg(t,S[i],S[i+1]);return[()=>[545,lerp(790,880,ss(k)),lerp(.88,.98,k),.0],()=>[lerp(480,540,k),lerp(955,930,k),lerp(1.42,1.28,eo(k)),-.03],()=>[575,1010,lerp(1.18,1.3,k),.03],()=>[570,985,lerp(1.35,1.45,k),-.04],()=>[600,1070,lerp(1.2,1.12,k),.05],()=>[lerp(655,640,k),lerp(905,925,k),lerp(2.1,1.9,k),0],()=>[lerp(470,440,k),lerp(1010,985,k),lerp(1.75,2.05,k),-.02],()=>{const e=eio(clamp(k*1.08)),z=Math.exp(lerp(0,Math.log(.11),e));return[540,lerp(1000,-2955,(1/z-1)/(1/.11-1)),z,0]},()=>[540,800,1,0]][i]()}
 const sicht=([x,y,z])=>({x0:x-640/z,x1:x+640/z,y0:y-900/z,y1:y+1200/z});
 // Schlussbild: Wueste von oben, ein Riss, darin ein Licht. A arbeitet in Bildschirm-Einheiten
 const riss=v=>{const y=lerp(1560,742,1-Math.pow(1-v,2.1)),b=lerp(46,1.5,1-Math.pow(1-v,1.6));return[540+lerp(330,30,v)*Math.sin(v*9+.7)*(1-v*.5)-60*v,y,b]};
