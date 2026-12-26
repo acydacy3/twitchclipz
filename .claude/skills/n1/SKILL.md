@@ -4,7 +4,7 @@ description: Auswertung nach Veröffentlichung und Sichern von Erkenntnissen (fr
 ---
 
 1. `python3 studio/metrik.py --snapshot`, wenn der letzte Messpunkt älter als 7 Tage ist.
-2. Neue Videos ab Tag 5 oder ein laufendes Experiment: `analytics` beauftragen. Sonst überspringen. Grundupdates am Konstrukt bündeln: eine Woche nach dem Upload einer Reihe, anhand der Zahlen (Vorgabe des Nutzers, erstes am 03.01.2027).
+2. Neue Videos ab Tag 5 oder ein laufendes Experiment: `analytics` beauftragen. Sonst überspringen. Grundupdates am Konstrukt nur, wenn eine Analyse sie für richtig hält, ohne festen Rhythmus (Vorgabe des Nutzers).
 3. **Audit nutzen (Vorgabe des Nutzers):** Aus jedem Audit nächste Schritte, Thesen, Experimente und Learnings ableiten, getrennt nach belegt, vermutet und im Test. Thesen und Tests in `wissen/EXPERIMENTE.md`, Kanalstand dem Nutzer als lesbare Seite zeigen.
 4. **Einordnen, ohne den Nutzer zu fragen (seine Vorgabe):** Je Erkenntnis: Würde sie bei anderer Geschichte, anderem Stil und anderer Stimme noch gelten?
    - Nein oder unsicher → `serien/<name>/PLAN.md`, Abschnitt „Nur für diese Reihe“. Das ist der Normalfall.
