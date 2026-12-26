@@ -183,7 +183,7 @@
  ],
  "longform": {
   "title": "Aron Ralston: Fast 5 Tage im Fels gefangen | Doku",
-  "description": "Utah, April 2003: Ein Felsbrocken von rund 360 Kilo klemmt Aron Ralstons rechte Hand in einer engen Schlucht ein. Er hat einen Liter Wasser, ein billiges Taschenmesser, und niemand weiß, wo er ist. Fast fünf Tage steht er an derselben Stelle.\n\nDie ganze wahre Geschichte, animiert erzählt, ohne Gewaltbilder.\n\nKapitel\n@@KAPITEL@@\n\nWahre Geschichte, animiert erzählt, ohne Gewaltbilder. Zeitangaben unterscheiden sich je nach Bericht leicht. Quellen: Outside und NBC News (Auszüge aus Ralstons Buch), CNN (Pressekonferenz 2003), National Park Service.\n\nWem sagst du Bescheid, bevor du allein losgehst?\n\n#aronralston #127stunden #doku",
+  "description": "Utah, April 2003: Ein Felsbrocken von rund 360 Kilo klemmt Aron Ralstons rechte Hand in einer engen Schlucht ein. Er hat einen Liter Wasser, ein billiges Taschenmesser, und niemand weiß, wo er ist. Fast fünf Tage steht er an derselben Stelle.\n\nDie ganze wahre Geschichte, animiert erzählt, ohne Gewaltbilder.\n\nKapitel\n0:00 Fast fünf Tage im Fels\n0:17 Der Stein löst sich\n0:41 Taschenmesser gegen Fels\n1:04 Kälte und Durst\n1:17 Niemand weiß, wo er ist\n1:29 Die Videobotschaft\n1:49 Das Kind in der Nacht\n2:05 Der Weg hinaus\n2:21 Allein durch die Wüste\n2:37 Der Hubschrauber\n2:49 Danach\n\nWahre Geschichte, animiert erzählt, ohne Gewaltbilder. Zeitangaben unterscheiden sich je nach Bericht leicht. Quellen: Outside und NBC News (Auszüge aus Ralstons Buch), CNN (Pressekonferenz 2003), National Park Service.\n\nWem sagst du Bescheid, bevor du allein losgehst?\n\n#aronralston #127stunden #doku",
   "tags": [
    "aron ralston",
    "127 stunden",
@@ -204,6 +204,7 @@
   "alternativen": [
    "Aron Ralston: 127 Stunden, die wahre Geschichte | Doku"
   ],
-  "bild": "5 TAGE"
+  "bild": "5 TAGE",
+  "thumbnail": "../../output/ralston/ralston_lang.jpg"
  }
 }
