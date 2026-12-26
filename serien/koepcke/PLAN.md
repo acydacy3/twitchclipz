@@ -55,3 +55,4 @@ Juliane Koepcke (heute Diller) lebt. Sachlich bleiben, keine erfundenen Gedanken
 
 ## Nur für diese Reihe
 - Folge 1 spricht 1971 auf YouTube falsch, auf Instagram richtig.
+- Comic: Erstes Panel groß, das zweite schiebt sich hinein, leere Halbseite vermeiden. Bei Toten kein Lautwort und kein Schlag.

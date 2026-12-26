@@ -23,7 +23,7 @@ Du orchestrierst. Agent nur einsetzen, wenn der Schritt es verlangt; vorhandene 
 | 11 | Vorlage an den Nutzer | du | **Nutzer gibt frei**, dann `upload.py … --wirklich` |
 | 12 | Auswertung ab Tag 5 | Skill `/n1` | |
 
-- **Dauerhaft lernen:** Lob, Kritik und gemessene Ergebnisse sofort in die passende Zeile von `wissen/` schreiben; Überholtes ersetzen, nichts anhäufen. Der Orchestrator liest sie vor jeder Produktion, prüft jeden Schritt und greift von sich aus ein.
+- **Dauerhaft lernen:** Lob, Kritik und gemessene Ergebnisse sofort festhalten, zuerst im `PLAN.md` der Serie. Nach `wissen/` kommt nur, was die Einordnung in `/n1`, Schritt 4 besteht; Überholtes ersetzen, nichts anhäufen. Der Orchestrator liest sie vor jeder Produktion, prüft jeden Schritt und greift von sich aus ein.
 - Fehlschlag: höchstens zwei Korrekturrunden je Schritt, dann mit Befund zum Nutzer.
 - Bei einer Serie zuerst **ein** Short bis Schritt 11, danach die übrigen.
 - Die Abläufe im Einzelnen stehen in `wissen/PRODUKTION.md`.
