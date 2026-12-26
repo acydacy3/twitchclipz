@@ -1,0 +1,704 @@
+[
+ {
+  "word": "Er",
+  "start": 0.0,
+  "end": 0.16,
+  "eos": false
+ },
+ {
+  "word": "filmt",
+  "start": 0.16,
+  "end": 0.5,
+  "eos": false
+ },
+ {
+  "word": "seinen",
+  "start": 0.5,
+  "end": 0.66,
+  "eos": false
+ },
+ {
+  "word": "eigenen",
+  "start": 0.66,
+  "end": 1.1,
+  "eos": false
+ },
+ {
+  "word": "Abschied",
+  "start": 1.1,
+  "end": 1.54,
+  "eos": true
+ },
+ {
+  "word": "Die",
+  "start": 2.15,
+  "end": 2.24,
+  "eos": false
+ },
+ {
+  "word": "Kamera",
+  "start": 2.24,
+  "end": 2.54,
+  "eos": false
+ },
+ {
+  "word": "läuft",
+  "start": 2.54,
+  "end": 2.86,
+  "eos": true
+ },
+ {
+  "word": "Neben",
+  "start": 3.68,
+  "end": 3.9,
+  "eos": false
+ },
+ {
+  "word": "ihm",
+  "start": 3.9,
+  "end": 4.1,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 4.1,
+  "end": 4.26,
+  "eos": false
+ },
+ {
+  "word": "Felsen",
+  "start": 4.26,
+  "end": 4.7,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 4.76,
+  "end": 4.82,
+  "eos": false
+ },
+ {
+  "word": "seine",
+  "start": 4.82,
+  "end": 5.02,
+  "eos": false
+ },
+ {
+  "word": "Hand",
+  "start": 5.02,
+  "end": 5.26,
+  "eos": false
+ },
+ {
+  "word": "einklemmt",
+  "start": 5.26,
+  "end": 5.75,
+  "eos": true
+ },
+ {
+  "word": "Aron",
+  "start": 6.22,
+  "end": 6.42,
+  "eos": false
+ },
+ {
+  "word": "Ralston",
+  "start": 6.42,
+  "end": 6.88,
+  "eos": false
+ },
+ {
+  "word": "spricht",
+  "start": 6.88,
+  "end": 7.14,
+  "eos": false
+ },
+ {
+  "word": "zu",
+  "start": 7.14,
+  "end": 7.38,
+  "eos": false
+ },
+ {
+  "word": "seinen",
+  "start": 7.38,
+  "end": 7.56,
+  "eos": false
+ },
+ {
+  "word": "Eltern",
+  "start": 7.56,
+  "end": 7.86,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 8.38,
+  "end": 8.48,
+  "eos": false
+ },
+ {
+  "word": "zu",
+  "start": 8.48,
+  "end": 8.66,
+  "eos": false
+ },
+ {
+  "word": "seiner",
+  "start": 8.66,
+  "end": 8.78,
+  "eos": false
+ },
+ {
+  "word": "Schwester",
+  "start": 8.78,
+  "end": 9.18,
+  "eos": true
+ },
+ {
+  "word": "Wer",
+  "start": 9.74,
+  "end": 9.86,
+  "eos": false
+ },
+ {
+  "word": "das",
+  "start": 9.86,
+  "end": 10.06,
+  "eos": false
+ },
+ {
+  "word": "hier",
+  "start": 10.06,
+  "end": 10.2,
+  "eos": false
+ },
+ {
+  "word": "findet",
+  "start": 10.2,
+  "end": 10.48,
+  "eos": false
+ },
+ {
+  "word": "soll",
+  "start": 10.9,
+  "end": 11.06,
+  "eos": false
+ },
+ {
+  "word": "es",
+  "start": 11.06,
+  "end": 11.2,
+  "eos": false
+ },
+ {
+  "word": "ihnen",
+  "start": 11.2,
+  "end": 11.32,
+  "eos": false
+ },
+ {
+  "word": "bringen",
+  "start": 11.32,
+  "end": 11.64,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 12.18,
+  "end": 12.3,
+  "eos": false
+ },
+ {
+  "word": "sagt",
+  "start": 12.3,
+  "end": 12.54,
+  "eos": false
+ },
+ {
+  "word": "sogar",
+  "start": 12.54,
+  "end": 12.86,
+  "eos": false
+ },
+ {
+  "word": "was",
+  "start": 13.08,
+  "end": 13.16,
+  "eos": false
+ },
+ {
+  "word": "mit",
+  "start": 13.16,
+  "end": 13.38,
+  "eos": false
+ },
+ {
+  "word": "seiner",
+  "start": 13.38,
+  "end": 13.62,
+  "eos": false
+ },
+ {
+  "word": "Asche",
+  "start": 13.62,
+  "end": 13.96,
+  "eos": false
+ },
+ {
+  "word": "geschehen",
+  "start": 13.96,
+  "end": 14.44,
+  "eos": false
+ },
+ {
+  "word": "soll",
+  "start": 14.44,
+  "end": 14.66,
+  "eos": true
+ },
+ {
+  "word": "Seit",
+  "start": 15.26,
+  "end": 15.5,
+  "eos": false
+ },
+ {
+  "word": "vier",
+  "start": 15.5,
+  "end": 15.82,
+  "eos": false
+ },
+ {
+  "word": "Tagen",
+  "start": 15.82,
+  "end": 16.2,
+  "eos": false
+ },
+ {
+  "word": "steht",
+  "start": 16.2,
+  "end": 16.44,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 16.44,
+  "end": 16.64,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 16.64,
+  "end": 16.78,
+  "eos": false
+ },
+ {
+  "word": "dieser",
+  "start": 16.78,
+  "end": 17.0,
+  "eos": false
+ },
+ {
+  "word": "Schlucht",
+  "start": 17.0,
+  "end": 17.38,
+  "eos": true
+ },
+ {
+  "word": "Fast",
+  "start": 17.92,
+  "end": 18.16,
+  "eos": false
+ },
+ {
+  "word": "ohne",
+  "start": 18.16,
+  "end": 18.44,
+  "eos": false
+ },
+ {
+  "word": "Schlaf",
+  "start": 18.44,
+  "end": 18.82,
+  "eos": true
+ },
+ {
+  "word": "Die",
+  "start": 19.44,
+  "end": 19.54,
+  "eos": false
+ },
+ {
+  "word": "Flasche",
+  "start": 19.54,
+  "end": 19.88,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 19.88,
+  "end": 20.06,
+  "eos": false
+ },
+ {
+  "word": "leer",
+  "start": 20.06,
+  "end": 20.28,
+  "eos": true
+ },
+ {
+  "word": "Am",
+  "start": 20.88,
+  "end": 21.0,
+  "eos": false
+ },
+ {
+  "word": "Mittwochabend",
+  "start": 21.0,
+  "end": 21.76,
+  "eos": false
+ },
+ {
+  "word": "nimmt",
+  "start": 21.76,
+  "end": 22.04,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 22.04,
+  "end": 22.22,
+  "eos": false
+ },
+ {
+  "word": "sein",
+  "start": 22.22,
+  "end": 22.4,
+  "eos": false
+ },
+ {
+  "word": "Messer",
+  "start": 22.4,
+  "end": 22.82,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 23.35,
+  "end": 23.46,
+  "eos": false
+ },
+ {
+  "word": "ritzt",
+  "start": 23.46,
+  "end": 23.82,
+  "eos": false
+ },
+ {
+  "word": "etwas",
+  "start": 23.82,
+  "end": 24.06,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 24.06,
+  "end": 24.28,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 24.28,
+  "end": 24.38,
+  "eos": false
+ },
+ {
+  "word": "Wand",
+  "start": 24.38,
+  "end": 24.58,
+  "eos": true
+ },
+ {
+  "word": "Seinen",
+  "start": 25.09,
+  "end": 25.42,
+  "eos": false
+ },
+ {
+  "word": "Namen",
+  "start": 25.42,
+  "end": 25.8,
+  "eos": true
+ },
+ {
+  "word": "Darüber",
+  "start": 26.24,
+  "end": 26.44,
+  "eos": false
+ },
+ {
+  "word": "den",
+  "start": 26.44,
+  "end": 26.74,
+  "eos": false
+ },
+ {
+  "word": "Monat",
+  "start": 26.74,
+  "end": 27.26,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 27.42,
+  "end": 27.46,
+  "eos": false
+ },
+ {
+  "word": "dem",
+  "start": 27.46,
+  "end": 27.58,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 27.58,
+  "end": 27.76,
+  "eos": false
+ },
+ {
+  "word": "geboren",
+  "start": 27.76,
+  "end": 28.14,
+  "eos": false
+ },
+ {
+  "word": "wurde",
+  "start": 28.14,
+  "end": 28.54,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 29.23,
+  "end": 29.32,
+  "eos": false
+ },
+ {
+  "word": "darunter",
+  "start": 29.32,
+  "end": 29.76,
+  "eos": true
+ },
+ {
+  "word": "April",
+  "start": 30.39,
+  "end": 30.7,
+  "eos": false
+ },
+ {
+  "word": "zweitausenddrei",
+  "start": 30.7,
+  "end": 31.56,
+  "eos": true
+ },
+ {
+  "word": "Der",
+  "start": 32.2,
+  "end": 32.3,
+  "eos": false
+ },
+ {
+  "word": "Monat",
+  "start": 32.3,
+  "end": 32.76,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 32.8,
+  "end": 32.88,
+  "eos": false
+ },
+ {
+  "word": "dem",
+  "start": 32.88,
+  "end": 33.0,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 33.0,
+  "end": 33.16,
+  "eos": false
+ },
+ {
+  "word": "stirbt",
+  "start": 33.16,
+  "end": 33.58,
+  "eos": true
+ },
+ {
+  "word": "Da",
+  "start": 34.15,
+  "end": 34.26,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 34.26,
+  "end": 34.44,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 34.44,
+  "end": 34.58,
+  "eos": false
+ },
+ {
+  "word": "sich",
+  "start": 34.58,
+  "end": 34.72,
+  "eos": false
+ },
+ {
+  "word": "sicher",
+  "start": 34.72,
+  "end": 35.06,
+  "eos": true
+ },
+ {
+  "word": "Es",
+  "start": 35.64,
+  "end": 35.74,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 35.74,
+  "end": 35.94,
+  "eos": false
+ },
+ {
+  "word": "elf",
+  "start": 35.94,
+  "end": 36.18,
+  "eos": false
+ },
+ {
+  "word": "Uhr",
+  "start": 36.18,
+  "end": 36.36,
+  "eos": false
+ },
+ {
+  "word": "nachts",
+  "start": 36.36,
+  "end": 36.74,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 37.44,
+  "end": 37.54,
+  "eos": false
+ },
+ {
+  "word": "wartet",
+  "start": 37.54,
+  "end": 37.86,
+  "eos": true
+ },
+ {
+  "word": "Die",
+  "start": 38.41,
+  "end": 38.5,
+  "eos": false
+ },
+ {
+  "word": "Kälte",
+  "start": 38.5,
+  "end": 38.8,
+  "eos": false
+ },
+ {
+  "word": "kommt",
+  "start": 38.8,
+  "end": 39.02,
+  "eos": true
+ },
+ {
+  "word": "Eine",
+  "start": 39.61,
+  "end": 39.78,
+  "eos": false
+ },
+ {
+  "word": "Stunde",
+  "start": 39.78,
+  "end": 40.04,
+  "eos": false
+ },
+ {
+  "word": "vergeht",
+  "start": 40.04,
+  "end": 40.58,
+  "eos": true
+ },
+ {
+  "word": "Dann",
+  "start": 41.22,
+  "end": 41.34,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 41.34,
+  "end": 41.54,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 41.54,
+  "end": 41.68,
+  "eos": false
+ },
+ {
+  "word": "April",
+  "start": 41.68,
+  "end": 41.96,
+  "eos": false
+ },
+ {
+  "word": "vorbei",
+  "start": 41.96,
+  "end": 42.3,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 43.11,
+  "end": 43.22,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 43.22,
+  "end": 43.38,
+  "eos": false
+ },
+ {
+  "word": "lebt",
+  "start": 43.38,
+  "end": 43.6,
+  "eos": false
+ },
+ {
+  "word": "noch",
+  "start": 43.6,
+  "end": 43.78,
+  "eos": true
+ }
+]

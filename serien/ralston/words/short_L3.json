@@ -1,0 +1,488 @@
+[
+ {
+  "word": "Am",
+  "start": 0.0,
+  "end": 0.14,
+  "eos": false
+ },
+ {
+  "word": "selben",
+  "start": 0.14,
+  "end": 0.48,
+  "eos": false
+ },
+ {
+  "word": "Tag",
+  "start": 0.48,
+  "end": 0.78,
+  "eos": false
+ },
+ {
+  "word": "fehlt",
+  "start": 0.78,
+  "end": 1.08,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 1.08,
+  "end": 1.24,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 1.24,
+  "end": 1.36,
+  "eos": false
+ },
+ {
+  "word": "Colorado",
+  "start": 1.36,
+  "end": 1.82,
+  "eos": false
+ },
+ {
+  "word": "bei",
+  "start": 1.82,
+  "end": 2.1,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 2.1,
+  "end": 2.22,
+  "eos": false
+ },
+ {
+  "word": "Arbeit",
+  "start": 2.22,
+  "end": 2.6,
+  "eos": true
+ },
+ {
+  "word": "Seine",
+  "start": 3.04,
+  "end": 3.26,
+  "eos": false
+ },
+ {
+  "word": "Kollegen",
+  "start": 3.26,
+  "end": 3.58,
+  "eos": false
+ },
+ {
+  "word": "schlagen",
+  "start": 3.58,
+  "end": 4.0,
+  "eos": false
+ },
+ {
+  "word": "Alarm",
+  "start": 4.0,
+  "end": 4.52,
+  "eos": true
+ },
+ {
+  "word": "Seine",
+  "start": 4.98,
+  "end": 5.2,
+  "eos": false
+ },
+ {
+  "word": "Mutter",
+  "start": 5.2,
+  "end": 5.4,
+  "eos": false
+ },
+ {
+  "word": "sucht",
+  "start": 5.4,
+  "end": 5.82,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 5.82,
+  "end": 5.92,
+  "eos": false
+ },
+ {
+  "word": "seinen",
+  "start": 5.92,
+  "end": 6.12,
+  "eos": false
+ },
+ {
+  "word": "E-Mails",
+  "start": 6.12,
+  "end": 6.56,
+  "eos": true
+ },
+ {
+  "word": "Vergeblich",
+  "start": 7.14,
+  "end": 7.7,
+  "eos": true
+ },
+ {
+  "word": "Erst",
+  "start": 8.25,
+  "end": 8.42,
+  "eos": false
+ },
+ {
+  "word": "seine",
+  "start": 8.42,
+  "end": 8.72,
+  "eos": false
+ },
+ {
+  "word": "Kreditkarte",
+  "start": 8.72,
+  "end": 9.38,
+  "eos": false
+ },
+ {
+  "word": "führt",
+  "start": 9.38,
+  "end": 9.66,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 9.66,
+  "end": 9.84,
+  "eos": false
+ },
+ {
+  "word": "Suche",
+  "start": 9.84,
+  "end": 10.16,
+  "eos": false
+ },
+ {
+  "word": "nach",
+  "start": 10.16,
+  "end": 10.28,
+  "eos": false
+ },
+ {
+  "word": "Utah",
+  "start": 10.28,
+  "end": 10.56,
+  "eos": true
+ },
+ {
+  "word": "In",
+  "start": 11.14,
+  "end": 11.24,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 11.24,
+  "end": 11.36,
+  "eos": false
+ },
+ {
+  "word": "Schlucht",
+  "start": 11.36,
+  "end": 11.74,
+  "eos": false
+ },
+ {
+  "word": "schaltet",
+  "start": 11.74,
+  "end": 12.14,
+  "eos": false
+ },
+ {
+  "word": "Aron",
+  "start": 12.14,
+  "end": 12.48,
+  "eos": false
+ },
+ {
+  "word": "seine",
+  "start": 12.48,
+  "end": 12.76,
+  "eos": false
+ },
+ {
+  "word": "Videokamera",
+  "start": 12.76,
+  "end": 13.58,
+  "eos": false
+ },
+ {
+  "word": "ein",
+  "start": 13.58,
+  "end": 13.8,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 14.35,
+  "end": 14.46,
+  "eos": false
+ },
+ {
+  "word": "verabschiedet",
+  "start": 14.46,
+  "end": 15.04,
+  "eos": false
+ },
+ {
+  "word": "sich",
+  "start": 15.04,
+  "end": 15.22,
+  "eos": false
+ },
+ {
+  "word": "von",
+  "start": 15.22,
+  "end": 15.38,
+  "eos": false
+ },
+ {
+  "word": "seinen",
+  "start": 15.38,
+  "end": 15.64,
+  "eos": false
+ },
+ {
+  "word": "Eltern",
+  "start": 15.64,
+  "end": 15.98,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 16.66,
+  "end": 16.78,
+  "eos": false
+ },
+ {
+  "word": "von",
+  "start": 16.78,
+  "end": 16.96,
+  "eos": false
+ },
+ {
+  "word": "seiner",
+  "start": 16.96,
+  "end": 17.18,
+  "eos": false
+ },
+ {
+  "word": "Schwester",
+  "start": 17.18,
+  "end": 17.6,
+  "eos": true
+ },
+ {
+  "word": "Am",
+  "start": 18.23,
+  "end": 18.38,
+  "eos": false
+ },
+ {
+  "word": "Mittwochabend",
+  "start": 18.38,
+  "end": 19.08,
+  "eos": false
+ },
+ {
+  "word": "ritzt",
+  "start": 19.08,
+  "end": 19.42,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 19.42,
+  "end": 19.52,
+  "eos": false
+ },
+ {
+  "word": "seinen",
+  "start": 19.52,
+  "end": 19.7,
+  "eos": false
+ },
+ {
+  "word": "Namen",
+  "start": 19.7,
+  "end": 20.12,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 20.12,
+  "end": 20.3,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 20.3,
+  "end": 20.42,
+  "eos": false
+ },
+ {
+  "word": "Wand",
+  "start": 20.42,
+  "end": 20.62,
+  "eos": true
+ },
+ {
+  "word": "Darunter",
+  "start": 21.09,
+  "end": 21.46,
+  "eos": true
+ },
+ {
+  "word": "April",
+  "start": 22.05,
+  "end": 22.36,
+  "eos": false
+ },
+ {
+  "word": "zweitausenddrei",
+  "start": 22.36,
+  "end": 23.14,
+  "eos": true
+ },
+ {
+  "word": "Der",
+  "start": 23.68,
+  "end": 23.78,
+  "eos": false
+ },
+ {
+  "word": "Monat",
+  "start": 23.78,
+  "end": 24.22,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 24.34,
+  "end": 24.36,
+  "eos": false
+ },
+ {
+  "word": "dem",
+  "start": 24.36,
+  "end": 24.46,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 24.46,
+  "end": 24.62,
+  "eos": false
+ },
+ {
+  "word": "stirbt",
+  "start": 24.62,
+  "end": 25.0,
+  "eos": true
+ },
+ {
+  "word": "Da",
+  "start": 25.52,
+  "end": 25.62,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 25.62,
+  "end": 25.8,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 25.8,
+  "end": 25.92,
+  "eos": false
+ },
+ {
+  "word": "sich",
+  "start": 25.92,
+  "end": 26.06,
+  "eos": false
+ },
+ {
+  "word": "sicher",
+  "start": 26.06,
+  "end": 26.4,
+  "eos": true
+ },
+ {
+  "word": "Es",
+  "start": 26.95,
+  "end": 27.06,
+  "eos": false
+ },
+ {
+  "word": "wird",
+  "start": 27.06,
+  "end": 27.24,
+  "eos": false
+ },
+ {
+  "word": "Mitternacht",
+  "start": 27.24,
+  "end": 27.78,
+  "eos": true
+ },
+ {
+  "word": "Der",
+  "start": 28.15,
+  "end": 28.22,
+  "eos": false
+ },
+ {
+  "word": "April",
+  "start": 28.22,
+  "end": 28.52,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 28.52,
+  "end": 28.72,
+  "eos": false
+ },
+ {
+  "word": "vorbei",
+  "start": 28.72,
+  "end": 29.0,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 29.7,
+  "end": 29.78,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 29.78,
+  "end": 29.950000000000003,
+  "eos": false
+ },
+ {
+  "word": "lebt",
+  "start": 29.950000000000003,
+  "end": 30.12,
+  "eos": false
+ },
+ {
+  "word": "noch",
+  "start": 30.12,
+  "end": 30.38,
+  "eos": true
+ }
+]

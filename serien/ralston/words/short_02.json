@@ -1,0 +1,728 @@
+[
+ {
+  "word": "Ein",
+  "start": 0.0,
+  "end": 0.16,
+  "eos": false
+ },
+ {
+  "word": "Taschenmesser",
+  "start": 0.16,
+  "end": 0.78,
+  "eos": false
+ },
+ {
+  "word": "gegen",
+  "start": 0.78,
+  "end": 1.0,
+  "eos": false
+ },
+ {
+  "word": "dreihundertsechzig",
+  "start": 1.0,
+  "end": 1.76,
+  "eos": false
+ },
+ {
+  "word": "Kilo",
+  "start": 1.76,
+  "end": 2.36,
+  "eos": false
+ },
+ {
+  "word": "Fels",
+  "start": 2.36,
+  "end": 2.64,
+  "eos": true
+ },
+ {
+  "word": "Dahinter",
+  "start": 3.11,
+  "end": 3.44,
+  "eos": false
+ },
+ {
+  "word": "klemmt",
+  "start": 3.44,
+  "end": 3.9,
+  "eos": false
+ },
+ {
+  "word": "Aron",
+  "start": 3.9,
+  "end": 4.12,
+  "eos": false
+ },
+ {
+  "word": "Ralstons",
+  "start": 4.12,
+  "end": 4.66,
+  "eos": false
+ },
+ {
+  "word": "rechte",
+  "start": 4.66,
+  "end": 5.06,
+  "eos": false
+ },
+ {
+  "word": "Hand",
+  "start": 5.06,
+  "end": 5.34,
+  "eos": true
+ },
+ {
+  "word": "Das",
+  "start": 5.84,
+  "end": 6.0,
+  "eos": false
+ },
+ {
+  "word": "Messer",
+  "start": 6.0,
+  "end": 6.32,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 6.32,
+  "end": 6.44,
+  "eos": false
+ },
+ {
+  "word": "billig",
+  "start": 6.44,
+  "end": 6.82,
+  "eos": true
+ },
+ {
+  "word": "Wohl",
+  "start": 7.23,
+  "end": 7.38,
+  "eos": false
+ },
+ {
+  "word": "eine",
+  "start": 7.38,
+  "end": 7.6,
+  "eos": false
+ },
+ {
+  "word": "Gratisbeigabe",
+  "start": 7.6,
+  "end": 8.44,
+  "eos": false
+ },
+ {
+  "word": "zu",
+  "start": 8.44,
+  "end": 8.62,
+  "eos": false
+ },
+ {
+  "word": "einer",
+  "start": 8.62,
+  "end": 8.78,
+  "eos": false
+ },
+ {
+  "word": "Taschenlampe",
+  "start": 8.78,
+  "end": 9.4,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 9.81,
+  "end": 9.92,
+  "eos": false
+ },
+ {
+  "word": "hackt",
+  "start": 9.92,
+  "end": 10.22,
+  "eos": true
+ },
+ {
+  "word": "Stunde",
+  "start": 10.46,
+  "end": 10.72,
+  "eos": false
+ },
+ {
+  "word": "um",
+  "start": 10.72,
+  "end": 10.88,
+  "eos": false
+ },
+ {
+  "word": "Stunde",
+  "start": 10.88,
+  "end": 11.2,
+  "eos": true
+ },
+ {
+  "word": "Bis",
+  "start": 11.57,
+  "end": 11.68,
+  "eos": false
+ },
+ {
+  "word": "tief",
+  "start": 11.68,
+  "end": 11.94,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 11.94,
+  "end": 12.1,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 12.1,
+  "end": 12.2,
+  "eos": false
+ },
+ {
+  "word": "Nacht",
+  "start": 12.2,
+  "end": 12.44,
+  "eos": true
+ },
+ {
+  "word": "Was",
+  "start": 12.96,
+  "end": 13.1,
+  "eos": false
+ },
+ {
+  "word": "dabei",
+  "start": 13.1,
+  "end": 13.34,
+  "eos": false
+ },
+ {
+  "word": "herauskommt",
+  "start": 13.34,
+  "end": 13.9,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 13.9,
+  "end": 14.1,
+  "eos": false
+ },
+ {
+  "word": "Staub",
+  "start": 14.1,
+  "end": 14.39,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 15.03,
+  "end": 15.12,
+  "eos": false
+ },
+ {
+  "word": "kann",
+  "start": 15.12,
+  "end": 15.28,
+  "eos": false
+ },
+ {
+  "word": "kaum",
+  "start": 15.28,
+  "end": 15.5,
+  "eos": false
+ },
+ {
+  "word": "noch",
+  "start": 15.5,
+  "end": 15.68,
+  "eos": false
+ },
+ {
+  "word": "stehen",
+  "start": 15.68,
+  "end": 16.0,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 16.64,
+  "end": 16.72,
+  "eos": false
+ },
+ {
+  "word": "braucht",
+  "start": 16.72,
+  "end": 16.98,
+  "eos": false
+ },
+ {
+  "word": "einen",
+  "start": 16.98,
+  "end": 17.2,
+  "eos": false
+ },
+ {
+  "word": "Sitz",
+  "start": 17.2,
+  "end": 17.52,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 17.96,
+  "end": 18.04,
+  "eos": false
+ },
+ {
+  "word": "hat",
+  "start": 18.04,
+  "end": 18.18,
+  "eos": false
+ },
+ {
+  "word": "ein",
+  "start": 18.18,
+  "end": 18.32,
+  "eos": false
+ },
+ {
+  "word": "Kletterseil",
+  "start": 18.32,
+  "end": 18.96,
+  "eos": true
+ },
+ {
+  "word": "Mit",
+  "start": 19.42,
+  "end": 19.52,
+  "eos": false
+ },
+ {
+  "word": "einer",
+  "start": 19.52,
+  "end": 19.74,
+  "eos": false
+ },
+ {
+  "word": "Hand",
+  "start": 19.74,
+  "end": 19.98,
+  "eos": false
+ },
+ {
+  "word": "wirft",
+  "start": 19.98,
+  "end": 20.24,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 20.24,
+  "end": 20.32,
+  "eos": false
+ },
+ {
+  "word": "es",
+  "start": 20.32,
+  "end": 20.44,
+  "eos": false
+ },
+ {
+  "word": "nach",
+  "start": 20.44,
+  "end": 20.6,
+  "eos": false
+ },
+ {
+  "word": "oben",
+  "start": 20.6,
+  "end": 20.82,
+  "eos": true
+ },
+ {
+  "word": "Es",
+  "start": 21.65,
+  "end": 21.76,
+  "eos": false
+ },
+ {
+  "word": "fällt",
+  "start": 21.76,
+  "end": 21.94,
+  "eos": false
+ },
+ {
+  "word": "herunter",
+  "start": 21.94,
+  "end": 22.32,
+  "eos": true
+ },
+ {
+  "word": "Noch",
+  "start": 22.83,
+  "end": 22.98,
+  "eos": false
+ },
+ {
+  "word": "einmal",
+  "start": 22.98,
+  "end": 23.32,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 23.79,
+  "end": 23.9,
+  "eos": false
+ },
+ {
+  "word": "noch",
+  "start": 23.9,
+  "end": 24.12,
+  "eos": false
+ },
+ {
+  "word": "einmal",
+  "start": 24.12,
+  "end": 24.38,
+  "eos": true
+ },
+ {
+  "word": "Über",
+  "start": 25.24,
+  "end": 25.36,
+  "eos": false
+ },
+ {
+  "word": "ein",
+  "start": 25.36,
+  "end": 25.52,
+  "eos": false
+ },
+ {
+  "word": "Dutzend",
+  "start": 25.52,
+  "end": 25.810000000000002,
+  "eos": false
+ },
+ {
+  "word": "Mal",
+  "start": 25.810000000000002,
+  "end": 26.1,
+  "eos": true
+ },
+ {
+  "word": "Dann",
+  "start": 26.74,
+  "end": 26.88,
+  "eos": false
+ },
+ {
+  "word": "hält",
+  "start": 26.88,
+  "end": 27.06,
+  "eos": false
+ },
+ {
+  "word": "es",
+  "start": 27.06,
+  "end": 27.28,
+  "eos": true
+ },
+ {
+  "word": "Zum",
+  "start": 28.07,
+  "end": 28.18,
+  "eos": false
+ },
+ {
+  "word": "ersten",
+  "start": 28.18,
+  "end": 28.48,
+  "eos": false
+ },
+ {
+  "word": "Mal",
+  "start": 28.48,
+  "end": 28.72,
+  "eos": false
+ },
+ {
+  "word": "kann",
+  "start": 28.72,
+  "end": 28.9,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 28.9,
+  "end": 28.98,
+  "eos": false
+ },
+ {
+  "word": "sich",
+  "start": 28.98,
+  "end": 29.1,
+  "eos": false
+ },
+ {
+  "word": "setzen",
+  "start": 29.1,
+  "end": 29.44,
+  "eos": true
+ },
+ {
+  "word": "Am",
+  "start": 29.98,
+  "end": 30.08,
+  "eos": false
+ },
+ {
+  "word": "nächsten",
+  "start": 30.08,
+  "end": 30.32,
+  "eos": false
+ },
+ {
+  "word": "Tag",
+  "start": 30.32,
+  "end": 30.7,
+  "eos": false
+ },
+ {
+  "word": "baut",
+  "start": 30.7,
+  "end": 31.04,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 31.04,
+  "end": 31.12,
+  "eos": false
+ },
+ {
+  "word": "aus",
+  "start": 31.12,
+  "end": 31.32,
+  "eos": false
+ },
+ {
+  "word": "dem",
+  "start": 31.32,
+  "end": 31.46,
+  "eos": false
+ },
+ {
+  "word": "Seil",
+  "start": 31.46,
+  "end": 31.8,
+  "eos": false
+ },
+ {
+  "word": "einen",
+  "start": 31.8,
+  "end": 32.0,
+  "eos": false
+ },
+ {
+  "word": "Flaschenzug",
+  "start": 32.0,
+  "end": 32.64,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 33.06,
+  "end": 33.16,
+  "eos": false
+ },
+ {
+  "word": "zieht",
+  "start": 33.16,
+  "end": 33.48,
+  "eos": false
+ },
+ {
+  "word": "mit",
+  "start": 33.48,
+  "end": 33.6,
+  "eos": false
+ },
+ {
+  "word": "allem",
+  "start": 33.6,
+  "end": 33.84,
+  "eos": false
+ },
+ {
+  "word": "was",
+  "start": 33.86,
+  "end": 34.04,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 34.04,
+  "end": 34.18,
+  "eos": false
+ },
+ {
+  "word": "hat",
+  "start": 34.18,
+  "end": 34.42,
+  "eos": true
+ },
+ {
+  "word": "Der",
+  "start": 35.13,
+  "end": 35.22,
+  "eos": false
+ },
+ {
+  "word": "Stein",
+  "start": 35.22,
+  "end": 35.52,
+  "eos": false
+ },
+ {
+  "word": "rührt",
+  "start": 35.52,
+  "end": 35.88,
+  "eos": false
+ },
+ {
+  "word": "sich",
+  "start": 35.88,
+  "end": 36.04,
+  "eos": false
+ },
+ {
+  "word": "nicht",
+  "start": 36.04,
+  "end": 36.28,
+  "eos": true
+ },
+ {
+  "word": "Dann",
+  "start": 36.92,
+  "end": 37.06,
+  "eos": false
+ },
+ {
+  "word": "hört",
+  "start": 37.06,
+  "end": 37.26,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 37.26,
+  "end": 37.4,
+  "eos": false
+ },
+ {
+  "word": "Stimmen",
+  "start": 37.4,
+  "end": 37.78,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 38.58,
+  "end": 38.66,
+  "eos": false
+ },
+ {
+  "word": "schreit",
+  "start": 38.66,
+  "end": 39.0,
+  "eos": false
+ },
+ {
+  "word": "um",
+  "start": 39.0,
+  "end": 39.1,
+  "eos": false
+ },
+ {
+  "word": "Hilfe",
+  "start": 39.1,
+  "end": 39.38,
+  "eos": true
+ },
+ {
+  "word": "Keine",
+  "start": 40.08,
+  "end": 40.38,
+  "eos": false
+ },
+ {
+  "word": "Antwort",
+  "start": 40.38,
+  "end": 40.72,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 41.6,
+  "end": 41.68,
+  "eos": false
+ },
+ {
+  "word": "lauscht",
+  "start": 41.68,
+  "end": 42.14,
+  "eos": true
+ },
+ {
+  "word": "Etwas",
+  "start": 42.72,
+  "end": 43.02,
+  "eos": false
+ },
+ {
+  "word": "raschelt",
+  "start": 43.02,
+  "end": 43.46,
+  "eos": true
+ },
+ {
+  "word": "Es",
+  "start": 44.12,
+  "end": 44.22,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 44.22,
+  "end": 44.36,
+  "eos": false
+ },
+ {
+  "word": "nur",
+  "start": 44.36,
+  "end": 44.52,
+  "eos": false
+ },
+ {
+  "word": "eine",
+  "start": 44.52,
+  "end": 44.72,
+  "eos": false
+ },
+ {
+  "word": "Ratte",
+  "start": 44.72,
+  "end": 45.06,
+  "eos": true
+ }
+]

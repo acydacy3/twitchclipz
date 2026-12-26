@@ -1,0 +1,638 @@
+[
+ {
+  "word": "Aber",
+  "start": 0.0,
+  "end": 0.22,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 0.22,
+  "end": 0.4,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 0.4,
+  "end": 0.58,
+  "eos": false
+ },
+ {
+  "word": "noch",
+  "start": 0.58,
+  "end": 0.78,
+  "eos": false
+ },
+ {
+  "word": "immer",
+  "start": 0.78,
+  "end": 1.04,
+  "eos": false
+ },
+ {
+  "word": "mitten",
+  "start": 1.04,
+  "end": 1.38,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 1.38,
+  "end": 1.52,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 1.52,
+  "end": 1.64,
+  "eos": false
+ },
+ {
+  "word": "Wüste",
+  "start": 1.64,
+  "end": 1.98,
+  "eos": true
+ },
+ {
+  "word": "Vor",
+  "start": 2.45,
+  "end": 2.66,
+  "eos": false
+ },
+ {
+  "word": "ihm",
+  "start": 2.66,
+  "end": 2.84,
+  "eos": false
+ },
+ {
+  "word": "geht",
+  "start": 2.84,
+  "end": 3.04,
+  "eos": false
+ },
+ {
+  "word": "es",
+  "start": 3.04,
+  "end": 3.2,
+  "eos": false
+ },
+ {
+  "word": "zwanzig",
+  "start": 3.2,
+  "end": 3.56,
+  "eos": false
+ },
+ {
+  "word": "Meter",
+  "start": 3.56,
+  "end": 3.92,
+  "eos": false
+ },
+ {
+  "word": "senkrecht",
+  "start": 3.92,
+  "end": 4.5,
+  "eos": false
+ },
+ {
+  "word": "hinunter",
+  "start": 4.5,
+  "end": 4.86,
+  "eos": true
+ },
+ {
+  "word": "Mit",
+  "start": 5.32,
+  "end": 5.44,
+  "eos": false
+ },
+ {
+  "word": "einer",
+  "start": 5.44,
+  "end": 5.68,
+  "eos": false
+ },
+ {
+  "word": "Hand",
+  "start": 5.68,
+  "end": 5.94,
+  "eos": false
+ },
+ {
+  "word": "seilt",
+  "start": 5.94,
+  "end": 6.24,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 6.24,
+  "end": 6.34,
+  "eos": false
+ },
+ {
+  "word": "sich",
+  "start": 6.34,
+  "end": 6.48,
+  "eos": false
+ },
+ {
+  "word": "ab",
+  "start": 6.48,
+  "end": 6.68,
+  "eos": true
+ },
+ {
+  "word": "Unten",
+  "start": 7.18,
+  "end": 7.42,
+  "eos": false
+ },
+ {
+  "word": "trinkt",
+  "start": 7.42,
+  "end": 7.78,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 7.78,
+  "end": 7.82,
+  "eos": false
+ },
+ {
+  "word": "aus",
+  "start": 7.82,
+  "end": 8.0,
+  "eos": false
+ },
+ {
+  "word": "einer",
+  "start": 8.0,
+  "end": 8.2,
+  "eos": false
+ },
+ {
+  "word": "Pfütze",
+  "start": 8.2,
+  "end": 8.6,
+  "eos": true
+ },
+ {
+  "word": "Dann",
+  "start": 9.1,
+  "end": 9.26,
+  "eos": false
+ },
+ {
+  "word": "läuft",
+  "start": 9.26,
+  "end": 9.52,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 9.52,
+  "end": 9.8,
+  "eos": true
+ },
+ {
+  "word": "Kilometerweit",
+  "start": 10.3,
+  "end": 10.98,
+  "eos": true
+ },
+ {
+  "word": "Durch",
+  "start": 11.49,
+  "end": 11.6,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 11.6,
+  "end": 11.78,
+  "eos": false
+ },
+ {
+  "word": "Mittagssonne",
+  "start": 11.78,
+  "end": 12.28,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 12.92,
+  "end": 13.02,
+  "eos": false
+ },
+ {
+  "word": "trifft",
+  "start": 13.02,
+  "end": 13.34,
+  "eos": false
+ },
+ {
+  "word": "eine",
+  "start": 13.34,
+  "end": 13.54,
+  "eos": false
+ },
+ {
+  "word": "Familie",
+  "start": 13.54,
+  "end": 14.02,
+  "eos": false
+ },
+ {
+  "word": "aus",
+  "start": 14.02,
+  "end": 14.32,
+  "eos": false
+ },
+ {
+  "word": "den",
+  "start": 14.32,
+  "end": 14.48,
+  "eos": false
+ },
+ {
+  "word": "Niederlanden",
+  "start": 14.48,
+  "end": 15.18,
+  "eos": true
+ },
+ {
+  "word": "Sie",
+  "start": 15.72,
+  "end": 15.86,
+  "eos": false
+ },
+ {
+  "word": "gibt",
+  "start": 15.86,
+  "end": 16.06,
+  "eos": false
+ },
+ {
+  "word": "ihm",
+  "start": 16.06,
+  "end": 16.24,
+  "eos": false
+ },
+ {
+  "word": "Wasser",
+  "start": 16.24,
+  "end": 16.58,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 17.27,
+  "end": 17.36,
+  "eos": false
+ },
+ {
+  "word": "zwei",
+  "start": 17.36,
+  "end": 17.62,
+  "eos": false
+ },
+ {
+  "word": "Kekse",
+  "start": 17.62,
+  "end": 18.12,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 18.67,
+  "end": 18.74,
+  "eos": false
+ },
+ {
+  "word": "dann",
+  "start": 18.74,
+  "end": 18.96,
+  "eos": false
+ },
+ {
+  "word": "kommt",
+  "start": 18.96,
+  "end": 19.24,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 19.24,
+  "end": 19.4,
+  "eos": false
+ },
+ {
+  "word": "Hubschrauber",
+  "start": 19.4,
+  "end": 19.92,
+  "eos": true
+ },
+ {
+  "word": "Zwei",
+  "start": 20.64,
+  "end": 20.9,
+  "eos": false
+ },
+ {
+  "word": "Stunden",
+  "start": 20.9,
+  "end": 21.2,
+  "eos": false
+ },
+ {
+  "word": "lang",
+  "start": 21.2,
+  "end": 21.5,
+  "eos": false
+ },
+ {
+  "word": "hat",
+  "start": 21.5,
+  "end": 21.72,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 21.72,
+  "end": 21.82,
+  "eos": false
+ },
+ {
+  "word": "ihn",
+  "start": 21.82,
+  "end": 21.96,
+  "eos": false
+ },
+ {
+  "word": "gesucht",
+  "start": 21.96,
+  "end": 22.32,
+  "eos": true
+ },
+ {
+  "word": "Später",
+  "start": 22.94,
+  "end": 23.22,
+  "eos": false
+ },
+ {
+  "word": "kommen",
+  "start": 23.22,
+  "end": 23.6,
+  "eos": false
+ },
+ {
+  "word": "dreizehn",
+  "start": 23.6,
+  "end": 24.1,
+  "eos": false
+ },
+ {
+  "word": "Männer",
+  "start": 24.1,
+  "end": 24.4,
+  "eos": false
+ },
+ {
+  "word": "zu",
+  "start": 24.4,
+  "end": 24.68,
+  "eos": false
+ },
+ {
+  "word": "diesem",
+  "start": 24.68,
+  "end": 24.9,
+  "eos": false
+ },
+ {
+  "word": "Stein",
+  "start": 24.9,
+  "end": 25.2,
+  "eos": false
+ },
+ {
+  "word": "zurück",
+  "start": 25.2,
+  "end": 25.52,
+  "eos": true
+ },
+ {
+  "word": "Mit",
+  "start": 26.1,
+  "end": 26.2,
+  "eos": false
+ },
+ {
+  "word": "Seilen",
+  "start": 26.2,
+  "end": 26.64,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 27.03,
+  "end": 27.12,
+  "eos": false
+ },
+ {
+  "word": "einer",
+  "start": 27.12,
+  "end": 27.38,
+  "eos": false
+ },
+ {
+  "word": "Winde",
+  "start": 27.38,
+  "end": 27.71,
+  "eos": true
+ },
+ {
+  "word": "Erst",
+  "start": 28.26,
+  "end": 28.28,
+  "eos": false
+ },
+ {
+  "word": "dann",
+  "start": 28.28,
+  "end": 28.66,
+  "eos": false
+ },
+ {
+  "word": "gibt",
+  "start": 28.66,
+  "end": 28.94,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 28.94,
+  "end": 29.14,
+  "eos": false
+ },
+ {
+  "word": "nach",
+  "start": 29.14,
+  "end": 29.46,
+  "eos": true
+ },
+ {
+  "word": "Zwei",
+  "start": 30.2,
+  "end": 30.4,
+  "eos": false
+ },
+ {
+  "word": "Jahre",
+  "start": 30.4,
+  "end": 30.6,
+  "eos": false
+ },
+ {
+  "word": "später",
+  "start": 30.6,
+  "end": 30.98,
+  "eos": false
+ },
+ {
+  "word": "hat",
+  "start": 30.98,
+  "end": 31.22,
+  "eos": false
+ },
+ {
+  "word": "Aron",
+  "start": 31.22,
+  "end": 31.54,
+  "eos": false
+ },
+ {
+  "word": "alle",
+  "start": 31.54,
+  "end": 31.86,
+  "eos": false
+ },
+ {
+  "word": "höchsten",
+  "start": 31.86,
+  "end": 32.32,
+  "eos": false
+ },
+ {
+  "word": "Berge",
+  "start": 32.32,
+  "end": 32.68,
+  "eos": false
+ },
+ {
+  "word": "Colorados",
+  "start": 32.68,
+  "end": 33.4,
+  "eos": false
+ },
+ {
+  "word": "bestiegen",
+  "start": 33.4,
+  "end": 33.8,
+  "eos": true
+ },
+ {
+  "word": "Im",
+  "start": 34.4,
+  "end": 34.54,
+  "eos": false
+ },
+ {
+  "word": "Winter",
+  "start": 34.54,
+  "end": 34.88,
+  "eos": true
+ },
+ {
+  "word": "Allein",
+  "start": 35.69,
+  "end": 36.09,
+  "eos": true
+ },
+ {
+  "word": "Als",
+  "start": 36.7,
+  "end": 36.84,
+  "eos": false
+ },
+ {
+  "word": "Erster",
+  "start": 36.84,
+  "end": 37.26,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 37.97,
+  "end": 38.04,
+  "eos": false
+ },
+ {
+  "word": "zweitausendzehn",
+  "start": 38.04,
+  "end": 38.78,
+  "eos": false
+ },
+ {
+  "word": "wird",
+  "start": 38.78,
+  "end": 39.06,
+  "eos": false
+ },
+ {
+  "word": "Aron",
+  "start": 39.06,
+  "end": 39.46666666666667,
+  "eos": false
+ },
+ {
+  "word": "Ralston",
+  "start": 39.46666666666667,
+  "end": 39.873333333333335,
+  "eos": false
+ },
+ {
+  "word": "Vater",
+  "start": 39.873333333333335,
+  "end": 40.28,
+  "eos": true
+ },
+ {
+  "word": "Es",
+  "start": 41.05,
+  "end": 41.16,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 41.16,
+  "end": 41.32,
+  "eos": false
+ },
+ {
+  "word": "ein",
+  "start": 41.32,
+  "end": 41.48,
+  "eos": false
+ },
+ {
+  "word": "Junge",
+  "start": 41.48,
+  "end": 41.8,
+  "eos": true
+ }
+]

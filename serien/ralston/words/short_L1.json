@@ -1,0 +1,644 @@
+[
+ {
+  "word": "Fast",
+  "start": 0.0,
+  "end": 0.22,
+  "eos": false
+ },
+ {
+  "word": "fünf",
+  "start": 0.22,
+  "end": 0.48,
+  "eos": false
+ },
+ {
+  "word": "Tage",
+  "start": 0.48,
+  "end": 0.78,
+  "eos": false
+ },
+ {
+  "word": "lang",
+  "start": 0.78,
+  "end": 1.12,
+  "eos": false
+ },
+ {
+  "word": "steht",
+  "start": 1.12,
+  "end": 1.36,
+  "eos": false
+ },
+ {
+  "word": "dieser",
+  "start": 1.36,
+  "end": 1.68,
+  "eos": false
+ },
+ {
+  "word": "Mann",
+  "start": 1.68,
+  "end": 1.9,
+  "eos": false
+ },
+ {
+  "word": "an",
+  "start": 1.9,
+  "end": 2.1,
+  "eos": false
+ },
+ {
+  "word": "derselben",
+  "start": 2.1,
+  "end": 2.52,
+  "eos": false
+ },
+ {
+  "word": "Stelle",
+  "start": 2.52,
+  "end": 2.84,
+  "eos": true
+ },
+ {
+  "word": "Seine",
+  "start": 3.31,
+  "end": 3.58,
+  "eos": false
+ },
+ {
+  "word": "rechte",
+  "start": 3.58,
+  "end": 3.9,
+  "eos": false
+ },
+ {
+  "word": "Hand",
+  "start": 3.9,
+  "end": 4.16,
+  "eos": false
+ },
+ {
+  "word": "klemmt",
+  "start": 4.16,
+  "end": 4.58,
+  "eos": false
+ },
+ {
+  "word": "hinter",
+  "start": 4.58,
+  "end": 4.76,
+  "eos": false
+ },
+ {
+  "word": "einem",
+  "start": 4.76,
+  "end": 5.02,
+  "eos": false
+ },
+ {
+  "word": "Felsen",
+  "start": 5.02,
+  "end": 5.53,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 5.94,
+  "end": 6.06,
+  "eos": false
+ },
+ {
+  "word": "niemand",
+  "start": 6.06,
+  "end": 6.32,
+  "eos": false
+ },
+ {
+  "word": "weiß",
+  "start": 6.32,
+  "end": 6.66,
+  "eos": false
+ },
+ {
+  "word": "wo",
+  "start": 6.9,
+  "end": 6.98,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 6.98,
+  "end": 7.14,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 7.14,
+  "end": 7.4,
+  "eos": true
+ },
+ {
+  "word": "April",
+  "start": 7.96,
+  "end": 8.26,
+  "eos": false
+ },
+ {
+  "word": "zweitausenddrei",
+  "start": 8.26,
+  "end": 9.1,
+  "eos": true
+ },
+ {
+  "word": "Eine",
+  "start": 9.98,
+  "end": 10.16,
+  "eos": false
+ },
+ {
+  "word": "Schlucht",
+  "start": 10.16,
+  "end": 10.48,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 10.48,
+  "end": 10.68,
+  "eos": false
+ },
+ {
+  "word": "Utah",
+  "start": 10.68,
+  "end": 10.96,
+  "eos": true
+ },
+ {
+  "word": "Aron",
+  "start": 11.78,
+  "end": 12.04,
+  "eos": false
+ },
+ {
+  "word": "Ralston",
+  "start": 12.04,
+  "end": 12.52,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 12.52,
+  "end": 12.76,
+  "eos": false
+ },
+ {
+  "word": "siebenundzwanzig",
+  "start": 12.76,
+  "end": 13.38,
+  "eos": true
+ },
+ {
+  "word": "Erst",
+  "start": 13.8,
+  "end": 14.04,
+  "eos": false
+ },
+ {
+  "word": "läuft",
+  "start": 14.04,
+  "end": 14.3,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 14.3,
+  "end": 14.52,
+  "eos": false
+ },
+ {
+  "word": "mit",
+  "start": 14.52,
+  "end": 14.64,
+  "eos": false
+ },
+ {
+  "word": "zwei",
+  "start": 14.64,
+  "end": 14.88,
+  "eos": false
+ },
+ {
+  "word": "Wanderinnen",
+  "start": 14.88,
+  "end": 15.42,
+  "eos": true
+ },
+ {
+  "word": "Dann",
+  "start": 16.08,
+  "end": 16.22,
+  "eos": false
+ },
+ {
+  "word": "geht",
+  "start": 16.22,
+  "end": 16.4,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 16.4,
+  "end": 16.58,
+  "eos": false
+ },
+ {
+  "word": "allein",
+  "start": 16.58,
+  "end": 16.82,
+  "eos": false
+ },
+ {
+  "word": "weiter",
+  "start": 16.82,
+  "end": 17.18,
+  "eos": true
+ },
+ {
+  "word": "Zwischen",
+  "start": 17.74,
+  "end": 18.02,
+  "eos": false
+ },
+ {
+  "word": "den",
+  "start": 18.02,
+  "end": 18.16,
+  "eos": false
+ },
+ {
+  "word": "Wänden",
+  "start": 18.16,
+  "end": 18.54,
+  "eos": false
+ },
+ {
+  "word": "steckt",
+  "start": 18.54,
+  "end": 18.82,
+  "eos": false
+ },
+ {
+  "word": "ein",
+  "start": 18.82,
+  "end": 19.0,
+  "eos": false
+ },
+ {
+  "word": "Felsbrocken",
+  "start": 19.0,
+  "end": 19.58,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 19.92,
+  "end": 20.04,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 20.04,
+  "end": 20.16,
+  "eos": false
+ },
+ {
+  "word": "löst",
+  "start": 20.16,
+  "end": 20.42,
+  "eos": false
+ },
+ {
+  "word": "sich",
+  "start": 20.42,
+  "end": 20.66,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 21.17,
+  "end": 21.26,
+  "eos": false
+ },
+ {
+  "word": "reißt",
+  "start": 21.26,
+  "end": 21.52,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 21.52,
+  "end": 21.66,
+  "eos": false
+ },
+ {
+  "word": "Hände",
+  "start": 21.66,
+  "end": 21.84,
+  "eos": false
+ },
+ {
+  "word": "hoch",
+  "start": 21.84,
+  "end": 22.08,
+  "eos": true
+ },
+ {
+  "word": "Zu",
+  "start": 22.6,
+  "end": 22.72,
+  "eos": false
+ },
+ {
+  "word": "spät",
+  "start": 22.72,
+  "end": 23.06,
+  "eos": true
+ },
+ {
+  "word": "Der",
+  "start": 23.61,
+  "end": 23.72,
+  "eos": false
+ },
+ {
+  "word": "Stein",
+  "start": 23.72,
+  "end": 24.0,
+  "eos": false
+ },
+ {
+  "word": "trifft",
+  "start": 24.0,
+  "end": 24.34,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 24.34,
+  "end": 24.46,
+  "eos": false
+ },
+ {
+  "word": "linke",
+  "start": 24.46,
+  "end": 24.7,
+  "eos": false
+ },
+ {
+  "word": "Hand",
+  "start": 24.7,
+  "end": 24.9,
+  "eos": true
+ },
+ {
+  "word": "Dann",
+  "start": 25.33,
+  "end": 25.46,
+  "eos": false
+ },
+ {
+  "word": "klemmt",
+  "start": 25.46,
+  "end": 25.8,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 25.8,
+  "end": 25.86,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 25.86,
+  "end": 26.0,
+  "eos": false
+ },
+ {
+  "word": "rechte",
+  "start": 26.0,
+  "end": 26.26,
+  "eos": false
+ },
+ {
+  "word": "ein",
+  "start": 26.26,
+  "end": 26.48,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 27.09,
+  "end": 27.22,
+  "eos": false
+ },
+ {
+  "word": "zieht",
+  "start": 27.22,
+  "end": 27.62,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 28.37,
+  "end": 28.46,
+  "eos": false
+ },
+ {
+  "word": "drückt",
+  "start": 28.46,
+  "end": 28.76,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 29.77,
+  "end": 29.86,
+  "eos": false
+ },
+ {
+  "word": "wirft",
+  "start": 29.86,
+  "end": 30.16,
+  "eos": false
+ },
+ {
+  "word": "sich",
+  "start": 30.16,
+  "end": 30.32,
+  "eos": false
+ },
+ {
+  "word": "dagegen",
+  "start": 30.32,
+  "end": 30.76,
+  "eos": true
+ },
+ {
+  "word": "Dreihundertsechzig",
+  "start": 31.14,
+  "end": 31.58,
+  "eos": false
+ },
+ {
+  "word": "Kilo",
+  "start": 31.58,
+  "end": 32.3,
+  "eos": true
+ },
+ {
+  "word": "Der",
+  "start": 32.91,
+  "end": 33.0,
+  "eos": false
+ },
+ {
+  "word": "Stein",
+  "start": 33.0,
+  "end": 33.34,
+  "eos": false
+ },
+ {
+  "word": "gibt",
+  "start": 33.34,
+  "end": 33.56,
+  "eos": false
+ },
+ {
+  "word": "ihn",
+  "start": 33.56,
+  "end": 33.74,
+  "eos": false
+ },
+ {
+  "word": "nicht",
+  "start": 33.74,
+  "end": 33.9,
+  "eos": false
+ },
+ {
+  "word": "frei",
+  "start": 33.9,
+  "end": 34.22,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 34.8,
+  "end": 34.88,
+  "eos": false
+ },
+ {
+  "word": "hat",
+  "start": 34.88,
+  "end": 35.06,
+  "eos": false
+ },
+ {
+  "word": "noch",
+  "start": 35.06,
+  "end": 35.18,
+  "eos": false
+ },
+ {
+  "word": "einen",
+  "start": 35.18,
+  "end": 35.38,
+  "eos": false
+ },
+ {
+  "word": "Liter",
+  "start": 35.38,
+  "end": 35.6,
+  "eos": false
+ },
+ {
+  "word": "Wasser",
+  "start": 35.6,
+  "end": 36.0,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 36.51,
+  "end": 36.62,
+  "eos": false
+ },
+ {
+  "word": "ein",
+  "start": 36.62,
+  "end": 36.76,
+  "eos": false
+ },
+ {
+  "word": "billiges",
+  "start": 36.76,
+  "end": 37.16,
+  "eos": false
+ },
+ {
+  "word": "Taschenmesser",
+  "start": 37.16,
+  "end": 37.82,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 38.37,
+  "end": 38.5,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 38.5,
+  "end": 38.64,
+  "eos": false
+ },
+ {
+  "word": "hat",
+  "start": 38.64,
+  "end": 38.8,
+  "eos": false
+ },
+ {
+  "word": "niemandem",
+  "start": 38.8,
+  "end": 39.24,
+  "eos": false
+ },
+ {
+  "word": "gesagt",
+  "start": 39.24,
+  "end": 39.56,
+  "eos": false
+ },
+ {
+  "word": "wohin",
+  "start": 39.76,
+  "end": 40.02,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 40.02,
+  "end": 40.14,
+  "eos": false
+ },
+ {
+  "word": "geht",
+  "start": 40.14,
+  "end": 40.34,
+  "eos": true
+ }
+]
