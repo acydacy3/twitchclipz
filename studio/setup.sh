@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Holt Werkzeuge und Engines BEI BEDARF (nie beim Sitzungsstart).
-#   bash studio/setup.sh [basis|alle|ps2|3d|stile|lemo|hyperframes|manim|blender|stimme]
+#   bash studio/setup.sh [basis|alle|ps2|3d|stile|lemo|hyperframes|manim|blender|stimme|erzaehler]
 # Ziel: ~/studio-engines (ausserhalb des Repos). Commits sind festgenagelt:
 # ein Upstream-Update darf eine laufende Produktion nicht veraendern.
 set -euo pipefail
@@ -45,9 +45,17 @@ stimme() { local p="$ZIEL/piper" q s v
             [ -s "$p/$s" ] || { curl -fsSL -o "$p/$s.json" "$v.json"; curl -fsSL -o "$p/$s" "$v"; }
           done
           echo "ok stimme"; }
+erzaehler() { # Stimme 3 und 4 (Qwen3-TTS, Apache-2.0), rund 6 GB, braucht 9 GB Arbeitsspeicher
+          local q="$ZIEL/stimmen/qwen"; command -v uv >/dev/null || pip install -q --root-user-action=ignore uv
+          [ -x "$q/bin/python" ] || uv venv -q -p 3.12 "$q"
+          "$q/bin/python" -c "import qwen_tts" 2>/dev/null || {
+            uv pip install -q -p "$q/bin/python" torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+            uv pip install -q -p "$q/bin/python" qwen-tts==0.1.1 transformers==4.57.3 soundfile==0.14.0; }
+          "$q/bin/python" -c "from huggingface_hub import snapshot_download as d; d('Qwen/Qwen3-TTS-12Hz-1.7B-Base',revision='fd4b254389122332181a7c3db7f27e918eec64e3')" 2>/dev/null
+          echo "ok erzaehler"; }
 basis
 case "${1:-basis}" in
-  basis) ;; 3d) d3;; stile) stile;; ps2) ps2;; lemo) lemo;; hyperframes) hf;; manim) manim;; blender) blender;; stimme) stimme;;
+  basis) ;; 3d) d3;; stile) stile;; ps2) ps2;; lemo) lemo;; hyperframes) hf;; manim) manim;; blender) blender;; stimme) stimme;; erzaehler) erzaehler;;
   alle) d3; stile; lemo; hf; manim; blender; stimme;;
   *) echo "unbekannt: $1" >&2; exit 2;;
 esac

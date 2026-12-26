@@ -7,7 +7,7 @@ Hier steht nur, was für jede Geschichte taugt. Was ein einzelnes Video betraf, 
 ## Befehle
 | Schritt | Befehl |
 |---|---|
-| Stimme lokal | `python3 studio/material/tts.py skript.txt out.mp3` |
+| Stimme lokal | Stimme 3 und 4, siehe unten; Probe: `python3 studio/material/tts.py skript.txt out.mp3` |
 | Wortzeiten | `python3 studio/worte.py stimme.mp3 skript.txt words.json` |
 | Untertitel | `python3 studio/karaoke.py words.json ut.ass` (`--wide` für 16:9) |
 | Ton mischen | `python3 studio/ton.py bild.mp4 stimme.mp3 fertig.mp4 --sfx sfx.json --ass ut.ass` |
@@ -21,7 +21,7 @@ Hier steht nur, was für jede Geschichte taugt. Was ein einzelnes Video betraf, 
 - Untertitel im unteren Drittel, Größe 104 (Hochformat) oder 76 (16:9), aktives Wort gold.
 - Dramaturgie: bewegte Gefahr 0–2 s · Ort und Zeit bis 5 s · Verschärfung mit räumlichem Schnittbild · Wendung · Auflösung. Etwa alle 1–2 s ändert sich etwas Sichtbares.
 - KI-Bilder nur für Schlüsselszenen, sonst Quellen mit Lizenz (`HERKUNFT.json`).
-- Stimme: bisher Piper „Thorsten“, dem Nutzer zu monoton. Neue Stimme im Test, Stand in `WERKZEUGE.md`. `tts.py` spricht Zeile für Zeile; Pausen je Zeile mit `|0.7` am Zeilenende.
+- Stimme: **Stimme 3 (Mann, düster) und Stimme 4 (Frau, ruhig) behalten und verfeinern** (Nutzer, 26.12.2026; nächster Wunsch: mehr Betonung). Referenzen `studio/material/stimmtest/runde3/`, einrichten mit `bash studio/setup.sh erzaehler`, sprechen mit `okene05_stimme3/klonen.py`, zusammensetzen mit `fuegen.py`, Wortlaut danach mit Spracherkennung prüfen. Piper („Thorsten“, `tts.py`) nur noch als Rückfall und für schnelle Proben; `tts.py` spricht Zeile für Zeile; Pausen je Zeile mit `|0.7` am Zeilenende.
 - Jahreszahlen: 1971 wird „neunzehnhundert einundsiebzig“ gesprochen, `tts.py` wandelt das selbst um. Aussprache von Zahlen und Namen vor dem Render mit vosk nachhören, Whisper verdeckt Fehler.
 - Musik: ernst und leise, nie albern (Rückmeldung zum Zeichentrick). Bei Koepcke waren 12 dB unter der Stimme zu laut, danach 17–20 dB (ein Fall).
 - Arme und Hände in normaler Größe: „eine Hand ist nur eine Hand“. Hände, die sich halten, müssen wirklich greifen: Finger um die andere Hand, nie Handrücken an Handrücken.
