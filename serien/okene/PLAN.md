@@ -35,3 +35,8 @@ Das Wasser vor Nigeria ist nicht eiskalt, das alte Video sagt es falsch. Okene l
 - National Geographic (CO2): https://www.nationalgeographic.com/adventure/article/131204-nigerian-air-bubble-survival-shipwreck-viral-video-science
 - https://explorersweb.com/great-survival-stories-harrison-okene-the-accidental-aquanaut · https://allthatsinteresting.com/harrison-okene
 - https://gcaptain.com/new-video-surfaces-of-amazing-jascon-4-rescue · https://mymodernmet.com/harrison-okene-jascon-4 · https://en.wikipedia.org/wiki/Harrison_Okene
+
+## Nur für diese Reihe
+- **Miniatur-Kino, noch umzusetzen:** Hand höchstens so groß wie das Gesicht · Arm nur durch eine sichtbare Öffnung · erst greift der Taucher, dann schließt sich die andere Hand.
+- **PS2-Look, Urteil des Nutzers:** Der Stiltest war „hundert mal besser animiert“ als die erste Folge 5: Texturen, dunkles warmes Licht, Kamera über der Schulter, Zugriff in Nahaufnahme, dann das Gesicht. Arbeitsannahme aus diesem einen Fall: den Code eines gelobten Stiltests als Ausgangspunkt prüfen, abweichen, wenn die Geschichte es verlangt.
+- Stimme zu monoton: Spannung über Pausen, kurze Sätze und Tempo je Zeile (Notlösung mit Piper).
