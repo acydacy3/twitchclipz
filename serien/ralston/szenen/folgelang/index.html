@@ -1,0 +1,8 @@
+<!doctype html><meta charset=utf-8><style>@font-face{font-family:F;src:url(../../../../studio/stile/ps2.woff2)}body{margin:0;background:#000}canvas{display:block}</style><canvas id=c width=1920 height=1080></canvas>
+<script src=../../../../studio/stile/lib.js></script><script src=lang.js></script><script>
+// Breitbild: index.html?f=NN zeigt die Zeilen aus Folge NN im Takt der Langfassung (LANG.LP)
+window.BREIT=true;window.NURBILD=true;const NN=new URLSearchParams(location.search).get('f');document.write(`<script src=../folge${NN}/zeiten.js><\/script>`)</script><script>const Z={krach:0}</script><script src=../figuren.js></script>
+<script type=module>
+const K=await import('../welt.js');let R=false;Object.defineProperty(window,'READY',{get:()=>R&&window.B2,set:v=>{R=v}});await import(`../folge${NN}/scene.js`);const innen=window.render,{LP,UT,E}=window.LANG;
+window.render=t=>{const p=LP.find(p=>t>=p[0]&&t<p[1])||LP[LP.length-1],Q=p[3];if(p[2]!=NN)return;let i=0;while(i+2<Q.length&&t>=Q[i+1][0])i++;const[a,b]=Q[i],[c,d]=Q[i+1];innen(b+(d-b)*Math.min(1,(t-a)/Math.max(.01,c-a)));for(const s of[p[0],p[1]]){const f=1-Math.abs(t-s)/.06;if(f>0)K.dunkel(f*.8)}if(t<.3)K.dunkel(1-t/.3);if(t>E-.6)K.dunkel((t-E+.6)/.55);K.X.globalAlpha=1;K.untertitel(t,UT)};window.B2=true;
+</script>

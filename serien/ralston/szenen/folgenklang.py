@@ -4,6 +4,7 @@ import os,sys,re,json
 H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,os.path.join(H,'../../../studio/stile'))
 from tonlib import *
 NR=sys.argv[1]; Q=open(f'{H}/folge{NR}/zeiten.js').read(); L=json.loads(re.search(r'L=(\[.*?\]),GR',Q)[1])+[D]; UT=json.loads(re.search(r'UT=(\[\[.*\]\]),ENDE',Q)[1])
+GRP=json.loads(re.search(r'GR=(\[\[.*?\]\])',Q)[1]); G=lambda i,j=0:GRP[i][j]
 MU,FX=Bus(),Bus(); f=FX.add; r=lambda a=-.7,b=.7:rng.uniform(a,b)
 def U(s,n=0): return [a for a,x,b,c in UT if x==s][n]
 hu=lambda d,x=.4,y=.5:np.clip(T(d)/x,0,1)*np.clip((d-T(d))/y,0,1)

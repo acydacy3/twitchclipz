@@ -100,7 +100,7 @@ const TB=einmal(()=>{const S=new T3.Scene(),o={S};S.background=new T3.Color('#7f
  const fl=(p,w,h,nx,ny,f,m)=>{const g=new T3.PlaneGeometry(w,h,nx,ny),P=g.attributes.position;for(let i=0;i<P.count;i++){const q=f(P.getX(i),P.getY(i),i);P.setXYZ(i,...q)}g.computeVertexNormals();return add(p,g,m)};
  const WA=wdh(steinB,3,2),WH=wdh(steinB,1.6,2.2,{side:2});const spalt=y=>.35+.05*Math.sin(y*.9)+Math.max(0,(y-19.5)*.5);
  for(const s of[-1,1])fl(S,8,24,8,20,(x,y,i)=>{const yy=y+12,rand=s<0?x>3.9:x<-3.9,xx=s<0?x-4:x+4,b=yy>18?spalt(yy):.02,z=-9+.35*Math.sin(yy*.8+xx*.6)+.25*(hash(i)-.5)+(yy>18.5?-.5*(yy-18.5):0);return[rand?s*b:xx-(s<0?0:0),yy,z]},WH);
- add(S,box(3,7,.2),col('#1a0a08'),[0,21.5,-11.5]);
+ add(S,box(3,7,.2),col('#1a0a08'),[0,21.5,-11.5]);add(S,box(1.4,18,.1),wdh(steinB,.3,2),[0,9,-9.75]);
  for(const s of[-1,1])fl(S,70,24,34,14,(x,y,i)=>{const yy=y+12,z=-x+24;return[s*(6.6+1.3*Math.sin(z*.13+(s>0?1:3))+.5*Math.sin(yy*.7+z*.3)+yy*.10+.5*(hash(i+(s>0?500:0))-.5)),yy,z]},(()=>{const m=wdh(steinB,6,2.2,{side:2});return m})());
  const bo=sandT.clone();bo.needsUpdate=true;bo.repeat.set(10,30);const g=new T3.PlaneGeometry(26,90,26,60),P=g.attributes.position;for(let i=0;i<P.count;i++){const x=P.getX(i),y=P.getY(i);P.setZ(i,.10*Math.sin(x*.7+y*.4)+.06*(hash(i)-.5)-(Math.hypot(x-1.2,-y+20+6.3)<2?.3:0))}g.computeVertexNormals();add(S,g,LM(bo,{color:'#ffc890'}),[0,0,20],[-PI/2,0,0]);
  o.w=add(S,new T3.CircleGeometry(1.7,16),new T3.MeshPhongMaterial({color:'#3a6a60',shininess:90,specular:'#cfe8e0',transparent:true,opacity:.9}),[1.2,.04,-6.3],[-PI/2,0,0]);o.ri=[0,1,2].map(()=>add(S,new T3.TorusGeometry(1,.02,4,20),basic('#cfe8e0',{transparent:true,opacity:.6}),[1.2,.06,-5.6],[-PI/2,0,0]));
@@ -140,10 +140,14 @@ export function sucher(t,rec=1){X.strokeStyle='rgba(255,255,255,.8)';X.lineWidth
 // ---------- Ablauf
 export function folge(E){E.sort((a,b)=>a[0]-b[0]);window.DUR=ENDE;window.SCHN=E.map(e=>e[0]);window.render=t=>{X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;let i=0;while(i+1<E.length&&t>=E[i+1][0])i++;const[a,b,h,o]=E[i],e=i+1<E.length?E[i+1][0]:ENDE,u=t-a,k=clamp(u/(e-a));b(t,u,k);post(t);if(!(o&&o.hell))rand();if(h)h(t,u,k);
  for(let j=1;j<E.length;j++){const f=1-Math.abs(t-E[j][0])/.05;if(f>0&&!(E[j][3]&&E[j][3].hart))dunkel(f*.75)}
- const q=UT.find(q=>t>=q[0]&&t<q[2]);if(q){const z=(q[1].length<9?122:106)*(BR?.72:1);X.save();const f=clamp((t-q[0])/.07);X.globalAlpha=.4+.6*f;tx(q[1],W/2,BR?985:1455,z,q[3]?GO:'#fff');X.restore()}const z=ENDE-.35;if(t>z)dunkel(ss(seg(t,z,ENDE-.03)))};
+ if(window.STD)stunden(t);
+ if(window.NURBILD)return;untertitel(t,UT);const z=ENDE-.35;if(t>z)dunkel(ss(seg(t,z,ENDE-.03)))};
  document.fonts.load('40px F').then(()=>{window.render(0);window.READY=true})}
+export function untertitel(t,UT){const q=UT.find(q=>t>=q[0]&&t<q[2]);if(q){const z=(q[1].length<9?122:106)*(BR?.72:1);X.save();const f=clamp((t-q[0])/.07);X.globalAlpha=.4+.6*f;tx(q[1],W/2,BR?985:1455,z,q[3]?GO:'#fff');X.restore()}}
 // Haltungen fuer den Unfall und den Kampf (los:1 = rechte Hand noch frei). tritt(k): k 0..1 Bein gestreckt
 Object.assign(Q,{wart:PO({h:[668,1204],rH:[560,985],lH:[792,1090],b:[-.5,-1],k:-.10,g:'auf'}),wehr:PO({h:[675,1222],l:.12,rH:[498,800],lH:[640,770],b:[-.6,-1],k:-.2,g:'auf'}),schmerz:PO({h:[668,1226],l:.16,lH:[575,1034],k:.12,g:'griff',b:[-.5,.3]})});
 export const tritt=k=>PO({h:[694,1196],l:.24,lH:[566,1034],rF:[lerp(560,455,k),lerp(1290,1232,k)],lF:[752,1500],k:.1,g:'griff',b:[-.6,.5],fuss:1});
 export const G=(i,j=0)=>GR[i][j];                                      // Anfang von Satz i, Untertitelgruppe j
 export const stoss=(t,T)=>{const u=t-T;return u>0&&u<1.1?Math.exp(-u*5.5):0};
+// E12: mitlaufende Stunden seit dem Unfall. window.STD (index.html der Folge) = [[Satz, Stunde],..], dazwischen laeuft sie weich weiter
+export function stunden(t){const S=window.STD.map(([i,h])=>[L[i]??ENDE,h]);let i=0;while(i+2<S.length&&t>=S[i+1][0])i++;const[a,h]=S[i],[b,g]=S[i+1]||[ENDE,h],n=Math.round(lerp(h,g,clamp((t-a)/Math.max(.1,Math.min(b-a,1.6))))),w=330,x=W-70-w,y=BR?H-150:118;pan(x,y,w,76);lab('SEIT DEM UNFALL',x+26,y+30,24);lab('STUNDE '+n,x+26,y+66,36,GO)}
