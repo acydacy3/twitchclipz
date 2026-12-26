@@ -2,7 +2,7 @@
 import*as K from'../welt.js';import{add,box,cyl,col,tex}from'../../../../studio/stile/ps2.js';
 const{Q,G,W,H,BR,T3,X,schlucht,menue,feld,balken,zahl,taste,marke,dunkel,misch,atem,zitter,stoss,ort,v,lab,tx,pan,Seil,GO,RO,GR_,PI,HAKEN}=K;
 const NA={zeit:'nacht',lampe:.32,hell:1.25},FR={zeit:'frueh',hell:1.25};
-const OY=BR?70:215,HP=.52,E_=v(-.86,.50,-.12).normalize();
+const OY=BR?70:215,HP=.52;
 // ---------- eigene Gegenstaende in der Schlucht
 let O;const glanz=tex(32,(x,n)=>{const g=x.createRadialGradient(16,16,0,16,16,16);g.addColorStop(0,'#fff');g.addColorStop(.3,'rgba(255,210,110,.7)');g.addColorStop(1,'rgba(255,140,40,0)');x.fillStyle=g;x.fillRect(0,0,n,n)});
 function bau(B){if(O)return O;const S=B.S,g=new T3.Group();S.add(g);O={g};const f=new T3.MeshBasicMaterial({color:'#ffd860',fog:false}),gr=col('#a89684'),dr=col('#23282c'),me=col('#a9b2b6');
@@ -29,21 +29,21 @@ const zugw=(t,o,k,z=0)=>S(t,o,(O,h,B)=>{const j=.012*z*Math.sin(t*37);O.hk.visib
 const zq=(t,z)=>({...Q.wurf,h:[676+4*z*Math.sin(t*19),lerp(1206,1246,z)],l:lerp(.0,.10,z),lH:[lerp(752,790,z),lerp(800,900,z)+4*z*Math.sin(t*23)],lz:.24,ez:.12,k:-.02,b:[-.3,-.6]});
 // ---------- Anzeigen dieser Folge
 const kampf=(a,b)=>{const w=(W-200)/2>520?520:(W-200)/2;for(const[s,n,p,c]of[[0,'MESSER',a,'#e8a02f'],[1,'FELS',b,'#6fd0a0']]){const x=s?W/2+34:W/2-34-w;pan(x,OY,w,92);lab(n,s?x+w-34:x+34,OY+38,34,'#ffe2b0',s?'right':'left');X.fillStyle='rgba(255,255,255,.14)';X.fillRect(x+30,OY+52,w-60,22);X.fillStyle=c;const l=(w-60)*p;X.fillRect(s?x+30:x+w-30-l,OY+52,l,22)}tx('VS',W/2,OY+72,64,GO)};
-const fels=p=>{const b=520,x=(W-b)/2;pan(x,OY,b,130);lab('FELS',x+34,OY+48,40);lab(p,x+b-34,OY+50,46,GO,'right');X.fillStyle='rgba(255,255,255,.14)';X.fillRect(x+34,OY+72,b-68,30);X.fillStyle='#a89684';X.fillRect(x+34,OY+72,(b-68)*.99,30);X.fillStyle=RO;X.fillRect(x+34+(b-68)*.99,OY+72,(b-68)*.01+1,30)};
+const fels=p=>{const b=520,x=BR?70:(W-b)/2;pan(x,OY,b,130);lab('FELS',x+34,OY+48,40);lab(p,x+b-34,OY+50,46,GO,'right');X.fillStyle='rgba(255,255,255,.14)';X.fillRect(x+34,OY+72,b-68,30);X.fillStyle='#a89684';X.fillRect(x+34,OY+72,(b-68)*.99,30);X.fillStyle=RO;X.fillRect(x+34+(b-68)*.99,OY+72,(b-68)*.01+1,30)};
 const bogen=p=>{const x=W-330,y=OY+150,r=110,a=PI*(1-p);pan(x-160,OY-10,360,190);X.strokeStyle='rgba(255,226,176,.4)';X.lineWidth=5;X.setLineDash([10,12]);X.beginPath();X.arc(x+20,y,r,PI,TAU);X.stroke();X.setLineDash([]);const n=p>.66,m=x+20+r*Math.cos(a),q=y-r*Math.sin(a);X.fillStyle=n?'#cfdcff':p>.4?'#ff9a50':'#ffd860';X.beginPath();X.arc(m,q,26,0,TAU);X.fill();if(n){X.fillStyle='#0c242a';X.beginPath();X.arc(m+12,q-7,21,0,TAU);X.fill()}else for(let i=0;i<8;i++){X.save();X.translate(m,q);X.rotate(i*PI/4+p*4);X.fillRect(33,-3,12,6);X.restore()}lab(n?'NACHT':p>.4?'ABEND':'TAG',x+20,y+6,34,'#fff','center')};
-const schild=(t,a)=>{const u=t-a;if(u<0)return;const e=back(clamp(u/.22)),w=.22*Math.exp(-u*1.6)*Math.sin(u*9)-.10;X.save();X.translate(W/2-20,H*.215);X.rotate(w);X.scale(e,e);X.strokeStyle='#e8e0cc';X.lineWidth=5;X.beginPath();X.moveTo(0,-20);X.lineTo(0,70);X.stroke();X.fillStyle='#ffcf5a';X.strokeStyle='#5a3208';X.lineWidth=8;X.beginPath();X.moveTo(-250,120);X.lineTo(-60,62);X.lineTo(60,62);X.lineTo(250,120);X.lineTo(250,270);X.lineTo(-250,270);X.closePath();X.fill();X.stroke();X.fillStyle='#0a1c22';X.beginPath();X.arc(0,88,13,0,TAU);X.fill();X.textAlign='center';X.fillStyle='#5a1a08';X.font='70px F';X.fillText('GRATISBEIGABE',0,188);X.font='46px F';X.fillText('0 $',0,246);X.restore();X.textAlign='left'};
+const schild=(t,a)=>{const u=t-a;if(u<0)return;const e=back(clamp(u/.22)),w=.22*Math.exp(-u*1.6)*Math.sin(u*9)-.10;X.save();const z=BR?.72:1;X.translate(W/2-20,H*(BR?.09:.215));X.rotate(w);X.scale(e*z,e*z);X.strokeStyle='#e8e0cc';X.lineWidth=5;X.beginPath();X.moveTo(0,-20);X.lineTo(0,70);X.stroke();X.fillStyle='#ffcf5a';X.strokeStyle='#5a3208';X.lineWidth=8;X.beginPath();X.moveTo(-250,120);X.lineTo(-60,62);X.lineTo(60,62);X.lineTo(250,120);X.lineTo(250,270);X.lineTo(-250,270);X.closePath();X.fill();X.stroke();X.fillStyle='#0a1c22';X.beginPath();X.arc(0,88,13,0,TAU);X.fill();X.textAlign='center';X.fillStyle='#5a1a08';X.font='70px F';X.fillText('GRATISBEIGABE',0,188);X.font='46px F';X.fillText('0 $',0,246);X.restore();X.textAlign='left'};
 const ziel=(t,a,s)=>{const w=470;pan(70,OY,w,92);lab('ZIEL',100,OY+36);lab(s,100,OY+76,36,'#fff');const u=clamp((t-a)/.25),x=70+w-92,y=OY+24;X.strokeStyle='#cfe8e0';X.lineWidth=5;X.strokeRect(x,y,46,46);if(u>0){X.strokeStyle='#6fd0a0';X.lineWidth=11;X.beginPath();X.moveTo(x+7,y+22);X.lineTo(x+20,y+38);if(u>.4)X.lineTo(x+20+34*(u-.4)/.6,y+38-44*(u-.4)/.6);X.stroke()}};
-const welle=(t,k,s)=>{const w=BR?620:560,x=(W-w)/2;pan(x,OY,w,130);lab(s,x+34,OY+40);X.strokeStyle=k>.5?GO:'#7fc9c4';X.lineWidth=5;X.beginPath();for(let i=0;i<=90;i++){const u=i/90,y=OY+88-32*k*Math.sin(u*PI)*vn(i*.7+t*26)-1.5*vn(i+t*9);X[i?'lineTo':'moveTo'](x+34+(w-68)*u,y)}X.stroke()};
+const welle=(t,k,s)=>{const w=BR?620:560,x=BR?70:(W-w)/2;pan(x,OY,w,130);lab(s,x+34,OY+40);X.strokeStyle=k>.5?GO:'#7fc9c4';X.lineWidth=5;X.beginPath();for(let i=0;i<=90;i++){const u=i/90,y=OY+88-32*k*Math.sin(u*PI)*vn(i*.7+t*26)-1.5*vn(i+t*9);X[i?'lineTo':'moveTo'](x+34+(w-68)*u,y)}X.stroke()};
 const schall=(t,x,y,r,ab=1,c='255,240,200')=>{X.lineWidth=11;X.lineCap='round';for(let i=0;i<4;i++){const u=(t*1.3+i/4)%1;X.strokeStyle=`rgba(${c},${.8*(1-u)*Math.min(1,u*5)})`;X.beginPath();X.arc(x,y,50+r*u,ab>0?PI*.25:PI*1.2,ab>0?PI*.75:PI*1.8);X.stroke()}X.lineCap='butt'};
-const FV=[G(7),G(7,1),G(7,2),K.G(8)],WP=.72,wn=t=>1+Math.floor((t-G(7))/WP),wu=t=>((t-G(7))/WP)%1;
+const WP=.72,wu=t=>((t-G(7))/WP)%1;
 const zaehler=t=>{const e=clamp((t-G(7))/(G(7,3)-G(7))),n=Math.min(12,2+Math.floor(e*10.5));return n<12?''+n:'12+'};
-const GI=G(6,3)+.05,W6=(G(7)-G(6,3)-.1);
+const GI=G(6,3)+.05;
 K.folge([
  // 0 Messer gegen Fels, sofort Funken
  [0,(t,u,k)=>hack(t,.02,{cam:[[.46-.05*k,1.52,1.30-.08*k],[.01,1.62,.32],44]},1.25)],
  [G(0,2)-.05,(t,u,k)=>hack(t,G(0,2)-.05,{cam:[[.30,.72,2.75-.25*k],[-.05,1.62,0],58]}),t=>kampf(clamp(1-(t-G(0,2))*.18,.12,1),.99)],
  // 1 klemmende Hand
- [G(1),(t,u,k)=>S(t,{q:{...Q.stein,lH:[600+10*Math.sin(t*2.2),1015+14*Math.sin(t*1.7)]},f:'l',cam:[[.22-.12*k,1.18,1.30],[-.20,1.33,.05],48]}),t=>marke(...(p=>[p[0],p[1]-150])(ort([-.27,1.28,.12])),'!',RO,t,back(clamp(t-G(1)-.1,0,.2)/.2))],
+ [G(1),(t,u,k)=>S(t,{q:{...Q.stein,lH:[600+10*Math.sin(t*2.2),1015+14*Math.sin(t*1.7)]},f:'l',cam:[[.22-.12*k,1.18,1.30],[-.18,1.17,.05],48]}),t=>marke(...(p=>[p[0],p[1]-150])(ort([-.27,1.28,.12])),'!',RO,t,back(clamp(t-G(1)-.1,0,.2)/.2))],
  [G(1,1),(t,u,k)=>S(t,{q:atem({...Q.stein,b:[-.7+.5*k,.4]},t),f:'l',cam:[[.52,1.62,1.95-.2*k],[.18,1.50,0],50]}),()=>feld('ARON RALSTON','EINGEKLEMMT',400)],
  // 2 Inventar mit Preisschild
  [G(2),(t,u)=>menue(t,[{n:'messer',p:[0,-.10],e:clamp((u+.12)/.3),s:4.4,rz:.35}]),t=>{if(t<G(2,2)-.05)balken('QUALITÄT',lerp(1,.17,eo(clamp((t-G(2,1)+.2)/.5))),0)},{hell:1}],
@@ -55,9 +55,9 @@ K.folge([
  [G(3,3)+.45,(t,u,k)=>hack(t,G(3,2),{...NA,weit:18,cam:[[.35,3.3+.4*k,2.3],[.05,1.45,0],56]}),t=>bogen(lerp(.68,.94,clamp((t-G(3,2))/(G(4)-G(3,2)))))],
  // 4 nur Staub
  [G(4),(t,u,k)=>S(t,{q:{...Q.meissel,lH:[600,1000],lz:.42},f:'dn',messer:1,mer:[0,0,1.06],...NA,cam:[[.26,1.42,1.18],[-.03,1.50-.10*k,.3],42]},O=>{staub(O,t,[KP.x,KP.y,KP.z]);O.ke.visible=true;O.ke.position.copy(KP).add(v(-.03,.01,-.02));O.ke.rotation.y=.5})],
- [G(4,1)+.3,(t,u,k)=>S(t,{q:atem({...Q.halt,g:'flach',n:[-.2,1,.35],lH:[700,1090],lz:.52,b:[-.05,1.1]},t),f:'dn',...NA,cam:[[.40,1.62,1.62-.1*k],[.33,1.42,0],50]},(O,h)=>staub(O,t,[h.x-.05,h.y+.02,h.z+.06],60,.07)),()=>fels('99 %')],
+ [G(4,1)+.3,(t,u,k)=>S(t,{q:atem({...Q.halt,g:'flach',n:[-.2,1,.35],lH:[690,1088],lz:.50,b:[-.05,1.1]},t),f:'dn',...NA,cam:[[.40,1.62,1.92-.1*k],[.30,1.28,0],54]},(O,h)=>staub(O,t,[h.x-.05,h.y+.02,h.z+.06],60,.07)),()=>fels('99 %')],
  // 5 Beine geben nach
- [G(5),(t,u,k)=>{const s=ss(clamp((t-G(5,1)+.1)/.6));return S(t,{q:zitter(misch(Q.muede,{...Q.muede,h:[684,1296],l:.16,lH:[800,1290],rF:[590,1500],lF:[752,1500]},s),t,.6+s),f:'pein',...NA,cam:[[.46,.50,1.95-.15*k],[.26,.66,0],46]})},t=>balken('BEINE',lerp(.45,.08,clamp((t-G(5))/(G(5,2)-G(5)))),1)],
+ [G(5),(t,u,k)=>{const s=ss(clamp((t-G(5,1)+.1)/.6));return S(t,{q:zitter(misch(Q.muede,{...Q.muede,h:[684,1296],l:.16,lH:[800,1290],rF:[590,1500],lF:[752,1500]},s),t,.6+s),f:'pein',...NA,cam:[[.46,.50,1.95-.15*k],[.26,.55-.16*s,0],46]})},t=>balken('BEINE',lerp(.45,.08,clamp((t-G(5))/(G(5,2)-G(5)))),1)],
  [G(5,2),(t,u,k)=>S(t,{q:atem(misch({...Q.muede,h:[684,1290],l:.16,lH:[800,1290]},{...Q.muede,h:[668,1240],b:[-.1,-.9],k:-.1},(t-G(5,3))/.4),t,1.4),f:t<G(5,3)?'matt':'hoch',...NA,cam:[[.52,1.25,2.0-.25*k],[.25,1.42,0],50]}),t=>ziel(t,1e9,'EIN SITZ')],
  // 6 Seil
  [G(6),(t,u)=>menue(t,[{n:'seil',p:[0,.02],e:clamp((u+.08)/.3),s:2.7}]),()=>feld('INVENTAR','KLETTERSEIL',400),{hell:1}],
