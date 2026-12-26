@@ -10,27 +10,33 @@
   "02": {
    "vidiq_upload_id": "87908897-044f-42a8-b550-49473003f46f",
    "post_id": "251aef90-3be9-468e-b0b8-03e1d89e9d86",
-   "publish_at": "2026-12-26T11:30:00Z"
+   "publish_at": "2026-12-26T18:00:00Z",
+   "status": "entwurf"
   },
   "03": {
    "vidiq_upload_id": "436b85f1-b820-49f7-b76f-09af6245edbb",
    "post_id": "227ef910-dbe2-401d-919c-4e24fbb31e01",
-   "publish_at": "2026-12-26T14:30:00Z"
+   "publish_at": "2026-12-26T20:00:00Z",
+   "status": "entwurf"
   },
   "04": {
    "vidiq_upload_id": "1958574b-54da-4c81-a46f-104b8230c679",
    "post_id": "5c52a499-c829-4a26-91e4-7de299e93f89",
-   "publish_at": "2026-12-26T17:00:00Z"
+   "publish_at": "2026-12-27T16:00:00Z",
+   "status": "entwurf"
   },
   "05": {
    "vidiq_upload_id": "53a5037d-7ab2-45f6-ae5b-62033cd0e413",
    "post_id": "9e49b0cb-63cd-4be1-bd5e-e050de6fd3e9",
-   "publish_at": "2026-12-26T19:30:00Z"
+   "publish_at": "2026-12-27T20:00:00Z",
+   "status": "entwurf"
   },
   "06": {
    "vidiq_upload_id": "d632d577-b622-4ccf-b792-1bdaca7ca5b0",
    "post_id": "ab43687f-e7b0-4ef2-a9f3-641810edbc06",
-   "publish_at": "2026-12-27T19:30:00Z"
+   "publish_at": "2026-12-28T16:00:00Z",
+   "status": "entwurf"
   }
- }
+ },
+ "_stimme4": "26.12.2026: 02 bis 06 werden für Instagram mit Stimme 4 (Frau, ruhiger) neu vertont, Wunsch des Nutzers. Alte Termine herausgenommen, die Beiträge liegen als Entwurf bei vidIQ (post_id gleich). Neue Datei einsetzen, dann veröffentlichen. 01 bleibt online. YouTube unverändert."
 }

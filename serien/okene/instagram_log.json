@@ -2,7 +2,10 @@
  "_hinweis": "Neue Fassungen mit Stimme 3 (26.12.2026) ersetzen die alten. vidiq_upload_id = Ablage der Instagram-Datei. Eintrag mit \"stimme\": 3 ist neu, ohne ist noch die alte Piper-Fassung und wird NICHT geplant.",
  "instagram": {
   "01": {
-   "vidiq_upload_id": "d04e6d89-b30b-4321-8846-b3b0c5a6a42f"
+   "vidiq_upload_id": "747660ae-a7d3-409c-b8f0-0af7b8f7476c",
+   "stimme": 3,
+   "post_id": "a401eee5-86a5-474c-964e-84ec29f34855",
+   "publish_at": "2026-12-26T11:30:00Z"
   },
   "02": {
    "vidiq_upload_id": "dbd8f739-6d1b-4912-94a1-c7308df7f891"
@@ -23,5 +26,6 @@
   "07": {
    "vidiq_upload_id": "8f32dd91-6822-4809-b573-d576891501ef"
   }
- }
+ },
+ "_plan": "Zeiten (deutsch) ab 26.12.2026: 12:30 (So 10:00), 17:00, 19:00, 21:00, laut Iconosquare (645.226 Reels) und Buffer (9,6 Mio. Posts) am Wochenende abends am stärksten. Sa: Okene 1, Okene 2, Koepcke 2, Koepcke 3. So: Okene 3, Koepcke 4, Okene 4, Koepcke 5. Mo: Okene 5, Koepcke 6, Okene 6, Okene 7."
 }

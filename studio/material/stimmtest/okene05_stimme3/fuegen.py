@@ -1,10 +1,10 @@
-# Qwen-Python, im Ordner der wav aus klonen.py: fuegen.py 05 1 1 3 (Folge, Fassung je Teil).
+# Qwen-Python, im Ordner der wav aus klonen.py: SERIE=okene fuegen.py 05 1 1 3 (Folge, Startwert je Teil).
 # Fuegt zusammen, daempft Pausen, setzt die Zeilenpausen aus text.txt, schreibt s3_NN.mp3 und s3_NN.json
 import sys,re,json,os,subprocess,numpy as np
 H=os.path.dirname(os.path.abspath(__file__));G=H+'/../../../..';sys.path.insert(0,H+'/../runde3')
 import soundfile as sf
 from atem import luecken
-R=G+'/serien/okene/';teile=[];NN=sys.argv[1]
+R=G+'/serien/'+os.environ.get('SERIE','okene')+'/';teile=[];NN=sys.argv[1]
 for i,s in enumerate(sys.argv[2:]):
     x,sr=sf.read(f'{NN}_{i}_{s}.wav');n,e,ref,L=luecken(x,sr);g=np.ones(len(x),'float32')
     for a,b in L:
