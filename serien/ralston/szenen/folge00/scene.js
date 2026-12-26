@@ -1,0 +1,15 @@
+import*as K from'../welt.js';const{Q,schlucht,wueste,tal,zimmer,vision,gipfel,menue,geh,SITZ,PI}=K;
+const S=[
+ t=>schlucht(t,{q:Q.steh,f:'still',cam:[[.3,1.5,2.7],[.05,1.4,0],54]}),
+ t=>schlucht(t,{q:Q.meissel,f:'zahn',messer:1,mer:[0,0,1.2],span:[-.05,1.6,.42],cam:[[.45,1.7,2.1],[.05,1.55,0],54]}),
+ t=>schlucht(t,{q:Q.trink,f:'zu',flasche:1,flr:[0,0,1.9],voll:.5,cam:[[.4,1.7,1.9],[.3,1.55,0],50]}),
+ t=>schlucht(t,{q:Q.halt,f:'dn',flasche:1,voll:.3,cam:[[.4,1.7,1.9],[.3,1.45,0],50]}),
+ t=>schlucht(t,{q:Q.stein,f:'l',cam:[[.5,1.6,2.1],[.1,1.45,0],50]}),
+ t=>schlucht(t,{q:Q.ritz,f:'r',messer:1,mer:[0,0,-1.2],schrift:{t:'ARON\nAPR 03',p:[.86,1.95,.42],r:[0,-1.1,0],s:.7},cam:[[-.1,1.8,1.9],[.55,1.7,0],54]}),
+ t=>schlucht(t,{q:Q.denk,f:'l',zeit:'frueh',cam:[[.3,1.6,2.2],[.1,1.5,0],54]}),
+ t=>wueste(t,{zeit:'tag',auto:{p:[24,14],r:[0,.6,0]},rad:{p:[21,16],r:[0,1,0]},aron:{p:[20,16.5],r:[0,.4,0],pose:geh(t)},baum:{p:[27,8]},cam:[[17,4,24],[23,2,13],50]}),
+ t=>wueste(t,{zeit:'frueh',heli:{p:[2,-6],dy:12,r:[.1,.5,0]},cam:[[5,16,16],[1,9,-9],56]}),
+ t=>tal(t,{aron:{p:[.1,9,-8.2],r:[0,PI,0],pose:{arm:'binde',lE:[-.3,.8,.2],lH:[-.1,1.2,.3]}},seil:[[.0,19,-9],[.0,10,-8.1],[.0,.2,-8.2]],cam:[[3,4,2],[0,9,-9],60]}),
+ t=>tal(t,{aron:{p:[.2,.75,6],r:[0,.1,0],pose:geh(t,4.5,{arm:'binde'}),f:'matt'},familie:[{p:[-.9,.75,9],r:[0,PI-.4,0],pose:geh(t)},{p:[.9,.75,9.4],r:[0,PI+.2,0],pose:geh(t+.4)},{p:[.2,.5,10],s:.65,r:[0,PI,0],pose:geh(t+.4)}],cam:[[.4,2.2,14],[0,1.0,6],50]}),
+ t=>zimmer(t,{karte:1,nadeln:4,mutter:{p:[-.4,.62,-.55],pose:{...SITZ,lE:[-.45,.5,.2],lH:[-.25,.95,.18],lc:.8},f:'ernst'},hoerer:[-.60,1.42,-.36],chef:{p:[1.0,.75,-.9],f:'l'},cam:[[.4,1.7,3.6],[0,1.35,-.5],50]})];
+K.folge(S.map((f,i)=>[i,f]));

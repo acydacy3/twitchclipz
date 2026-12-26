@@ -21,7 +21,7 @@ function haltung(t){const zug=Math.sin(t*17),R=RUHE,
  for(let i=1;i<K.length;i++)if(t<K[i][0]){const u=clamp((t-K[i-1][0])/(K[i][0]-K[i-1][0]));return mix(K[i-1][1],K[i][1],eio(u))}return hoch_}
 const ik=(a,b,l1,l2,s)=>{const dx=b[0]-a[0],dy=b[1]-a[1],d=Math.max(1,Math.hypot(dx,dy));if(d>=l1+l2)return[a[0]+dx*l1/(l1+l2),a[1]+dy*l1/(l1+l2)];const c=(d*d+l1*l1-l2*l2)/(2*d),h=Math.sqrt(Math.max(0,l1*l1-c*c));return[a[0]+dx/d*c-dy/d*h*s,a[1]+dy/d*c+dx/d*h*s]};
 function gelenke(q){const c=Math.cos(q.l),s=Math.sin(q.l),C=[q.h[0]+s*205,q.h[1]-c*205],rS=[C[0]-64*c,C[1]-64*s+8],lS=[C[0]+64*c,C[1]+64*s+8],rh=[q.h[0]-30,q.h[1]+14],lh=[q.h[0]+30,q.h[1]+14];
- return{C,rS,lS,rh,lh,rE:ik(rS,q.rH,132,124,q.rH[1]<rS[1]?-1:-1),lE:ik(lS,q.lH,132,124,q.lH[0]<lS[0]-30?-1:1),rK:ik(rh,q.rF,148,150,q.fuss?1:.9),lK:ik(lh,q.lF,148,150,-1),kopf:[C[0]+s*88+q.k*46,C[1]-c*88]}}
+ return{C,rS,lS,rh,lh,rE:ik(rS,q.rH,132,124,q.rH[1]<rS[1]?-1:-1),lE:ik(lS,q.lH,132,124,q.es??(q.lH[0]<lS[0]-30?-1:1)),rK:ik(rh,q.rF,148,150,q.fuss?1:.9),lK:ik(lh,q.lF,148,150,-1),kopf:[C[0]+s*88+q.k*46,C[1]-c*88]}}
 // ---------- Zeichnen
 function handA(A,p,x,y,r,art,k=1){A.push(x,y,r,1);const f=art=='platt'?[[-.55,40],[-.2,48],[.15,46],[.5,38]]:art=='auf'?[[-.6,42],[-.2,50],[.18,48],[.55,38]]:[[-.3,30],[-.1,34],[.1,33],[.3,28]];
  if(art=='griff'){A.ell(4,0,25,23,p.skin);for(let i=0;i<4;i++)A.limb([[-13+i*11,-20],[-11+i*11,4],[-8+i*11,20]],p.skin,11);A.pop();return}
