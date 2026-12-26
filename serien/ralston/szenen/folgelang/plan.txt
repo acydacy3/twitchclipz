@@ -1,9 +1,9 @@
 == L1
 @01.3.2 Fast fünf Tage lang* | steht dieser Mann | an derselben Stelle. #.4
-@01.4 Seine rechte Hand | klemmt hinter | einem Felsen.* #.4
+@01.5.2 Seine rechte Hand | klemmt hinter | einem Felsen.* #.4
 @01.10.2 Und niemand | weiß, wo er ist.* #.6
-@01.6 April zweitausenddrei.* | Eine Schlucht | in Utah. | Aron Ralston | ist siebenundzwanzig. #.35
-@01.6.4 Erst läuft er | mit zwei Wanderinnen. | Dann geht er | allein weiter.* #.5
+@neu.0 April zweitausenddrei.* | Eine Schlucht | in Utah. | Aron Ralston | ist siebenundzwanzig. #.35
+@01.6 Erst läuft er | mit zwei Wanderinnen. | Dann geht er | allein weiter.* #.5
 @01.0 Zwischen den Wänden | steckt ein Felsbrocken.* | Und der | löst sich. #.35
 @01.1 Er reißt | die Hände hoch. | Zu spät.* #.5
 @01.2 Der Stein | trifft die linke Hand. | Dann klemmt er | die rechte ein.* #.6
@@ -55,8 +55,8 @@
 @07.4 Dann läuft er. | Kilometerweit.* | Durch | die Mittagssonne. #.5
 @07.6 Er trifft | eine Familie | aus den Niederlanden.* | Sie gibt ihm | Wasser. | Und zwei Kekse.* #.5
 @07.7 Und dann | kommt | der Hubschrauber.* | Zwei Stunden lang | hat er ihn | gesucht. #.7
-@01.5 Später kommen | dreizehn Männer* | zu diesem Stein zurück. | Mit Seilen | und einer Winde. #.35
-@01.5.2 Erst dann | gibt er nach.* #.7
+@neu.1 Später kommen | dreizehn Männer* | zu diesem Stein zurück. | Mit Seilen | und einer Winde. #.35
+@neu.2 Erst dann | gibt er nach.* #.7
 @07.8 Zwei Jahre später | hat Aron | alle höchsten Berge* | Colorados bestiegen. | Im Winter. | Allein. | Als Erster.* #.7
 @07.11 Und zweitausendzehn | wird Aron Ralston | Vater.* #.8
 @07.12 Es ist | ein Junge.* #0

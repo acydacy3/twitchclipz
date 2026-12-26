@@ -14,15 +14,16 @@ if sys.argv[1]=='texte':
         os.makedirs(f'{H}/folge{k}',exist_ok=True); open(f'{H}/folge{k}/text.txt','w').write('\n'.join(z[1] for z in Z)+'\n'); open(f'{R}/skript/short_{k}.txt','w').write('\n'.join(klar(z[1]) for z in Z)+'\n')
     print(sum(len(klar(z[1]).split()) for Z in S.values() for z in Z),'Woerter')
 else:
-    dauer=lambda f:float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f]))
-    P=.75; t=0; W=[]; ein=[]; filt=''
-    for i,k in enumerate(S):
-        f=f'{R}/voiceover/short_{k}.mp3'; w=json.load(open(f'{R}/words/short_{k}.json')); w=w.get('words',w) if isinstance(w,dict) else w
-        W+=[{**x,'start':round(x['start']+t,3),'end':round(x['end']+t,3)} for x in w]; ein+=['-i',f]; filt+=f'[{i}]aresample=48000,apad=pad_dur={P}[a{i}];'; t+=dauer(f)+P
-    subprocess.run(['ffmpeg','-v','error','-y',*ein,'-filter_complex',filt+''.join(f'[a{i}]' for i in range(len(S)))+f'concat=n={len(S)}:v=0:a=1','-b:a','192k',f'{R}/voiceover/short_lang.mp3'],check=True)
-    json.dump(W,open(f'{R}/words/short_lang.json','w'),ensure_ascii=False)
+    if sys.argv[1]=='plan':
+        dauer=lambda f:float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f]))
+        P=.75; t=0; W=[]; ein=[]; filt=''
+        for i,k in enumerate(S):
+            f=f'{R}/voiceover/short_{k}.mp3'; w=json.load(open(f'{R}/words/short_{k}.json')); w=w.get('words',w) if isinstance(w,dict) else w
+            W+=[{**x,'start':round(x['start']+t,3),'end':round(x['end']+t,3)} for x in w]; ein+=['-i',f]; filt+=f'[{i}]aresample=48000,apad=pad_dur={P}[a{i}];'; t+=dauer(f)+P
+        subprocess.run(['ffmpeg','-v','error','-y',*ein,'-filter_complex',filt+''.join(f'[a{i}]' for i in range(len(S)))+f'concat=n={len(S)}:v=0:a=1','-b:a','192k',f'{R}/voiceover/short_lang.mp3'],check=True)
+        json.dump(W,open(f'{R}/words/short_lang.json','w'),ensure_ascii=False)
     Z=[z for k in S for z in S[k]]; open(f'{H}/folgelang/text.txt','w').write('\n'.join(z[1] for z in Z)+'\n'); open(f'{R}/skript/short_lang.txt','w').write('\n'.join(klar(z[1]) for z in Z)+'\n')
-    subprocess.run(['python3',H+'/folgen.py','zeiten','lang',f'{R}/words/short_lang.json'],check=True)
+    subprocess.run(['python3',H+'/folgen.py','zeiten','lang',f'{R}/words/short_lang.json'] if sys.argv[1]=='plan' else ['python3',H+'/schaetz.py','lang'],check=True)   # 'probe' = geschaetzte Zeiten
     q=open(H+'/folgelang/zeiten.js').read(); GR=json.loads(re.search(r'GR=(\[\[.*?\]\])',q)[1]); L=json.loads(re.search(r'L=(\[.*?\]),GR',q)[1]); E=float(re.search(r'ENDE=([\d.]+)',q)[1]); LP=[]
     for i,(r,_) in enumerate(Z):
         f,s,*j=r.split('.'); s=int(s); j=int(j[0]) if j else 0; g=open(f'{H}/folge{f}/zeiten.js').read(); g2=json.loads(re.search(r'GR=(\[\[.*?\]\])',g)[1]); e=float(re.search(r'ENDE=([\d.]+)',g)[1])
