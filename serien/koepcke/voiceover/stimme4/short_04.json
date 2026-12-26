@@ -1,0 +1,884 @@
+[
+ {
+  "word": "Kaimane",
+  "start": 0.0,
+  "end": 0.52,
+  "eos": false
+ },
+ {
+  "word": "gleiten",
+  "start": 0.52,
+  "end": 0.9,
+  "eos": false
+ },
+ {
+  "word": "ins",
+  "start": 0.9,
+  "end": 1.1,
+  "eos": false
+ },
+ {
+  "word": "Wasser",
+  "start": 1.1,
+  "end": 1.4,
+  "eos": false
+ },
+ {
+  "word": "sobald",
+  "start": 1.7,
+  "end": 2.06,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 2.06,
+  "end": 2.14,
+  "eos": false
+ },
+ {
+  "word": "kommt",
+  "start": 2.14,
+  "end": 2.42,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 3.02,
+  "end": 3.14,
+  "eos": false
+ },
+ {
+  "word": "das",
+  "start": 3.14,
+  "end": 3.34,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 3.34,
+  "end": 3.6,
+  "eos": false
+ },
+ {
+  "word": "ein",
+  "start": 3.6,
+  "end": 3.76,
+  "eos": false
+ },
+ {
+  "word": "schlechtes",
+  "start": 3.76,
+  "end": 4.22,
+  "eos": false
+ },
+ {
+  "word": "Zeichen",
+  "start": 4.22,
+  "end": 4.64,
+  "eos": true
+ },
+ {
+  "word": "Denn",
+  "start": 5.08,
+  "end": 5.18,
+  "eos": false
+ },
+ {
+  "word": "wo",
+  "start": 5.18,
+  "end": 5.36,
+  "eos": false
+ },
+ {
+  "word": "so",
+  "start": 5.36,
+  "end": 5.52,
+  "eos": false
+ },
+ {
+  "word": "viele",
+  "start": 5.52,
+  "end": 5.78,
+  "eos": false
+ },
+ {
+  "word": "wilde",
+  "start": 5.78,
+  "end": 6.14,
+  "eos": false
+ },
+ {
+  "word": "Tiere",
+  "start": 6.14,
+  "end": 6.32,
+  "eos": false
+ },
+ {
+  "word": "leben",
+  "start": 6.32,
+  "end": 6.76,
+  "eos": false
+ },
+ {
+  "word": "leben",
+  "start": 7.16,
+  "end": 7.34,
+  "eos": false
+ },
+ {
+  "word": "keine",
+  "start": 7.34,
+  "end": 7.68,
+  "eos": false
+ },
+ {
+  "word": "Menschen",
+  "start": 7.68,
+  "end": 8.02,
+  "eos": true
+ },
+ {
+  "word": "Juliane",
+  "start": 8.52,
+  "end": 8.98,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 8.98,
+  "end": 9.18,
+  "eos": false
+ },
+ {
+  "word": "siebzehn",
+  "start": 9.18,
+  "end": 9.7,
+  "eos": true
+ },
+ {
+  "word": "Seit",
+  "start": 10.41,
+  "end": 10.54,
+  "eos": false
+ },
+ {
+  "word": "dem",
+  "start": 10.54,
+  "end": 10.7,
+  "eos": false
+ },
+ {
+  "word": "Flugzeugabsturz",
+  "start": 10.7,
+  "end": 11.74,
+  "eos": false
+ },
+ {
+  "word": "schlägt",
+  "start": 11.74,
+  "end": 12.1,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 12.1,
+  "end": 12.22,
+  "eos": false
+ },
+ {
+  "word": "sich",
+  "start": 12.22,
+  "end": 12.4,
+  "eos": false
+ },
+ {
+  "word": "allein",
+  "start": 12.4,
+  "end": 12.68,
+  "eos": false
+ },
+ {
+  "word": "durch",
+  "start": 12.68,
+  "end": 12.88,
+  "eos": false
+ },
+ {
+  "word": "den",
+  "start": 12.88,
+  "end": 13.06,
+  "eos": false
+ },
+ {
+  "word": "Regenwald",
+  "start": 13.06,
+  "end": 13.52,
+  "eos": true
+ },
+ {
+  "word": "Den",
+  "start": 13.96,
+  "end": 14.06,
+  "eos": false
+ },
+ {
+  "word": "Fluss",
+  "start": 14.06,
+  "end": 14.36,
+  "eos": false
+ },
+ {
+  "word": "hat",
+  "start": 14.36,
+  "end": 14.5,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 14.5,
+  "end": 14.62,
+  "eos": false
+ },
+ {
+  "word": "gehört",
+  "start": 14.62,
+  "end": 14.94,
+  "eos": false
+ },
+ {
+  "word": "bevor",
+  "start": 15.28,
+  "end": 15.46,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 15.46,
+  "end": 15.64,
+  "eos": false
+ },
+ {
+  "word": "ihn",
+  "start": 15.64,
+  "end": 15.82,
+  "eos": false
+ },
+ {
+  "word": "sah",
+  "start": 15.82,
+  "end": 16.02,
+  "eos": true
+ },
+ {
+  "word": "Am",
+  "start": 16.67,
+  "end": 16.78,
+  "eos": false
+ },
+ {
+  "word": "Ruf",
+  "start": 16.78,
+  "end": 17.06,
+  "eos": false
+ },
+ {
+  "word": "eines",
+  "start": 17.06,
+  "end": 17.28,
+  "eos": false
+ },
+ {
+  "word": "Vogels",
+  "start": 17.28,
+  "end": 17.82,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 18.2,
+  "end": 18.26,
+  "eos": false
+ },
+ {
+  "word": "an",
+  "start": 18.26,
+  "end": 18.4,
+  "eos": false
+ },
+ {
+  "word": "großen",
+  "start": 18.4,
+  "end": 18.68,
+  "eos": false
+ },
+ {
+  "word": "Flüssen",
+  "start": 18.68,
+  "end": 19.1,
+  "eos": false
+ },
+ {
+  "word": "brütet",
+  "start": 19.1,
+  "end": 19.54,
+  "eos": true
+ },
+ {
+  "word": "Am",
+  "start": 20.01,
+  "end": 20.12,
+  "eos": false
+ },
+ {
+  "word": "Fluss",
+  "start": 20.12,
+  "end": 20.5,
+  "eos": false
+ },
+ {
+  "word": "leben",
+  "start": 20.5,
+  "end": 20.76,
+  "eos": false
+ },
+ {
+  "word": "Menschen",
+  "start": 20.76,
+  "end": 21.16,
+  "eos": true
+ },
+ {
+  "word": "Das",
+  "start": 21.82,
+  "end": 21.94,
+  "eos": false
+ },
+ {
+  "word": "war",
+  "start": 21.94,
+  "end": 22.16,
+  "eos": false
+ },
+ {
+  "word": "ihre",
+  "start": 22.16,
+  "end": 22.34,
+  "eos": false
+ },
+ {
+  "word": "ganze",
+  "start": 22.34,
+  "end": 22.66,
+  "eos": false
+ },
+ {
+  "word": "Hoffnung",
+  "start": 22.66,
+  "end": 23.18,
+  "eos": true
+ },
+ {
+  "word": "Jetzt",
+  "start": 23.67,
+  "end": 23.92,
+  "eos": false
+ },
+ {
+  "word": "sieht",
+  "start": 23.92,
+  "end": 24.14,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 24.14,
+  "end": 24.32,
+  "eos": false
+ },
+ {
+  "word": "Affen",
+  "start": 24.32,
+  "end": 24.7,
+  "eos": true
+ },
+ {
+  "word": "Hirsche",
+  "start": 25.22,
+  "end": 25.6,
+  "eos": true
+ },
+ {
+  "word": "Kaimane",
+  "start": 25.98,
+  "end": 26.54,
+  "eos": true
+ },
+ {
+  "word": "Aber",
+  "start": 27.04,
+  "end": 27.22,
+  "eos": false
+ },
+ {
+  "word": "keinen",
+  "start": 27.22,
+  "end": 27.54,
+  "eos": false
+ },
+ {
+  "word": "Menschen",
+  "start": 27.54,
+  "end": 27.92,
+  "eos": true
+ },
+ {
+  "word": "Die",
+  "start": 28.47,
+  "end": 28.52,
+  "eos": false
+ },
+ {
+  "word": "Bonbons",
+  "start": 28.52,
+  "end": 29.06,
+  "eos": false
+ },
+ {
+  "word": "sind",
+  "start": 29.06,
+  "end": 29.24,
+  "eos": false
+ },
+ {
+  "word": "leer",
+  "start": 29.24,
+  "end": 29.56,
+  "eos": true
+ },
+ {
+  "word": "Früchte",
+  "start": 30.33,
+  "end": 30.66,
+  "eos": false
+ },
+ {
+  "word": "findet",
+  "start": 30.66,
+  "end": 30.88,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 30.88,
+  "end": 31.1,
+  "eos": false
+ },
+ {
+  "word": "keine",
+  "start": 31.1,
+  "end": 31.38,
+  "eos": false
+ },
+ {
+  "word": "es",
+  "start": 31.82,
+  "end": 31.94,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 31.94,
+  "end": 32.12,
+  "eos": false
+ },
+ {
+  "word": "Regenzeit",
+  "start": 32.12,
+  "end": 32.66,
+  "eos": true
+ },
+ {
+  "word": "Ihr",
+  "start": 33.08,
+  "end": 33.16,
+  "eos": false
+ },
+ {
+  "word": "bleibt",
+  "start": 33.16,
+  "end": 33.4,
+  "eos": false
+ },
+ {
+  "word": "nur",
+  "start": 33.4,
+  "end": 33.66,
+  "eos": false
+ },
+ {
+  "word": "das",
+  "start": 33.66,
+  "end": 33.86,
+  "eos": false
+ },
+ {
+  "word": "trübe",
+  "start": 33.86,
+  "end": 34.22,
+  "eos": false
+ },
+ {
+  "word": "Flusswasser",
+  "start": 34.22,
+  "end": 34.74,
+  "eos": true
+ },
+ {
+  "word": "Am",
+  "start": 35.26,
+  "end": 35.38,
+  "eos": false
+ },
+ {
+  "word": "Tag",
+  "start": 35.38,
+  "end": 35.7,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 35.7,
+  "end": 35.98,
+  "eos": false
+ },
+ {
+  "word": "es",
+  "start": 35.98,
+  "end": 36.14,
+  "eos": false
+ },
+ {
+  "word": "glühend",
+  "start": 36.14,
+  "end": 36.56,
+  "eos": false
+ },
+ {
+  "word": "heiß",
+  "start": 36.56,
+  "end": 36.86,
+  "eos": true
+ },
+ {
+  "word": "In",
+  "start": 37.64,
+  "end": 37.74,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 37.74,
+  "end": 37.84,
+  "eos": false
+ },
+ {
+  "word": "Nacht",
+  "start": 37.84,
+  "end": 38.12,
+  "eos": false
+ },
+ {
+  "word": "friert",
+  "start": 38.12,
+  "end": 38.48,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 38.48,
+  "end": 38.64,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 38.64,
+  "end": 38.8,
+  "eos": false
+ },
+ {
+  "word": "ihrem",
+  "start": 38.8,
+  "end": 39.0,
+  "eos": false
+ },
+ {
+  "word": "dünnen",
+  "start": 39.0,
+  "end": 39.36,
+  "eos": false
+ },
+ {
+  "word": "Kleid",
+  "start": 39.36,
+  "end": 39.86,
+  "eos": true
+ },
+ {
+  "word": "Irgendwann",
+  "start": 40.36,
+  "end": 40.76,
+  "eos": false
+ },
+ {
+  "word": "kann",
+  "start": 40.76,
+  "end": 40.96,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 40.96,
+  "end": 41.12,
+  "eos": false
+ },
+ {
+  "word": "kaum",
+  "start": 41.12,
+  "end": 41.34,
+  "eos": false
+ },
+ {
+  "word": "noch",
+  "start": 41.34,
+  "end": 41.52,
+  "eos": false
+ },
+ {
+  "word": "stehen",
+  "start": 41.52,
+  "end": 41.84,
+  "eos": true
+ },
+ {
+  "word": "Also",
+  "start": 42.39,
+  "end": 42.6,
+  "eos": false
+ },
+ {
+  "word": "legt",
+  "start": 42.6,
+  "end": 42.9,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 42.9,
+  "end": 42.96,
+  "eos": false
+ },
+ {
+  "word": "sich",
+  "start": 42.96,
+  "end": 43.1,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 43.1,
+  "end": 43.26,
+  "eos": false
+ },
+ {
+  "word": "den",
+  "start": 43.26,
+  "end": 43.36,
+  "eos": false
+ },
+ {
+  "word": "Fluss",
+  "start": 43.36,
+  "end": 43.76,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 44.52,
+  "end": 44.62,
+  "eos": false
+ },
+ {
+  "word": "lässt",
+  "start": 44.62,
+  "end": 44.84,
+  "eos": false
+ },
+ {
+  "word": "sich",
+  "start": 44.84,
+  "end": 45.06,
+  "eos": false
+ },
+ {
+  "word": "treiben",
+  "start": 45.06,
+  "end": 45.5,
+  "eos": true
+ },
+ {
+  "word": "Vorbei",
+  "start": 46.21,
+  "end": 46.54,
+  "eos": false
+ },
+ {
+  "word": "an",
+  "start": 46.54,
+  "end": 46.7,
+  "eos": false
+ },
+ {
+  "word": "den",
+  "start": 46.7,
+  "end": 46.8,
+  "eos": false
+ },
+ {
+  "word": "Kaimanen",
+  "start": 46.8,
+  "end": 47.46,
+  "eos": true
+ },
+ {
+  "word": "Am",
+  "start": 48.03,
+  "end": 48.12,
+  "eos": false
+ },
+ {
+  "word": "zehnten",
+  "start": 48.12,
+  "end": 48.48,
+  "eos": false
+ },
+ {
+  "word": "Tag",
+  "start": 48.48,
+  "end": 48.84,
+  "eos": false
+ },
+ {
+  "word": "ruht",
+  "start": 48.84,
+  "end": 49.14,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 49.14,
+  "end": 49.22,
+  "eos": false
+ },
+ {
+  "word": "am",
+  "start": 49.22,
+  "end": 49.38,
+  "eos": false
+ },
+ {
+  "word": "Ufer",
+  "start": 49.38,
+  "end": 49.76,
+  "eos": true
+ },
+ {
+  "word": "Da",
+  "start": 50.4,
+  "end": 50.48,
+  "eos": false
+ },
+ {
+  "word": "liegt",
+  "start": 50.48,
+  "end": 50.66,
+  "eos": false
+ },
+ {
+  "word": "etwas",
+  "start": 50.66,
+  "end": 50.9,
+  "eos": false
+ },
+ {
+  "word": "im",
+  "start": 50.9,
+  "end": 51.08,
+  "eos": false
+ },
+ {
+  "word": "Wasser",
+  "start": 51.08,
+  "end": 51.34,
+  "eos": true
+ },
+ {
+  "word": "Ein",
+  "start": 52.01,
+  "end": 52.12,
+  "eos": false
+ },
+ {
+  "word": "Boot",
+  "start": 52.12,
+  "end": 52.36,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 53.07,
+  "end": 53.18,
+  "eos": false
+ },
+ {
+  "word": "Juliane",
+  "start": 53.18,
+  "end": 53.6,
+  "eos": false
+ },
+ {
+  "word": "denkt",
+  "start": 53.6,
+  "end": 53.84,
+  "eos": true
+ },
+ {
+  "word": "Jetzt",
+  "start": 54.36,
+  "end": 54.52,
+  "eos": false
+ },
+ {
+  "word": "bin",
+  "start": 54.52,
+  "end": 54.74,
+  "eos": false
+ },
+ {
+  "word": "ich",
+  "start": 54.74,
+  "end": 54.86,
+  "eos": false
+ },
+ {
+  "word": "verrückt",
+  "start": 54.86,
+  "end": 55.18,
+  "eos": false
+ },
+ {
+  "word": "geworden",
+  "start": 55.18,
+  "end": 55.5,
+  "eos": true
+ }
+]
