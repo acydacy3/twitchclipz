@@ -11,7 +11,7 @@ K.folge([
  // 1 Haende hoch
  [G(1),(t,u,k)=>schlucht(t,{q:misch(Q.wart,Q.wehr,(t-G(1,1)+.15)/.28),los:1,f:'ruf',stein:weg(Math.min(t,HIT-FALL)),kiesel:.8,cam:[[.55,1.5,2.7-.35*k],[.02,1.75,0],56]}),t=>taste(t,G(1,1)-.05,'X','SCHÜTZEN',230,1180)],
  // 2 Aufprall links, dann rechts
- [G(2),(t,u,k)=>schlucht(t,{q:t<ZU?misch(Q.wehr,{...Q.wehr,lH:[700,1010],h:[680,1230],rH:[455,1010]},(t-HIT+.05)/.2):zitter(misch({...Q.schmerz,lH:[690,1060]},Q.schmerz,(t-ZU)/.3),t,1.2*Math.exp(-(t-ZU))),los:t<ZU,f:t<HIT-.1?'ruf':t<ZU?'zu':'pein',stein:weg(t),staub:t-HIT,kiesel:t>HIT?.5:.8,q_:Math.max(stoss(t,HIT),.7*stoss(t,ZU)),cam:[[.42,1.45,2.75-.45*k],[-.02,1.42,0],56]}),t=>{for(const a of[HIT,ZU]){const e=t-a;if(e>=0&&e<.06)dunkel(1,'255,233,200')}}],
+ [G(2),(t,u,k)=>schlucht(t,{q:t<ZU?misch(Q.wehr,{...Q.wehr,lH:[700,1010],h:[680,1230],rH:[455,1010]},(t-HIT+.05)/.2):zitter(misch({...Q.schmerz,lH:[690,1060]},Q.schmerz,(t-ZU)/.3),t,1.2*Math.exp(-(t-ZU))),los:t<ZU,f:t<HIT-.1?'ruf':t<ZU?'zu':'pein',stein:weg(t),staub:t-HIT,kiesel:t>HIT?.5:.8,q_:Math.max(stoss(t,HIT),.7*stoss(t,ZU)),cam:[[.42,1.45,2.75-.45*k],[-.02,1.42,0],56]}),t=>{for(const a of[HIT,ZU]){const e=t-a;if(e>=0&&e<.06)dunkel(.45,'255,233,200')}}],
  // 3 Wer
  [G(3),(t,u,k)=>schlucht(t,{q:atem({...Q.steh,b:[-1,.6]},t),f:t<G(3,2)?'pein':'l',cam:[[.34-.05*k,1.62,1.95-.2*k],[.22,1.56,0],50]}),t=>{if(t<G(3,2))feld('ARON RALSTON','27 JAHRE')}],
  [G(3,2),(t,u,k)=>schlucht(t,{q:atem({...Q.steh,b:[-.6,.5]},t),f:'l',weit:18,cam:[[.30,2.2+.5*k,3.0+.9*k],[.02,1.3,0],56]}),t=>feld('RECHTE HAND','EINGEKLEMMT',420)],

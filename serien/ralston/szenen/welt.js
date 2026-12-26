@@ -152,7 +152,7 @@ export function sucher(t,rec=1){X.strokeStyle='rgba(255,255,255,.8)';X.lineWidth
 // ---------- Ablauf
 export function folge(E){E.sort((a,b)=>a[0]-b[0]);window.DUR=ENDE;window.SCHN=E.map(e=>e[0]);window.render=t=>{X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;let i=0;while(i+1<E.length&&t>=E[i+1][0])i++;const[a,b,h,o]=E[i],e=i+1<E.length?E[i+1][0]:ENDE,u=t-a,k=clamp(u/(e-a));b(t,u,k);post(t);if(!(o&&o.hell))rand();if(h)h(t,u,k);
  for(let j=1;j<E.length;j++){const f=1-Math.abs(t-E[j][0])/.05;if(f>0&&!(E[j][3]&&E[j][3].hart))dunkel(f*.75)}
- if(window.STD)stunden(t);
+ if(window.STD&&!(window.STDBIS<=t))stunden(t);
  if(window.NURBILD)return;untertitel(t,UT);const z=ENDE-.35;if(t>z)dunkel(ss(seg(t,z,ENDE-.03)))};
  document.fonts.load('40px F').then(()=>{window.render(0);window.READY=true})}
 export function untertitel(t,UT){const q=UT.find(q=>t>=q[0]&&t<q[2]);if(q){const z=(q[1].length<9?122:106)*(BR?.72:1);X.save();const f=clamp((t-q[0])/.07);X.globalAlpha=.4+.6*f;tx(q[1],W/2,BR?985:1455,z,q[3]?GO:'#fff');X.restore()}}

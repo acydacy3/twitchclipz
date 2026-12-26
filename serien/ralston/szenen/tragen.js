@@ -1,4 +1,4 @@
-// Kind heben und auf der linken Schulter tragen (Folge 6 und 7). Aron immer mit sp:1, damit l... wirklich links ist.
+// Kind heben und auf dem linken Arm tragen (Folge 6 und 7). Aron immer mit sp:1, damit l... wirklich links ist.
 import*as K from'./welt.js';
 import{tex}from'../../../studio/stile/ps2.js';
 const{T3,v,PI}=K;
@@ -16,10 +16,11 @@ export const KNIE={...STEH,lK:[-.17,-.06,.38],lF:[-.17,-.44,.34],rK:[.14,-.42,.1
 export const HOCK={...STEH,lK:[-.2,-.05,.42],lF:[-.17,-.45,.22],rK:[.2,-.05,.42],rF:[.17,-.45,.22]};
 export const mp=(a,b,u)=>{const q={...b},w=ss(clamp(u));for(const k in b){const x=a[k]??STEH[k],y=b[k];if(Array.isArray(y)&&Array.isArray(x))q[k]=y.map((n,i)=>lerp(x[i],n,w));else if(typeof y=='number')q[k]=lerp(x??0,y,w)}for(const k in a)if(!(k in b))q[k]=typeof a[k]=='number'?a[k]*(1-w):a[k];return q};
 export const lauf=(t,s=13)=>{const g=K.geh(t,s),a=Math.sin(t*s);return{...g,lE:[-.42,.34,-.12-.16*a],lH:[-.36,.30,.12-.34*a],rE:[.42,.34,-.12+.16*a],rH:[.36,.30,.12+.34*a],lF:[-.13,-.90+.22*Math.max(0,Math.cos(t*s)),.42*a-.03],rF:[.13,-.90+.22*Math.max(0,-Math.cos(t*s)),-.42*a-.03],c:.7,kopf:[-.12,.05*a,.05*a]}};
-// Sitz auf der Schulter: Beine nach vorn ueber die Brust, linke (kopfnahe) Hand auf Arons Kopf
-export const SITZK=t=>({lK:[-.15,.02,.42],lF:[-.15,-.40,.40+.04*Math.sin(t*3)],rK:[.15,.02,.42],rF:[.15,-.40,.40-.04*Math.sin(t*3)],...armL([-.52,.70,.10],[-1,.5,-.3]),...armR([.40,.10,.30]),c:.35,kopf:[.05,-.15,.05+.03*Math.sin(t*1.7)]});
-const SITZORT=[-.43,.79,.02];
-export const HALT={...armL([-.42,.57,.315],[-.75,-1,.1],{lc:1})};
+// Sitz auf dem Arm: Knie vorn, nahe Hand auf Arons Schulter
+export const SITZK=t=>({lK:[-.15,.02,.42],lF:[-.15,-.40,.40+.04*Math.sin(t*3)],rK:[.15,.02,.42],rF:[.15,-.40,.40-.04*Math.sin(t*3)],...armL([-.40,.50,-.22],[-1,-.3,-.2]),...armR([.40,.10,.30]),c:.35,kopf:[.05,-.15,.05+.03*Math.sin(t*1.7)]});
+const SITZORT=[-.475,.47,.13];
+// Kind sitzt auf dem angewinkelten Unterarm, Hand greift von unten um die Schenkel
+export const HALT={lE:[-.43,.25,-.06],lH:[-.47,.28,.27],lc:.95};
 // o:{p,r(y),pose,f,fk,arm,dk} -> {aron,kind} fuer vision/tal/eigene Buehnen
 export function traegt(t,o={}){const y=o.dy??.76,b=.006*Math.sin(t*2.2),p=[...(o.p||[0,y,0])];p[1]+=b;const a={sp:1,p,r:[0,o.ry||0,0],pose:{...STEH,...(o.pose||{}),...HALT,arm:o.arm||GEL,kopf:o.kopf||[0,.18,0]},f:o.f||froh(t),starr:o.starr},k=welt(a,SITZORT);return{aron:a,kind:o.ohne?null:{p:k.toArray(),r:[0,(o.ry||0)+(o.dk||0),0],s:KS,pose:{...SITZK(t),...(o.kpose||{})},f:o.fk||froh(t)}}}
 // u 0..1: knien, zugreifen, aufstehen, auf die Schulter
