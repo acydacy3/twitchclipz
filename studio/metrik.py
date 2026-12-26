@@ -54,6 +54,8 @@ def videos(yt):
     out = []
     for i in range(0, len(ids), 50):
         for v in yt.videos().list(part="snippet,statistics,status,contentDetails", id=",".join(ids[i:i + 50])).execute()["items"]:
+            if not v["contentDetails"].get("duration", "").startswith("PT"):
+                continue  # haengt noch in der Verarbeitung (P0D)
             m = re.match(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", v["contentDetails"]["duration"])
             h, mi, s = (int(x or 0) for x in m.groups())
             out.append({"id": v["id"], "title": v["snippet"]["title"], "published": v["snippet"]["publishedAt"],
