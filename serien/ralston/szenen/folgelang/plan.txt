@@ -3,7 +3,7 @@
 @01.5.2 Seine rechte Hand | klemmt hinter | einem Felsen.* #.4
 @01.10.2 Und niemand | weiß, wo er ist.* #.6
 @neu.0 April zweitausenddrei.* | Eine Schlucht | in Utah. | Aron Ralston | ist siebenundzwanzig. #.35
-@01.6 Erst läuft er | mit zwei Wanderinnen. | Dann geht er | allein weiter.* #.5
+@neu.3 Erst läuft er | mit zwei Wanderinnen. | Dann geht er | allein weiter.* #.5
 @01.0 Zwischen den Wänden | steckt ein Felsbrocken.* | Und der | löst sich. #.35
 @01.1 Er reißt | die Hände hoch. | Zu spät.* #.5
 @01.2 Der Stein | trifft die linke Hand. | Dann klemmt er | die rechte ein.* #.6
@@ -49,8 +49,8 @@
 @06.12 Er ist frei.* #1.0
 == L5
 @04.9.4 Aber er ist | noch immer | mitten | in der Wüste.* #.4
-@07.1 Vor ihm geht es | zwanzig Meter | senkrecht hinunter.* #.4
-@07.0 Mit einer Hand | seilt er sich ab.* #.5
+@07.0 Vor ihm geht es | zwanzig Meter | senkrecht hinunter.* #.4
+@07.1 Mit einer Hand | seilt er sich ab.* #.5
 @07.3 Unten trinkt er | aus einer Pfütze.* #.4
 @07.4 Dann läuft er. | Kilometerweit.* | Durch | die Mittagssonne. #.5
 @07.6 Er trifft | eine Familie | aus den Niederlanden.* | Sie gibt ihm | Wasser. | Und zwei Kekse.* #.5
