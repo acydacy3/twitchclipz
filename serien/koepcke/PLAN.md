@@ -52,3 +52,6 @@ Juliane Koepcke (heute Diller) lebt. Sachlich bleiben, keine erfundenen Gedanken
 3. Nach Freigabe: Folge 1 komplett, Nutzer schaut sie an
 4. Folgen 2 bis 6, dann das Langvideo in 16:9
 5. Titel, Beschreibung, Freigabe, erst dann Upload
+
+## Nur für diese Reihe
+- Folge 1 spricht 1971 auf YouTube falsch, auf Instagram richtig.

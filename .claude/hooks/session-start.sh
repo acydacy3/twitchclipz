@@ -8,7 +8,7 @@ if [ "$1" = ende ]; then
   [ -n "$(git status --porcelain)" ] && sag "Aenderungen nicht committet"
   timeout 20 git fetch -q origin main || sag "main nicht erreichbar, Uebergabe ungeprueft"
   [ -n "$(git log --oneline origin/main..HEAD)" ] && sag "Commits fehlen in main"
-  [ "$(git log -1 --format=%cs -- wissen/STAND.md)" = "$(git log -1 --format=%cs)" ] || sag "STAND.md ist aelter als die letzte Arbeit"
+  [ "$(git log -1 --no-merges --format=%H -- wissen/STAND.md)" = "$(git log -1 --no-merges --format=%H)" ] || sag "STAND.md fehlt im letzten Commit"
   [ "$(wc -l < wissen/STAND.md)" -gt 15 ] && sag "STAND.md hat mehr als 15 Zeilen"
   [ -n "$gross" ] && sag "ueber 6 KB: $gross"
   [ $o = 0 ] && echo "Uebergabe sauber"

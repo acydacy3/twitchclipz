@@ -41,7 +41,7 @@ Hier steht nur, was für jede Geschichte taugt. Was ein einzelnes Video betraf, 
 6. **Riegel mit Fehlalarm** wird abgeschaltet. Lieber wenige, die treffen.
 7. **Mehrteiliges abgebrochen**, Rest vergessen: Element für Element protokollieren.
 8. YouTube begrenzt Uploads pro Tag; Thumbnails brachen nach etwa 9 Stück mit Fehler 429 ab.
-9. **Fertiges ging mit dem Container verloren** (25.12.2026). Nach der Freigabe: Stimme nach `voiceover/` (Git), Video in die vidIQ-Ablage (`vidiq_video_upload`, 0 Credits), `uploadId` in `serien/<serie>/instagram_log.json`. Rückholung nach Tagen noch ungeprüft. Neubau nur bei benanntem Fehler oder auf Wunsch.
+9. **Fertiges ging mit dem Container verloren** (25.12.2026). Nach jedem fertigen Schritt committen und pushen, nicht erst am Ende. Nach der Freigabe: Stimme nach `voiceover/` (Git), Video in die vidIQ-Ablage (`vidiq_video_upload`, 0 Credits), `uploadId` in `serien/<serie>/instagram_log.json`. Rückholung nach Tagen noch ungeprüft. Neubau nur bei benanntem Fehler oder auf Wunsch.
 10. **Update zerbrach Werkzeuge** (Stimme, Spracherkennung, 25.12.2026). Versionen in `studio/setup.sh` festnageln.
 
 ## Eichung der Bewegungsprüfung (25.12.2026)
