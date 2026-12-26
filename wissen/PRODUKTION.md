@@ -21,7 +21,7 @@ Hier steht nur, was für jede Geschichte taugt. Was ein einzelnes Video betraf, 
 - Untertitel im unteren Drittel, Größe 104 (Hochformat) oder 76 (16:9), aktives Wort gold.
 - Dramaturgie: bewegte Gefahr 0–2 s · Ort und Zeit bis 5 s · Verschärfung mit räumlichem Schnittbild · Wendung · Auflösung. Etwa alle 1–2 s ändert sich etwas Sichtbares.
 - KI-Bilder nur für Schlüsselszenen, sonst Quellen mit Lizenz (`HERKUNFT.json`).
-- Stimme: **Stimme 3 (Mann, düster) und Stimme 4 (Frau, ruhig) behalten und verfeinern** (Nutzer, 26.12.2026; nächster Wunsch: mehr Betonung). Referenzen `studio/material/stimmtest/runde3/`, einrichten mit `bash studio/setup.sh erzaehler`, sprechen mit `okene05_stimme3/klonen.py`, zusammensetzen mit `fuegen.py`, dazwischen Wortlaut prüfen mit `wortlaut.py`. Piper („Thorsten“, `tts.py`) nur noch als Rückfall und für schnelle Proben; `tts.py` spricht Zeile für Zeile; Pausen je Zeile mit `|0.7` am Zeilenende.
+- Stimme: **Stimme 3 (Mann, düster) und Stimme 4 (Frau, ruhig) behalten und verfeinern** (Nutzer, 26.12.2026; nächster Wunsch: mehr Betonung). Referenzen `studio/material/stimmtest/runde3/`, einrichten mit `bash studio/setup.sh erzaehler`, sprechen mit `okene05_stimme3/klonen.py`, zusammensetzen mit `fuegen.py`, dazwischen Wortlaut prüfen mit `wortlaut.py`. Piper (`tts.py`) nur noch als Rückfall und für Proben, Pausen dort mit `|0.7` am Zeilenende.
 - Jahreszahlen: 1971 wird „neunzehnhundert einundsiebzig“ gesprochen, `tts.py` wandelt das selbst um. Aussprache von Zahlen und Namen vor dem Render mit vosk nachhören, Whisper verdeckt Fehler.
 - Musik: ernst und leise, nie albern (Rückmeldung zum Zeichentrick). Bei Koepcke waren 12 dB unter der Stimme zu laut, danach 17–20 dB (ein Fall).
 - Arme und Hände in normaler Größe: „eine Hand ist nur eine Hand“. Hände, die sich halten, müssen wirklich greifen: Finger um die andere Hand, nie Handrücken an Handrücken.
@@ -30,7 +30,6 @@ Hier steht nur, was für jede Geschichte taugt. Was ein einzelnes Video betraf, 
 - **Comic-Rezept, vom Nutzer als „perfekt“ freigegeben (Testclip Koepcke):** `serien/koepcke/szenen/` als Vorlage. `serie.js` Bausteine, je Folge `text.txt` und `scene.js`, `klang.py` Ton, `bash bauen.sh 01` rendert, vertont und prüft.
 - **PS2-Rezept, Testszene vom Nutzer mit „sehr gut geworden“ freigegeben:** `serien/okene/szenen/`. `welt.js` hält Figuren und Orte (kabine, gang, grund, see, raum), je Folge `zeiten.js` und `scene.js`, Zeitpunkte über `ut('UNTERTITEL')`, `klang.py NN`, `bash bauen.sh 01`. Vor dem Rendern Kontaktbogen aller Einstellungen ansehen.
 - **Langvideo aus den Folgen:** `folgelang/plan.txt` (Satz plus Verweis auf Folge.Szene, neue Szenen `@nN` in `neu.js`), dann `lang.py` und `bash bauen.sh lang`. `quer.js` legt die Hochformat-Szenen breit auf 1920×1080, `klang.py lang` setzt den Ton der Folgen neu zusammen. Kürzen: Zeilen aus `plan.txt` streichen, der Rest passt sich an. 1 min Film = rund 1¼ min Render mit 4 Prozessen.
-- Muster aus zwei Ausreißer-Shorts, bei uns **nicht gemessen**: laufender Zähler oder Maßstab · Querschnitt zeigt beide Seiten · Kälte für Gefahr, Wärme für Rettung.
 
 ## Teure Fehler
 1. **Untertitel aus der Spracherkennung:** 10 Shorts gingen mit „Marathon des Apples“ live. Wörter kommen immer aus dem Skript.

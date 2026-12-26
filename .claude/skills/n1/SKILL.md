@@ -12,7 +12,7 @@ description: Auswertung nach Veröffentlichung und Sichern von Erkenntnissen (fr
    - Regel in `CLAUDE.md` erst nach zweitem Auftreten in einer anderen Serie und `contrary`. Ausnahme: ausdrückliche Vorgabe des Nutzers, in seinem Wortlaut und nicht weiter gefasst.
 5. Ergebnis in die passende Datei unter `wissen/` eintragen: **vorhandene Zeile ändern statt anhängen**, Widerlegtes streichen, Belegstärke nennen. Keine Tagesberichte. Fällt eine Idee durch, bleibt das Problem: Ursache in eigenen Zahlen und bei den Besten suchen und einen besseren Vorschlag nennen, statt nur zu verwerfen.
 6. **Übergabe, so dass ein leerer Container weitermachen kann:** Freigegebene Videos in der vidIQ-Ablage, Stimmen in `voiceover/` (siehe PRODUKTION, Fehler 9). Dann `wissen/STAND.md` überschreiben (höchstens 15 Zeilen, der Start zeigt sie): was fertig und geprüft ist, was genau als Nächstes kommt, offene Wünsche, erledigte Zeilen raus.
-7. **Blick von außen:** `beobachter` beauftragen, Eingriffe umsetzen oder begründet ablehnen. Ergebnis und geprüfter Commit als Zeile „Beobachter“ in `STAND.md`.
+7. **Blick von außen:** `beobachter` beauftragen, Eingriffe prüfen und dem Nutzer als kurze Liste zeigen, umsetzen erst nach Freigabe (Regel 9). Ergebnis und geprüfter Commit als Zeile „Beobachter“ in `STAND.md`.
 8. Committen, pushen, nach `main` bringen. Dann `bash .claude/hooks/session-start.sh ende`: Jede Zeile „OFFEN“ wird behoben, bevor die Sitzung als abgeschlossen gilt.
 
 Nichts Neues gelernt? Dann nichts schreiben und das sagen.
