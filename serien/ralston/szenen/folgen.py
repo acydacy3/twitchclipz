@@ -5,6 +5,7 @@ python3 zeiten.py zeiten NN words.json      schreibt folgeNN/zeiten.js"""
 import json,os,re,sys
 H=os.environ.get('SZENEN') or os.path.dirname(os.path.abspath(__file__)); was,nn=sys.argv[1:3]; Z=[l.strip() for l in open(f'{H}/folge{nn}/text.txt',encoding='utf-8') if l.strip()]
 ab=[re.split(r'\s+#',z) for z in Z]; grp=[[g.strip() for g in a[0].split('|')] for a in ab]
+zif=lambda s:s.replace('DREIHUNDERTSECHZIG','360').replace('ZWEITAUSENDDREI','2003').replace('ZWEITAUSENDZEHN','2010').replace('SIEBENUNDZWANZIG','27')
 rein=lambda g:re.sub(r'\*$','',g)
 if was=='sprich':
     aus=[]
@@ -18,7 +19,7 @@ else:
     for g in grp:
         r=[]
         for x in g:
-            s=x.endswith('*'); x=rein(x); n=len(x.split()); a,b=W[k]['start'],W[k+n-1]['end']; r.append(round(a,2)); U.append([round(a,2),x.upper(),round(b,2),int(s)]); k+=n
+            s=x.endswith('*'); x=rein(x); n=len(x.split()); a,b=W[k]['start'],W[k+n-1]['end']; r.append(round(a,2)); U.append([round(a,2),zif(x.upper()),round(b,2),int(s)]); k+=n
         G.append(r); L.append(r[0])
     assert k==len(W),(k,len(W))
     for i,u in enumerate(U): u[2]=round(min(u[2]+.45,U[i+1][0]) if i+1<len(U) else u[2]+1,2)
