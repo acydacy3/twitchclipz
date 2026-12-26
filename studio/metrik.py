@@ -51,6 +51,11 @@ def videos(yt):
         tok = r.get("nextPageToken")
         if not tok:
             break
+    # YouTube blaettert manchmal fehlerhaft (26.12.2026: sechs doppelt, sechs fehlten): letzten Messpunkt dazunehmen
+    alt = sorted(os.listdir(f"{ROOT}/daten/snapshots"))
+    if alt:
+        ids += [v["id"] for v in json.load(open(f"{ROOT}/daten/snapshots/{alt[-1]}", encoding="utf-8"))["videos"]]
+    ids = list(dict.fromkeys(ids))
     out = []
     for i in range(0, len(ids), 50):
         for v in yt.videos().list(part="snippet,statistics,status,contentDetails", id=",".join(ids[i:i + 50])).execute()["items"]:
@@ -110,6 +115,9 @@ def main():
                                             dimensions="elapsedVideoTimeRatio", filters=f"video=={v['id']}").execute().get("rows", [])
             if len(r) == 100:
                 v["haelt30"], v["haelt50"] = r[29][1], r[49][1]
+                w = lambda s: r[min(99, max(0, round(s / v["sek"] * 100) - 1))][1]
+                if v["sek"] >= 10 and w(2.5):      # Anteil der Zuschauer von Sekunde 2,5, der bei Sekunde 7 noch da ist
+                    v["anfang"] = round(w(7) / w(2.5), 3)
         with ThreadPoolExecutor(6) as ex:
             list(ex.map(kurve, [v for v in V if v.get("geblieben") is not None]))
         kanal = {"alter": frage(metrics="viewerPercentage", dimensions="ageGroup"),
@@ -128,6 +136,11 @@ def main():
             md = lambda f: st.median(v[f] for v in s)
             print(f"{name:<16}{len(s):>3}{md('views'):>9.0f}{md('geblieben'):>12.1f}{md('gesehen'):>10.1f}{md('sek'):>5.0f}")
     S.sort(key=lambda v: -v["views"])
+    H = sorted((v for v in S if v.get("anfang") and v["views"] >= 200), key=lambda v: -v["anfang"])
+    if H:
+        print("HALTEN Sekunde 2,5 bis 7 (ab 200 Aufrufe)")
+        for v in H[:5] + H[-5:]:
+            print(f"  {v['anfang']:>6.0%}  {v['title'][:60]}")
     for t, x in (("BESTE", S[:5]), ("SCHWAECHSTE", S[-5:])):
         print(t)
         for v in x:

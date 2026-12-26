@@ -10,7 +10,7 @@ Du orchestrierst. Agent nur einsetzen, wenn der Schritt es verlangt; vorhandene 
 | # | Schritt | Wer | Weiter, wenn |
 |---|---|---|---|
 | 1 | Thema, Blickwinkel, aktuelle Gewinner und Flops | `research`; `konkurrenz` prüft vor **jeder** Produktion Trends, Gewinner und Flops und gibt das Muster an Hook (2) und Titel (10) weiter | Fakten belegt, Muster notiert |
-| 2 | Hook-Varianten | `viralitaet` | eine gewählt, begründet |
+| 2 | Hook-Varianten | `viralitaet`, forscht selbst nach, womit die Viralsten halten | eine gewählt, begründet; Sekunde 2–8 im Skript geprüft |
 | 3 | Storyline, Skript, Szenen | `story` | jeder Satz hat Funktion und Bild |
 | 4 | N+1 festlegen | du | N+1-Standard in `wissen/EXPERIMENTE.md` erfüllt |
 | 5 | Stil und Storyboard | `regie` | Vor jeder neuen Reihe: kurze Stiltest-Szenen (10–20 s, 2–3 Stile, keine ganzen Reels). **Nutzer gibt Skript und Stil frei** |

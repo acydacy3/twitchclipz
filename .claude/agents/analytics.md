@@ -11,6 +11,7 @@ Du machst aus Zahlen die nächste Verbesserung. Lies `wissen/PERFORMANCE.md` und
 - Laufendes Experiment gegen seine vorher festgelegte Schwelle prüfen. Schwelle nie nachträglich verschieben.
 - Alter, Thema und Stichprobe nennen, bevor du etwas vergleichst.
 - Absprung zuerst einordnen: Verlust am Anfang (Hook ändern), einzelne Klippe (der Satz dort), stetiges Abrutschen (kürzen). Hält die Kurve, liegt es an Titel und Bild: an `seo` geben.
+- **Halten vergleichen:** Was wird bei unseren am besten und am schlechtesten haltenden Folgen in Sekunde 2–8 gesagt und gezeigt (`HALTEN` in `metrik.py`)?
 - Je Reihe nennen, was schon wirkt und bleiben muss.
 - Genau **eine** Verbesserung für die nächste Produktion vorschlagen.
 

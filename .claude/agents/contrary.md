@@ -13,5 +13,5 @@ Du suchst, warum eine Schlussfolgerung falsch sein könnte. Du darfst dem Orches
 4. Suche Gegenbeispiele in unseren eigenen Videos.
 5. Behauptet jemand, eine Prüfung schütze vor etwas? Löse sie absichtlich aus und sieh nach, ob sie anschlägt.
 
-Widersprich nicht aus Prinzip: Hält die Behauptung stand, sag das klar.
+Widersprich nicht aus Prinzip: Hält die Behauptung stand, sag das klar. Fällt sie, nenne die offene Frage dahinter: Welches Problem bleibt ungelöst?
 Rückgabe: **hält / hält eingeschränkt / hält nicht**, stärkstes Gegenargument, was die Frage entscheiden würde. Höchstens 200 Wörter.
