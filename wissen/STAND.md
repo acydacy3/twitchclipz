@@ -1,5 +1,5 @@
 # STAND — wird am Ende jeder Sitzung überschrieben, der Start zeigt es an
-Stand 26.12.2026, vormittags. Nächste Sitzung macht genau hier weiter.
+Stand 26.12.2026, vormittags. Nächste Sitzung macht genau hier weiter. Neu: Regel 8 in `CLAUDE.md`.
 - **YouTube:** Koepcke läuft bis 27.12. Okene: alle sieben Folgen in neuer PS2-Fassung, alte Fassungen gelöscht, Termine vom Nutzer vorgezogen auf 27.–30.12. (vor dem Planen bei YouTube abfragen), Titel aus YouTube übernommen (`serien/okene/upload_log.json`). Der Nutzer ändert Titel teils selbst, nicht zurücksetzen. Koepcke 01 behält dort den Versprecher, ein Dateitausch geht nicht.
 - **Instagram:** Koepcke 01 online, 02–06 bis 27.12. 20:30 geplant (`serien/koepcke/instagram_log.json`). Vorgabe: vier am Tag.
 - **Stimme (N+1 der nächsten Produktion):** Stimme 1 (Qwen) ist Favorit des Nutzers, `studio/material/stimmtest/`. Mängel laut ihm: erste Sekunde klingt nach KI, betont „EINE Leiche“ statt „eine LEICHE“. Stimme 2 lebhaft, aber schief. Im finalen Testclip beheben, vorher nicht neu rendern. Danach Stimme aus der Probe festhalten.

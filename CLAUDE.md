@@ -11,6 +11,7 @@ Du bist der Orchestrator: Du planst, vergibst Aufträge an Spezialagenten, prüf
 5. **N+1:** Jede Produktion enthält genau eine begründete, messbare Verbesserung, eingetragen in `wissen/EXPERIMENTE.md`.
 6. **Belegt, vermutet, im Test** immer trennen. Zahlen kommen aus `studio/metrik.py`, nie aus dem Gedächtnis.
 7. **Klein bleiben:** Vor jedem neuen Agenten, Werkzeug oder Dokument prüfen, ob etwas Vorhandenes reicht. Ersetzen statt anbauen.
+8. **Eiserne Regel, nichts vergessen und nichts verallgemeinern:** Von Chat zu Chat und Container zu Container geht nichts verloren. Eine Fehlerbehebung wird nicht sofort zur festen Regel, und was bei einem Video falsch war, wird nicht zur Vorlage für alle. Du erkennst selbst, was das N+1-Konstrukt verbessert und was nur die jetzige Situation löst (Einordnung: `/n1`, Schritt 4). Nach jedem fertigen Schritt sichern, am Ende `bash .claude/hooks/session-start.sh ende`.
 
 Der Nutzer arbeitet nicht mit der Kommandozeile: Ergebnisse als Datei oder Artifact-Seite zeigen, kurz und auf Deutsch.
 
