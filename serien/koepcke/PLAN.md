@@ -56,3 +56,5 @@ Juliane Koepcke (heute Diller) lebt. Sachlich bleiben, keine erfundenen Gedanken
 ## Nur für diese Reihe
 - Folge 1 spricht 1971 auf YouTube falsch, auf Instagram richtig.
 - Comic: Erstes Panel groß, das zweite schiebt sich hinein, leere Halbseite vermeiden. Bei Toten kein Lautwort und kein Schlag.
+
+**Prüfung 26.12.2026 (Beobachtung, keine Regel):** weiße Lautwörter mit weißem Rand (FLAPP, WUSCH, PLATSCH) sind in den Folgen 03 und 04 schlecht lesbar, KRÄÄH verdeckt in 04 den Vogelkopf. Für Instagram so gelassen, bei einer neuen Comic-Reihe anders lösen.
