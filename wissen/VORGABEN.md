@@ -1,0 +1,30 @@
+# VORGABEN DES NUTZERS — wird in jeder Sitzung automatisch geladen
+Seine Worte, seine Entscheidungen. **Nie erneut fragen, nie neu erklären lassen.** Sagt er etwas Neues, das bleiben soll: im selben Schritt hier eintragen (Zeile ändern statt anhängen) und sichern. Gilt etwas nur für eine Reihe, steht es im `PLAN.md` der Reihe.
+
+**Arbeitsweise**
+- Kurz antworten, ein nächster Schritt. Mitdenken, offen widersprechen, nebenbei Erwähntes aufgreifen.
+- Bevor du über Stil, Grenzen oder frühere Reihen etwas behauptest: in der Reihe nachsehen (Koepcke = Comic, Okene = PS2).
+- Subagents und Schwärme immer erlaubt, seine Grafikkarte auch. GitHub darf nach Werkzeugen durchsucht werden.
+- Audits für Thesen und nächste Schritte nutzen, gründlich und belegt. vidIQ nie blind vertrauen, immer auch YouTube Analytics.
+- Selbst erforschen, was Zuschauer hält. Eine Idee nicht nur verwerfen, sondern sagen, was stattdessen hält.
+
+**Inhalt und Bild**
+- Immer familienfreundlich, „niemals gore“. Erlaubt: offene Cartoon-Wunde wie in Koepcke Folge 5 (Benzin). Nie im Bild: Abschneiden, Verstümmeln. Dafür eine Lösung finden.
+- Stil passend zur Geschichte. Am meisten gelobt: PS2-Stiltest, Comic mit Panels, Pixel mit Textkasten. Kleine grafische Elemente in Vielfalt, keines ist Pflicht.
+- Hände in normaler Größe; wer greift, greift wirklich.
+
+**Stimme**
+- Stimme 3 (Mann) und 4 (Frau) behalten und verfeinern, mehr Betonung. Chatterbox abgelehnt. Jahreszahlen als „neunzehnhundert…“.
+
+**Ablauf je Reihe**
+- Erst kurze Stiltests, er wählt, dann ein finaler Testclip (Logik, Stimme, Musik, Optik), dann Produktion.
+- Anmerkungen zu Tests vermerken und in der Produktion beachten, Tests nicht neu rendern.
+- Mehr als 2–3 Folgen, nicht zwingend zehn, logische Mindestlänge. Dazu ein Langvideo mit 2–4 Minuten.
+- Trends, Hooks, Titel und Beschreibung laufen automatisch mit, ohne dass er es erwähnt.
+
+**Veröffentlichen**
+- YouTube drei am Tag, bündig an die vorige Reihe, direkt über die API, kein Buffer. Instagram vier am Tag, chronologisch. Titel nie ändern. Playlists logisch ordnen.
+- Fertige Shorts eigenständig auf Drive verwalten, Fertiges nicht unnötig neu bauen.
+
+**Konstrukt**
+- Neue Container machen genau dort weiter, wo der letzte aufhörte. Nichts geht verloren, Einzelfälle werden nie zur Regel, schlank bleiben. Grundupdates nur, wenn eine Analyse sie nahelegt.
