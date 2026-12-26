@@ -60,7 +60,7 @@ def F01():
     puls(L[5],L[8],38,.52,.19); folgeM(L[5],L[8],MOLL[:3],.13); [f(slap(),U('FEST.')+x,.12,.5) for x in(-.7,-.45,.02,.25)]; [f(boom(.5,70,9),U('FEST.')+x,.25,.5) for x in(-.7,-.45,.02,.25)]
     for i,x in enumerate(np.arange(L[7]+.2,L[8]-.3,.52)): f(rausch(.35,300,1800,6),x,.12,(-.3,.3)[i%2])
     w=U('DAS WASSER'); f(riser(.8,80,300),w-.85,.2); f(rausch(1.9,60,3500,1.6),w,.72); f(boom(2,38,3),w,.7)
-    f(rausch(kab-L[9],80,900,.3),L[9]-.3,.24); f(bubbles(kab-L[9],50,250,900),L[9],.12); puls(L[9],kab,38,.36,.2); f(creak(1.6,60),31.6,.16,.5)
+    f(rausch(kab-L[9],80,900,.3),L[9]-.3,.24); f(bubbles(kab-L[9],50,250,900),L[9],.12); puls(L[9],kab,38,.36,.2); f(creak(1.6,60),U('SIE DRÜCKT IHN')+.26,.16,.5)
     f(rausch(.7,300,4000,5),kab+.02,.42); zug(kab+.1,.34,.6)
     f(riser(.5,60,160),st-.55,.12); rumms(st,1.35); f(creak(2.4,40),st+.5,.28); anzeige(U('DREISSIG METER TIEF.')+.1)
     f(rausch(3.4,90,700,.25),U('DAS WASSER STEIGT.'),.2); f(riser(3.2,55,150),U('DAS WASSER STEIGT.'),.16); herz(U('BIS ZUM BAUCH.'),L[12]-.4,.62,.24); folgeM(L[11],L[12]-.3,MOLL[:2],.14)
@@ -74,8 +74,8 @@ def F02():
     f(paper(.2),U('MACHT ER FEST.'),.16,-.4); f(creak(.5,120),U('MACHT ER FEST.')+.35,.14,-.4)
     zug(U('DANN HOLT ER LUFT.')+.15,.42,1.0); tau=U('UND TAUCHT.'); f(rausch(.8,200,5000,5),tau+.42,.45); f(schluck(),tau+.45,.45); f(bubbles(1.2,50,300,1300),tau+.5,.25)
     puls(L[7],L[10],38,.5,.19,.35); folgeM(L[7],L[10],MOLL,.13); [f(boom(.8,48,6),U(x),.3) for x in('TÜREN.','TREPPEN.','GÄNGE.')]
-    [f(boom(.6,64,8),U(x)+.05,.6) or f(slap(),U(x)+.05,.22) for x in('EINE WAND.','NOCH EINE WAND.','KEIN AUSGANG.')]; herz(U('EINE WAND.'),L[11]-.3,.6,.26); alarm(U('WIRD KNAPP.')); alarm(U('WIRD KNAPP.')+.4); alarm(37.2); alarm(38.3)
-    f(riser(2.6,90,340),L[11]-2.75,.15); [f(creak(.35,130),x,.10) for x in(36.8,37.35,37.9,38.4)]
+    [f(boom(.6,64,8),U(x)+.05,.6) or f(slap(),U(x)+.05,.22) for x in('EINE WAND.','NOCH EINE WAND.','KEIN AUSGANG.')]; herz(U('EINE WAND.'),L[11]-.3,.6,.26); alarm(U('WIRD KNAPP.')); alarm(U('WIRD KNAPP.')+.4); alarm(U('ZIEHT ER SICH')-.04); alarm(U('ZURÜCK.')+.12)
+    f(riser(2.6,90,340),L[11]-2.75,.15); [f(creak(.35,130),x,.10) for x in(U('HAND FÜR HAND')+.06,U('ZIEHT ER SICH')+.11,U('AM SEIL')+.16,U('ZURÜCK.')+.22)]
     f(rausch(.8,300,6000,5),L[11]+.05,.5); zug(L[11]+.2,.5,.8); f(breath(False,.8),L[11]+1.1,.26); zug(L[11]+1.9,.24,.8); f(breath(False,.9),L[11]+2.6,.16)
     M(L[12],L[13],[45,52,57],.16); [f(snap(),li-.15+x,.14) for x in(0,.12,.3)]; f(sq(45,.5,.5,9),li+.55,.08); f(boom(1.6,44,4),li+.55,.45); M(li+.6,D,[38,45],.16,500)
 def F03():

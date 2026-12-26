@@ -1,5 +1,5 @@
 {
- "_hinweis": "Ablage der neuen PS2-Fassungen (Instagram-Größe). vidiq_video_upload mit uploadId liefert einen frischen Link. Reels noch nicht geplant.",
+ "_hinweis": "Neue Fassungen mit Stimme 3 (26.12.2026) ersetzen die alten. vidiq_upload_id = Ablage der Instagram-Datei. Eintrag mit \"stimme\": 3 ist neu, ohne ist noch die alte Piper-Fassung und wird NICHT geplant.",
  "instagram": {
   "01": {
    "vidiq_upload_id": "d04e6d89-b30b-4321-8846-b3b0c5a6a42f"
@@ -14,7 +14,8 @@
    "vidiq_upload_id": "c75ec59e-40ff-421c-85a0-fafc0c9d011d"
   },
   "05": {
-   "vidiq_upload_id": "dfb84612-2144-4283-9596-1b25eba4fde9"
+   "vidiq_upload_id": "f5a088e4-9994-4a6e-9b6f-565f4ecb5ae2",
+   "stimme": 3
   },
   "06": {
    "vidiq_upload_id": "b4bcc1cb-b02d-4272-ab40-117959ac77a4"
