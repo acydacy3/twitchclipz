@@ -11,6 +11,7 @@ gesehen%    = averageViewPercentage. Zusammenhang mit Aufrufen nur 0,11 -> taugt
               zur Diagnose der Erzaehlung, nicht als Erfolgszahl. Sinkt mit der Laenge.
 Beides sind Zusammenhaenge, keine Ursachenbelege.
 """
+import math
 import argparse
 import datetime as dt
 import json
@@ -69,6 +70,12 @@ def videos(yt):
     return sorted(out, key=lambda v: v["published"])
 
 
+def abgang(R, sek):
+    """Verlust je Sekunde als ln(vorher/nachher): unabhaengig davon, wie viele noch da sind."""
+    w = lambda s: R[min(len(R) - 1, max(0, round(s / sek * len(R)) - 1))][1]
+    return [math.log(max(w(s), .01) / max(w(s + 1), .01)) for s in range(1, sek - 1)]
+
+
 def main():
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     a.add_argument("--snapshot", action="store_true")
@@ -84,19 +91,28 @@ def main():
             raise SystemExit("keine Kurve: Video zu jung, zu wenig Aufrufe oder ID falsch")
         for x, y in R[::5]:
             print(f"{x:4.0%} {y:5.2f} {'#' * int(y * 40)}")
-        # Abspruenge: groesster Verlust je 3 % Laufzeit, Fenster ueberlappen nicht
+        # Abspruenge: Verlust je Sekunde minus Median unserer Shorts aehnlicher Laenge zur selben Sekunde (letzter Messpunkt)
         sek = next((v["sek"] for v in videos(yt) if v["id"] == a.kurve), 0)
         W = json.load(open(a.words, encoding="utf-8")) if a.words else []
         W = W.get("words", []) if isinstance(W, dict) else W
-        weg = []
-        for i in sorted(range(len(R) - 3), key=lambda i: R[i + 3][1] - R[i][1]):
-            if len(weg) < 4 and all(abs(i - j) > 3 for j in weg):
-                weg.append(i)
-        print("STAERKSTE ABSPRUENGE")
-        for i in sorted(weg):
-            t0, t1 = R[i][0] * sek, R[i + 3][0] * sek
-            text = " ".join(w.get("word", w.get("w", "")).strip() for w in W if w["start"] < t1 + .5 and w["end"] > t0 - 1.5)
-            print(f"  {t0:5.1f}-{t1:4.1f} s  {R[i + 3][1] - R[i][1]:+.2f}  {text}")
+        p = f"{ROOT}/daten/snapshots/{sorted(os.listdir(f'{ROOT}/daten/snapshots'))[-1]}"
+        alle = [v for v in json.load(open(p, encoding="utf-8"))["videos"] if v.get("abgang") and v["id"] != a.kurve]
+        nah = [v for v in alle if abs(v["sek"] - sek) <= 6]
+        nah = nah if len(nah) >= 15 else alle
+        eigen = abgang(R, sek)
+        mehr = []
+        for i, x in enumerate(eigen):
+            m = [v["abgang"][i] for v in nah if len(v["abgang"]) > i]
+            if len(m) >= 8:
+                mehr.append((x - st.median(m), i + 1))
+        if not mehr:
+            raise SystemExit("kein Vergleich: erst --snapshot laufen lassen")
+        print(f"GEGEN UNSEREN MEDIAN (n={len(nah)}), + heisst mehr Verlust als bei uns ueblich")
+        for titel, x in (("SCHWAECHER", sorted(mehr)[::-1][:4]), ("STAERKER", sorted(mehr)[:4])):
+            print(titel)
+            for d, s in sorted(x, key=lambda y: y[1]):
+                text = " ".join(w.get("word", w.get("w", "")).strip() for w in W if w["start"] < s + 1.5 and w["end"] > s - 1.5)
+                print(f"  Sek. {s:>2}-{s + 1:<2} {d:+.0%}  {text}")
         return
     V = videos(yt)
     A = {r[0]: r[1:] for r in frage(metrics="views,engagedViews,averageViewPercentage,subscribersGained",
@@ -116,6 +132,8 @@ def main():
             if len(r) == 100:
                 v["haelt30"], v["haelt50"] = r[29][1], r[49][1]
                 w = lambda s: r[min(99, max(0, round(s / v["sek"] * 100) - 1))][1]
+                if 10 <= v["sek"] <= 70 and v["views"] >= 200:
+                    v["abgang"] = [round(x, 3) for x in abgang(r, v["sek"])]
                 if v["sek"] >= 10 and w(2.5):      # Anteil der Zuschauer von Sekunde 2,5, der bei Sekunde 7 noch da ist
                     v["anfang"] = round(w(7) / w(2.5), 3)
         with ThreadPoolExecutor(6) as ex:
