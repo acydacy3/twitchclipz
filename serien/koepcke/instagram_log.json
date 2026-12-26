@@ -29,10 +29,11 @@
    "stimme": 4
   },
   "05": {
-   "vidiq_upload_id": "53a5037d-7ab2-45f6-ae5b-62033cd0e413",
+   "vidiq_upload_id": "d717cacb-55cb-4318-ab0e-207e6418de58",
    "post_id": "9e49b0cb-63cd-4be1-bd5e-e050de6fd3e9",
    "publish_at": "2026-12-27T20:00:00Z",
-   "status": "entwurf"
+   "status": "geplant",
+   "stimme": 4
   },
   "06": {
    "vidiq_upload_id": "d632d577-b622-4ccf-b792-1bdaca7ca5b0",
