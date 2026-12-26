@@ -23,6 +23,10 @@
 - Länge erklärt die Serienunterschiede nicht; V1–V6 liegen bei 26–28 s.
 - Langvideos: 6 bis 165 Aufrufe je Video. Sie tragen derzeit nicht.
 - Seit September erschien nichts Neues; seitdem 3.000–7.300 Aufrufe im Monat.
+- **Suche hängt an einem Video** (Analytics 01.10.–23.12.): 92 % aller Aufrufe kamen über die Suche, davon 83 % (11.225 von 13.524) beim alten Okene-Short `TFKW6rNtCfo`. **Nicht löschen oder ersetzen.** Begriffe fast nur „doku“, „dokumentation deutsch“, „schiffsunglücke doku“; Ereignisnamen winzig. Andere Shorts mit „Doku“ im Titel zogen nicht mit.
+- Abos je 1.000 Aufrufe: bis 30.09. 1,17 (91 auf 77.935), danach 0,34 (5 auf 14.742). Kleine Zahlen, Nebenwert.
+- Feed-Aufrufe neuer Shorts in den ersten drei Tagen fielen ab 06.09. (Median 969 auf 78), einzelne liefen weiter. Ursache offen.
+- Stärkster Verlust bei 80 Shorts im Median um Sekunde 4, in allen Längen und auch bei Gewinnern (Zusammenhang mit Aufrufen −0,10). Vermutlich normal für Shorts, keine Regel daraus ableiten.
 
 ## Vermutung — nicht als Regel behandeln
 - **Themenwahl ist der stärkste Hebel.** Passt zum Serienbefund, aber Zeitpunkt und Stil wechselten mit.
