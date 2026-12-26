@@ -49,7 +49,7 @@ const uhrB=(kopf,p,text)=>{const w=300,x=W-70-w,y=BR?70:215,cx=x+75,cy=y+75;pan(
 const tagB=(n,e)=>{const x=70,y=BR?70:215;pan(x,y,330,150);tx('TAG',x+92,y+98,62,'#ffe2b0');const z=lerp(190,112,eo(clamp(e)));tx(n,x+245,y+76+z*.36,z,RO)};
 const schild=(p,s,t,e,c='#fff')=>{const q=back(clamp(e));if(e<=0)return;X.save();X.translate(p[0],p[1]);X.scale(q,q);X.font='54px F';const w=Math.max(X.measureText(s).width,t?230:0)+70,h=t?128:84;pan(-w/2,-h/2,w,h);X.textAlign='center';X.fillStyle=c;X.fillText(s,0,t?-6:20);if(t){X.font='40px F';X.fillStyle='#ffe2b0';X.fillText(t,0,44)}X.restore();X.textAlign='left'};
 const AU={p:[24,14],r:[0,.5,0]},RIP=(t,p)=>({p,r:[0,.9,0],pose:{lE:[-.42,.3,.03],lH:[-.42,-.02,.14],rE:[.44,.50,.16],rH:[.20,.98,.24],rc:.15,kopf:[0,.4*Math.sin(t*1.4),0]},f:'r'});
-const TRINK={...Q.trink,lH:[672,984],lz:.36,eP:[757,1078],ez:.32,n:[-1,.1,0],k:-.06};
+const TRINK={...Q.trink,lH:[674,992],lz:.42,eP:[757,1078],ez:.32,n:[-1,.1,0],k:-.06};
 const HINT=new T3.Mesh(new T3.SphereGeometry(.245,10,7),col('#4a2f1c'));HINT.scale.set(.89,.92,.86);HINT.position.set(0,.025,-.052);
 const hint=B=>{if(!HINT.parent)B.KO.add(HINT)};
 K.folge([
@@ -72,7 +72,7 @@ K.folge([
  [G(4,4),(t,u,k)=>post_(t,[[.62-.08*k,1.60,-.26],[-.02,1.30,.84],52],2,9,u<1?'dn':'ernst',{kopf:[.12-.05*k,-.05,.06*Math.sin(u*1.4)]}),(t,u)=>feld('REISEZIEL',t<G(4,5)?'. . .':'KEIN HINWEIS',400,0,t<G(4,5)?'#fff':RO)],
  // 5 leere Flasche
  [G(5),(t,u,k)=>schlucht(t,{q:atem({...Q.steh,b:[-.2,-.3]},t),f:'matt',cam:[[.34,2.35-.2*k,-2.2+.15*k],[.12,1.35,0],56],fuell:[.9,2.1,-1.1],him:'#87482a',keinstrahl:1,vor:hint}),()=>feld('ZUR SELBEN ZEIT','BLUEJOHN CANYON',400)],
- [G(5,3),(t,u,k)=>schlucht(t,{q:t<G(5,4)-.02?TRINK:atem(Q.halt,t),f:t<G(5,4)-.02?'zu':'dn',flasche:1,flr:t<G(5,4)-.02?[-2.0-.08*Math.sin(t*9),0,0]:[0,0,.12*Math.sin(t*7)],voll:0,cam:t<G(5,4)-.02?[[.02,1.50,1.62],[.34,1.50,.1],50]:[[.44,1.58,1.72-.1*k],[.30,1.45,.1],50]}),t=>{K.balken('WASSER',0);if(t>G(5,4)&&t%.5<.3)lab('LEER',K.BR?330:310,K.BR?106:251,36,RO)}],
+ [G(5,3),(t,u,k)=>schlucht(t,{q:t<G(5,4)-.02?TRINK:atem(Q.halt,t),f:t<G(5,4)-.02?'zu':'dn',flasche:1,flr:t<G(5,4)-.02?[-1.55-.06*Math.sin(t*9),0,.12]:[0,0,.12*Math.sin(t*7)],voll:0,cam:t<G(5,4)-.02?[[.02,1.50,1.62],[.34,1.50,.1],50]:[[.44,1.58,1.72-.1*k],[.30,1.45,.1],50]}),t=>{K.balken('WASSER',0);if(t>G(5,4)&&t%.5<.3)lab('LEER',K.BR?330:310,K.BR?106:251,36,RO)}],
  // 6 Kreditkarte, Nadel auf Moab
  [G(6),(t,u,k)=>{const e=back(clamp((t-G(6,1)+.15)/.4)),z=ss(clamp((t-G(6,2))/.5));KA.position.set(0,.05+.03*Math.sin(t*2),0);KA.scale.setScalar(Math.max(.001,e)*lerp(.82,1.0,z));KA.rotation.set(.12,lerp(u*3.2,.28*Math.sin((t-G(6,2))*1.7),z),.06);raster(t,[KA],[[0,0,2.55],[0,0,0],44])},t=>feld('SPUR 1',t<G(6,2)?'NEUER HINWEIS':'KREDITKARTE',360,0,t<G(6,2)?GO:'#fff'),{hell:1}],
  [G(6,3),(t,u,k)=>{const a=t-G(6,4),f=clamp((a+.25)/.3),w=a>.05?.10*Math.exp(-(a-.05)*6)*Math.sin((a-.05)*34):0;NADEL.position.set(MOAB[0],MOAB[1],MOAB[2]+2.0*(1-f*f)-.05*f);NADEL.rotation.set(w,w,0);UT_.position.set(0,0,0);UT_.rotation.set(0,0,0);UT_.children[0].material.opacity=1;raster(t,f>0?[UT_,NADEL]:[UT_],[[.35-.3*k,-1.15-.1*k,2.35-.15*k],[.08,-.02,0],44])},t=>{const e=(t-G(6,4)-.05)/.2,p=ort([MOAB[0],MOAB[1],.45]);if(e>0){X.strokeStyle=RO;X.lineWidth=8;const q=ort(MOAB),r=(t*1.2)%1;X.globalAlpha=1-r;X.beginPath();X.ellipse(q[0],q[1],20+150*r,(20+150*r)*.7,0,0,TAU);X.stroke();X.globalAlpha=1}schild([Math.min(p[0],W-250),p[1]-150],'MOAB, UTAH','KARTE BENUTZT',e,GO)},{hell:1}],
