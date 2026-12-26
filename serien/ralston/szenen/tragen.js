@@ -19,17 +19,19 @@ export const lauf=(t,s=13)=>{const g=K.geh(t,s),a=Math.sin(t*s);return{...g,lE:[
 // Sitz auf der Schulter: Beine nach vorn ueber die Brust, linke (kopfnahe) Hand auf Arons Kopf
 export const SITZK=t=>({lK:[-.15,.02,.42],lF:[-.15,-.40,.40+.04*Math.sin(t*3)],rK:[.15,.02,.42],rF:[.15,-.40,.40-.04*Math.sin(t*3)],...armL([-.52,.70,.10],[-1,.5,-.3]),...armR([.40,.10,.30]),c:.35,kopf:[.05,-.15,.05+.03*Math.sin(t*1.7)]});
 const SITZORT=[-.43,.79,.02];
-export const HALT={...armL([-.50,.66,.40],[-1,-1,.1],{lc:.62,ld:0})};
+export const HALT={...armL([-.43,.60,.375],[-.75,-1,.1],{lc:.8})};
 // o:{p,r(y),pose,f,fk,arm,dk} -> {aron,kind} fuer vision/tal/eigene Buehnen
 export function traegt(t,o={}){const y=o.dy??.76,b=.006*Math.sin(t*2.2),p=[...(o.p||[0,y,0])];p[1]+=b;const a={sp:1,p,r:[0,o.ry||0,0],pose:{...STEH,...(o.pose||{}),...HALT,arm:o.arm||GEL,kopf:o.kopf||[0,.18,0]},f:o.f||'froh',starr:o.starr},k=welt(a,SITZORT);return{aron:a,kind:o.ohne?null:{p:k.toArray(),r:[0,(o.ry||0)+(o.dk||0),0],s:KS,pose:{...SITZK(t),...(o.kpose||{})},f:o.fk||'froh'}}}
 // u 0..1: knien, zugreifen, aufstehen, auf die Schulter
 export function hebt(t,u,o={}){const g=ss(clamp(u/.22)),h=ss(clamp((u-.26)/.36)),s=ss(clamp((u-.58)/.34)),Z=traegt(t,o),a={...Z.aron,p:[...Z.aron.p]};a.p[1]=lerp(.37,Z.aron.p[1],h);
  const st=[.24,.402,.40],br=[.27,.98,.37],zi=welt({...Z.aron,p:[0,Z.aron.p[1],0],r:[0,0,0]},SITZORT).toArray(),c=st.map((x,i)=>lerp(lerp(x,br[i],h),zi[i],s));c[2]+=.10*Math.sin(PI*s);c[1]+=.05*Math.sin(PI*s);
- const A0={...a,p:[0,a.p[1],0],r:[0,0,0]},gr=lokal(A0,[c[0]+.17,c[1]+.07,c[2]+.16]),frei=[-.52,.12,.42],H=gr.map((x,i)=>lerp(lerp(frei[i],x,g),HALT.lH[i],s));
- const E=ik3(SL,H,[-1,-.7,-.1]);a.pose={...mp(KNIE,STEH,h),arm:o.arm||GEL,lE:E.map((x,i)=>lerp(x,HALT.lE[i],s)),lH:H,ld:lerp(PI,0,s),lc:lerp(.2,.62,g),kopf:[lerp(.30,0,h),lerp(.25,.18,h),0]};
+ const A0={...a,p:[0,a.p[1],0],r:[0,0,0]},gr=lokal(A0,[c[0]+.03,c[1]+.10,c[2]-.135]),frei=[-.52,.12,.42],H=gr.map((x,i)=>lerp(lerp(frei[i],x,g),HALT.lH[i],s));
+ const E=ik3(SL,H,[-1,-.7,-.1]);a.pose={...mp(KNIE,STEH,h),arm:o.arm||GEL,lE:E.map((x,i)=>lerp(x,HALT.lE[i],s)),lH:H,lc:lerp(.2,.85,g),kopf:[lerp(.30,0,h),lerp(.25,.18,h),0]};
  const k=v(...c).applyEuler(new T3.Euler(0,o.ry||0,0));k.x+=a.p[0];k.z+=a.p[2];return{aron:a,kind:{p:k.toArray(),r:[0,(o.ry||0)+(o.dk||0),0],s:KS,pose:mp({...STEH,...armL([-.5,.62,.2]),...armR([.5,.62,.2])},SITZK(t),Math.max(h*.8,s)),f:'froh'}}}
 // eigene weiche Wolke / Lichtfleck als Sprite
 const T=tex(64,(x,n)=>{const g=x.createRadialGradient(32,32,0,32,32,32);g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(.35,'rgba(255,255,255,.55)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.fillRect(0,0,n,n)});
 export const fleck=(S,c,hell=0)=>{const s=new T3.Sprite(new T3.SpriteMaterial({map:T,color:c,transparent:true,depthWrite:false,fog:!hell,blending:hell?T3.AdditiveBlending:T3.NormalBlending}));s.visible=false;S.add(s);return s};
+// Vision waermer: Gold statt Weiss
+export const golden=B=>{B.g.material.color.set('#ffc45a');B.g.material.opacity=.8;B.S.background.set('#ffc766');B.S.fog.color.set('#ffc766')};
 // rote Kappe fuer den Aron der Vision, damit man ihn wiedererkennt
 export const kappe=m=>{const h=m.kopf,r=new T3.MeshLambertMaterial({color:'#b0342a'}),d=new T3.MeshLambertMaterial({color:'#7c211b'}),a=new T3.Mesh(new T3.SphereGeometry(.262,10,5,0,TAU,0,PI*.44),r),b=new T3.Mesh(new T3.BoxGeometry(.33,.028,.17),d);a.position.set(0,.05,-.012);a.rotation.x=-.06;a.scale.set(.93,1.12,1.02);b.position.set(0,.135,.275);b.rotation.x=.16;h.add(a,b)};
