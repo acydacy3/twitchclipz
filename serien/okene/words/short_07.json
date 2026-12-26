@@ -2,709 +2,709 @@
  {
   "word": "Er",
   "start": 0.0,
-  "end": 0.16,
+  "end": 0.14,
   "eos": false
  },
  {
   "word": "schwört",
-  "start": 0.16,
-  "end": 0.5,
+  "start": 0.14,
+  "end": 0.48,
   "eos": true
  },
  {
   "word": "Nie",
-  "start": 0.78,
-  "end": 0.88,
+  "start": 0.81,
+  "end": 1.04,
   "eos": false
  },
  {
   "word": "wieder",
-  "start": 0.88,
-  "end": 1.1,
+  "start": 1.04,
+  "end": 1.26,
   "eos": false
  },
  {
   "word": "aufs",
-  "start": 1.1,
-  "end": 1.42,
+  "start": 1.26,
+  "end": 1.54,
   "eos": false
  },
  {
   "word": "Meer",
-  "start": 1.42,
-  "end": 1.54,
+  "start": 1.54,
+  "end": 1.72,
   "eos": true
  },
  {
   "word": "Harrison",
-  "start": 2.18,
-  "end": 2.63,
+  "start": 2.12,
+  "end": 2.42,
   "eos": false
  },
  {
   "word": "Okene",
-  "start": 2.63,
-  "end": 3.08,
+  "start": 2.42,
+  "end": 2.88,
   "eos": false
  },
  {
   "word": "hat",
-  "start": 3.08,
-  "end": 3.32,
+  "start": 2.88,
+  "end": 3.04,
   "eos": false
  },
  {
   "word": "sechzig",
-  "start": 3.32,
-  "end": 3.68,
+  "start": 3.04,
+  "end": 3.32,
   "eos": false
  },
  {
   "word": "Stunden",
-  "start": 3.68,
-  "end": 4.04,
+  "start": 3.32,
+  "end": 3.64,
   "eos": false
  },
  {
   "word": "in",
-  "start": 4.04,
-  "end": 4.34,
+  "start": 3.64,
+  "end": 3.86,
   "eos": false
  },
  {
   "word": "einem",
-  "start": 4.34,
-  "end": 4.54,
+  "start": 3.86,
+  "end": 4.02,
   "eos": false
  },
  {
   "word": "gesunkenen",
-  "start": 4.54,
-  "end": 5.04,
+  "start": 4.02,
+  "end": 4.52,
   "eos": false
  },
  {
   "word": "Schiff",
-  "start": 5.04,
-  "end": 5.36,
+  "start": 4.52,
+  "end": 4.78,
   "eos": false
  },
  {
   "word": "überlebt",
-  "start": 5.36,
-  "end": 5.82,
+  "start": 4.78,
+  "end": 5.2,
   "eos": true
  },
  {
   "word": "Elf",
-  "start": 6.26,
-  "end": 6.4,
+  "start": 5.72,
+  "end": 5.92,
   "eos": false
  },
  {
   "word": "Kollegen",
-  "start": 6.4,
-  "end": 6.76,
+  "start": 5.92,
+  "end": 6.14,
   "eos": false
  },
  {
   "word": "nicht",
-  "start": 6.76,
-  "end": 7.14,
+  "start": 6.14,
+  "end": 6.46,
   "eos": true
  },
  {
   "word": "Zu",
-  "start": 7.85,
-  "end": 7.96,
+  "start": 6.86,
+  "end": 6.96,
   "eos": false
  },
  {
   "word": "den",
-  "start": 7.96,
-  "end": 8.12,
+  "start": 6.96,
+  "end": 7.08,
   "eos": false
  },
  {
   "word": "Beerdigungen",
-  "start": 8.12,
-  "end": 8.74,
+  "start": 7.08,
+  "end": 7.56,
   "eos": false
  },
  {
   "word": "geht",
-  "start": 8.74,
-  "end": 9.02,
+  "start": 7.56,
+  "end": 7.78,
   "eos": false
  },
  {
   "word": "er",
-  "start": 9.02,
-  "end": 9.22,
+  "start": 7.78,
+  "end": 7.92,
   "eos": false
  },
  {
   "word": "nicht",
-  "start": 9.22,
-  "end": 9.4,
+  "start": 7.92,
+  "end": 8.08,
   "eos": true
  },
  {
   "word": "Er",
-  "start": 10.0,
-  "end": 10.16,
+  "start": 8.58,
+  "end": 8.68,
   "eos": false
  },
  {
   "word": "fürchtet",
-  "start": 10.16,
-  "end": 10.6,
+  "start": 8.68,
+  "end": 9.08,
   "eos": false
  },
  {
   "word": "die",
-  "start": 10.6,
-  "end": 10.7,
+  "start": 9.08,
+  "end": 9.2,
   "eos": false
  },
  {
   "word": "Fragen",
-  "start": 10.7,
-  "end": 10.94,
+  "start": 9.2,
+  "end": 9.42,
   "eos": false
  },
  {
   "word": "der",
-  "start": 10.94,
-  "end": 11.12,
+  "start": 9.42,
+  "end": 9.6,
   "eos": false
  },
  {
   "word": "Familien",
-  "start": 11.12,
-  "end": 11.48,
+  "start": 9.6,
+  "end": 9.92,
   "eos": true
  },
  {
   "word": "Nachts",
-  "start": 12.33,
-  "end": 12.74,
+  "start": 10.5,
+  "end": 10.86,
   "eos": false
  },
  {
   "word": "schreckt",
-  "start": 12.74,
-  "end": 12.96,
+  "start": 10.86,
+  "end": 11.14,
   "eos": false
  },
  {
   "word": "er",
-  "start": 12.96,
-  "end": 13.02,
+  "start": 11.14,
+  "end": 11.16,
   "eos": false
  },
  {
   "word": "hoch",
-  "start": 13.02,
-  "end": 13.32,
+  "start": 11.16,
+  "end": 11.38,
   "eos": false
  },
  {
   "word": "und",
-  "start": 13.32,
-  "end": 13.62,
+  "start": 11.38,
+  "end": 11.52,
   "eos": false
  },
  {
   "word": "ruft",
-  "start": 13.62,
-  "end": 13.94,
+  "start": 11.52,
+  "end": 11.8,
   "eos": true
  },
  {
   "word": "Das",
-  "start": 14.18,
-  "end": 14.32,
+  "start": 12.16,
+  "end": 12.3,
   "eos": false
  },
  {
   "word": "Bett",
-  "start": 14.32,
-  "end": 14.600000000000001,
+  "start": 12.3,
+  "end": 12.48,
   "eos": false
  },
  {
   "word": "sinkt",
-  "start": 14.600000000000001,
-  "end": 14.88,
+  "start": 12.48,
+  "end": 12.86,
   "eos": true
  },
  {
   "word": "Er",
-  "start": 15.59,
-  "end": 15.74,
+  "start": 13.52,
+  "end": 13.62,
   "eos": false
  },
  {
   "word": "kocht",
-  "start": 15.74,
-  "end": 16.0,
+  "start": 13.62,
+  "end": 13.9,
   "eos": false
  },
  {
   "word": "jetzt",
-  "start": 16.0,
-  "end": 16.22,
+  "start": 13.9,
+  "end": 14.08,
   "eos": false
  },
  {
   "word": "an",
-  "start": 16.22,
-  "end": 16.46,
+  "start": 14.08,
+  "end": 14.32,
   "eos": false
  },
  {
   "word": "Land",
-  "start": 16.46,
-  "end": 16.66,
+  "start": 14.32,
+  "end": 14.56,
   "eos": true
  },
  {
   "word": "Etwa",
-  "start": 17.2,
-  "end": 17.48,
+  "start": 15.03,
+  "end": 15.26,
   "eos": false
  },
  {
   "word": "ein",
-  "start": 17.48,
-  "end": 17.66,
+  "start": 15.26,
+  "end": 15.46,
   "eos": false
  },
  {
   "word": "Jahr",
-  "start": 17.66,
-  "end": 17.78,
+  "start": 15.46,
+  "end": 15.56,
   "eos": false
  },
  {
   "word": "später",
-  "start": 17.78,
-  "end": 18.18,
+  "start": 15.56,
+  "end": 15.94,
   "eos": false
  },
  {
   "word": "so",
-  "start": 18.5,
-  "end": 18.62,
+  "start": 16.06,
+  "end": 16.14,
   "eos": false
  },
  {
   "word": "erzählt",
-  "start": 18.62,
-  "end": 18.9,
+  "start": 16.14,
+  "end": 16.46,
   "eos": false
  },
  {
   "word": "er",
-  "start": 18.9,
-  "end": 19.1,
+  "start": 16.46,
+  "end": 16.62,
   "eos": false
  },
  {
   "word": "es",
-  "start": 19.1,
-  "end": 19.32,
+  "start": 16.62,
+  "end": 16.8,
   "eos": false
  },
  {
   "word": "stürzt",
-  "start": 19.62,
-  "end": 19.8,
+  "start": 17.24,
+  "end": 17.52,
   "eos": false
  },
  {
   "word": "sein",
-  "start": 19.8,
-  "end": 20.0,
+  "start": 17.52,
+  "end": 17.72,
   "eos": false
  },
  {
   "word": "Auto",
-  "start": 20.0,
-  "end": 20.26,
+  "start": 17.72,
+  "end": 18.0,
   "eos": false
  },
  {
   "word": "von",
-  "start": 20.26,
-  "end": 20.48,
+  "start": 18.0,
+  "end": 18.18,
   "eos": false
  },
  {
   "word": "einer",
-  "start": 20.48,
-  "end": 20.64,
+  "start": 18.18,
+  "end": 18.4,
   "eos": false
  },
  {
   "word": "Brücke",
-  "start": 20.64,
-  "end": 21.0,
+  "start": 18.4,
+  "end": 18.7,
   "eos": true
  },
  {
   "word": "Ins",
-  "start": 21.47,
-  "end": 21.58,
+  "start": 19.29,
+  "end": 19.4,
   "eos": false
  },
  {
   "word": "Wasser",
-  "start": 21.58,
-  "end": 21.82,
+  "start": 19.4,
+  "end": 19.66,
   "eos": true
  },
  {
   "word": "Er",
-  "start": 22.69,
-  "end": 22.78,
+  "start": 20.36,
+  "end": 20.44,
   "eos": false
  },
  {
   "word": "kommt",
-  "start": 22.78,
-  "end": 23.02,
+  "start": 20.44,
+  "end": 20.6,
   "eos": false
  },
  {
   "word": "heraus",
-  "start": 23.02,
-  "end": 23.38,
+  "start": 20.6,
+  "end": 20.92,
   "eos": true
  },
  {
   "word": "Doch",
-  "start": 23.83,
-  "end": 23.92,
+  "start": 21.74,
+  "end": 21.84,
   "eos": false
  },
  {
   "word": "sein",
-  "start": 23.92,
-  "end": 24.12,
+  "start": 21.84,
+  "end": 22.02,
   "eos": false
  },
  {
   "word": "Freund",
-  "start": 24.12,
-  "end": 24.38,
+  "start": 22.02,
+  "end": 22.32,
   "eos": false
  },
  {
   "word": "sitzt",
-  "start": 24.38,
-  "end": 24.64,
+  "start": 22.32,
+  "end": 22.54,
   "eos": false
  },
  {
   "word": "noch",
-  "start": 24.64,
-  "end": 24.94,
+  "start": 22.54,
+  "end": 22.8,
   "eos": false
  },
  {
   "word": "im",
-  "start": 24.94,
-  "end": 25.1,
+  "start": 22.8,
+  "end": 22.94,
   "eos": false
  },
  {
   "word": "Wagen",
-  "start": 25.1,
-  "end": 25.4,
+  "start": 22.94,
+  "end": 23.26,
   "eos": true
  },
  {
   "word": "Und",
-  "start": 26.18,
-  "end": 26.28,
+  "start": 23.89,
+  "end": 24.0,
   "eos": false
  },
  {
   "word": "der",
-  "start": 26.28,
-  "end": 26.46,
+  "start": 24.0,
+  "end": 24.12,
   "eos": false
  },
  {
   "word": "Mann",
-  "start": 26.46,
-  "end": 26.68,
+  "start": 24.12,
+  "end": 24.3,
   "eos": false
  },
  {
   "word": "der",
-  "start": 26.94,
-  "end": 27.04,
+  "start": 24.44,
+  "end": 24.48,
   "eos": false
  },
  {
   "word": "nie",
-  "start": 27.04,
-  "end": 27.22,
+  "start": 24.48,
+  "end": 24.7,
   "eos": false
  },
  {
   "word": "wieder",
-  "start": 27.22,
-  "end": 27.46,
+  "start": 24.7,
+  "end": 24.92,
   "eos": false
  },
  {
   "word": "ins",
-  "start": 27.46,
-  "end": 27.62,
+  "start": 24.92,
+  "end": 25.06,
   "eos": false
  },
  {
   "word": "Meer",
-  "start": 27.62,
-  "end": 27.84,
+  "start": 25.06,
+  "end": 25.28,
   "eos": false
  },
  {
   "word": "wollte",
-  "start": 27.84,
-  "end": 28.18,
+  "start": 25.28,
+  "end": 25.52,
   "eos": false
  },
  {
   "word": "taucht",
-  "start": 28.6,
-  "end": 28.8,
+  "start": 25.72,
+  "end": 25.88,
   "eos": false
  },
  {
   "word": "hinunter",
-  "start": 28.8,
-  "end": 29.2,
+  "start": 25.88,
+  "end": 26.26,
   "eos": true
  },
  {
   "word": "Er",
-  "start": 30.03,
-  "end": 30.14,
+  "start": 27.0,
+  "end": 27.1,
   "eos": false
  },
  {
   "word": "holt",
-  "start": 30.14,
-  "end": 30.4,
+  "start": 27.1,
+  "end": 27.32,
   "eos": false
  },
  {
   "word": "ihn",
-  "start": 30.4,
-  "end": 30.48,
+  "start": 27.32,
+  "end": 27.38,
   "eos": false
  },
  {
   "word": "heraus",
-  "start": 30.48,
-  "end": 30.8,
+  "start": 27.38,
+  "end": 27.68,
   "eos": true
  },
  {
   "word": "Danach",
-  "start": 31.66,
-  "end": 32.08,
+  "start": 28.3,
+  "end": 28.64,
   "eos": false
  },
  {
   "word": "will",
-  "start": 32.08,
-  "end": 32.26,
+  "start": 28.64,
+  "end": 28.76,
   "eos": false
  },
  {
   "word": "er",
-  "start": 32.26,
-  "end": 32.38,
+  "start": 28.76,
+  "end": 28.86,
   "eos": false
  },
  {
   "word": "sich",
-  "start": 32.38,
-  "end": 32.5,
+  "start": 28.86,
+  "end": 28.94,
   "eos": false
  },
  {
   "word": "der",
-  "start": 32.5,
-  "end": 32.66,
+  "start": 28.94,
+  "end": 29.08,
   "eos": false
  },
  {
   "word": "Angst",
-  "start": 32.66,
-  "end": 32.9,
+  "start": 29.08,
+  "end": 29.3,
   "eos": false
  },
  {
   "word": "stellen",
-  "start": 32.9,
-  "end": 33.24,
+  "start": 29.3,
+  "end": 29.62,
   "eos": true
  },
  {
   "word": "2015",
-  "start": 34.46,
-  "end": 34.98,
+  "start": 30.14,
+  "end": 30.58,
   "eos": false
  },
  {
   "word": "wird",
-  "start": 34.98,
-  "end": 35.5,
+  "start": 30.58,
+  "end": 31.0,
   "eos": false
  },
  {
   "word": "er",
-  "start": 35.5,
-  "end": 35.6,
+  "start": 31.0,
+  "end": 31.08,
   "eos": false
  },
  {
   "word": "Berufstaucher",
-  "start": 35.6,
-  "end": 36.16,
+  "start": 31.08,
+  "end": 31.68,
   "eos": true
  },
  {
   "word": "Die",
-  "start": 36.74,
-  "end": 36.84,
+  "start": 32.14,
+  "end": 32.24,
   "eos": false
  },
  {
   "word": "Urkunde",
-  "start": 36.84,
-  "end": 37.34,
+  "start": 32.24,
+  "end": 32.72,
   "eos": false
  },
  {
   "word": "überreicht",
-  "start": 37.34,
-  "end": 37.84,
+  "start": 32.72,
+  "end": 33.18,
   "eos": false
  },
  {
   "word": "ihm",
-  "start": 37.84,
-  "end": 37.98,
+  "start": 33.18,
+  "end": 33.3,
   "eos": false
  },
  {
   "word": "der",
-  "start": 37.98,
-  "end": 38.12,
+  "start": 33.3,
+  "end": 33.42,
   "eos": false
  },
  {
   "word": "Taucher",
-  "start": 38.12,
-  "end": 38.48,
+  "start": 33.42,
+  "end": 33.74,
   "eos": false
  },
  {
   "word": "der",
-  "start": 38.82,
-  "end": 38.92,
+  "start": 33.78,
+  "end": 33.88,
   "eos": false
  },
  {
   "word": "ihn",
-  "start": 38.92,
-  "end": 39.06,
+  "start": 33.88,
+  "end": 34.02,
   "eos": false
  },
  {
   "word": "damals",
-  "start": 39.06,
-  "end": 39.28,
+  "start": 34.02,
+  "end": 34.24,
   "eos": false
  },
  {
   "word": "fand",
-  "start": 39.28,
-  "end": 39.64,
+  "start": 34.24,
+  "end": 34.56,
   "eos": true
  },
  {
   "word": "Heute",
-  "start": 40.41,
-  "end": 40.6,
+  "start": 35.19,
+  "end": 35.36,
   "eos": false
  },
  {
   "word": "arbeitet",
-  "start": 40.6,
-  "end": 41.04,
+  "start": 35.36,
+  "end": 35.78,
   "eos": false
  },
  {
   "word": "er",
-  "start": 41.04,
-  "end": 41.2,
+  "start": 35.78,
+  "end": 35.96,
   "eos": false
  },
  {
   "word": "dort",
-  "start": 41.2,
-  "end": 41.46,
+  "start": 35.96,
+  "end": 36.18,
   "eos": false
  },
  {
   "word": "wo",
-  "start": 41.79,
-  "end": 41.88,
+  "start": 36.6,
+  "end": 36.68,
   "eos": false
  },
  {
   "word": "er",
-  "start": 41.88,
-  "end": 42.02,
+  "start": 36.68,
+  "end": 36.8,
   "eos": false
  },
  {
   "word": "fast",
-  "start": 42.02,
-  "end": 42.2,
+  "start": 36.8,
+  "end": 37.0,
   "eos": false
  },
  {
   "word": "gestorben",
-  "start": 42.2,
-  "end": 42.72,
+  "start": 37.0,
+  "end": 37.5,
   "eos": false
  },
  {
   "word": "wäre",
-  "start": 42.72,
-  "end": 42.96,
+  "start": 37.5,
+  "end": 37.72,
   "eos": true
  },
  {
   "word": "Am",
-  "start": 43.66,
-  "end": 43.8,
+  "start": 38.27,
+  "end": 38.4,
   "eos": false
  },
  {
   "word": "Meeresgrund",
-  "start": 43.8,
-  "end": 44.38,
+  "start": 38.4,
+  "end": 38.9,
   "eos": true
  }
 ]

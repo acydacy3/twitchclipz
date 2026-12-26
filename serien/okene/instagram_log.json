@@ -8,7 +8,7 @@
    "publish_at": "2026-12-26T11:30:00Z"
   },
   "02": {
-   "vidiq_upload_id": "4e1d38f1-c152-4cf1-855f-2d3f43184093",
+   "vidiq_upload_id": "48ec8020-d6e5-460c-8c90-e300bcf7cecf",
    "stimme": 3,
    "post_id": "74ad3277-790d-4d0a-8a55-c4775aea5aa2",
    "publish_at": "2026-12-26T16:00:00Z"
@@ -32,7 +32,10 @@
    "publish_at": "2026-12-28T11:30:00Z"
   },
   "06": {
-   "vidiq_upload_id": "b4bcc1cb-b02d-4272-ab40-117959ac77a4"
+   "vidiq_upload_id": "8f40888f-866e-4a53-95a2-6af16f4d0d75",
+   "stimme": 3,
+   "post_id": "49a49620-1fc0-4f7b-8e35-64b291d3d13a",
+   "publish_at": "2026-12-28T18:00:00Z"
   },
   "07": {
    "vidiq_upload_id": "8f32dd91-6822-4809-b573-d576891501ef"
