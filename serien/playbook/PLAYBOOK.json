@@ -1705,10 +1705,11 @@
    "bogen": "Vier Folgen, vier Blickwinkel: der Fischer, die Suche an der Oberfläche, der Taucher, die Stimme. Rote Schnur: Funde in Reihenfolge und zwei Uhren.",
    "gesamt_short": {
     "laenge_s": "150 bis 175",
-    "satz1": "Drei Tage, sagt er. Es waren fünfzehn.",
-    "bild1": "Zwei Uhren: seine bleibt bei 3 stehen, die an der Oberfläche läuft auf 15",
-    "aufbau": "Zeitgefühl, Fisch, Luft leer, Marine bricht ab, Auftrag Leiche bergen, Steine, Batterie, Stimme, Zeitgefühl erklärt",
-    "schluss": "Bild 1 kommt wieder, jetzt versteht man es"
+    "satz1": "Ein Taucher sucht einen Toten. Er findet drei Steine.",
+    "bild1": "Lampe trifft Stein eins, zwei, drei",
+    "aufbau": "Steine, zwei Wochen zurück, Harpune, Marine hört auf, Auftrag, Funde, Batterie, Stimme, erst dann Erastos Sicht, Zeitgefühl",
+    "schluss": "Drei Finger und die drei Steine aus Bild 1",
+    "grund": "Der frühere Einstieg mit drei gegen fünfzehn Tage verriet das Überleben vor der Stimme"
    },
    "folgen": [
     {
@@ -1739,7 +1740,7 @@
      "empfohlen": 0,
      "mitte": "Drei Umschwünge: Jagd, Orientierung weg, Luft leer. Dann Bild dunkel, eine Sekunde Stille.",
      "schicken": "Er verliert unter Wasser das Bewusstsein und wacht an einem Ufer auf, unter der Erde.",
-     "schluss": "Er hat Luft. Und niemand weiß es."
+     "schluss": "Und draußen weiß keiner, dass er lebt."
     },
     {
      "folge": "02",
@@ -1752,7 +1753,7 @@
       },
       {
        "mechanik": "Gegenstand",
-       "satz1": "Sie finden seine Harpune. Sonst nichts.",
+       "satz1": "Sie finden seine Harpune. Ihn finden sie nicht.",
        "bild1": "Lampenkegel wandert, bleibt auf der Harpune stehen"
       },
       {
@@ -1769,7 +1770,7 @@
      "empfohlen": 1,
      "mitte": "Fundleiste beginnt: Harpune. Wechsel oben hell, unten dunkel, höchstens dreimal.",
      "schicken": "Als die Marine aufhört, liegen noch acht Tage vor ihm.",
-     "schluss": "Jemand ruft Höhlentaucher an. Der Auftrag: einen Toten holen."
+     "schluss": "Und der Tote trinkt gerade Wasser."
     },
     {
      "folge": "03",
@@ -1799,7 +1800,7 @@
      "empfohlen": 0,
      "mitte": "Mitte links, rechts: jede Suchbahn bringt nichts. Fundleiste: Flasche, Beutel, Steine. Umdeutung: Geröll wird Wegweiser.",
      "schicken": "Drei Steine, fallen gelassen beim Auftauchen, zeigten dem Taucher später die Richtung (so deutet es Gust).",
-     "schluss": "Er muss umkehren. Morgen will er die Leiche holen."
+     "schluss": "Irgendwo hinter ihm lebt der Mann, den er sucht."
     },
     {
      "folge": "04",
@@ -1807,8 +1808,9 @@
      "hooks": [
       {
        "mechanik": "Akustisch, Ironie",
-       "satz1": "Er hört Blubbern. Er hält es für Wasser.",
-       "bild1": "Schwarzes Bild, Blasen steigen auf, Licht wächst von unten"
+       "satz1": "Er hört seine Rettung. Und erkennt sie nicht.",
+       "bild1": "Schwarzes Bild, Blasen steigen auf, Licht wächst von unten",
+       "beleg": "Blubbern für die Quelle gehalten: istmoalternativo.com und surestesur.com, beide 11.08.2026, nach Erastos eigener Schilderung"
       },
       {
        "mechanik": "Gegenstand",
@@ -1829,7 +1831,7 @@
      "empfohlen": 0,
      "mitte": "Batterie, Luft über dem Kopf, Strömung, Halle, Stimme. Dann Umschwung: draußen glaubt ihm keiner.",
      "schicken": "Für ihn waren es drei Tage.",
-     "schluss": "Sonnenlicht blendet ihn. Fundleiste ist voll."
+     "schluss": "„In meinem Kopf waren es nur drei Tage.“"
     }
    ],
    "experiment": {
@@ -1879,7 +1881,7 @@
      "empfohlen": 0,
      "mitte": "21:45:07 als Fixpunkt. Kein Urteil vor dem Gerichtssatz.",
      "schicken": "Durchgesagt wurde der Stromausfall. Das Leck nicht.",
-     "schluss": "Licht aus. Durchsage: Stromausfall.",
+     "schluss": "Aber vom Wasser sagt die Durchsage nichts.",
      "gruppe": "ohne Vorwissen"
     },
     {
@@ -1910,7 +1912,7 @@
      "empfohlen": 0,
      "mitte": "Protokollzeilen 22:02, 22:06, 22:14. Zwischen den Zeilen das Schiff.",
      "schicken": "Der erste Alarm kam nicht vom Schiff, sondern von einer Frau an Land.",
-     "schluss": "Der Beamte ruft an Bord zurück. Dann die Küstenwache.",
+     "schluss": "Erst eine halbe Stunde nach dem Anruf der Frau meldet das Schiff selbst einen Notfall.",
      "gruppe": "mit Vorwissen",
      "faktenhinweis": "Quellen uneins, wer an Bord war: nur eine Frau oder eine Angehörige sagen (PLAN.md, Faktencheck 2)."
     },
@@ -1942,7 +1944,7 @@
      "empfohlen": 0,
      "mitte": "Neigung als Uhr: erst leicht nach links, ab 22:30 nach rechts, um 23 Uhr rund 20 Grad.",
      "schicken": "69 Minuten lang fehlte ein Satz.",
-     "schluss": "22:54: Der Befehl kommt vom stellvertretenden Kapitän.",
+     "schluss": "Neunundsechzig Minuten lang hat dieser Satz gefehlt.",
      "gruppe": "ohne Vorwissen"
     },
     {
@@ -1973,7 +1975,7 @@
      "empfohlen": 0,
      "mitte": "Nicht der Schrei ist die Mitte, sondern die Fragen davor. Fremde Funkspruch-Videos lagen unter Kanalniveau.",
      "schicken": "Einer sitzt an Land und kennt die Lage besser als der Kapitän.",
-     "schluss": "Er kehrt nicht zurück. Hinaufgestiegen war längst ein anderer.",
+     "schluss": "Hinaufgestiegen sind in dieser Nacht andere.",
      "gruppe": "mit Vorwissen"
     },
     {
@@ -2004,7 +2006,7 @@
      "empfohlen": 0,
      "mitte": "Drei Umschwünge: hinauf, Schiff kippt weiter, es bleibt liegen. Keine Zahl der Geretteten.",
      "schicken": "Der Pfarrer öffnet die Kirche und gibt sogar die Altartücher als Decken.",
-     "schluss": "Auf Giglio gehen nachts die Türen auf.",
+     "schluss": "Er wollte nur nachsehen, was gebraucht wird. Gebraucht wurde er.",
      "gruppe": "ohne Vorwissen"
     },
     {
@@ -2034,8 +2036,8 @@
      ],
      "empfohlen": 0,
      "mitte": "Lichtpunkt als Uhr. Zusätzliche Weste im Wechsel gegen die Kälte. Dann Rufe am Heck.",
-     "schicken": "Abwechselnd zieht einer eine zusätzliche Schwimmweste über, gegen die Kälte.",
-     "schluss": "Nach mehr als 24 Stunden antwortet jemand.",
+     "schicken": "Ob es Tag ist oder Nacht, verrät ihnen nur ein Lichtstrahl durch ein kleines Loch.",
+     "schluss": "Zweiunddreißig Menschen haben das Unglück nicht überlebt.",
      "gruppe": "mit Vorwissen"
     },
     {
@@ -2066,7 +2068,7 @@
      "empfohlen": 0,
      "mitte": "Lange Einstellung: das Wrack dreht sich wirklich, Uhr läuft über die geplanten 10 bis 12 Stunden hinaus. Kein Plan B.",
      "schicken": "Zwanzig Monate lag es auf der Seite. Aufgestellt wurde es in 19 Stunden.",
-     "schluss": "Letztes Bild: derselbe Fels, ohne Schiff.",
+     "schluss": "Eine Tafel erinnert an die Menschen, die nicht zurückkamen.",
      "gruppe": "ohne Vorwissen"
     }
    ],
