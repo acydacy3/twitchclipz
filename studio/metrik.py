@@ -28,7 +28,7 @@ SERIEN = [  # neue Serie = neue Zeile (Veroeffentlichungsfenster)
     ("V5 Lengede", "2026-08-28", "2026-08-30"), ("V6 Nutty Putty", "2026-08-31", "2026-09-03"),
     ("V7 Prosperi", "2026-09-04", "2026-09-07"), ("V8 Ralston", "2026-09-08", "2026-09-11"),
 ]
-NEU = {"Koepcke neu": "koepcke", "Okene neu": "okene", "Ralston neu": "ralston", "Erasto": "erasto"}  # laufen parallel: IDs aus upload_log.json, neue Reihe = neuer Eintrag
+NEU = {"Koepcke neu": "koepcke", "Okene neu": "okene", "Ralston neu": "ralston", "Erasto": "erasto", "Concordia": "concordia"}  # laufen parallel: IDs aus upload_log.json, neue Reihe = neuer Eintrag
 
 
 def ids(serie):
