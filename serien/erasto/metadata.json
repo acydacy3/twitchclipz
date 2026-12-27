@@ -144,5 +144,29 @@
    "bild": "IST DA JEMAND?",
    "seo_grund": "Titel ist der Hook des Videos und lässt offen, was er hört. Die Alternative mit 15 und drei Tagen hat Zahlen, verrät aber den letzten Satz. Suchwort „höhlentaucher“ vorn in der Beschreibung (YouTube-Suchvorschläge de/DE, 27.12.2026)."
   }
- ]
+ ],
+ "longform": {
+  "title": "15 Tage in der Höhle: Höhlentaucher findet drei Steine | Doku",
+  "description": "Mexiko, Juli 2026: Der Fischer Erasto Crisanto Valdez taucht mit der Harpune in eine überflutete Höhle und kommt nicht wieder hoch. Nach einer Woche bricht die Marine die Suche ab. Dann soll der Höhlentaucher Harry Gust die Leiche bergen und findet eine Luftflasche, einen Beutel und drei Steine.\n\nDie ganze wahre Geschichte als animierte Doku.\n\nKapitel\n0:00 Drei Steine\n0:07 Vater und Sohn\n0:26 Die Suche der Marine\n0:46 Harry Gust\n1:00 Allein in der Höhle\n1:18 Die Luft wird knapp\n1:30 Kein Wasser mehr\n1:50 Der Weg nach draußen\n2:04 Was in der Höhle geschah\n\nWahre Geschichte, animiert erzählt. Zeitangaben unterscheiden sich je nach Bericht leicht. Quellen: Mexico News Daily, Divernet, N+, Istmo Alternativo.\n\nWärst du an Gusts Stelle allein hineingetaucht?\n\n#höhlentaucher #höhlenrettung #doku",
+  "tags": [
+   "höhlentaucher doku",
+   "höhlentaucher",
+   "höhlenrettung doku",
+   "höhlenrettung",
+   "höhlentauchen mexiko",
+   "in höhle gefangen",
+   "höhlentaucher unglück",
+   "erasto crisanto valdez",
+   "harry gust",
+   "überleben",
+   "wahre geschichte",
+   "animierte doku",
+   "doku deutsch"
+  ],
+  "publish_at": "2027-01-03T11:30:00Z",
+  "file": "../../output/erasto/erasto_lang.mp4",
+  "thumbnail": "../../output/erasto/erasto_lang_thumb.jpg",
+  "bild": "DREI STEINE",
+  "seo_grund": "„höhlentaucher doku“ und „höhlenrettung doku“ sind Suchvorschläge (YouTube de/DE, 27.12.2026); der Name wird deutsch nicht gesucht, steht darum nur in Text und Tags."
+ }
 }
