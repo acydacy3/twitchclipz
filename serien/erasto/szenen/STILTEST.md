@@ -16,5 +16,5 @@ Rund 17 bis 20 s, Hochformat 1080×1920. Zeiten kommen aus `folge00/zeiten.js` (
 **Untertitel:** aus `UT`, im unteren Drittel, Schlüsselwort farbig, nie über Augen.
 
 ## Ergebnis (27.12.2026), der Nutzer wählt
-Clips gerendert: Comic („bereits hervorragend“, Nutzer), Pixel, Knete; Lampe folgt. Neu bauen: `bash studio/stile/stiltest.sh erasto STIL ZIELORDNER`.
-**Für die Produktion merken, Tests nicht neu rendern:** Comic: Ziffer 3 sieht aus wie eine 5. Knete: Maske des Tauchers wirkt unheimlich, der Querschnitt zeigt den Mann, bevor die Stimme kommt. Alle: sitzende Silhouette an Hüfte und Knien verfeinern; Harpune und Flasche sind nicht als gemeinsamer Fundort belegt.
+Clips gerendert: Comic („bereits hervorragend“, Nutzer), Pixel, Knete, Lampe (Kreide). Neu bauen: `bash studio/stile/stiltest.sh erasto STIL ZIELORDNER`.
+**Für die Produktion merken, Tests nicht neu rendern:** Comic: Ziffer 3 sieht aus wie eine 5. Knete: Maske des Tauchers wirkt unheimlich, der Querschnitt zeigt den Mann, bevor die Stimme kommt. Alle: sitzende Silhouette an Hüfte und Knien verfeinern; Harpune und Flasche sind nicht als gemeinsamer Fundort belegt. Lampe: Taucher und Bart wirken maskenhaft, Tropfen deutlicher, Gesicht erscheint kurz vor „Er lebt“.
