@@ -37,3 +37,6 @@ Quellen: gcaptain.com (Untersuchungsbericht, PDF) · it.wikipedia.org/wiki/Naufr
 5. **Auswertung ab Tag 7:** er schreibt das Ergebnis ins Playbook, auch wenn es ihn widerlegt.
 
 Bei Widerspruch gelten `CLAUDE.md` und `wissen/VORGABEN.md`.
+
+## Konkurrenz (27.12.2026, Aufrufe geteilt durch Kanalmedian; Zusammenhang, keine Ursache)
+Über Kanalniveau: Bergung (QbHX7xtf3aA, 70x), „The $1.5 Billion Shipwreck“ (Z3LFGLY4c_g, 11,6 Mio., 139x), eine Person als Held (jF90qViktdU, 15x). Darunter: Funkspruch (g_9zUswySqQ, 0,9x; uQIgCMfVdiA, 0,5x), „Warum verließ der Kapitän das Schiff?“ (IZ8Q6lEBgh0, 0,7x). Nicht gesehen: Comic, PS2, Modell, Bauplan. Auf Deutsch nicht gefunden: Bewohner von Giglio, eingeschlossene Überlebende.

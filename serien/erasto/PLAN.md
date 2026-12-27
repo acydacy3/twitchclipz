@@ -23,3 +23,7 @@
 5. **Auswertung ab Tag 7:** er schreibt das Ergebnis ins Playbook, auch wenn es ihn widerlegt.
 
 Bei Widerspruch gelten `CLAUDE.md` und `wissen/VORGABEN.md`.
+
+## Konkurrenz (27.12.2026, Aufrufe geteilt durch Kanalmedian; Zusammenhang, keine Ursache)
+Gewinner erzählen die **ganze** Geschichte in 137 bis 180 s: youtu.be/HRLlS6V96kA (1,62 Mio., 1387x), JuI1C-LMG5o (1,27 Mio.), g2qYonPpSAE (2,16 Mio., 25.12.). Teil 2 mit 79 s: 11.600. Flops mit gleicher Länge gibt es auch (0,7x, 0,9x). Die Welle lebt, ein deutsches Video wurde nicht gefunden (schwach geprüft). Stil trennt Gewinner und Flops nicht; abgegriffen sind Höhlenquerschnitt mit „15“ und fotoreale KI-Höhle, nicht gesehen: Comic, Pixel, PS2, Knete. Titelmuster: „15 Tage … Dann antwortete jemand“, „Sie suchten seine Leiche …“.
+**Offen:** zusätzlich die ganze Geschichte als ein Short bis 180 s? Antwort des Experten abwarten, dann dem Nutzer zeigen.
