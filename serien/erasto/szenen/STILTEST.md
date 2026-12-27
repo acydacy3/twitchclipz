@@ -18,3 +18,6 @@ Rund 17 bis 20 s, Hochformat 1080×1920. Zeiten kommen aus `folge00/zeiten.js` (
 ## Ergebnis (27.12.2026), der Nutzer wählt
 Clips gerendert: Comic („bereits hervorragend“, Nutzer), Pixel, Knete, Lampe (Kreide). Neu bauen: `bash studio/stile/stiltest.sh erasto STIL ZIELORDNER`.
 **Für die Produktion merken, Tests nicht neu rendern:** Comic: Ziffer 3 sieht aus wie eine 5. Knete: Maske des Tauchers wirkt unheimlich, der Querschnitt zeigt den Mann, bevor die Stimme kommt. Alle: sitzende Silhouette an Hüfte und Knien verfeinern; Harpune und Flasche sind nicht als gemeinsamer Fundort belegt. Lampe: Taucher und Bart wirken maskenhaft, Tropfen deutlicher, Gesicht erscheint kurz vor „Er lebt“.
+
+## Urteil des Nutzers (27.12.2026)
+Comic und Pixel „sehr gut“; Knete „auch gut aber einfach nicht besser als 1 und 2, evtl bei einem anderen thema“; Kreide „auch gut aber eher anderes thema“; Stimme 3 und Betonung „auch sehr gut bei allen 4“. **Gewählt für die Produktion: Comic** (Orchestrator, weil Comic zuvor „bereits hervorragend“ hieß; dem Nutzer gesagt).
