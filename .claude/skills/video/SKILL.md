@@ -26,4 +26,6 @@ Du orchestrierst. Agent nur einsetzen, wenn der Schritt es verlangt; vorhandene 
 - **Dauerhaft lernen:** Lob, Kritik und gemessene Ergebnisse sofort festhalten, zuerst im `PLAN.md` der Serie. Nach `wissen/` kommt nur, was die Einordnung in `/n1`, Schritt 4 besteht; Überholtes ersetzen, nichts anhäufen. Der Orchestrator liest sie vor jeder Produktion, prüft jeden Schritt und greift von sich aus ein.
 - Fehlschlag: höchstens zwei Korrekturrunden je Schritt, dann mit Befund zum Nutzer.
 - Bei einer Serie zuerst **ein** Short bis Schritt 11, danach die übrigen.
+- **So lief es zuletzt (Concordia, als Kopiervorlage):** `klonen.py` → `wortlaut.py` → `stimme.sh` (alle in `studio/material/stimmtest/okene05_stimme3/`), dann `serien/concordia/szenen/folgen.sh NN` (rendert, vertont, prüft), Kontaktbogen ansehen, `upload.py`. Erst alles sprechen, dann rendern.
+- **Instagram über vidIQ, 0 Credits:** `vidiq_video_upload` (localFile, Befehl ausführen, uploadId bis „ready“) → `vidiq_social_post_draft_create` mit `publishAt` → `vidiq_social_post_publish`. Texte in `instagram_texte.json`, IDs in `instagram_log.json` der Reihe.
 - Die Abläufe im Einzelnen stehen in `wissen/PRODUKTION.md`.
