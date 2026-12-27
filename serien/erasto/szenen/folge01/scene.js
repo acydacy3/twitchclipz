@@ -1,13 +1,5 @@
 // Folge 01, Der Ausgang ist weg (Sicht: Erasto). Eine Szene je Skriptzeile, Zeiten nur aus L, GR, UT, ENDE. Bausteine: ../comic/scene.js und ../serie.js
-const g=(i,j=0)=>GR[i][j],nach=(t,a,d)=>clamp((t-a)/d);
-const GANZ=[[50,110],[1030,110],[1030,1340],[50,1376]];
-// Panelform ueber die Zeit: [[ab, Form], ...], weicher Umbau in 0,2 s
-const form=(t,k)=>{let p=k[0][1];for(let i=1;i<k.length;i++){const u=eio(nach(t,k[i][0],.20));if(u>0)p=p.map((q,j)=>[lerp(q[0],k[i][1][j][0],u),lerp(q[1],k[i][1][j][1],u)])}return p};
-const mitte=p=>[(p[0][0]+p[1][0]+p[2][0]+p[3][0])/4,(p[0][1]+p[1][1]+p[2][1]+p[3][1])/4];
-const zu=(c,p,f,z,fn)=>{const m=mitte(p);c.save();c.translate(...m);c.scale(z,z);c.translate(-f[0],-f[1]);fn(c);c.restore()};
-const kam=(c,x,y,z,fn)=>{c.save();c.translate(540,740);c.scale(z,z);c.translate(-x,-y);fn(c);c.restore()};
-const spruehen=(c,x,y,u,n=22,v0=620,f=tropfen)=>{if(u>0&&u<1)for(let i=0;i<n;i++){const q=-Math.PI*(.14+.72*hash(i)),v=v0*(.6+.8*hash(i+4)),a=x+Math.cos(q)*(60+v*u),b=y+Math.sin(q)*v*u+1000*u*u,r=(12+18*hash(i+8))*(1-u*.8);if(b<y+30)f(c,a,b,r)}};
-const LOCHK=.16;
+folge('01',({L,GR,g,UT,ENDE,W})=>{
 // 1: Schwanzflosse verschwindet im Schwarzen. Kopf herum: dort schliesst sich das Licht auch
 function z1(t){const w=g(0,2)-.10;
  if(t<w){const u=t/w,weg=nach(t,0,.62),ruck=t>.55?Math.exp(-(t-.55)*7)*Math.sin((t-.55)*30):0;kam(X,540+10*ruck,740,1.06+.05*u,()=>{
@@ -77,8 +69,8 @@ function z7(t){flaeche(X,SW);const a=L[6]-.04,b=g(6,1)-.04,u=t-a,o=u<.10?.02:u<.
   const cu=lerp(.10,.44,q);figR(c,z=>hand(z,lerp(960,700,eo(nach(v,0,.3))),lerp(960,1010,q),Math.PI-.10-.10*q,1.18,PD.h,{curl:[cu,cu+.03,cu+.06,cu+.09],spread:.05,thumb:lerp(.4,.95,q),flip:-1,arm:900,aw:[60,84]}),{dx:-14,dy:-18,pat:DHA});
   if(w>-.40&&w<0)tropfen(c,300,lerp(780,1100,ei((w+.40)/.40)),26);ringe(c,300,1108,w,3,190,260,'228,255,246');spruehen(c,300,1100,w*1.5,9,280);if(w>0)laut(c,'TROPF',310,950-14*eo(nach(w,0,.5)),150,'#5fe0d6',-.08,pop(t,tr,.12))})}
 // 8: Zurueckfahren: Kammer, Bach, er klein am Ufer
-function z8(t){const a=L[7]-.04,k=eio(nach(t,a+.15,2.3)),A1=nach(t,a,.8),A2=ss(nach(t,g(7,3)-.1,.9)),po=A2>0?misch(STUETZ,{...SITZ,zN:0,zF:0},A2):misch(LIEGT,STUETZ,ss(A1)),fx=846,fy=1128,s=.50,sp=-1;if(A2<1&&A2>0)delete po.fa;const be=ss(nach(t,g(7,4)-.1,.7)),la=lamport(fx,fy,s,0,po,sp),wi=lerp(Math.PI+.55+.35*Math.sin((t-a)*1.5),Math.PI*.80+.10*Math.sin(t*1.6),be);
- kam(X,lerp(780,560,k),lerp(1060,800,k),lerp(2.25,.96,k),()=>{kammer(X,t,KDU);kegel(X,la[0],la[1],wi,.46,1250,q=>kammer(q,t,KHE),.06);if(A2<=0){X.save();X.globalAlpha=.5;ell(X,fx+60,fy+34,250,20,'#010405');X.restore()}figR(X,q=>mensch(q,fx,fy,s,0,t,po,{p:PD,maske:0,regler:0,flasche:0,spiegel:sp}),{rand:'#e3b04c',d:4*lerp(1,.8,k),dx:12,dy:-10});
+function z8(t){const a=L[7]-.04,k=eio(nach(t,a+.15,2.3)),[po,dy]=geerdet(ueber(t,[[a+.05,LIEGT],[a+.55,STUETZ],[a+.80,STUETZ],[a+1.25,VIER],[a+1.75,KNIET],[a+2.45,SITZ]])),A2=nach(t,a+.8,.4),fx=846,s=.50,fy=1128+dy*.50,sp=-1;const be=ss(nach(t,g(7,4)-.1,.7)),la=lamport(fx,fy,s,0,po,sp),wi=lerp(Math.PI+.55+.35*Math.sin((t-a)*1.5),Math.PI*.80+.10*Math.sin(t*1.6),be);
+ kam(X,lerp(780,560,k),lerp(1060,800,k),lerp(2.25,.96,k),()=>{kammer(X,t,KDU);kegel(X,la[0],la[1],wi,.46,1250,q=>kammer(q,t,KHE),.06);if(A2<=0){X.save();X.globalAlpha=.5;ell(X,fx+60,1162,250,20,'#010405');X.restore()}figR(X,q=>mensch(q,fx,fy,s,0,t,po,{p:PD,maske:0,regler:0,flasche:0,spiegel:sp}),{rand:'#e3b04c',d:4*lerp(1,.8,k),dx:12,dy:-10});
  for(let i=0;i<5;i++){const x=[210,430,700,960,330][i],v=(t*.8+hash(i+2))%1.3,y=300+v*v*620;if(y<1080)tropfen(X,x,y,11)}ringe(X,430,1210,(t*.8)%1.3,2,120,120)})}
 // 9: Vor ihm schwarzes Wasser. Die Linie seines Wegs reisst mitten im Bild ab
 function z9(t){const a=L[8]-.04,u=t-a,ab=g(8,1),br=g(8,2);flaeche(X,SW);const wd=['#030b0e','#04151a','#020709','#061d23'];wand(X,wd,-80,-60,1160,660,220,19);P(X,[[-60,640],[1140,610],[1140,2000],[-60,2000]],'#010304',K,14);
@@ -109,7 +101,5 @@ function z11(t){const a=L[10]-.04,b=g(10,1)-.04,d=g(10,2)-.04,u=t-a;flaeche(X,SW
 // 12: Hartes Tuerkis. Der Vater allein, zwei Paar Schuhe. Dann das Loch, mit dem alles anfing
 function z12(t){const a=L[11]-.04,d=g(11,2)+.02,u=t-a,k=ei(nach(t,d,.62)),um=d+.60;
  if(t<um){const z=lerp(.96,4.6,k);X.save();X.translate(540,740);X.scale(z,z);const f=nach(k,0,.55);X.translate(-lerp(540,900,f),-lerp(740,690,f));becken(X,t);ringe(X,900,720,u%1.1,3,260,230,'134,211,202');schuhe(X,730,1300,.86,'#8a5a30',-.12);schuhe(X,890,1330,.74,'#f0702a',.16);gestalt(X,470,1345,.98,t,{hut:1,neig:.03*Math.sin(u*2),armL:[-150,-338],armR:[lerp(150,96,ss(nach(u,.1,.5))),lerp(-338,-760,ss(nach(u,.1,.5)))]});X.restore();if(k>.75){X.fillStyle=`rgba(2,7,9,${nach(k,.75,.25)})`;X.fillRect(0,0,W,H)}return}
- const v=t-um;kam(X,540,740,1.06+.10*(1-eo(nach(v,0,.6))),()=>loch(X,t,LOCHK));if(v<.18){X.fillStyle=`rgba(2,7,9,${1-v/.18})`;X.fillRect(0,0,W,H)}leise('Er wurde gerettet.'.toUpperCase(),548,668,70,ss(nach(t,ENDE-1.32,.35)))}
-const SZ=[z1,z2,z3,z4,z5,z6,z7,z8,z9,z10,z11,z12];
-window.render=t=>{tw=Math.floor(t*10);X.setTransform(1,0,0,1,0,0);X.globalCompositeOperation='source-over';X.globalAlpha=1;X.setLineDash([]);SZ[zeile(t)](t);X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;X.setLineDash([]);unter(t);X.globalCompositeOperation='multiply';X.drawImage(fas,0,0);X.globalCompositeOperation='source-over'};
-window.READY=false;Promise.all([document.fonts.load('40px F','ABC'),document.fonts.load('40px F','0123')]).then(()=>{window.READY=true});
+ const v=t-um;kam(X,540,740,1.06+.10*(1-eo(nach(v,0,.6))),()=>loch(X,t,LOCHK));if(v<.18){X.fillStyle=`rgba(2,7,9,${1-v/.18})`;X.fillRect(0,0,W,H)}gerettet(t,ENDE)}
+return[z1,z2,z3,z4,z5,z6,z7,z8,z9,z10,z11,z12]});
