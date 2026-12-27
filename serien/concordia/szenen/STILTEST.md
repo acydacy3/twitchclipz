@@ -14,3 +14,7 @@ Rund 20 s, Hochformat 1080×1920. Zeiten nur aus `folge00/zeiten.js` (`L`, `GR`,
 **Grenzen:** 32 Menschen starben. Keine Toten, keine Verletzten, keine stürzenden Körper, keine Panikfratzen. Kein Porträt des Kapitäns, kein Reedereilogo, kein Schriftzug der Reederei. Der Riss ist links (Backbord), das Schiff legt sich nach rechts (Steuerbord).
 **Schiff, wiedererkennbar:** weißer Rumpf, viele Balkonreihen, ein gelber Schornstein ohne Buchstabe.
 **Untertitel:** aus `UT`, im unteren Drittel, Schlüsselwort farbig.
+
+## Ergebnis (27.12.2026), der Nutzer wählt
+Clips gerendert: PS2, Leitstand, Comic; Modell folgt. Neu bauen: `bash studio/stile/stiltest.sh concordia STIL ZIELORDNER`.
+**Für die Produktion merken, Tests nicht neu rendern:** Neigung am Untersuchungsbericht ausrichten (22:30 etwa 10°, 23:00 etwa 20°). Leitstand: Boot liegt schon vor dem Befehl am Wasser. Comic: Wählscheibentelefon passt nicht zu 2012; laute Lautwörter bei 32 Toten sparsam. PS2: Boote am Ende klein.

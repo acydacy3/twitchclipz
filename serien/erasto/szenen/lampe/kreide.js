@@ -1,0 +1,34 @@
+// Kreide auf schwarzem Papier: Die Szene wird mit einer echten Lampe beleuchtet, das Licht dann in Schraffur, Konturen und Papierkorn uebersetzt.
+import{T}from'../knete/figuren.js';
+export const W=1080,H=1920,cv=document.getElementById('c'),X=cv.getContext('2d'),RW=540,RH=960;
+export const gl=new T.WebGLRenderer({antialias:false,preserveDrawingBuffer:true});gl.setSize(W,H,false);gl.outputColorSpace=T.LinearSRGBColorSpace;gl.shadowMap.enabled=true;gl.shadowMap.type=T.PCFShadowMap;
+const tuch=(w,h=w)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return[c,c.getContext('2d')]},karte=c=>{const t=new T.CanvasTexture(c);t.wrapS=t.wrapT=T.RepeatWrapping;t.minFilter=T.LinearFilter;t.generateMipmaps=false;return t};
+// Schraffur: Grauwert je Strich = Licht, ab dem er gezogen wird
+const strich=(()=>{const n=512,[c,x]=tuch(n);x.fillStyle='#fff';x.fillRect(0,0,n,n);x.globalCompositeOperation='darken';x.lineCap='round';for(let r=0;r<74;r++)for(let k=0;k<4;k++){const i=r*4+k,y=(r+.5)*n/74+(hash(i)-.5)*3,l=70+hash(i+300)*150,a=hash(i+600)*n,v=Math.floor(255*(.05+.86*hash(i+900)));x.strokeStyle=`rgb(${v},${v},${v})`;x.lineWidth=3.4+2.6*hash(i+1200);for(const ox of[-n,0,n])for(const oy of[-n,0,n]){x.beginPath();x.moveTo(a+ox,y+oy);x.quadraticCurveTo(a+ox+l/2,y+oy+(hash(i+1500)-.5)*7,a+ox+l,y+oy+(hash(i+1800)-.5)*5);x.stroke()}}return karte(c)})();
+// Papierkorn, auch fuer die gezeichneten Teile
+export const korn=(()=>{const n=512,[c,x]=tuch(n),d=x.createImageData(n,n),g=new Float32Array(n*n);for(let i=0;i<n*n;i++)g[i]=hash(i*1.317);for(let y=0;y<n;y++)for(let q=0;q<n;q++){const w=(a,b)=>g[((y+b)&511)*n+((q+a)&511)],v=(w(0,0)*2+w(1,0)+w(0,1)+w(1,1)+w(2,1)*.6+w(1,2)*.6)/6.2,k=Math.max(0,Math.min(1,(v-.5)*2.5+.5)),i=(y*n+q)*4;d.data[i]=d.data[i+1]=d.data[i+2]=k*255;d.data[i+3]=255}x.putImageData(d,0,0);return c})();
+const loch=(()=>{const n=512,[c,x]=tuch(n);x.drawImage(korn,0,0);const d=x.getImageData(0,0,n,n);for(let i=0;i<n*n;i++){const v=d.data[i*4];d.data[i*4+3]=v>168?Math.min(255,(v-168)*5):0}x.putImageData(d,0,0);return c})();
+const zi=()=>new T.WebGLRenderTarget(RW,RH,{type:T.HalfFloatType}),A=zi(),N=zi(),ka=new T.OrthographicCamera(-1,1,1,-1,0,1),fl=new T.Mesh(new T.PlaneGeometry(2,2)),fs=new T.Scene();fs.add(fl);fl.frustumCulled=false;
+const nm=new T.ShaderMaterial({vertexShader:'varying vec3 n;varying float z;void main(){vec4 p=modelViewMatrix*vec4(position,1.);n=normalMatrix*normal;z=-p.z;gl_Position=projectionMatrix*p;}',fragmentShader:'varying vec3 n;varying float z;void main(){gl_FragColor=vec4(normalize(n),z);}',side:T.DoubleSide});
+const m=new T.ShaderMaterial({depthTest:false,depthWrite:false,uniforms:{tC:{value:A.texture},tN:{value:N.texture},tH:{value:strich},tG:{value:karte(korn)},se:{value:0},gh:{value:.1},wi:{value:.6},hel:{value:1}},vertexShader:'varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:`varying vec2 u;uniform sampler2D tC,tN,tH,tG;uniform float se,gh,wi,hel;
+float h1(vec2 p){return fract(sin(dot(p,vec2(12.98,78.23)))*43758.5);}float vn(vec2 x){vec2 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);return mix(mix(h1(i),h1(i+vec2(1,0)),f.x),mix(h1(i+vec2(0,1)),h1(i+1.),f.x),f.y);}
+float kante(vec2 p){vec2 o=vec2(1.25/540.,1.25/960.);vec4 a=texture2D(tN,p+vec2(-o.x,-o.y)),b=texture2D(tN,p+o),c=texture2D(tN,p+vec2(o.x,-o.y)),d=texture2D(tN,p+vec2(-o.x,o.y));float z=min(min(a.w,b.w),min(c.w,d.w));if(max(max(a.w,b.w),max(c.w,d.w))<.01)return 0.;if(z<.01)return 1.;float q=max(abs(a.w-b.w),abs(c.w-d.w))/z,n=max(1.-dot(a.xyz,b.xyz),1.-dot(c.xyz,d.xyz));return max(smoothstep(.02,.06,q),smoothstep(.16,.55,n)*.8);}
+float li(vec2 p){vec3 c=texture2D(tC,p).rgb;return max(c.r,max(c.g,c.b));}
+void main(){vec2 p=u*vec2(1080.,1920.);vec2 j=(vec2(vn(p/70.+se*3.7),vn(p/70.+se*5.1+40.))-.5)*vec2(8./1080.,8./1920.),j2=(vec2(vn(p/45.+se*2.3+9.),vn(p/45.+se*4.4+70.))-.5)*vec2(13./1080.,13./1920.);
+vec3 c=texture2D(tC,u+j).rgb;float L=max(c.r,max(c.g,c.b));vec3 n=texture2D(tN,u+j).xyz;float t=pow(clamp(L*hel,0.,1.),.62);
+vec2 o=vec2(5./540.,5./960.);float Le=max(L,max(max(li(u+o),li(u-o)),max(li(u+vec2(o.x,-o.y)),li(u+vec2(-o.x,o.y)))));
+float e=max(kante(u+j),kante(u+j2)*.75)*(gh+smoothstep(.004,.14,Le));
+float cs=cos(wi),sn=sin(wi);mat2 R=mat2(cs,-sn,sn,cs);vec2 v=vec2(h1(vec2(se,1.)),h1(vec2(se,2.)));float a=texture2D(tH,R*p/560.+n.xy*.10+v).r,b=texture2D(tH,mat2(sn,cs,-cs,sn)*p/500.-n.yx*.08+v.yx).r;
+float f=max(smoothstep(a-.03,a+.10,t),smoothstep(b-.03,b+.10,t-.34)*.9);f=max(f*smoothstep(.02,.09,t),smoothstep(.80,1.,t));float g=texture2D(tG,p/512.).r,k=max(f*.86,min(e,1.));float s=smoothstep(g*.72,g*.72+.34,k);
+vec3 h=pow(c/max(L,1e-4),vec3(1./2.2));h=mix(vec3(.93,.90,.84),h,smoothstep(.003,.02,L));vec3 pa=vec3(.034,.032,.031)+.022*(g-.5)+.05*t*vec3(1.,.93,.8);
+gl_FragColor=vec4(mix(pa,h*(.62+.38*max(t,min(e,1.)*.8)),s),1.);}`});
+export function zeichne(sc,cam,{pose=0,gh=.1,wi=.6,hel=1}={}){cam.layers.enableAll();gl.setRenderTarget(A);gl.setClearColor(0,1);gl.render(sc,cam);cam.layers.set(0);sc.overrideMaterial=nm;gl.shadowMap.autoUpdate=false;gl.setRenderTarget(N);gl.setClearColor(0,1);gl.render(sc,cam);sc.overrideMaterial=null;gl.shadowMap.autoUpdate=true;m.uniforms.se.value=pose%61+.5;m.uniforms.gh.value=gh;m.uniforms.wi.value=wi;m.uniforms.hel.value=hel;fl.material=m;gl.setRenderTarget(null);gl.render(fs,ka)}
+// ---- von Hand gezogene Kreide (eigene Ebene, bekommt dasselbe Korn)
+export const[OC,O]=tuch(W,H);let sa=0;export const saat=s=>{sa=s};
+const we=(i,a)=>(hash(i*1.7+sa*13.1)-.5)*a;
+// Linienzug p mit Breite w; k = gezogener Anteil 0..1
+export function zug(p,w,c,k=1,al=1,z=2){let L=0;const S=[0];for(let i=1;i<p.length;i++){L+=Math.hypot(p[i][0]-p[i-1][0],p[i][1]-p[i-1][1]);S.push(L)}const E=L*k;if(E<=0)return;O.lineCap=O.lineJoin='round';O.strokeStyle=c;for(let d=0;d<z;d++){O.globalAlpha=al*(d?.55:1);O.lineWidth=w*(d?.55:1);O.beginPath();const n=Math.max(2,Math.ceil(E/26));let i=1;for(let q=0;q<=n;q++){const s=E*q/n;while(i<p.length-1&&S[i]<s)i++;const u=(s-S[i-1])/((S[i]-S[i-1])||1),x=p[i-1][0]+(p[i][0]-p[i-1][0])*u+we(q+d*97+p.length*7,w*.35+2.5),y=p[i-1][1]+(p[i][1]-p[i-1][1])*u+we(q*3+d*51+9,w*.35+2.5);q?O.lineTo(x,y):O.moveTo(x,y)}O.stroke()}O.globalAlpha=1}
+export const rund=(p,n=10)=>{const o=[];for(let i=0;i<p.length-1;i++){const a=p[Math.max(0,i-1)],b=p[i],c=p[i+1],d=p[Math.min(p.length-1,i+2)];for(let k=0;k<n;k++){const t=k/n,f=j=>.5*(2*b[j]+(c[j]-a[j])*t+(2*a[j]-5*b[j]+4*c[j]-d[j])*t*t+(3*b[j]-a[j]-3*c[j]+d[j])*t*t*t);o.push([f(0),f(1)])}}o.push(p[p.length-1]);return o};
+const loecher=O.createPattern(loch,'repeat');
+export const auftragen=(a=.8)=>{O.save();O.globalCompositeOperation='destination-out';O.globalAlpha=a;O.fillStyle=loecher;O.fillRect(0,0,W,H);O.restore();X.drawImage(OC,0,0)};
+export const leeren=()=>{O.setTransform(1,0,0,1,0,0);O.globalAlpha=1;O.globalCompositeOperation='source-over';O.clearRect(0,0,W,H)};
