@@ -5,7 +5,7 @@ python3 zeiten.py zeiten NN words.json      schreibt folgeNN/zeiten.js"""
 import json,os,re,sys
 H=os.environ.get('SZENEN') or os.path.dirname(os.path.abspath(__file__)); was,nn=sys.argv[1:3]; Z=[l.strip() for l in open(f'{H}/folge{nn}/text.txt',encoding='utf-8') if l.strip()]
 ab=[re.split(r'\s+#',z) for z in Z]; grp=[[g.strip() for g in a[0].split('|')] for a in ab]
-zif=lambda s:s.replace('DREIHUNDERTSECHZIG','360').replace('ZWEITAUSENDDREI','2003').replace('ZWEITAUSENDZEHN','2010').replace('SIEBENUNDZWANZIG','27')
+zif=lambda s:s.replace('DREIHUNDERTSECHZIG','360').replace('ZWEITAUSENDDREI','2003').replace('ZWEITAUSENDZEHN','2010').replace('SIEBENUNDZWANZIG','27').replace('EINUNDDREISSIG','31').replace('EINUNDDREIßIG','31')
 rein=lambda g:re.sub(r'\*$','',g)
 if was=='sprich':
     aus=[]

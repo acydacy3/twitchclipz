@@ -407,7 +407,7 @@
    "beispiele": [
     "Nicht: Wie überlebt man 15 Tage?",
     "Besser: Er sagt drei Tage. Es waren fünfzehn.",
-    "Nicht: Wo ist der Kapitän? Besser: Er sitzt im Rettungsboot."
+    "Nicht: Wo ist der Kapitän? Besser: Er ist längst von Bord."
    ],
    "varianten": [
     "Frage im Mund einer Figur",
@@ -2006,7 +2006,7 @@
      "empfohlen": 0,
      "mitte": "Drei Umschwünge: hinauf, Schiff kippt weiter, es bleibt liegen. Keine Zahl der Geretteten.",
      "schicken": "Der Pfarrer öffnet die Kirche und gibt sogar die Altartücher als Decken.",
-     "schluss": "Er wollte nur nachsehen, was gebraucht wird. Gebraucht wurde er.",
+     "schluss": "Er wollte nur nachsehen. Er blieb bis zum Morgen.",
      "gruppe": "ohne Vorwissen"
     },
     {
