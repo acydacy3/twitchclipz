@@ -22,3 +22,5 @@ Clips gerendert: PS2, Leitstand, Comic, Modell. Neu bauen: `bash studio/stile/st
 ## Urteil des Nutzers (27.12.2026)
 PS2 „sehr gut“, Leitstand „auch interessant gut“, Comic „auch sehr gut aber diesmal durch abwechslungsgründe nicht favorit“, Modell „eher so mittel“. **Gewählt: PS2, dazu kurze Leitstand-Einblendungen** fürs Schiffsinnere (Orchestrator, dem Nutzer gesagt).
 Stimme 4 in allen vier Clips „grottig, abgehackt, falsch betont, monoton, ki“. Diese Aufnahme hatte unter drei die größte Tonspanne (8,3): Die Vermutung „große Tonspanne klingt betonter“ (`PRODUKTION.md`) ist hier widerlegt, ein Fall. Vermutete Ursachen: sieben Sätze mit meist vier bis sieben Wörtern, in drei getrennten Teilen gesprochen, dazu eingefügte Pausen. Versuch: fließender Text am Stück, Hörproben an den Nutzer.
+
+**Frauenstimme (Nutzer, 27.12.2026):** „frauenstimme c ist das geringste übel, eventuell mit übung besser werdend“. Also C nehmen und verfeinern. Referenz: `material_stimme/C_referenz.wav`.

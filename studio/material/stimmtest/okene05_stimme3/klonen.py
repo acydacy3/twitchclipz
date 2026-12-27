@@ -8,8 +8,8 @@ AUS={'2013':'zweitausenddreizehn','2015':'zweitausendf√ºnfzehn','56':'sechsundf√
 def teile(serie,nn):
     Z=[l.strip() for l in open(f'{G}/serien/{serie}/skript/short_{nn}.txt',encoding='utf-8') if l.strip()]
     Z=[re.sub(r'\d+',lambda m:AUS[m[0]],z) for z in Z]          # unbekannte Zahl bricht ab: erst ausschreiben
-    ges=sum(map(len,Z));Z=[z[0].upper()+z[1:] for z in Z];T=['','',''];n=0
-    for z in Z: T[min(2,int((n+len(z)/2)/ges*3))]+=z+' ';n+=len(z)
+    ges=sum(map(len,Z));k=3*max(1,round(ges/1000));Z=[z[0].upper()+z[1:] for z in Z];T=['']*k;n=0      # 3 Teile je Folge, lange Texte 6 oder 9
+    for z in Z: T[min(k-1,int((n+len(z)/2)/ges*k))]+=z+' ';n+=len(z)
     return [t.strip() for t in T]
 if __name__=='__main__':
     import torch,soundfile as sf
@@ -22,6 +22,8 @@ if __name__=='__main__':
         R=f"{H}/../runde3/stimme_{st}_referenz";k=(st,bool(art))
         if k not in P:P[k]=m.create_voice_clone_prompt(ref_audio=R+".wav",ref_text=None if art else open(R+".txt").read().strip(),x_vector_only_mode=bool(art))
         torch.manual_seed(int(sw));a=time.time()
-        w,sr=m.generate_voice_clone(text=teile(se,nn),language=["German"]*3,voice_clone_prompt=P[k]*3,max_new_tokens=420)  # Bremse: 33 s; ohne sie redet ein Teil manchmal minutenlang weiter
+        tt=teile(se,nn);w=[]
+        for q in range(0,len(tt),3):
+            x3,sr=m.generate_voice_clone(text=tt[q:q+3],language=["German"]*3,voice_clone_prompt=P[k]*3,max_new_tokens=420);w+=x3  # Bremse: 33 s; ohne sie redet ein Teil manchmal minutenlang weiter
         for i,x in enumerate(w):sf.write(f"{Z}/{nn}_{i}_{sw}.wav",x,sr)
         print(j,[round(len(x)/sr,1) for x in w],round(time.time()-a),'s',flush=True)

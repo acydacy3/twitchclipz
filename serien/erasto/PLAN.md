@@ -43,3 +43,6 @@ Geschrieben vom Playbook-Experten, gegengeprüft von `contrary`, sechs Stellen b
 `bash serien/erasto/szenen/folgen.sh 01` baut `output/erasto/erasto_01.mp4` (47,96 s, Stimme 3, Startwert 1, gate.py grün, Ton vom Orchestrator nicht angehört). Gemeinsame Bausteine in `szenen/serie.js`; Fundleiste, Kalender und Trage fehlen noch für 02 bis 04.
 **Vor der Endfassung verbessern:** rote Hose im Sitzen (Zeile 9) wirkt wie ein loses Stück, Hinsetzen in Zeile 8 steif, Hände dort geballt, Arm des Vaters am Hut (Zeile 12) schwer lesbar.
 **Darstellung, nicht belegt:** Lampe am Kopf, sinkende Harpune, Druckanzeige, Strohhut des Vaters, genaue Lage des Punkts auf der Karte.
+
+## Freigabe (Nutzer, 27.12.2026)
+„fischer sieht sehr stark aus, gern voll produzieren und schedulen für insta und youtube“, danach „arbeite weitesgehend ohne freigabe“. Gebaut werden 01 (Endfassung mit den drei Verbesserungen), 02, 03, 04 und `ganz`. YouTube bündig an Ralston ab 01.01.2027 16:30 deutscher Zeit, die ganze Geschichte zuerst, keine Tageslücke (Vorgabe Dreier-Takt vor Expertenvorschlag). Instagram im Wechsel mit Ralston ab 29.12.2026.
