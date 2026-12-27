@@ -1,6 +1,6 @@
 # PLAYBOOK, Kurzfassung (27.12.2026)
-Gilt nur für Erasto und Costa Concordia. Vorrang: `CLAUDE.md`, `wissen/VORGABEN.md`. Alles Weitere (48 Techniken, je Folge vier Hooks mit Bild, Experimente, Quellen mit Lesetiefe) in `PLAYBOOK.json`.
-Buchstabe = Beleg im Feld der Quelle. **Für deutsche Shorts ist nichts davon A oder B.**
+Arbeitet seit 27.12.2026 auf Wunsch des Nutzers in jeder Produktion mit (Agent `playbook`), entstanden bei Erasto und Costa Concordia. Wirkung bei uns noch nicht gemessen. Vorrang: `CLAUDE.md`, `wissen/VORGABEN.md`. Alles Weitere (48 Techniken, je Folge vier Hooks mit Bild, Experimente, Quellen mit Lesetiefe) in `PLAYBOOK.json`.
+A gut belegt, B wiederholt beobachtet, C plausibel, D Idee, E widerlegt; gilt im Feld der Quelle. **Für deutsche Shorts ist nichts davon A oder B.**
 
 ## Die zwölf wichtigsten
 1. **Lücke mit Halt (T01, A Überschriften):** ein Ding nennen, einen Punkt offen lassen. 8.977 Tests: zu vage schadet wie zu konkret. „Sie finden seine Harpune. Sonst nichts.“

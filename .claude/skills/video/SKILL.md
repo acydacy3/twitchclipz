@@ -10,18 +10,18 @@ Du orchestrierst. Agent nur einsetzen, wenn der Schritt es verlangt; vorhandene 
 | # | Schritt | Wer | Weiter, wenn |
 |---|---|---|---|
 | 1 | Thema, Blickwinkel, aktuelle Gewinner und Flops | `research`; `konkurrenz` prüft vor **jeder** Produktion Trends, Gewinner und Flops und gibt das Muster an Hook (2) und Titel (10) weiter | Fakten belegt, Muster notiert |
-| 2 | Hook-Varianten | `viralitaet`, forscht selbst nach, womit die Viralsten halten | eine gewählt, begründet |
-| 3 | Storyline, Skript, Szenen | `story` | jeder Satz hat Funktion und Bild |
-| 4 | N+1 festlegen | du | N+1-Standard in `wissen/EXPERIMENTE.md` erfüllt |
-| 5 | Stil und Storyboard | `regie` | Vor jeder neuen Reihe: kurze Stiltest-Szenen (10–20 s, 2–3 Stile, keine ganzen Reels). **Nutzer gibt Skript und Stil frei** |
-| 5b | Finaler Testclip, 15–45 s, zusammenhängend, mit endgültiger Stimme, Musik und Optik | du | **Nutzer prüft Logik, Stimme, Musik, Optik.** Vorher keine volle Produktion |
+| 2 | Folgenbogen und Hook-Varianten | `playbook`, forscht selbst nach, womit die Viralsten halten | eine gewählt, begründet |
+| 3 | Storyline, Skript, Szenen | `story`, dann `playbook` (hält es?), dann `contrary` (Fakten, Versprechen) | jeder Satz hat Funktion und Bild, Befunde eingearbeitet |
+| 4 | N+1 festlegen | `playbook` schlägt vor, du entscheidest | N+1-Standard in `wissen/EXPERIMENTE.md` erfüllt |
+| 5 | Stil und Storyboard | `regie`, `playbook` prüft | Vor jeder neuen Reihe: kurze Stiltest-Szenen (10–20 s, 2–3 Stile, keine ganzen Reels). **Nutzer gibt Skript und Stil frei** |
+| 5b | Finaler Testclip, 15–45 s, zusammenhängend, mit endgültiger Stimme, Musik und Optik | du, `playbook` prüft das Versprechen | **Nutzer prüft Logik, Stimme, Musik, Optik.** Vorher keine volle Produktion |
 | 6 | Stimme und Wortzeiten | du (Stimme 3 oder 4, `PRODUKTION.md`) | Wortlaut mit `wortlaut.py` geprüft, Untertitel gleich Skript |
 | 7 | Szenen bauen und schneiden | `animation` | Einzelbilder angesehen |
 | 8 | Ton | `sound` | gemessen |
 | 9 | Kontrolle | `qualitaet` | freigabereif |
-| 10 | Titel, Bildtext, Beschreibung, Tags | `seo` mit `wissen/HOOKS.md`, eigenen besten Titeln (`daten/snapshots/`), Gewinnern aus Schritt 1, Skill `youtube` | `titel.py` gelaufen, `metadata.json` vollständig |
+| 10 | Titel, Bildtext, Beschreibung, Tags | `seo` mit `wissen/HOOKS.md`, eigenen besten Titeln (`daten/snapshots/`), Gewinnern aus Schritt 1, Skill `youtube`; `playbook` prüft Titel gegen Video | `titel.py` gelaufen, `metadata.json` vollständig |
 | 11 | Vorlage an den Nutzer | du | **Nutzer gibt frei**, dann `upload.py … --wirklich` |
-| 12 | Auswertung ab Tag 5 | Skill `/n1` | |
+| 12 | Auswertung ab Tag 5 | Skill `/n1`, Ergebnis über `contrary` an `playbook` (Feld `auswertung`) | |
 
 - **Dauerhaft lernen:** Lob, Kritik und gemessene Ergebnisse sofort festhalten, zuerst im `PLAN.md` der Serie. Nach `wissen/` kommt nur, was die Einordnung in `/n1`, Schritt 4 besteht; Überholtes ersetzen, nichts anhäufen. Der Orchestrator liest sie vor jeder Produktion, prüft jeden Schritt und greift von sich aus ein.
 - Fehlschlag: höchstens zwei Korrekturrunden je Schritt, dann mit Befund zum Nutzer.

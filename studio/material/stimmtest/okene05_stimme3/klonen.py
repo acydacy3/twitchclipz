@@ -1,7 +1,7 @@
 """Stimme 3 (Mann) oder 4 (Frau) spricht ganze Folgen: Qwen3-TTS Base, geklont aus runde3/stimme_N_referenz.
 ~/studio-engines/stimmen/qwen/bin/python klonen.py ZIEL okene:03:3:1 koepcke:02:4:2:klang ...   (Serie:Folge:Stimme:Startwert[:klang])
 -> ZIEL/serie/NN_teil_startwert.wav. "klang" uebernimmt nur die Klangfarbe, nicht die Sprechweise der Referenz.
-Je Folge drei Teile auf einmal (fuenf sprengen den Speicher). Nur ein Lauf gleichzeitig."""
+Je Folge drei Teile auf einmal (fuenf sprengen den Speicher). Nur ein Lauf gleichzeitig, nichts nebenher rendern (2 statt 6-8 min je Folge)."""
 import os,re,sys,time
 H=os.path.dirname(os.path.abspath(__file__));G=H+'/../../../..'
 AUS={'2013':'zweitausenddreizehn','2015':'zweitausendfünfzehn','56':'sechsundfünfzig','79':'neunundsiebzig'}
