@@ -14,7 +14,8 @@ def teile(serie,nn):
 if __name__=='__main__':
     import torch,soundfile as sf
     from qwen_tts import Qwen3TTSModel as Q
-    m=Q.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base",device_map="cpu",dtype=torch.float32,attn_implementation="sdpa");P={}
+    from huggingface_hub import snapshot_download      # feste Fassung fuer Modell UND Processor, sonst aendern sich Stimme 3 und 4 (wie studio/setup.sh)
+    m=Q.from_pretrained(snapshot_download("Qwen/Qwen3-TTS-12Hz-1.7B-Base",revision="fd4b254389122332181a7c3db7f27e918eec64e3"),device_map="cpu",dtype=torch.float32,attn_implementation="sdpa");P={}
     for j in sys.argv[2:]:
         se,nn,st,sw,*art=j.split(':');Z=f'{sys.argv[1]}/{se}';os.makedirs(Z,exist_ok=True)
         if os.path.exists(f'{Z}/{nn}_2_{sw}.wav'):continue

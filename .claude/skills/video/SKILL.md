@@ -3,7 +3,7 @@ name: video
 description: Kompletter Ablauf für ein Katastrophenprotokoll-Video, vom Thema bis zur Freigabe. Nur bei ausdrücklichem Produktionsauftrag.
 ---
 
-**Alle Schritte laufen ohne Erinnerung des Nutzers.** Er wird nur gefragt bei Skript und Stil (5), fertigem Video (11), Kosten oder Credits, Löschen. Zwischenergebnisse in den Scratch-Ordner; im Repo je Serie nur `PLAN.md`, `skript/`, `metadata.json`, Szenen.
+**Alle Schritte laufen ohne Erinnerung des Nutzers.** Er wird nur gefragt bei Skript und Stil (5), finalem Testclip (5b), fertigem Video (11), Kosten oder Credits, Löschen. Zwischenergebnisse in den Scratch-Ordner; im Repo je Serie nur `PLAN.md`, `skript/`, `metadata.json`, Szenen.
 
 Du orchestrierst. Agent nur einsetzen, wenn der Schritt es verlangt; vorhandene Ergebnisse nicht neu erzeugen.
 
@@ -15,7 +15,7 @@ Du orchestrierst. Agent nur einsetzen, wenn der Schritt es verlangt; vorhandene 
 | 4 | N+1 festlegen | du | N+1-Standard in `wissen/EXPERIMENTE.md` erfüllt |
 | 5 | Stil und Storyboard | `regie` | Vor jeder neuen Reihe: kurze Stiltest-Szenen (10–20 s, 2–3 Stile, keine ganzen Reels). **Nutzer gibt Skript und Stil frei** |
 | 5b | Finaler Testclip, 15–45 s, zusammenhängend, mit endgültiger Stimme, Musik und Optik | du | **Nutzer prüft Logik, Stimme, Musik, Optik.** Vorher keine volle Produktion |
-| 6 | Stimme und Wortzeiten | du (Stimme 3 oder 4, `PRODUKTION.md`) | Untertitel gleich Skript |
+| 6 | Stimme und Wortzeiten | du (Stimme 3 oder 4, `PRODUKTION.md`) | Wortlaut mit `wortlaut.py` geprüft, Untertitel gleich Skript |
 | 7 | Szenen bauen und schneiden | `animation` | Einzelbilder angesehen |
 | 8 | Ton | `sound` | gemessen |
 | 9 | Kontrolle | `qualitaet` | freigabereif |

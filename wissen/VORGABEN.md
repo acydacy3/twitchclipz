@@ -6,6 +6,7 @@ Seine Worte, seine Entscheidungen. **Nie erneut fragen, nie neu erklären lassen
 - Bevor du über Stil, Grenzen oder frühere Reihen etwas behauptest: in der Reihe nachsehen (Koepcke = Comic, Okene = PS2).
 - Subagents und Schwärme immer erlaubt, seine Grafikkarte auch. GitHub darf nach Werkzeugen durchsucht werden.
 - Audits für Thesen und nächste Schritte nutzen, gründlich und belegt. vidIQ nie blind vertrauen, immer auch YouTube Analytics.
+- Alte Reihen (bis September 2026) brauchen kein Urteil mehr: „einfach doof zu schauen“, die neuen sind „catchy und für scrolling geeignet“.
 - Selbst erforschen, was Zuschauer hält. Eine Idee nicht nur verwerfen, sondern sagen, was stattdessen hält.
 
 **Inhalt und Bild**

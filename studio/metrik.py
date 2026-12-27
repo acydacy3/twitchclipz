@@ -28,6 +28,23 @@ SERIEN = [  # neue Serie = neue Zeile (Veroeffentlichungsfenster)
     ("V5 Lengede", "2026-08-28", "2026-08-30"), ("V6 Nutty Putty", "2026-08-31", "2026-09-03"),
     ("V7 Prosperi", "2026-09-04", "2026-09-07"), ("V8 Ralston", "2026-09-08", "2026-09-11"),
 ]
+NEU = {"Koepcke neu": "koepcke", "Okene neu": "okene", "Ralston neu": "ralston"}  # laufen parallel: IDs aus upload_log.json, neue Reihe = neuer Eintrag
+
+
+def ids(serie):
+    """Shorts einer neuen Reihe laut upload_log.json, ohne Langvideos (nur Schluessel wie 01, 02)."""
+    p = f"{ROOT}/serien/{serie}/upload_log.json"
+    return {v["video_id"] for k, v in json.load(open(p, encoding="utf-8")).items() if k.isdigit()} if os.path.exists(p) else set()
+
+
+def tag7(v):
+    """Aufrufe in den ersten sieben Kalendertagen, None solange sie nicht voll sind (Analytics hinkt etwa drei Tage nach)."""
+    von = dt.date.fromisoformat(v["published"][:10])
+    bis = von + dt.timedelta(6)
+    if bis > dt.date.today() - dt.timedelta(3):
+        return None
+    r = zugang()[1].reports().query(ids="channel==MINE", startDate=von.isoformat(), endDate=bis.isoformat(), metrics="views", filters=f"video=={v['id']}").execute().get("rows", [])
+    return int(r[0][0]) if r else 0
 
 
 def zugang():
@@ -147,12 +164,21 @@ def main():
                    "video_count": len(V), "kanal": kanal, "videos": V}, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print("gesichert:", os.path.relpath(p, ROOT))
     S = [v for v in V if v["sek"] <= 180 and v.get("geblieben") is not None]
-    print(f"{'Serie':<16}{'n':>3}{'Aufrufe':>9}{'geblieben%':>12}{'gesehen%':>10}{'Sek':>5}")
-    for name, von, bis in SERIEN:
-        s = [v for v in S if von <= v["published"][:10] <= bis]
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(6) as ex:
+        for v, t in zip(S, ex.map(tag7, S)):
+            v["tag7"] = t
+    neue = {n: ids(o) for n, o in NEU.items()}
+    gruppen = [(n, [v for v in S if von <= v["published"][:10] <= bis]) for n, von, bis in SERIEN]
+    gruppen += [(n, [v for v in S if v["id"] in i]) for n, i in neue.items()]
+    print("Vergleichen nur ueber 'bis Tag 7' (gleiches Alter); 'Aufrufe' waechst mit dem Alter")
+    print(f"{'Serie':<16}{'n':>3}{'bis Tag 7':>11}{'Aufrufe':>9}{'geblieben%':>12}{'gesehen%':>10}{'Sek':>5}")
+    for name, s in gruppen:
         if s:
             md = lambda f: st.median(v[f] for v in s)
-            print(f"{name:<16}{len(s):>3}{md('views'):>9.0f}{md('geblieben'):>12.1f}{md('gesehen'):>10.1f}{md('sek'):>5.0f}")
+            t = [v["tag7"] for v in s if v["tag7"] is not None]
+            t7 = f"{st.median(t):.0f}" + ("" if len(t) == len(s) else f" ({len(t)})") if t else "-"
+            print(f"{name:<16}{len(s):>3}{t7:>11}{md('views'):>9.0f}{md('geblieben'):>12.1f}{md('gesehen'):>10.1f}{md('sek'):>5.0f}")
     S.sort(key=lambda v: -v["views"])
     H = sorted((v for v in S if v.get("anfang") and v["views"] >= 200), key=lambda v: -v["anfang"])
     if H:

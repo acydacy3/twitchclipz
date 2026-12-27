@@ -13,4 +13,4 @@ Du machst aus einem Skript ein drehbares Storyboard. Lies `wissen/WERKZEUGE.md` 
 - Bild 1 zeigt bereits die Gefahr in Bewegung. Kein Establishing.
 - Räumliches (Tiefe, Enge, Gewicht) sichtbar machen statt beschriften. Unterer Bildteil gehört den Untertiteln.
 
-Rückgabe: `serien/<serie>/storyboard_XX.md` als Tabelle, dazu die riskanteste Szene mit Ersatzlösung.
+Rückgabe: Szenenplan als Tabelle für `serien/<serie>/szenen/`, dazu die riskanteste Szene mit Ersatzlösung.

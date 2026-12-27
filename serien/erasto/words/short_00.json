@@ -1,0 +1,254 @@
+[
+ {
+  "word": "Ein",
+  "start": 0.0,
+  "end": 0.14,
+  "eos": false
+ },
+ {
+  "word": "Taucher",
+  "start": 0.14,
+  "end": 0.46,
+  "eos": false
+ },
+ {
+  "word": "sucht",
+  "start": 0.46,
+  "end": 0.78,
+  "eos": false
+ },
+ {
+  "word": "einen",
+  "start": 0.78,
+  "end": 0.9,
+  "eos": false
+ },
+ {
+  "word": "Toten",
+  "start": 0.9,
+  "end": 1.3,
+  "eos": true
+ },
+ {
+  "word": "Fünfzehn",
+  "start": 1.82,
+  "end": 2.0,
+  "eos": false
+ },
+ {
+  "word": "Tage",
+  "start": 2.0,
+  "end": 2.44,
+  "eos": false
+ },
+ {
+  "word": "war",
+  "start": 2.44,
+  "end": 2.68,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 2.68,
+  "end": 2.78,
+  "eos": false
+ },
+ {
+  "word": "verschwunden",
+  "start": 2.78,
+  "end": 3.34,
+  "eos": true
+ },
+ {
+  "word": "In",
+  "start": 3.7,
+  "end": 3.78,
+  "eos": false
+ },
+ {
+  "word": "einer",
+  "start": 3.78,
+  "end": 3.96,
+  "eos": false
+ },
+ {
+  "word": "überfluteten",
+  "start": 3.96,
+  "end": 4.62,
+  "eos": false
+ },
+ {
+  "word": "Höhle",
+  "start": 4.62,
+  "end": 5.0,
+  "eos": true
+ },
+ {
+  "word": "Dann",
+  "start": 5.56,
+  "end": 5.68,
+  "eos": false
+ },
+ {
+  "word": "stößt",
+  "start": 5.68,
+  "end": 6.12,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 6.12,
+  "end": 6.2,
+  "eos": false
+ },
+ {
+  "word": "Taucher",
+  "start": 6.2,
+  "end": 6.54,
+  "eos": false
+ },
+ {
+  "word": "auf",
+  "start": 6.54,
+  "end": 6.74,
+  "eos": false
+ },
+ {
+  "word": "eine",
+  "start": 6.74,
+  "end": 6.9,
+  "eos": false
+ },
+ {
+  "word": "Kammer",
+  "start": 6.9,
+  "end": 7.3,
+  "eos": false
+ },
+ {
+  "word": "voller",
+  "start": 7.3,
+  "end": 7.6,
+  "eos": false
+ },
+ {
+  "word": "Luft",
+  "start": 7.6,
+  "end": 7.82,
+  "eos": true
+ },
+ {
+  "word": "Alles",
+  "start": 8.26,
+  "end": 8.44,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 8.44,
+  "end": 8.66,
+  "eos": false
+ },
+ {
+  "word": "schwarz",
+  "start": 8.66,
+  "end": 9.06,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 9.86,
+  "end": 9.94,
+  "eos": false
+ },
+ {
+  "word": "aus",
+  "start": 9.94,
+  "end": 10.1,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 10.1,
+  "end": 10.2,
+  "eos": false
+ },
+ {
+  "word": "Dunkelheit",
+  "start": 10.2,
+  "end": 10.68,
+  "eos": false
+ },
+ {
+  "word": "kommt",
+  "start": 10.68,
+  "end": 10.86,
+  "eos": false
+ },
+ {
+  "word": "eine",
+  "start": 10.86,
+  "end": 11.06,
+  "eos": false
+ },
+ {
+  "word": "Stimme",
+  "start": 11.06,
+  "end": 11.38,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 12.18,
+  "end": 12.3,
+  "eos": false
+ },
+ {
+  "word": "lebt",
+  "start": 12.3,
+  "end": 12.64,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 13.28,
+  "end": 13.38,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 13.38,
+  "end": 13.48,
+  "eos": false
+ },
+ {
+  "word": "glaubt",
+  "start": 13.48,
+  "end": 13.88,
+  "eos": false
+ },
+ {
+  "word": "es",
+  "start": 14.31,
+  "end": 14.4,
+  "eos": false
+ },
+ {
+  "word": "waren",
+  "start": 14.4,
+  "end": 14.58,
+  "eos": false
+ },
+ {
+  "word": "drei",
+  "start": 14.58,
+  "end": 14.82,
+  "eos": false
+ },
+ {
+  "word": "Tage",
+  "start": 14.82,
+  "end": 15.1,
+  "eos": true
+ }
+]
