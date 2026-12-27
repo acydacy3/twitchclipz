@@ -1,103 +1,210 @@
 {
-  "series": "V8-Ralston",
-  "channel_id": "UC1KCzLNlgGiYsLNQ7Z0HA-g",
-  "longform": {
-    "title": "127 Stunden allein eingeklemmt: Aron Ralstons unmögliche Entscheidung",
-    "description": "Im April 2003 kletterte Aron Ralston allein durch den Canyonlands-Nationalpark in Utah — ohne dass irgendjemand wusste, wo er war. Ein 360-Kilo-Felsblock fiel auf seinen rechten Arm und klemmte ihn in einem engen Schlitz fest. Was folgte, waren 127 Stunden Überlebenskampf: kein Wasser, kein Handy-Empfang, kein Ausweg — bis Ralston eine Entscheidung traf, die kaum ein Mensch treffen könnte.\n\nDiese Dokumentation rekonstruiert jeden Tag seines Gefangenseins: die vergeblichen Versuche den Stein zu bewegen, die Abschiedsvideos für seine Familie, den psychologischen Zusammenbruch und die radikale Lösung, die sein Leben rettete.\n\nKatastrophenprotokoll — wahre Geschichten, nüchtern erzählt.\n\n#aronralston #127stunden #überleben #wahregeschichte #doku #utah #canyon #katastrophe #survival",
-    "tags": ["aron ralston", "127 stunden", "127 hours", "überleben", "wahre geschichte", "utah", "canyon", "katastrophe", "doku", "survival", "canyonlands", "amputation", "arm", "bergsteigen", "felsblock", "eingeklemmt"],
-    "publish_at": "2026-09-12T10:00:00Z",
-    "file": "render/long.mp4"
+ "_stand": "Neuauflage, vom Nutzer am 27.12.2026 zum Einplanen freigegeben. Alte Reihe (September 2026): alt/metadata_alt.json und alt/upload_log_alt.json.",
+ "shorts": [
+  {
+   "id": "01",
+   "title": "Der Stein fällt. Und niemand weiß, wo er ist.",
+   "description": "April 2003, Bluejohn Canyon in Utah: Ein Felsbrocken von rund 360 Kilo dreht sich über Aron Ralston und klemmt seine rechte Hand ein. Er ist 27, allein, hat noch einen Liter Wasser und ein billiges Taschenmesser. Und er hat niemandem gesagt, wohin er geht.\n\nWahre Geschichte, animiert erzählt, ohne Gewaltbilder. Zeitangaben unterscheiden sich je nach Bericht leicht. Quellen: Outside und NBC News (Auszüge aus Ralstons Buch), CNN (Pressekonferenz 2003), National Park Service.\n\n#aronralston #überleben #wahregeschichte",
+   "tags": [
+    "aron ralston",
+    "127 stunden",
+    "bluejohn canyon",
+    "utah",
+    "canyon unfall",
+    "eingeklemmt im fels",
+    "überleben",
+    "überlebenskampf",
+    "wahre geschichte",
+    "animierte doku",
+    "felssturz",
+    "wandern allein"
+   ],
+   "publish_at": "2026-12-29T19:00:00Z",
+   "file": "../../output/ralston/ralston_01.mp4",
+   "alternativen": [
+    "Der Fels über Aron Ralston"
+   ],
+   "bild": "FELS"
   },
-  "shorts": [
-    {
-      "id": "01",
-      "gruppe": "A",
-      "title": "Er sägte sich den Arm ab, um zu überleben",
-      "description": "Aron Ralston steckte 127 Stunden allein in einem Canyonschlitz in Utah fest — bis er eine unmögliche Entscheidung traf. #aronralston #127stunden #überleben #wahregeschichte #katastrophe #doku",
-      "tags": ["aron ralston", "127 stunden", "überleben", "wahre geschichte", "utah", "canyon", "katastrophe", "doku", "arm", "bergsteigen", "survival"],
-      "publish_at": "2026-09-08T10:30:00Z",
-      "file": "render/short_01.mp4"
-    },
-    {
-      "id": "02",
-      "gruppe": "A",
-      "title": "Ein 360-Kilo-Fels fiel auf seinen Arm",
-      "description": "Aron Ralston kletterte allein durch den Canyonlands-Nationalpark — als ein Felsblock seinen Arm einklemmte. #aronralston #canyonlands #utah #127stunden #bergsteigen #überleben",
-      "tags": ["aron ralston", "127 stunden", "felsblock", "canyonlands", "utah", "eingeklemmt", "bergsteigen", "survival", "wahre geschichte"],
-      "publish_at": "2026-09-08T14:30:00Z",
-      "file": "render/short_02.mp4"
-    },
-    {
-      "id": "03",
-      "gruppe": "A",
-      "title": "Sein einziges Werkzeug: ein billiges Taschenmesser",
-      "description": "Mit kaum Wasser und einer stumpfen Klinge: Das waren Aron Ralstons einzige Mittel gegen den Tod. #aronralston #127stunden #überleben #wahregeschichte #survival",
-      "tags": ["aron ralston", "127 stunden", "taschenmesser", "überleben", "wasser", "survival", "wahre geschichte", "doku"],
-      "publish_at": "2026-09-08T18:00:00Z",
-      "file": "render/short_03.mp4"
-    },
-    {
-      "id": "04",
-      "gruppe": "B",
-      "title": "5 Tage lang versuchte er den Stein zu bewegen",
-      "description": "Aron Ralston kratzte und meißelte 5 Tage lang mit einem Multitool am Sandstein. Nichts bewegte sich. #aronralston #127stunden #utah #survival #wahregeschichte",
-      "tags": ["aron ralston", "127 stunden", "sandstein", "utah", "survival", "5 tage", "eingesperrt", "wahre geschichte", "doku"],
-      "publish_at": "2026-09-09T10:30:00Z",
-      "file": "render/short_04.mp4"
-    },
-    {
-      "id": "05",
-      "gruppe": "B",
-      "title": "Er ritzte Geburts- und Todesdatum in den Stein",
-      "description": "Am dritten Tag gravierte Aron Ralston seinen Namen und sein voraussichtliches Todesdatum in die Felswand. #aronralston #127stunden #canyon #überleben #wahregeschichte",
-      "tags": ["aron ralston", "127 stunden", "canyon", "todesdatum", "überleben", "wahre geschichte", "utah", "survival"],
-      "publish_at": "2026-09-09T14:30:00Z",
-      "file": "render/short_05.mp4"
-    },
-    {
-      "id": "06",
-      "gruppe": "B",
-      "title": "Er filmte sein Abschiedsvideo für die Familie",
-      "description": "Aron Ralston richtete seine Kamera auf sich und nahm Abschiedsvideos für seine Familie auf. Er glaubte, er würde sterben. #aronralston #127stunden #abschiedsvideo #wahregeschichte",
-      "tags": ["aron ralston", "127 stunden", "abschied", "familie", "kamera", "video", "überleben", "wahre geschichte", "survival"],
-      "publish_at": "2026-09-09T18:00:00Z",
-      "file": "render/short_06.mp4"
-    },
-    {
-      "id": "07",
-      "gruppe": "B",
-      "title": "Vier Nächte allein im dunklen Canyon",
-      "description": "Aron Ralston verbrachte vier Nächte allein unter dem freien Sternenhimmel im Canyonschlitz — mit einem eingeklemmten Arm. #aronralston #127stunden #nacht #canyon #utah",
-      "tags": ["aron ralston", "127 stunden", "nacht", "sterne", "canyon", "utah", "allein", "survival", "wahre geschichte"],
-      "publish_at": "2026-09-10T10:30:00Z",
-      "file": "render/short_07.mp4"
-    },
-    {
-      "id": "08",
-      "gruppe": "C",
-      "title": "Aron Ralston sägte sich den eigenen Arm ab",
-      "description": "Am fünften Tag traf Aron Ralston die unmögliche Entscheidung: Er brach seinen eigenen Arm und amputierte ihn mit einem stumpfen Messer. #aronralston #127stunden #überleben #wahregeschichte #doku",
-      "tags": ["aron ralston", "127 stunden", "amputation", "arm", "utah", "überleben", "wahre geschichte", "doku", "survival", "canyon"],
-      "publish_at": "2026-09-10T14:30:00Z",
-      "file": "render/short_08.mp4"
-    },
-    {
-      "id": "09",
-      "gruppe": "C",
-      "title": "Er seilt sich mit einem Arm ab und überlebt",
-      "description": "Nach der Amputation seilt sich Aron Ralston mit einem Arm 20 Meter ab und wandert 10 km durch die Wüste bis zur Rettung. #aronralston #127stunden #rettung #überleben #wahregeschichte",
-      "tags": ["aron ralston", "127 stunden", "rettung", "abseilen", "überleben", "wüste", "utah", "wahre geschichte", "survival"],
-      "publish_at": "2026-09-10T18:00:00Z",
-      "file": "render/short_09.mp4"
-    },
-    {
-      "id": "10",
-      "gruppe": "C",
-      "title": "Aron Ralston lebt noch heute — mit Prothese",
-      "description": "Aron Ralston überlebte 127 Stunden im Canyon und klettert heute noch — mit einer Hakenprothese. Seine Geschichte wurde zum Film '127 Hours'. #aronralston #127hours #überleben #wahregeschichte #doku",
-      "tags": ["aron ralston", "127 stunden", "127 hours", "prothese", "überleben", "wahre geschichte", "doku", "utah", "canyon", "james franco"],
-      "publish_at": "2026-09-11T10:30:00Z",
-      "file": "render/short_10.mp4"
-    }
-  ]
+  {
+   "id": "02",
+   "title": "Ein Taschenmesser gegen 360 Kilo Fels",
+   "description": "Aron Ralstons Hand klemmt hinter einem Felsen. Er hackt bis tief in die Nacht, wirft sein Kletterseil über ein Dutzend Mal nach oben und baut daraus einen Flaschenzug. Dann hört er Stimmen in der Schlucht.\n\nWahre Geschichte, animiert erzählt, ohne Gewaltbilder. Zeitangaben unterscheiden sich je nach Bericht leicht. Quellen: Outside und NBC News (Auszüge aus Ralstons Buch), CNN (Pressekonferenz 2003), National Park Service.\n\n#aronralston #überleben #wahregeschichte",
+   "tags": [
+    "aron ralston",
+    "127 stunden",
+    "bluejohn canyon",
+    "utah",
+    "canyon unfall",
+    "eingeklemmt im fels",
+    "überleben",
+    "überlebenskampf",
+    "wahre geschichte",
+    "animierte doku",
+    "taschenmesser",
+    "flaschenzug",
+    "kletterseil"
+   ],
+   "publish_at": "2026-12-30T11:30:00Z",
+   "file": "../../output/ralston/ralston_02.mp4",
+   "alternativen": [
+    "Sein Werkzeug war eine Gratisbeigabe"
+   ],
+   "bild": "MESSER"
+  },
+  {
+   "id": "03",
+   "title": "Eingeklemmt im Fels. Sein Wasser läuft aus.",
+   "description": "Ein Liter Wasser, zwei Burritos, keine Jacke. Aron Ralston steht seit Tagen in einer engen Schlucht in Utah, die rechte Hand hinter einem Felsen. Nachts friert er, am Morgen fliegt ein Rabe über den Spalt. Dann kippt die Flasche.\n\nWahre Geschichte, animiert erzählt, ohne Gewaltbilder. Zeitangaben unterscheiden sich je nach Bericht leicht. Quellen: Outside und NBC News (Auszüge aus Ralstons Buch), CNN (Pressekonferenz 2003), National Park Service.\n\n#aronralston #überleben #wahregeschichte",
+   "tags": [
+    "aron ralston",
+    "127 stunden",
+    "bluejohn canyon",
+    "utah",
+    "canyon unfall",
+    "eingeklemmt im fels",
+    "überleben",
+    "überlebenskampf",
+    "wahre geschichte",
+    "animierte doku",
+    "durst",
+    "wasser wüste"
+   ],
+   "publish_at": "2026-12-30T15:30:00Z",
+   "file": "../../output/ralston/ralston_03.mp4",
+   "alternativen": [
+    "Ein Liter Wasser, vier Tage im Fels"
+   ],
+   "bild": "WASSER"
+  },
+  {
+   "id": "04",
+   "title": "Sie finden sein Auto. Aber nicht ihn.",
+   "description": "Aron Ralston kommt nicht zur Arbeit. Seine Kollegen schlagen Alarm, seine Mutter sucht in seinen E-Mails, erst die Kreditkarte führt nach Utah. Ein Hubschrauber fliegt zwei Stunden über den Schluchten. Doch von oben sieht man nur Stein.\n\nWahre Geschichte, animiert erzählt, ohne Gewaltbilder. Zeitangaben unterscheiden sich je nach Bericht leicht. Quellen: Outside und NBC News (Auszüge aus Ralstons Buch), CNN (Pressekonferenz 2003), National Park Service.\n\n#aronralston #überleben #wahregeschichte",
+   "tags": [
+    "aron ralston",
+    "127 stunden",
+    "bluejohn canyon",
+    "utah",
+    "canyon unfall",
+    "eingeklemmt im fels",
+    "überleben",
+    "überlebenskampf",
+    "wahre geschichte",
+    "animierte doku",
+    "vermisst",
+    "suchaktion",
+    "hubschrauber"
+   ],
+   "publish_at": "2026-12-30T19:00:00Z",
+   "file": "../../output/ralston/ralston_04.mp4",
+   "alternativen": [
+    "Die Suche nach Aron Ralston"
+   ],
+   "bild": "VERMISST"
+  },
+  {
+   "id": "05",
+   "title": "Er ritzt seinen Todesmonat in die Wand",
+   "description": "Seit vier Tagen steckt Aron Ralston in einer Schlucht fest. Er nimmt ein Video für seine Eltern und seine Schwester auf. Am Mittwochabend ritzt er seinen Namen in den Fels, dazu den Monat, in dem er zu sterben glaubt. Dann wird es dunkel.\n\nWahre Geschichte, animiert erzählt, ohne Gewaltbilder. Zeitangaben unterscheiden sich je nach Bericht leicht. Quellen: Outside und NBC News (Auszüge aus Ralstons Buch), CNN (Pressekonferenz 2003), National Park Service.\n\n#aronralston #überleben #wahregeschichte",
+   "tags": [
+    "aron ralston",
+    "127 stunden",
+    "bluejohn canyon",
+    "utah",
+    "canyon unfall",
+    "eingeklemmt im fels",
+    "überleben",
+    "überlebenskampf",
+    "wahre geschichte",
+    "animierte doku",
+    "abschiedsvideo",
+    "inschrift"
+   ],
+   "publish_at": "2026-12-31T11:30:00Z",
+   "file": "../../output/ralston/ralston_05.mp4",
+   "alternativen": [
+    "Er filmt seinen eigenen Abschied"
+   ],
+   "bild": "ABSCHIED"
+  },
+  {
+   "id": "06",
+   "title": "Ein Kind rennt auf ihn zu. Doch er ist allein.",
+   "description": "Die fünfte Nacht im Fels. Aron Ralston glaubt nicht, dass er den Morgen erlebt. Da sieht er einen kleinen Jungen im roten Hemd, der auf ihn zurennt. Ein Mann hebt ihn hoch, mit nur einem Arm. Am nächsten Morgen findet er einen Weg hinaus.\n\nWahre Geschichte, animiert erzählt, ohne Gewaltbilder. Zeitangaben unterscheiden sich je nach Bericht leicht. Quellen: Outside und NBC News (Auszüge aus Ralstons Buch), CNN (Pressekonferenz 2003), National Park Service.\n\n#aronralston #überleben #wahregeschichte",
+   "tags": [
+    "aron ralston",
+    "127 stunden",
+    "bluejohn canyon",
+    "utah",
+    "canyon unfall",
+    "eingeklemmt im fels",
+    "überleben",
+    "überlebenskampf",
+    "wahre geschichte",
+    "animierte doku",
+    "vision",
+    "hoffnung",
+    "rettung"
+   ],
+   "publish_at": "2026-12-31T15:30:00Z",
+   "file": "../../output/ralston/ralston_06.mp4",
+   "alternativen": [
+    "Das Kind in der fünften Nacht"
+   ],
+   "bild": "DAS KIND"
+  },
+  {
+   "id": "07",
+   "title": "Mit einer Hand seilt er sich 20 Meter ab",
+   "description": "Aron Ralston ist frei, aber noch mitten in der Wüste. Er seilt sich mit einer Hand ab, trinkt aus einer Pfütze und läuft kilometerweit durch die Hitze. Dann trifft er eine Familie aus den Niederlanden. Und Jahre später wird er Vater eines Jungen.\n\nWahre Geschichte, animiert erzählt, ohne Gewaltbilder. Zeitangaben unterscheiden sich je nach Bericht leicht. Quellen: Outside und NBC News (Auszüge aus Ralstons Buch), CNN (Pressekonferenz 2003), National Park Service.\n\n#aronralston #überleben #wahregeschichte",
+   "tags": [
+    "aron ralston",
+    "127 stunden",
+    "bluejohn canyon",
+    "utah",
+    "canyon unfall",
+    "eingeklemmt im fels",
+    "überleben",
+    "überlebenskampf",
+    "wahre geschichte",
+    "animierte doku",
+    "abseilen",
+    "rettung",
+    "rettungshubschrauber"
+   ],
+   "publish_at": "2026-12-31T19:00:00Z",
+   "file": "../../output/ralston/ralston_07.mp4",
+   "alternativen": [
+    "Er ist frei, aber noch nicht gerettet"
+   ],
+   "bild": "HINAUS"
+  }
+ ],
+ "longform": {
+  "title": "Aron Ralston: Fast 5 Tage im Fels gefangen | Doku",
+  "description": "Utah, April 2003: Ein Felsbrocken von rund 360 Kilo klemmt Aron Ralstons rechte Hand in einer engen Schlucht ein. Er hat einen Liter Wasser, ein billiges Taschenmesser, und niemand weiß, wo er ist. Fast fünf Tage steht er an derselben Stelle.\n\nDie ganze wahre Geschichte, animiert erzählt, ohne Gewaltbilder.\n\nKapitel\n0:00 Fast fünf Tage im Fels\n0:17 Der Stein löst sich\n0:41 Taschenmesser gegen Fels\n1:04 Kälte und Durst\n1:17 Niemand weiß, wo er ist\n1:29 Die Videobotschaft\n1:49 Das Kind in der Nacht\n2:05 Der Weg hinaus\n2:21 Allein durch die Wüste\n2:37 Der Hubschrauber\n2:49 Danach\n\nWahre Geschichte, animiert erzählt, ohne Gewaltbilder. Zeitangaben unterscheiden sich je nach Bericht leicht. Quellen: Outside und NBC News (Auszüge aus Ralstons Buch), CNN (Pressekonferenz 2003), National Park Service.\n\nWem sagst du Bescheid, bevor du allein losgehst?\n\n#aronralston #127stunden #doku",
+  "tags": [
+   "aron ralston",
+   "127 stunden",
+   "bluejohn canyon",
+   "utah",
+   "canyon unfall",
+   "eingeklemmt im fels",
+   "überleben",
+   "überlebenskampf",
+   "wahre geschichte",
+   "animierte doku",
+   "127 hours wahre geschichte",
+   "schlucht utah",
+   "doku deutsch"
+  ],
+  "publish_at": "2027-01-01T11:30:00Z",
+  "file": "../../output/ralston/ralston_lang.mp4",
+  "alternativen": [
+   "Aron Ralston: 127 Stunden, die wahre Geschichte | Doku"
+  ],
+  "bild": "5 TAGE",
+  "thumbnail": "../../output/ralston/ralston_lang.jpg"
+ }
 }
