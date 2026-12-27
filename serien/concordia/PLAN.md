@@ -8,8 +8,8 @@
 | Folge | Hauptperson | Frage | Wendung |
 |---|---|---|---|
 | 01 | Kapitän | Warum so nah? | Sekunden später der Fels |
-| 02 | Mutter an Land, namenlos | Wer alarmiert die Küstenwache? | jemand, der gar nicht an Bord ist |
-| 03 | 2. Offizier, namenlos | Wann darf man von Bord? | erst nach 69 Minuten |
+| 02 | Angehörige an Land, namenlos | Wer alarmiert die Küstenwache? | jemand, der gar nicht an Bord ist |
+| 03 | stellvertretender Kapitän, namenlos | Wann darf man von Bord? | erst nach 69 Minuten |
 | 04 | De Falco, Küstenwache | Wo ist der Kapitän? | im Rettungsboot |
 | 05 | Mario Pellegrini, Vizebürgermeister | Wer geht freiwillig hinauf? | er bleibt und hilft |
 | 06 | Koreanisches Paar | Hört uns noch jemand? | nach über 24 Stunden |
@@ -26,7 +26,17 @@
 
 **Nicht sagen:** Mörder, Vorsatz, betrunken, Alleinschuld, „der Stromausfall war erfunden“ (es gab ihn, verschwiegen wurde das Leck), „ins Boot gefallen“ als Tatsache. **Weglassen:** Opfernamen, Kinder, Privatleben. Hoteldirektor Giampedroni nur mit Hinweis auf sein Urteil oder gar nicht.
 **Funkspruch:** „Gehen Sie an Bord, verdammt!“, kein Originalton.
-**Vor dem Skript noch:** Urteilsgründe der Kassation (35585/2017) zu Manöver und Verlassen lesen; Status des Kapitäns kurz vor Veröffentlichung prüfen (seit 20.11.2026 Bewährung mit Sozialdienst, laut Presse).
+**Faktencheck 2 (27.12.), geht vor:**
+- Anruf: Laut Carabiniere (La Nazione, Il Tirreno) war die **Mutter an Bord** und rief die Tochter in Prato an, die um 22:02 die Carabinieri rief; der Bericht sagt „mother of a passenger“. Deshalb nur „eine Frau“ oder „eine Angehörige an Land“ sagen.
+- Befehl zum Verlassen: stellvertretender Kapitän (Staff Master), nicht der 2. Offizier.
+- Gericht: Alarm fällig um 21:50, spätestens 22 Uhr; er kam 22:33. Der Kapitän verließ die Brücke ohne Funkgerät und wusste, dass noch Menschen an Bord waren (Kassation laut Presse, Volltext nicht abrufbar). Wind und Strömung trieben das Schiff zur Insel.
+- Pellegrini: stieg nach 23 Uhr über eine Strickleiter auf, zog mit anderen Menschen am Seil aus einem Gang, der zum Schacht geworden war. Keine Gesamtzahl nennen.
+- Paar: mehr als 24 Stunden, Rufe, Kekse, Wasser, Trillerpfeifen (eigene Aussage), Feuerwehrleute hörten Stimmen.
+- Giglio: Pfarrer öffnete die Kirche, Decken, sogar Altartücher; Kloster und Kindergarten nahmen geschätzt 250 bis 300 Menschen auf; Läden öffneten nachts.
+- Bergung: 19 statt 10 bis 12 Stunden, 65 Grad, rund 500 Leute, kein Plan B, bei so großem Schiff nie zuvor versucht.
+- Bild: Aufprall links, Neigung erst links, ab 22:30 nach rechts (10°, 23:00 etwa 20°, 0 Uhr etwa 40°). Außen einzelne Lichter, innen fast dunkel.
+Quellen dazu: Urteil Grosseto 115/2015 (giurisprudenzapenale.com) · ilfattoquotidiano.it 19.07.2017 · lanazione.it und iltirreno.it (Anruf) · avvenire.it (Pfarrer, Schwester) · gcaptain.com und csmonitor.com (Bergung) · koreatimes.co.kr 16.01.2012
+**Vor Veröffentlichung:** Status des Kapitäns kurz vor Veröffentlichung prüfen (seit 20.11.2026 Bewährung mit Sozialdienst, laut Presse).
 Quellen: gcaptain.com (Untersuchungsbericht, PDF) · it.wikipedia.org/wiki/Naufragio_della_Costa_Concordia · cbsnews.com „just a blackout“ · unionesarda.it und aljazeera.com (Telefonat) · koreaherald.com/article/10354345 · tg24.sky.it · interris.it (Pellegrini) · firenzetoday.it · npr.org 17.09.2013
 
 ## Experte (Masterprompt) in jedem Schritt, nur diese beiden Reihen
@@ -40,3 +50,7 @@ Bei Widerspruch gelten `CLAUDE.md` und `wissen/VORGABEN.md`.
 
 ## Konkurrenz (27.12.2026, Aufrufe geteilt durch Kanalmedian; Zusammenhang, keine Ursache)
 Über Kanalniveau: Bergung (QbHX7xtf3aA, 70x), „The $1.5 Billion Shipwreck“ (Z3LFGLY4c_g, 11,6 Mio., 139x), eine Person als Held (jF90qViktdU, 15x). Darunter: Funkspruch (g_9zUswySqQ, 0,9x; uQIgCMfVdiA, 0,5x), „Warum verließ der Kapitän das Schiff?“ (IZ8Q6lEBgh0, 0,7x). Nicht gesehen: Comic, PS2, Modell, Bauplan. Auf Deutsch nicht gefunden: Bewohner von Giglio, eingeschlossene Überlebende.
+
+## Skript und Experiment (Entwürfe, 27.12.2026, noch nicht freigegeben)
+`entwurf/A` (sieben Folgen, je eine Person; stärkste 02, schwächste 04) und `entwurf/B` (sechs Folgen „was gesagt wird gegen das, was geschieht“; stärkste 03, schwächste 06). Beide entstanden **vor** Faktencheck 2: „Mutter an Land“ in „eine Frau an Land“ ändern, Pellegrini ohne Gesamtzahl.
+Experiment des Experten (Entwurf): Der Zuschauer weiß mehr als die Figur (02, 04, 06) gegen gleich viel (01, 03, 05, 07); *geblieben*, Tag 7; bestätigt ab +10 Punkten im Median **und** alle drei über allen vieren. Termine Vorschlag 13. bis 15.01.2027 (15. Jahrestag). Hooks je Folge in `serien/playbook/PLAYBOOK.json`.

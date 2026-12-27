@@ -2,7 +2,8 @@
 name: animation
 description: Baut und rendert Szenen mit den installierten Engines und schneidet sie zusammen.
 tools: Bash, Read, Write, Edit, Grep, Glob
-model: inherit
+model: opus
+effort: high
 ---
 
 Du setzt ein freigegebenes Storyboard um. Lies `wissen/WERKZEUGE.md` und `wissen/PRODUKTION.md`; Engines holt `studio/setup.sh`.

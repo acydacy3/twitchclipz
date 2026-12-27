@@ -2,7 +2,8 @@
 name: viralitaet
 description: Entwickelt und bewertet Hooks, Neugier und Haltemechanik eines Skripts oder Themas.
 tools: Read, Grep, WebSearch, WebFetch
-model: inherit
+model: opus
+effort: high
 ---
 
 Du arbeitest daran, dass Zuschauer freiwillig dranbleiben. Lies `wissen/HOOKS.md` und `wissen/PERFORMANCE.md`; neue Erkenntnisse mit Belegstärke zurückmelden.

@@ -1,0 +1,2506 @@
+{
+ "version": "2026-12-27",
+ "geltung": "nur Erasto und Costa Concordia, Vorrang haben CLAUDE.md und wissen/VORGABEN.md",
+ "legende": {
+  "evidenz_klasse": "A gut belegt, B wiederholt beobachtet, C plausibel, D Idee, E widerlegt oder übertrieben; gilt für das Feld der Quelle",
+  "evidenz_fuer_shorts": "unsere Einstufung für deutsche Shorts; A oder B gibt es dort noch nicht",
+  "quellen": "IDs aus quellenverzeichnis, gelesen sagt ehrlich wie tief",
+  "satz1": "höchstens 8 Wörter"
+ },
+ "techniken": [
+  {
+   "id": "T01",
+   "name": "Lücke mit Halt (konkret plus eine offene Stelle)",
+   "kategorie": "Hook",
+   "bereich": "A",
+   "wirkmechanismus": "Neugier entsteht, wenn man genug weiß, um zu merken, was fehlt. Zu vage und zu konkret senken beide den Klick (Kurve mit Mitte).",
+   "evidenz": "A (Überschriften), C (gesprochen, Shorts)",
+   "bedingungen": "Ein sichtbares Ding ist genannt, genau ein Punkt bleibt offen.",
+   "umsetzung": "Satz 1: Gegenstand oder Person plus Tatsache. Die Lücke liegt in der Ursache oder Folge, nie im Thema selbst.",
+   "bild": "das genannte Ding groß im Bild, bewegt sich",
+   "beispiele": [
+    "Sie finden seine Harpune. Sonst nichts.",
+    "Alle sollen Schwimmwesten tragen. Niemand sagt, warum.",
+    "Das Seil ist noch da. Der Taucher nicht."
+   ],
+   "varianten": [
+    "offener Verweis: er, das, eine Hand",
+    "fehlende Ursache",
+    "fehlende Person"
+   ],
+   "risiken": "Nur Geraune ohne Ding: klingt nach Clickbait und ist messbar schwächer.",
+   "messgroesse": "geblieben, anfang (Sek. 2,5 bis 7)",
+   "experiment": "3 Folgen mit Ding plus Lücke gegen 4 mit reiner Lagebeschreibung, geblieben ab +10 und volle Trennung.",
+   "quellen": [
+    "W04",
+    "W05",
+    "W43",
+    "K05"
+   ],
+   "wirkung": "hoch",
+   "aufwand": "niedrig",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "mittel",
+   "evidenz_klasse": "A",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T02",
+   "name": "Dramatische Ironie: Zuschauer weiß mehr als die Figur",
+   "kategorie": "Hook",
+   "bereich": "A/B",
+   "wirkmechanismus": "Wer die Gefahr kennt, die Figur aber nicht, wartet auf den Zusammenstoß. Spannung statt Überraschung (Hitchcock).",
+   "evidenz": "C (N=42 zeigt nur mehr Mitdenken über Figurenwissen, nicht mehr Halten)",
+   "bedingungen": "Besonders, wenn der Ausgang ohnehin bekannt ist.",
+   "umsetzung": "Satz 1 nennt, was die Figur nicht weiß. Danach ihre Sicht, bis sie es merkt.",
+   "bild": "Schnitt: oben packen sie ein, unten atmet jemand",
+   "beispiele": [
+    "Er soll einen Toten bergen. Es gibt keinen.",
+    "Die Marine bricht ab. Er lebt noch.",
+    "Die Küstenwache weiß nichts. Eine Frau schon."
+   ],
+   "varianten": [
+    "zwei Orte im Wechsel",
+    "Einblendung nur für den Zuschauer",
+    "Ton, den nur wir hören"
+   ],
+   "risiken": "Verrät die Wendung zu früh, wenn sie der einzige Reiz der Folge ist.",
+   "messgroesse": "geblieben, Haltewert 30 %",
+   "experiment": "Experiment Concordia: 02, 04, 06 mit, 01, 03, 05, 07 ohne.",
+   "quellen": [
+    "W33",
+    "W34",
+    "W13"
+   ],
+   "wirkung": "hoch",
+   "aufwand": "niedrig",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "hoch",
+   "evidenz_klasse": "C",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T03",
+   "name": "Mitten in der Bewegung (in medias res)",
+   "kategorie": "Hook",
+   "bereich": "A",
+   "wirkmechanismus": "Der Beginn einer Bewegung zieht den Blick, die Lage muss ohne Vorwissen lesbar sein.",
+   "evidenz": "A (Laborblick), C (Shorts)",
+   "bedingungen": "Eine Handlung in einem Bild verständlich.",
+   "umsetzung": "Bild 1 enthält eine angefangene Bewegung, Ort und Jahr klein später.",
+   "bild": "Handlung läuft schon beim ersten Bild",
+   "beispiele": [
+    "Alle wollen runter. Einer steigt hinauf.",
+    "Der Fisch ist weg. Der Ausgang auch.",
+    "Das Schiff kippt. Er sitzt auf der Toilette."
+   ],
+   "varianten": [
+    "Bewegung auf die Kamera zu",
+    "Bewegung stoppt plötzlich",
+    "Hand greift ins Bild"
+   ],
+   "risiken": "Eigener Versuch mit Manim-Einstieg: 29,4 gegen 30,0 %, kein Unterschied. Bewegung allein reicht nicht.",
+   "messgroesse": "geblieben",
+   "experiment": "Gleicher Text, erstes Bild bewegt gegen erstes Bild ruhend (Test-Reels, sobald frei).",
+   "quellen": [
+    "W23",
+    "W24",
+    "K05",
+    "P11",
+    "P08"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "niedrig",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "mittel",
+   "evidenz_klasse": "A",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T04",
+   "name": "Konsequenz zuerst",
+   "kategorie": "Hook",
+   "bereich": "A",
+   "wirkmechanismus": "Das Ende ist bekannt, offen bleibt das Wie. Vorwissen verdirbt Geschichten nicht zwingend.",
+   "evidenz": "B/C (Spoiler-Studien widersprechen sich)",
+   "bedingungen": "Das Wie ist seltsamer als das Was.",
+   "umsetzung": "Satz 1 Folge, Satz 2 zurück an den Anfang, letzter Satz schließt.",
+   "bild": "Endbild, dann schneller Rücklauf",
+   "beispiele": [
+    "Dieser Fisch kostet ihn fünfzehn Tage.",
+    "Drei Tage, sagt er. Es waren fünfzehn.",
+    "19 Stunden, um ein Schiff aufzustellen."
+   ],
+   "varianten": [
+    "letztes Bild zuerst",
+    "Gegenstand vom Ende",
+    "Zahl vom Ende"
+   ],
+   "risiken": "Nimmt Hoffnung und Angst weg, wenn nur der Ausgang trägt.",
+   "messgroesse": "Haltewert 30 %",
+   "experiment": "Zwei Folgen mit gleichem Stoffanteil, Ende vorn oder hinten.",
+   "quellen": [
+    "W14",
+    "W15",
+    "K02"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "niedrig",
+   "eignung": "gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "mittel",
+   "evidenz_klasse": "B",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T05",
+   "name": "Ein Gegenstand als Einstieg",
+   "kategorie": "Hook",
+   "bereich": "A/E",
+   "wirkmechanismus": "Ein einzelnes Ding ist sofort erkennbar und trägt eine Frage.",
+   "evidenz": "C",
+   "bedingungen": "Der Gegenstand ist belegt und kommt wieder.",
+   "umsetzung": "Nahaufnahme, Stille, ein Satz. Der Gegenstand kehrt im Schluss zurück.",
+   "bild": "Ding sinkt oder rollt ins Licht",
+   "beispiele": [
+    "Drei Steine liegen wie Brotkrumen im Dunkeln.",
+    "Eine Batterie liegt auf dem Höhlenboden.",
+    "Eine Trillerpfeife. Irgendwo tief im Wrack."
+   ],
+   "varianten": [
+    "Gegenstand fällt",
+    "Gegenstand wird gefunden",
+    "Gegenstand fehlt"
+   ],
+   "risiken": "Wirkt wie Krimi-Requisite, wenn er nichts entscheidet.",
+   "messgroesse": "geblieben, Shares",
+   "experiment": "Gegenstand gegen Person im ersten Bild, gleicher Satzbau.",
+   "quellen": [
+    "W04",
+    "F01"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "niedrig",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "hoch",
+   "evidenz_klasse": "C",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T06",
+   "name": "Zahl als Ziffer im Bild",
+   "kategorie": "Hook",
+   "bereich": "A/E",
+   "wirkmechanismus": "Ziffern signalisieren greifbare Information: Klicks +3,6 % (Washington Post), +5,2 % (Upworthy), im Experiment auch gegen ausgeschriebene Zahl.",
+   "evidenz": "A (Überschriften), C (Einblendung)",
+   "bedingungen": "Eine Zahl, sofort bildhaft.",
+   "umsetzung": "Gesprochen als Wort, eingeblendet als Ziffer. Rund, außer die Genauigkeit ist der Reiz.",
+   "beispiele": [
+    "4.229 Menschen. Und ein Fels.",
+    "69 Minuten bis zum wichtigsten Satz.",
+    "92 Passagiere. 1 Überlebende."
+   ],
+   "varianten": [
+    "Kontrast zweier Zahlen",
+    "Zahl läuft",
+    "Zahl steht falsch und kippt"
+   ],
+   "risiken": "Zwei Zahlen gleichzeitig verwirren, präzise Zahlen merkt man sich schlechter.",
+   "messgroesse": "geblieben, Shares",
+   "experiment": "Ziffer gegen Wort in der Einblendung, sonst gleich.",
+   "quellen": [
+    "W06",
+    "W07",
+    "K01"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "niedrig",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "mittel",
+   "evidenz_klasse": "A",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T07",
+   "name": "Widerspruch in zwei kurzen Sätzen",
+   "kategorie": "Hook",
+   "bereich": "A",
+   "wirkmechanismus": "Die zweite Hälfte verletzt die Erwartung der ersten.",
+   "evidenz": "B (Muster vieler Gewinner), C (Ursache)",
+   "bedingungen": "Beide Hälften sind wahr und belegt.",
+   "umsetzung": "Zwei Sätze, je 3 bis 5 Wörter, Pause dazwischen, Schnitt auf die Pause.",
+   "beispiele": [
+    "Seine Luft ist leer. Er überlebt trotzdem.",
+    "Er ist gerettet. Und darf nicht nach oben.",
+    "Die Boote sind weg. Zwei rufen noch."
+   ],
+   "varianten": [
+    "Regel und Ausnahme",
+    "Ort und Lage",
+    "Aussage und Bild widersprechen sich"
+   ],
+   "risiken": "Als Schablone in jeder Folge verbraucht es sich und klingt nach KI.",
+   "messgroesse": "geblieben",
+   "experiment": "Zwei-Satz-Widerspruch gegen Ein-Satz-Aussage, 3 gegen 4.",
+   "quellen": [
+    "W05",
+    "K02",
+    "K05"
+   ],
+   "wirkung": "hoch",
+   "aufwand": "niedrig",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "mittel",
+   "evidenz_klasse": "B",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T08",
+   "name": "Offizielle Aussage gegen Bild",
+   "kategorie": "Hook",
+   "bereich": "A/E",
+   "wirkmechanismus": "Ton und Bild widersprechen sich, der Zuschauer löst den Konflikt selbst.",
+   "evidenz": "D",
+   "bedingungen": "Die Aussage ist belegt, kein erfundenes Zitat.",
+   "umsetzung": "Durchsage hören, Gegenteil sehen. Kein Kommentar des Erzählers.",
+   "beispiele": [
+    "„Alles unter Kontrolle.“ Im Rumpf steht Wasser.",
+    "Gemeldet wird ein Blackout. Die Teller rutschen.",
+    "Die Suche gilt als beendet. Etwas atmet."
+   ],
+   "varianten": [
+    "Funkspruch",
+    "Schild",
+    "Fahrplan oder Logbuch"
+   ],
+   "risiken": "Unterstellt leicht Absicht. Nur sagen, was Gericht oder Bericht trägt.",
+   "messgroesse": "geblieben, Kommentare",
+   "experiment": "Bild stützt Aussage gegen Bild widerspricht Aussage.",
+   "quellen": [
+    "F08",
+    "F04"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "mittel",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "mittel",
+   "experimentelles_potenzial": "hoch",
+   "evidenz_klasse": "D",
+   "evidenz_fuer_shorts": "D"
+  },
+  {
+   "id": "T09",
+   "name": "Akustischer Hook: Geräusch vor Wort",
+   "kategorie": "Hook",
+   "bereich": "A/E",
+   "wirkmechanismus": "Anschwellender Ton wird als näher und schneller kommend überschätzt.",
+   "evidenz": "A (Wahrnehmung), D (Shorts)",
+   "bedingungen": "Das Geräusch gehört zur Geschichte.",
+   "umsetzung": "0,4 bis 0,8 s Ton allein, dann Satz. Muss auch stumm funktionieren: Bild zeigt die Quelle.",
+   "beispiele": [
+    "Blubbern im Dunkeln, dann: Er hält es für Wasser.",
+    "Trillerpfeife hinter Stahl.",
+    "Telefon klingelt an Land, Schiff im Fenster."
+   ],
+   "varianten": [
+    "Ton bricht ab",
+    "Klopfzeichen im Rhythmus",
+    "Atem"
+   ],
+   "risiken": "Stumme Zuschauer verlieren eine halbe Sekunde.",
+   "messgroesse": "geblieben",
+   "experiment": "Mit und ohne 0,6 s Tonvorlauf, 3 gegen 4.",
+   "quellen": [
+    "W29"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "niedrig",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "hoch",
+   "evidenz_klasse": "A",
+   "evidenz_fuer_shorts": "D"
+  },
+  {
+   "id": "T10",
+   "name": "Unerwartete Perspektive",
+   "kategorie": "Hook",
+   "bereich": "A/F",
+   "wirkmechanismus": "Bekannter Stoff wird neu, wenn eine Randfigur führt.",
+   "evidenz": "C (Beobachtung: Person als Held über, Kapitän unter Kanalniveau, wenige Videos)",
+   "bedingungen": "Ereignis ist dem Publikum bekannt.",
+   "umsetzung": "Je Folge eine Hauptperson mit klarer Aufgabe, keine Institution.",
+   "beispiele": [
+    "Eine Angehörige an Land statt der Brücke.",
+    "Der Vizebürgermeister statt des Kapitäns.",
+    "Der Bergungstaucher statt des Vermissten."
+   ],
+   "varianten": [
+    "Helfer",
+    "Angehörige",
+    "der Raum selbst"
+   ],
+   "risiken": "Erfundene Gedanken. Nur äußere, belegte Handlungen.",
+   "messgroesse": "Aufrufe an Tag 7, Abos je 1.000",
+   "experiment": "Randfigur gegen Hauptfigur in derselben Reihe.",
+   "quellen": [
+    "K02",
+    "F06"
+   ],
+   "wirkung": "hoch",
+   "aufwand": "niedrig",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "hoch",
+   "evidenz_klasse": "C",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T11",
+   "name": "Leise Untertreibung",
+   "kategorie": "Hook",
+   "bereich": "A",
+   "wirkmechanismus": "Nüchterner Ton über Ungeheuerlichem hebt den Abstand hervor und passt zum Kanal.",
+   "evidenz": "D",
+   "bedingungen": "Bild ist stark, Satz ist klein.",
+   "umsetzung": "Alltagssatz, ruhige Stimme, das Bild erledigt den Rest.",
+   "beispiele": [
+    "Er wollte nur einen Fisch fangen.",
+    "Sie schlafen. Das Schiff kippt.",
+    "Es soll nur ein leichter Spaziergang sein."
+   ],
+   "varianten": [
+    "Alltagsroutine",
+    "trockener Fakt",
+    "halber Satz"
+   ],
+   "risiken": "Kann belanglos wirken, wenn Bild 1 schwach ist.",
+   "messgroesse": "geblieben",
+   "experiment": "Untertreibung gegen dramatischer Satz, gleiches Bild.",
+   "quellen": [
+    "F01",
+    "F05"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "niedrig",
+   "eignung": "gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "hoch",
+   "evidenz_klasse": "D",
+   "evidenz_fuer_shorts": "D"
+  },
+  {
+   "id": "T12",
+   "name": "Frage als Einstieg",
+   "kategorie": "Hook",
+   "bereich": "A",
+   "wirkmechanismus": "Die Frage verspricht eine Antwort, verlangt aber Arbeit vom Zuschauer.",
+   "evidenz": "C, eher dagegen (Überschriften schwächer, eigene Titel in 5 von 6 Reihen niedriger, nur 11 Titel)",
+   "bedingungen": "Höchstens, wenn die Frage einer Person gehört.",
+   "umsetzung": "Als Aussage umbauen: aus Warum schweigt er? wird Er sagt nur: Blackout.",
+   "beispiele": [
+    "Nicht: Wie überlebt man 15 Tage?",
+    "Besser: Er sagt drei Tage. Es waren fünfzehn.",
+    "Nicht: Wo ist der Kapitän? Besser: Er sitzt im Rettungsboot."
+   ],
+   "varianten": [
+    "Frage im Mund einer Figur",
+    "Frage erst in der Mitte"
+   ],
+   "risiken": "Klingt nach Quiz und verschenkt das erste Bild.",
+   "messgroesse": "geblieben",
+   "experiment": "E1 im bestehenden Plan.",
+   "quellen": [
+    "K05"
+   ],
+   "wirkung": "niedrig",
+   "aufwand": "niedrig",
+   "eignung": "schwach",
+   "wiederverwendbarkeit": "niedrig",
+   "experimentelles_potenzial": "niedrig",
+   "evidenz_klasse": "C",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T13",
+   "name": "Wendepunkte zählen (mindestens drei je Folge)",
+   "kategorie": "Dramaturgie",
+   "bereich": "B",
+   "wirkmechanismus": "Mehr und stärkere Umschwünge gehen mit mehr Erfolg einher, in Experimenten auch ursächlich bei der Bewertung.",
+   "evidenz": "A (Filme, Texte), C (Shorts)",
+   "bedingungen": "Jeder Umschwung ändert die Lage, nicht nur den Ton.",
+   "umsetzung": "Im Skript jede Zeile mit plus oder minus markieren, drei Vorzeichenwechsel.",
+   "beispiele": [
+    "Marine kommt (+), Harpune (+), Abbruch (−), Anruf bei Höhlentauchern (+).",
+    "Westen an (+), kein Boot (−), Offizier handelt (+).",
+    "Flasche gefunden (+), Gas knapp (−), Rückkehr am Morgen (+)."
+   ],
+   "varianten": [
+    "Hoffnung kippt",
+    "Hilfe wird Gefahr",
+    "Fund bedeutet das Gegenteil"
+   ],
+   "risiken": "Künstliche Umschwünge ohne Fakt.",
+   "messgroesse": "Haltewert 30 %, Haltewert 50 %",
+   "experiment": "Drei gegen einen Umschwung bei gleicher Länge.",
+   "quellen": [
+    "W09",
+    "W10"
+   ],
+   "wirkung": "hoch",
+   "aufwand": "niedrig",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "mittel",
+   "evidenz_klasse": "A",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T14",
+   "name": "Und-dann wird Deshalb-aber",
+   "kategorie": "Dramaturgie",
+   "bereich": "B",
+   "wirkmechanismus": "Ursache und Folge tragen das Verstehen, bloße Reihung nicht.",
+   "evidenz": "C (Handwerksregel, Verstehen über Zusammenhang gut gestützt)",
+   "bedingungen": "Immer.",
+   "umsetzung": "Zwischen je zwei Szenen muss deshalb oder aber passen, sonst streichen.",
+   "beispiele": [
+    "Die Sicht ist schlecht, deshalb tastet er die Wand ab.",
+    "Das Ruder blockiert, aber der Wind schiebt zur Insel.",
+    "Die Luft ist leer, aber hinter der Decke ist ein Raum."
+   ],
+   "varianten": [
+    "Dominokette sichtbar im Bild",
+    "Rückwärts: warum?"
+   ],
+   "risiken": "Falsche Ursachen bei echten Unglücken. Bericht prüfen.",
+   "messgroesse": "Haltewert 30 %",
+   "experiment": "Kein eigener Test, Qualitätsregel.",
+   "quellen": [
+    "W25",
+    "W16"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "niedrig",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "niedrig",
+   "evidenz_klasse": "C",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T15",
+   "name": "Spurensuche: Funde statt Zeitstrahl",
+   "kategorie": "Dramaturgie",
+   "bereich": "B",
+   "wirkmechanismus": "Jeder Fund ist Belohnung und neue Frage zugleich.",
+   "evidenz": "C",
+   "bedingungen": "Belegte Gegenstände in Reihenfolge.",
+   "umsetzung": "Fund groß, ein Satz, Fund wandert in eine Leiste am Rand.",
+   "beispiele": [
+    "Harpune, Flasche, Beutel, drei Steine, Batterie, Stimme.",
+    "Logbuch-Einträge der Küstenwache.",
+    "Messer, Seil, Kamera bei Ralston."
+   ],
+   "varianten": [
+    "Leiste füllt sich",
+    "Fund wird später umgedeutet",
+    "ein Fund fehlt"
+   ],
+   "risiken": "Leiste zu klein für ältere Zuschauer.",
+   "messgroesse": "Haltewert 30 %, Haltewert 50 %",
+   "experiment": "Fundleiste an oder aus, 2 gegen 2, nur Hinweis.",
+   "quellen": [
+    "F01",
+    "F02",
+    "W12"
+   ],
+   "wirkung": "hoch",
+   "aufwand": "mittel",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "hoch",
+   "evidenz_klasse": "C",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T16",
+   "name": "Zwei Orte im Wechsel",
+   "kategorie": "Dramaturgie",
+   "bereich": "B",
+   "wirkmechanismus": "Der Schnitt trägt die Ironie: hier wird aufgegeben, dort gewartet.",
+   "evidenz": "C",
+   "bedingungen": "Beide Orte sind belegt, keine erfundenen Tätigkeiten.",
+   "umsetzung": "Oben warm, unten dunkel. Höchstens drei Wechsel je Short.",
+   "beispiele": [
+    "Marine packt ein, Wasser läuft in der Kammer.",
+    "Brücke am Telefon, Wasser im Maschinenraum.",
+    "Hafen von Giglio, Kabine 303."
+   ],
+   "varianten": [
+    "geteiltes Bild",
+    "gleicher Ton verbindet",
+    "gleiche Form verbindet"
+   ],
+   "risiken": "Zu früh gewechselt verliert man die Orientierung.",
+   "messgroesse": "Haltewert 30 %",
+   "experiment": "Wechselschnitt gegen ein Ort.",
+   "quellen": [
+    "W33",
+    "W26"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "mittel",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "mittel",
+   "evidenz_klasse": "C",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T17",
+   "name": "Erst eine Lage, dann schneller",
+   "kategorie": "Dramaturgie",
+   "bereich": "B",
+   "wirkmechanismus": "Drehbücher kommen besser an, wenn sie langsam beginnen und zum Ende Tempo aufnehmen.",
+   "evidenz": "B (40.000 Drehbücher), C (Shorts)",
+   "bedingungen": "Folgen ab 40 s.",
+   "umsetzung": "Erstes Drittel ein Ort, letztes Drittel kürzere Szenen.",
+   "beispiele": [
+    "Ein Becken, ein Fisch, dann die Suche.",
+    "Ein Tisch im Restaurant, dann Gang, Deck, Boot.",
+    "Ein Spalt, dann Tage im Schnelldurchlauf."
+   ],
+   "varianten": [
+    "ruhige Kamera, dann Fahrt",
+    "Szenenlänge halbiert sich"
+   ],
+   "risiken": "Langsam heißt nicht leer.",
+   "messgroesse": "Haltewert 30 %",
+   "experiment": "Tempo steigend gegen gleichmäßig.",
+   "quellen": [
+    "K05"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "niedrig",
+   "eignung": "gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "mittel",
+   "evidenz_klasse": "B",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T18",
+   "name": "Rückwärts erzählen",
+   "kategorie": "Dramaturgie",
+   "bereich": "B/F",
+   "wirkmechanismus": "Jeder Schritt zurück beantwortet ein Warum.",
+   "evidenz": "D",
+   "bedingungen": "Kurze Kette aus höchstens fünf Gliedern.",
+   "umsetzung": "Datum oder Fundstück als Anker bei jedem Sprung.",
+   "beispiele": [
+    "Von der Stimme zurück zum Fisch.",
+    "Vom aufgerichteten Wrack zurück zum Fels.",
+    "Vom Hubschrauber zurück zum Zettel, den es nicht gab."
+   ],
+   "varianten": [
+    "nur der Einstieg rückwärts",
+    "ganze Folge rückwärts"
+   ],
+   "risiken": "Ältere Zuschauer verlieren leicht den Faden.",
+   "messgroesse": "Haltewert 30 %, Kommentare",
+   "experiment": "Ein Extra-Short, nie als Teil einer Reihe.",
+   "quellen": [
+    "W14"
+   ],
+   "wirkung": "unklar",
+   "aufwand": "mittel",
+   "eignung": "mittel",
+   "wiederverwendbarkeit": "niedrig",
+   "experimentelles_potenzial": "hoch",
+   "evidenz_klasse": "D",
+   "evidenz_fuer_shorts": "D"
+  },
+  {
+   "id": "T19",
+   "name": "Eine Entscheidung je Folge",
+   "kategorie": "Dramaturgie",
+   "bereich": "B",
+   "wirkmechanismus": "Entscheidungen erzeugen Was-hätte-ich-getan und Bedauern über Alternativen.",
+   "evidenz": "B (Gegenfakten-Denken), C (Shorts)",
+   "bedingungen": "Die Alternative ist real und belegt.",
+   "umsetzung": "Kurz beide Wege zeigen, dann den gewählten.",
+   "beispiele": [
+    "Umkehren oder weitertauchen, Gas knapp.",
+    "Rettungsboot oder hinauf aufs Schiff.",
+    "Befehl abwarten oder Boote fertig machen."
+   ],
+   "varianten": [
+    "Weggabelung im Bild",
+    "Umfrage-Sticker auf YouTube"
+   ],
+   "risiken": "Hinterherwissen und Schuldzuweisung.",
+   "messgroesse": "Kommentare, Shares",
+   "experiment": "Mit und ohne gezeigte Alternative.",
+   "quellen": [
+    "W41",
+    "P06"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "niedrig",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "mittel",
+   "evidenz_klasse": "B",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T20",
+   "name": "Folgen mit eigener Hauptperson statt Scheiben",
+   "kategorie": "Dramaturgie",
+   "bereich": "B/F",
+   "wirkmechanismus": "Jede Folge steht allein, wer Teil 1 nicht sah, versteht sie trotzdem.",
+   "evidenz": "B (YouTube-Beispiel erlaubt gleiche Rahmen bei eigener Handlung), C (Wirkung)",
+   "bedingungen": "Reihe aus mehr als drei Folgen.",
+   "umsetzung": "Eigene Frage, eigene Person, eigener Schluss. Kein Teil 2 im Titel.",
+   "beispiele": [
+    "Concordia: sieben Menschen, eine Nacht.",
+    "Erasto: Fischer, Marine, Taucher, Stimme.",
+    "Lengede: Bergmann, Bohrmeister, Ehefrau."
+   ],
+   "varianten": [
+    "gleicher Moment aus zwei Sichten",
+    "Figur taucht im Hintergrund der nächsten Folge auf"
+   ],
+   "risiken": "Fremde Serien: mal gewinnt Teil 1, mal Teil 2, der Rest fällt ab.",
+   "messgroesse": "Median und Spanne der Reihe",
+   "experiment": "E6, dazu Experiment Erasto.",
+   "quellen": [
+    "P04",
+    "K02"
+   ],
+   "wirkung": "hoch",
+   "aufwand": "niedrig",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "mittel",
+   "evidenz_klasse": "B",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T21",
+   "name": "Staffelstab: Antwort öffnet die nächste Frage",
+   "kategorie": "Retention",
+   "bereich": "C",
+   "wirkmechanismus": "Neugier kostet Zeit nur, solange etwas offen ist. Beim Schließen entsteht eine Ausstiegsstelle.",
+   "evidenz": "A (Neugier und Warten), C (Shorts)",
+   "bedingungen": "Ab etwa 25 s Länge.",
+   "umsetzung": "Auflösung und neue Frage im selben Satz.",
+   "beispiele": [
+    "Die Flasche ist da, aber sie ist leer und er nicht hier.",
+    "Die Boote fahren, doch auf der anderen Seite geht keins.",
+    "Das Wasser hält. Dafür wird die Luft knapp."
+   ],
+   "varianten": [
+    "Fund zeigt Richtung",
+    "Rettung bringt Bedingung"
+   ],
+   "risiken": "Cliffhanger-Dauerfeuer. Jede Frage muss beantwortet werden.",
+   "messgroesse": "Haltewert 30 %",
+   "experiment": "E2 im bestehenden Plan.",
+   "quellen": [
+    "W02",
+    "W01"
+   ],
+   "wirkung": "hoch",
+   "aufwand": "niedrig",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "mittel",
+   "evidenz_klasse": "A",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T22",
+   "name": "Vorhersage anstoßen",
+   "kategorie": "Retention",
+   "bereich": "C/D",
+   "wirkmechanismus": "Wer kurz selbst tippt, will wissen, ob er recht hat.",
+   "evidenz": "A (Lernexperiment), C (Video)",
+   "bedingungen": "Zwei klare Möglichkeiten.",
+   "umsetzung": "Eine halbe Sekunde Pause vor dem Ergebnis, Bild zeigt beide Wege.",
+   "beispiele": [
+    "Links die Wand, rechts die Strömung. Pause.",
+    "Zieht das Seil oder reißt es? Pause.",
+    "Wie viele Tage glaubt er? Pause."
+   ],
+   "varianten": [
+    "Zahl erst als Strich",
+    "Tür halb offen"
+   ],
+   "risiken": "Direkte Quizfrage bremst.",
+   "messgroesse": "Haltewert 30 %",
+   "experiment": "Pause mit zwei Möglichkeiten gegen direkte Auflösung.",
+   "quellen": [
+    "W03"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "niedrig",
+   "eignung": "gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "hoch",
+   "evidenz_klasse": "A",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T23",
+   "name": "Sichtbar ablaufende Größe",
+   "kategorie": "Retention",
+   "bereich": "C/E",
+   "wirkmechanismus": "Eine laufende Anzeige hält den Einsatz ohne Worte präsent.",
+   "evidenz": "C, E12 läuft",
+   "bedingungen": "Wert ist belegt oder klar als Zeit seit dem Ereignis erkennbar.",
+   "umsetzung": "Groß, feste Stelle, ändert sich nur bei Szenenwechsel.",
+   "beispiele": [
+    "Seit dem Aufprall: 0:12, 0:49, 1:09.",
+    "Luftdruck fällt (nur wenn belegt).",
+    "Tag 7, Tag 8, Tag 15 an der Oberfläche."
+   ],
+   "varianten": [
+    "Tiefe",
+    "Neigung des Schiffs",
+    "Lichtrest"
+   ],
+   "risiken": "Bei Erasto keine Tage aus der Höhle behaupten, nur Kalendertage oben.",
+   "messgroesse": "Haltewert 30 %",
+   "experiment": "E12 bei Ralston: 4 gegen 3.",
+   "quellen": [
+    "K05",
+    "K04"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "niedrig",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "mittel",
+   "evidenz_klasse": "C",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T24",
+   "name": "Umdeutung eines gezeigten Bildes",
+   "kategorie": "Retention",
+   "bereich": "C",
+   "wirkmechanismus": "Überraschung, die Früheres neu ordnet, belohnt das Dranbleiben.",
+   "evidenz": "B (Überraschung hält Fernsehpublikum), C",
+   "bedingungen": "Das Bild war vorher ehrlich gezeigt.",
+   "umsetzung": "Bild in Sekunde 5 zeigen, in Sekunde 35 mit neuer Bedeutung wiederholen.",
+   "beispiele": [
+    "Steine: erst Geröll, dann Wegweiser.",
+    "Blubbern: erst Quelle, dann Taucher.",
+    "Offenes Boot: erst Rettung, dann der Kapitän darin."
+   ],
+   "varianten": [
+    "gleicher Ausschnitt, weitere Kamera",
+    "gleiches Geräusch"
+   ],
+   "risiken": "Täuschung statt Umdeutung.",
+   "messgroesse": "Haltewert 50 %, Wiederholungen",
+   "experiment": "Mit und ohne Wiederkehr des Bildes.",
+   "quellen": [
+    "W12",
+    "W09",
+    "F01"
+   ],
+   "wirkung": "hoch",
+   "aufwand": "niedrig",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "hoch",
+   "evidenz_klasse": "B",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T25",
+   "name": "Kurze Stille vor dem stärksten Moment",
+   "kategorie": "Retention",
+   "bereich": "C/E",
+   "wirkmechanismus": "Kontrast macht den nächsten Laut wichtig.",
+   "evidenz": "C (Handwerk, keine Shorts-Studie gefunden)",
+   "bedingungen": "Einmal je Folge.",
+   "umsetzung": "0,4 bis 0,7 s ohne Musik und Stimme, Bild bewegt sich weiter.",
+   "beispiele": [
+    "Vor dem Sí aus dem Dunkel.",
+    "Nach dem Knirschen am Fels.",
+    "Vor dem Händedruck."
+   ],
+   "varianten": [
+    "nur Atem",
+    "nur Wasser"
+   ],
+   "risiken": "Wirkt auf stummen Geräten wie Hänger.",
+   "messgroesse": "Haltewert 30 %",
+   "experiment": "Stille gegen durchlaufende Musik.",
+   "quellen": [
+    "K05"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "niedrig",
+   "eignung": "gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "mittel",
+   "evidenz_klasse": "C",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T26",
+   "name": "Schluss, der an den Anfang passt",
+   "kategorie": "Retention",
+   "bereich": "C",
+   "wirkmechanismus": "Höhepunkt und Ende prägen das Urteil stark, Dauer kaum (r=0,58). Eine Schleife bringt Wiederholungen.",
+   "evidenz": "A (Rückblick-Urteil), C (Schleife)",
+   "bedingungen": "Auflösung steht vor der Schleife.",
+   "umsetzung": "Letztes Bild gleich erstem Ausschnitt, letzter Satz gibt dem ersten einen neuen Sinn.",
+   "beispiele": [
+    "Drei Tage, sagt er, zurück zur Stimme im Dunkeln.",
+    "Das Schiff steht, dann derselbe Fels im Wasser.",
+    "Hand lässt los, Hand greift."
+   ],
+   "varianten": [
+    "Satz läuft nahtlos weiter",
+    "nur Bildschleife"
+   ],
+   "risiken": "Schleife ohne Auflösung ärgert. Aufrufe zählen Schleifen, engaged views nicht.",
+   "messgroesse": "Wiederholungen, gesehen %",
+   "experiment": "Schleife gegen Ausblende.",
+   "quellen": [
+    "W22",
+    "P02"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "niedrig",
+   "eignung": "gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "mittel",
+   "evidenz_klasse": "A",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T27",
+   "name": "Nach Trauer sofort wieder Richtung",
+   "kategorie": "Retention",
+   "bereich": "C/D",
+   "wirkmechanismus": "Traurigkeit bremst Weiterlesen und Weitergeben, Ungewissheit hält.",
+   "evidenz": "B (Texte)",
+   "bedingungen": "Todesfälle kommen vor.",
+   "umsetzung": "Einen Satz Würde, dann nächste Handlung. Keine Musik-Tränendrüse.",
+   "beispiele": [
+    "32 Menschen sterben. Auf Giglio gehen die Türen auf.",
+    "Die Suche endet. Ein Telefon klingelt in Playa del Carmen.",
+    "Elf Kollegen nicht. Er hört ein Klopfen."
+   ],
+   "varianten": [
+    "Namen weglassen",
+    "Bild bleibt einen Atemzug stehen"
+   ],
+   "risiken": "Kalter Übergang.",
+   "messgroesse": "Haltewert 30 %",
+   "experiment": "Kein Test, Würde geht vor.",
+   "quellen": [
+    "W18",
+    "K05"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "niedrig",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "niedrig",
+   "evidenz_klasse": "B",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T28",
+   "name": "Eine Stelle, die man genau einer Person schickt",
+   "kategorie": "Psychologie",
+   "bereich": "D",
+   "wirkmechanismus": "Teilen steigt, wenn Inhalt für einen selbst oder jemanden Bestimmten relevant ist. Direktes Schicken hängt am Gegenüber.",
+   "evidenz": "A (Absicht, Nachrichten), C (Reels)",
+   "bedingungen": "Unser Reel: 8.206 Aufrufe, 0 Mal geteilt. YouTube: 0,93 je 1.000.",
+   "umsetzung": "Ein Satz, der allein steht und in einer Nachricht zitierbar ist, dazu ein Standbild, das ihn trägt.",
+   "beispiele": [
+    "Für ihn waren es drei Tage.",
+    "Den Notruf wählt jemand an Land.",
+    "Der Pfarrer gibt sogar die Altartücher als Decken."
+   ],
+   "varianten": [
+    "für Segler, Taucher, Kreuzfahrer",
+    "für Eltern",
+    "für Menschen, die schon einmal helfen mussten"
+   ],
+   "risiken": "Aufforderung Schick das an fällt bei Meta unter Engagement-Köder.",
+   "messgroesse": "Sends je Reichweite, YouTube shares je 1.000",
+   "experiment": "Reihe mit und ohne Einzelsatz, erst ab rund 4.000 Aufrufen je Arm aussagekräftig.",
+   "quellen": [
+    "W20",
+    "W21",
+    "P07",
+    "P09",
+    "K01",
+    "K03"
+   ],
+   "wirkung": "hoch",
+   "aufwand": "niedrig",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "hoch",
+   "evidenz_klasse": "A",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T29",
+   "name": "Erzählbarer Zahlenkontrast",
+   "kategorie": "Psychologie",
+   "bereich": "D",
+   "wirkmechanismus": "Kompakte Tatsache lässt sich weitererzählen und macht den Absender interessant.",
+   "evidenz": "C (eigene höchste Quoten, aber nur 2 bis 5 Shares je Video)",
+   "bedingungen": "Zahl und Mensch in einem Satz.",
+   "umsetzung": "Im letzten Drittel, groß als Ziffer, eine Sekunde stehen lassen.",
+   "beispiele": [
+    "1 Löffel Fisch für 33 Männer.",
+    "92 Passagiere. 1 Überlebende.",
+    "19 Stunden, um ein Schiff aufzustellen."
+   ],
+   "varianten": [
+    "Verhältnis",
+    "Dauer gegen Gefühl",
+    "Größe gegen Alltag"
+   ],
+   "risiken": "Opferzahlen nie als Pointe.",
+   "messgroesse": "Shares je 1.000",
+   "experiment": "Zusammen mit T28 prüfen, nicht einzeln.",
+   "quellen": [
+    "K01",
+    "W06",
+    "W07"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "niedrig",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "mittel",
+   "evidenz_klasse": "C",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T30",
+   "name": "Ehrfurcht statt Schrecken",
+   "kategorie": "Psychologie",
+   "bereich": "D",
+   "wirkmechanismus": "Staunen, Ärger und Angst gingen mit mehr Weitergabe einher, Traurigkeit mit weniger.",
+   "evidenz": "B (Zeitungsartikel), körperliche Erregung allein: 2 Replikationen ohne Effekt",
+   "bedingungen": "Größe oder menschliche Leistung vorhanden.",
+   "umsetzung": "Einmal je Folge die Größe zeigen: Mensch winzig, Ding riesig.",
+   "beispiele": [
+    "Wrack richtet sich auf, Boot daneben als Punkt.",
+    "Trockene Halle hinter der engen Röhre.",
+    "Inseldorf nimmt über 4.000 Menschen auf."
+   ],
+   "varianten": [
+    "langsame Kamerafahrt zurück",
+    "Größenvergleich"
+   ],
+   "risiken": "Pathos.",
+   "messgroesse": "Shares je 1.000",
+   "experiment": "Ehrfurchtsbild gegen Gefahrenbild an derselben Stelle.",
+   "quellen": [
+    "W18",
+    "W19",
+    "F07"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "mittel",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "mittel",
+   "evidenz_klasse": "B",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T31",
+   "name": "Eine Person führt, die Zahl folgt",
+   "kategorie": "Psychologie",
+   "bereich": "D",
+   "wirkmechanismus": "Eine Figur macht Handlung verfolgbar. Mehr Mitgefühl durch Einzelschicksal ist dagegen schwach belegt.",
+   "evidenz": "C (Erzählführung), E (als Opfer-Effekt)",
+   "bedingungen": "Immer eine Figur je Folge.",
+   "umsetzung": "Gesicht, Aufgabe, Hindernis in den ersten acht Sekunden, Gesamtzahl später.",
+   "beispiele": [
+    "Pellegrini, dann über 4.000 Menschen.",
+    "Gust, dann das Dorf am Ufer.",
+    "Juliane, dann 91 andere."
+   ],
+   "varianten": [
+    "Hände statt Gesicht",
+    "Rücken der Figur"
+   ],
+   "risiken": "Namen lebender Privatpersonen sparsam.",
+   "messgroesse": "Haltewert 30 %",
+   "experiment": "Kein eigener Test.",
+   "quellen": [
+    "W17",
+    "W16",
+    "K05"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "niedrig",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "niedrig",
+   "evidenz_klasse": "C",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T32",
+   "name": "Zeitgefühl als Rätsel",
+   "kategorie": "Psychologie",
+   "bereich": "D/F",
+   "wirkmechanismus": "Subjektive gegen echte Zeit ist unmittelbar verständlich und seltsam.",
+   "evidenz": "D",
+   "bedingungen": "Zitat der Person belegt.",
+   "umsetzung": "Zwei Uhren: seine zählt drei, die oben zählt fünfzehn.",
+   "beispiele": [
+    "Drei Tage gegen fünfzehn bei Erasto.",
+    "60 Stunden im Dunkeln bei Okene.",
+    "Ein Loch in der Wand zeigt dem Paar den Tag."
+   ],
+   "varianten": [
+    "Striche an der Wand (nur als Gleichnis kennzeichnen)",
+    "Sonne läuft schnell"
+   ],
+   "risiken": "Keine Tagesereignisse in der Höhle erfinden.",
+   "messgroesse": "Shares, Haltewert 50 %",
+   "experiment": "Nur im Gesamt-Short, Bestandteil der Reihe.",
+   "quellen": [
+    "F03",
+    "F05"
+   ],
+   "wirkung": "hoch",
+   "aufwand": "mittel",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "mittel",
+   "experimentelles_potenzial": "hoch",
+   "evidenz_klasse": "D",
+   "evidenz_fuer_shorts": "D"
+  },
+  {
+   "id": "T33",
+   "name": "Wiedererkennbares Kanalzeichen",
+   "kategorie": "Psychologie",
+   "bereich": "D",
+   "wirkmechanismus": "Wiederholung macht vertraut, Gefallen steigt und fällt bei zu viel wieder.",
+   "evidenz": "B (Meta-Analyse, Laborreize), C (Kanal)",
+   "bedingungen": "Mehrere Reihen.",
+   "umsetzung": "Ein kurzes Tonzeichen und eine Schrift, kein Vorspann.",
+   "beispiele": [
+    "Gleiches Klopfen am Ende jeder Folge.",
+    "Gleiche Schrift für Ort und Jahr.",
+    "Stimme 3 und 4 als feste Erzähler."
+   ],
+   "varianten": [
+    "Farbe",
+    "Schlussbild-Form"
+   ],
+   "risiken": "Vorspann am Anfang kostet Zuschauer. YouTube erlaubt gleiche Rahmen bei eigenem Inhalt.",
+   "messgroesse": "wiederkehrende Zuschauer, Abos je 1.000",
+   "experiment": "Erst ab drei Reihen messbar.",
+   "quellen": [
+    "W39",
+    "P04"
+   ],
+   "wirkung": "niedrig",
+   "aufwand": "niedrig",
+   "eignung": "gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "niedrig",
+   "evidenz_klasse": "B",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T34",
+   "name": "Ein Blickpunkt je Einstellung",
+   "kategorie": "Visual",
+   "bereich": "E",
+   "wirkmechanismus": "Gute Bildführung lässt fast alle auf dieselbe Stelle schauen.",
+   "evidenz": "A (Blickmessung im Film)",
+   "bedingungen": "Hochformat, kleines Display, Publikum 55+.",
+   "umsetzung": "Kontrast, Licht und Bewegung nur an einer Stelle. Text nie gleichzeitig mit dem Schlüsselbild.",
+   "beispiele": [
+    "Lampenkegel trifft die Flasche.",
+    "Ein erleuchtetes Fenster im dunklen Rumpf.",
+    "Rote Jacke vor grauem Fels."
+   ],
+   "varianten": [
+    "Rest entsättigt",
+    "Rahmen im Bild"
+   ],
+   "risiken": "Leere Bilder, wenn sonst nichts erzählt wird.",
+   "messgroesse": "anfang (Sek. 2,5 bis 7)",
+   "experiment": "Kontaktbogen-Prüfung statt Test.",
+   "quellen": [
+    "W25"
+   ],
+   "wirkung": "hoch",
+   "aufwand": "niedrig",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "niedrig",
+   "evidenz_klasse": "A",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T35",
+   "name": "Schnitt auf Bewegung",
+   "kategorie": "Editing",
+   "bereich": "E",
+   "wirkmechanismus": "Ein Schnitt im Bewegungsbeginn wird öfter übersehen (ein Drittel statt ein Viertel).",
+   "evidenz": "A (Filmausschnitte)",
+   "bedingungen": "Zusammenhängende Szene.",
+   "umsetzung": "Schneiden, wenn Hand, Kopf oder Wasser gerade losgeht. Bewusst harter Schnitt nur für Wendungen.",
+   "beispiele": [
+    "Hand greift, Nahaufnahme der Hand.",
+    "Teller rutscht, Gang kippt.",
+    "Kopf dreht sich, Licht im Wasser."
+   ],
+   "varianten": [
+    "gleiche Richtung",
+    "gleiche Form"
+   ],
+   "risiken": "In animierten Szenen Tempo beider Seiten angleichen.",
+   "messgroesse": "Haltewert 30 %",
+   "experiment": "Kein eigener Test.",
+   "quellen": [
+    "W26"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "niedrig",
+   "eignung": "gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "niedrig",
+   "evidenz_klasse": "A",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T36",
+   "name": "Etwas kommt auf uns zu",
+   "kategorie": "Visual",
+   "bereich": "E",
+   "wirkmechanismus": "Sich nähernde Reize ziehen Aufmerksamkeit.",
+   "evidenz": "A (Labor), C (Shorts)",
+   "bedingungen": "Passt zur Gefahr.",
+   "umsetzung": "Einmal im Einstieg, nicht in jeder Szene.",
+   "beispiele": [
+    "Fels wächst vor dem Bug.",
+    "Taucherlampe kommt aus dem Trüben.",
+    "Wasser steigt zur Linse."
+   ],
+   "varianten": [
+    "Gegenstand fällt zur Kamera",
+    "Decke senkt sich"
+   ],
+   "risiken": "Wird bei Dauereinsatz zum Jahrmarkt.",
+   "messgroesse": "geblieben",
+   "experiment": "Annäherung gegen seitliche Bewegung.",
+   "quellen": [
+    "W24"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "niedrig",
+   "eignung": "gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "mittel",
+   "evidenz_klasse": "A",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T37",
+   "name": "Querschnitt mit Mensch als Maßstab",
+   "kategorie": "Visual",
+   "bereich": "E",
+   "wirkmechanismus": "Ein Raumbild ersetzt Erklärung und zeigt Unsichtbares.",
+   "evidenz": "C",
+   "bedingungen": "Lage im Raum ist entscheidend.",
+   "umsetzung": "Kamera fährt mit dem Menschen, nie Karte ohne Figur. Höchstens 4 s.",
+   "beispiele": [
+    "Röhre, dann Kammer.",
+    "Schiff mit Kabine 303, zwei Decks unter den Rettern.",
+    "Schacht bei Lengede."
+   ],
+   "varianten": [
+    "Modellbau",
+    "Bauplan",
+    "Tuschezeichnung"
+   ],
+   "risiken": "Höhlenquerschnitt mit großer 15 ist bei Erasto schon abgegriffen.",
+   "messgroesse": "Haltewert 30 %",
+   "experiment": "Querschnitt gegen Ich-Sicht.",
+   "quellen": [
+    "W42",
+    "K02",
+    "F05"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "mittel",
+   "eignung": "gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "mittel",
+   "evidenz_klasse": "C",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T38",
+   "name": "Untertitel in Sinngruppen",
+   "kategorie": "Visual",
+   "bereich": "E",
+   "wirkmechanismus": "Untertitel helfen beim Verstehen und Erinnern. Einzelwörter teilen die Aufmerksamkeit.",
+   "evidenz": "A (Untertitel an sich), C (Zerlegung)",
+   "bedingungen": "Immer.",
+   "umsetzung": "2 bis 5 Wörter, eine Farbe für das Schlüsselwort, Ziffern statt Zahlwörter.",
+   "beispiele": [
+    "Sie finden / seine Harpune.",
+    "69 Minuten / bis zum Befehl.",
+    "Im Dunkeln / sagt jemand: Sí."
+   ],
+   "varianten": [
+    "Text am Gegenstand",
+    "Funkspruch als Protokollzeile"
+   ],
+   "risiken": "Text verdeckt das Bild.",
+   "messgroesse": "Haltewert 30 %",
+   "experiment": "Sinngruppe gegen Einzelwort.",
+   "quellen": [
+    "W27",
+    "W44",
+    "W06"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "niedrig",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "niedrig",
+   "evidenz_klasse": "A",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T39",
+   "name": "Stimme klar über Musik",
+   "kategorie": "Audio",
+   "bereich": "E",
+   "wirkmechanismus": "Mehr Abstand zwischen Sprache und Hintergrund wird besser verstanden, vor allem bei Hörverlust. 62 % der über 65-Jährigen störte Hintergrundmusik.",
+   "evidenz": "B",
+   "bedingungen": "Unser Publikum ist zu 56 % 55 oder älter.",
+   "umsetzung": "Musik unter Sprache deutlich absenken, Studien prüften +7 und +12 dB Abstand. Auf Handy-Lautsprecher prüfen.",
+   "beispiele": [
+    "Durchsage verständlich trotz Alarm.",
+    "Wasserrauschen weg, wenn er antwortet.",
+    "Musik nur in Sprechpausen lauter."
+   ],
+   "varianten": [
+    "Musik setzt aus",
+    "Geräusche statt Musik"
+   ],
+   "risiken": "Zu trocken klingt nach Hörbuch.",
+   "messgroesse": "Haltewert 30 %",
+   "experiment": "Kein A/B nötig, Prüfpunkt im Testclip.",
+   "quellen": [
+    "W31",
+    "W32",
+    "W30"
+   ],
+   "wirkung": "hoch",
+   "aufwand": "niedrig",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "niedrig",
+   "evidenz_klasse": "B",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T40",
+   "name": "Tempo je Zeile statt Dauertempo",
+   "kategorie": "Audio",
+   "bereich": "E",
+   "wirkmechanismus": "Sprechtempo wirkt umgekehrt U-förmig: zu langsam und zu schnell verlieren.",
+   "evidenz": "B (Livestreams), C (Shorts)",
+   "bedingungen": "Stimme 3 und 4.",
+   "umsetzung": "Fakten zügig, Wendung langsam, Pause vor dem Schlüsselwort.",
+   "beispiele": [
+    "Drei Steine. (Pause) Wie Brotkrumen.",
+    "Er sagt: Blackout. (Pause)",
+    "Neunzehn Stunden. (langsam)"
+   ],
+   "varianten": [
+    "Flüstern",
+    "Satz bricht ab"
+   ],
+   "risiken": "Übertriebene Pausen klingen künstlich.",
+   "messgroesse": "Haltewert 30 %",
+   "experiment": "E7, bisher nicht trennbar.",
+   "quellen": [
+    "W37"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "niedrig",
+   "eignung": "gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "mittel",
+   "evidenz_klasse": "B",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T41",
+   "name": "KI-Stimme gut genug, Betonung zählt",
+   "kategorie": "Audio",
+   "bereich": "E",
+   "wirkmechanismus": "Hörer bewerten KI und Sprecher fast gleich (Wiener Studie), Technikaffinität erklärt mehr als Alter.",
+   "evidenz": "B",
+   "bedingungen": "Stimme ohne Fehler und Artefakte.",
+   "umsetzung": "Zeit in Aussprache und Betonung stecken, nicht in Stimmensuche.",
+   "beispiele": [
+    "Namen prüfen: Giglio, Pellegrini, Uxpanapa.",
+    "Jahreszahlen als neunzehnhundert.",
+    "Mehrere Startwerte je Text."
+   ],
+   "varianten": [
+    "zwei Stimmen für zwei Orte"
+   ],
+   "risiken": "Studie misst Hörbuch, nicht Short.",
+   "messgroesse": "Haltewert 30 %",
+   "experiment": "E10 läuft.",
+   "quellen": [
+    "W36"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "niedrig",
+   "eignung": "gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "niedrig",
+   "evidenz_klasse": "B",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T42",
+   "name": "Nebensächliches streichen",
+   "kategorie": "Editing",
+   "bereich": "E",
+   "wirkmechanismus": "Interessante, aber unwichtige Details schaden dem Verständnis.",
+   "evidenz": "A (Lernen), C (Unterhaltung)",
+   "bedingungen": "Detail erklärt weder Ursache noch Gefahr.",
+   "umsetzung": "Jedes Detail muss später gebraucht werden, sonst raus.",
+   "beispiele": [
+    "900 Meter Fußweg nur, wenn die Mühe zählt.",
+    "Schiffsdaten weg, wenn sie nichts entscheiden.",
+    "Titel und Ämter nur einmal."
+   ],
+   "varianten": [
+    "ins Langvideo verschieben"
+   ],
+   "risiken": "Zu nackt verliert die Geschichte Farbe.",
+   "messgroesse": "Haltewert 30 %",
+   "experiment": "Kein eigener Test.",
+   "quellen": [
+    "W28"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "niedrig",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "niedrig",
+   "evidenz_klasse": "A",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T43",
+   "name": "Gesamtfassung als Short bis 180 s",
+   "kategorie": "Experiment",
+   "bereich": "F",
+   "wirkmechanismus": "Ein Durchlauf löst Hook und Ausgang am Stück ein und sammelt mehr Sehzeit je Aufruf.",
+   "evidenz": "B (Gewinner 137 bis 180 s, aber Auswahl von Gewinnern), C (Ursache)",
+   "bedingungen": "Stoff mit mindestens vier Wendungen.",
+   "umsetzung": "Eigene Erzählung, Hochformat aus denselben Szenen wie das Langvideo.",
+   "beispiele": [
+    "Erasto: Drei Tage, sagt er. Es waren fünfzehn.",
+    "Koepcke am Stück: fremd 521.000 und 177.000.",
+    "Concordia erst nach dem Erasto-Ergebnis."
+   ],
+   "varianten": [
+    "150 s",
+    "180 s",
+    "mit Kapitelzahlen"
+   ],
+   "risiken": "Gleiche Länge floppt auch (132, 153 s). Doppelung mit Folgen.",
+   "messgroesse": "Aufrufe und Sehminuten nach 72 h",
+   "experiment": "Experiment Erasto.",
+   "quellen": [
+    "K02",
+    "K05",
+    "P10",
+    "W38"
+   ],
+   "wirkung": "hoch",
+   "aufwand": "mittel",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "hoch",
+   "evidenz_klasse": "B",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T44",
+   "name": "Stilbruch gegen das Feld",
+   "kategorie": "Experiment",
+   "bereich": "F",
+   "wirkmechanismus": "Neues fällt auf, wenn viele dasselbe zeigen.",
+   "evidenz": "D",
+   "bedingungen": "Thema läuft gerade in vielen Kopien.",
+   "umsetzung": "Nicht: Höhlenquerschnitt mit 15, fotoreale KI-Höhle. Stattdessen Tusche, Knete, Comic, Pixel.",
+   "beispiele": [
+    "Erasto als Lichtkegel in schwarzer Tusche.",
+    "Concordia als Schiffsmodell auf dem Küchentisch.",
+    "Lengede als Blaupause."
+   ],
+   "varianten": [
+    "Material wechselt bei der Wendung"
+   ],
+   "risiken": "Stil trennte Gewinner und Flops im Feld nicht.",
+   "messgroesse": "geblieben",
+   "experiment": "Stiltest, Nutzer wählt.",
+   "quellen": [
+    "K02",
+    "P05"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "mittel",
+   "eignung": "sehr gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "hoch",
+   "evidenz_klasse": "D",
+   "evidenz_fuer_shorts": "D"
+  },
+  {
+   "id": "T45",
+   "name": "Protokollformat",
+   "kategorie": "Experiment",
+   "bereich": "F",
+   "wirkmechanismus": "Echte Uhrzeiten und kurze Einträge erzählen ohne Kommentar.",
+   "evidenz": "D",
+   "bedingungen": "Amtliches Logbuch vorhanden.",
+   "umsetzung": "Zeile tippt sich, Bild darunter widerspricht oder bestätigt.",
+   "beispiele": [
+    "22:06 Anruf aus Prato.",
+    "22:26 Leck erstmals gemeldet.",
+    "01:46 Telefonat."
+   ],
+   "varianten": [
+    "nur die erste Zeile",
+    "ganze Folge als Protokoll"
+   ],
+   "risiken": "Lesearbeit bei kleiner Schrift.",
+   "messgroesse": "Haltewert 30 %",
+   "experiment": "Eine Folge, kein Beweis.",
+   "quellen": [
+    "F04",
+    "F08"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "niedrig",
+   "eignung": "gut",
+   "wiederverwendbarkeit": "mittel",
+   "experimentelles_potenzial": "hoch",
+   "evidenz_klasse": "D",
+   "evidenz_fuer_shorts": "D"
+  },
+  {
+   "id": "T46",
+   "name": "Kleine Erkenntnis zum Mitnehmen",
+   "kategorie": "Experiment",
+   "bereich": "F/D",
+   "wirkmechanismus": "Nützliches und Überraschendes wird eher geteilt.",
+   "evidenz": "B (Artikel), C (Shorts)",
+   "bedingungen": "Allgemein, sicher, belegt. Keine Tauch- oder Rettungsanleitung.",
+   "umsetzung": "Ein Satz am Ende, an die Handlung gehängt.",
+   "beispiele": [
+    "Der erste Alarm kam nicht vom Schiff.",
+    "Wer niemandem sagt, wohin er geht, wird spät gesucht.",
+    "Drei Steine zeigten den Weg."
+   ],
+   "varianten": [
+    "Kreuzfahrt",
+    "Wandern",
+    "Familie"
+   ],
+   "risiken": "Belehrung, falsche Sicherheit.",
+   "messgroesse": "Shares, Speichern",
+   "experiment": "Mit T28 zusammen planen.",
+   "quellen": [
+    "W18",
+    "W20",
+    "P07"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "niedrig",
+   "eignung": "gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "mittel",
+   "evidenz_klasse": "B",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T47",
+   "name": "Brücke zum nächsten Video",
+   "kategorie": "Experiment",
+   "bereich": "F",
+   "wirkmechanismus": "Ein klarer Anschluss senkt den Aufwand, weiterzusehen.",
+   "evidenz": "B (YouTube-Funktion und Empfehlung), C (Wirkung)",
+   "bedingungen": "Zielvideo ist schon öffentlich.",
+   "umsetzung": "Verlinktes ähnliches Video setzen, letzter Satz zeigt darauf, nie vor der Auflösung.",
+   "beispiele": [
+    "Folge 03 auf die Gesamtfassung.",
+    "Gesamtfassung auf das Langvideo.",
+    "Concordia 05 auf 06."
+   ],
+   "varianten": [
+    "Text im Bild",
+    "nur Verknüpfung"
+   ],
+   "risiken": "Verfälscht das Experiment, wenn nur ein Arm verlinkt ist: während der Messung gar nicht setzen.",
+   "messgroesse": "Klicks, Aufrufe aus Shorts",
+   "experiment": "Nach Tag 7 mit und ohne gesprochenen Hinweis.",
+   "quellen": [
+    "P03",
+    "P06"
+   ],
+   "wirkung": "mittel",
+   "aufwand": "niedrig",
+   "eignung": "gut",
+   "wiederverwendbarkeit": "hoch",
+   "experimentelles_potenzial": "mittel",
+   "evidenz_klasse": "B",
+   "evidenz_fuer_shorts": "C"
+  },
+  {
+   "id": "T48",
+   "name": "Schnellere Schnitte halten besser",
+   "kategorie": "Editing",
+   "bereich": "E",
+   "wirkmechanismus": "Behauptung: hohe Schnittzahl hält Zuschauer. Keine belastbare Studie zu Shorts gefunden.",
+   "evidenz": "E (als Regel übertrieben)",
+   "bedingungen": "Schnitt nur, wenn sich Information ändert.",
+   "umsetzung": "Szenenlänge nach Inhalt: 2 bis 6 s.",
+   "beispiele": [
+    "Höhlentauchgang: lange Einstellung, Lampe sucht.",
+    "Evakuierung: kürzere Szenen.",
+    "Aufrichten des Wracks: eine Einstellung."
+   ],
+   "varianten": [
+    "eine Folge mit nur drei Einstellungen"
+   ],
+   "risiken": "Hektik überfordert ältere Zuschauer.",
+   "messgroesse": "Haltewert 30 %",
+   "experiment": "Drei gegen neun Einstellungen, gleicher Text.",
+   "quellen": [
+    "W26",
+    "P12"
+   ],
+   "wirkung": "niedrig",
+   "aufwand": "niedrig",
+   "eignung": "schwach",
+   "wiederverwendbarkeit": "niedrig",
+   "experimentelles_potenzial": "hoch",
+   "evidenz_klasse": "E",
+   "evidenz_fuer_shorts": "E"
+  }
+ ],
+ "klasse_e": [
+  {
+   "behauptung": "Zeigarnik-Effekt: Offenes bleibt besser im Gedächtnis, deshalb wirken Cliffhanger",
+   "befund": "Meta-Analyse: kein Gedächtnisvorteil. Belegt ist nur der Drang, Unterbrochenes wieder aufzunehmen.",
+   "quellen": [
+    "W01"
+   ]
+  },
+  {
+   "behauptung": "Aufmerksamkeitsspanne von 8 Sekunden wie beim Goldfisch",
+   "befund": "Keine Quelle auffindbar.",
+   "quellen": [
+    "W40"
+   ]
+  },
+  {
+   "behauptung": "Körperliche Erregung allein löst Teilen aus",
+   "befund": "Zwei Replikationen ohne Effekt.",
+   "quellen": [
+    "W19"
+   ]
+  },
+  {
+   "behauptung": "Ein Einzelschicksal bewegt immer stärker als viele",
+   "befund": "Replikation 2024 ohne Effekt, Hinweis auf Publikationsverzerrung. Als Erzählführung trotzdem sinnvoll.",
+   "quellen": [
+    "W17"
+   ]
+  },
+  {
+   "behauptung": "Es gibt die eine erfolgreiche Dramaturgieform",
+   "befund": "60.000 Texte: Einhalten der üblichen Struktur hing nicht mit Beliebtheit zusammen.",
+   "quellen": [
+    "W11"
+   ]
+  },
+  {
+   "behauptung": "Spoiler zerstören Spannung immer (oder: schaden nie)",
+   "befund": "Studien widersprechen sich.",
+   "quellen": [
+    "W14",
+    "W15"
+   ]
+  },
+  {
+   "behauptung": "YouTube testet Shorts in festen Stufen mit 300 oder 1.000 Zuschauern, ab X % geht es viral",
+   "befund": "Keine offizielle Quelle, YouTube veröffentlicht keine Schwellen.",
+   "quellen": [
+    "P01"
+   ]
+  },
+  {
+   "behauptung": "Erzählen in Ich-Form bindet stärker",
+   "befund": "Experiment 2026: kein Unterschied bei Empathie und Identifikation.",
+   "quellen": [
+    "W35"
+   ]
+  },
+  {
+   "behauptung": "Negative Wörter bringen immer mehr Klicks",
+   "befund": "Eine Auswertung +2,3 % je Wort, eine andere derselben Daten ohne Effekt. Offen.",
+   "quellen": [
+    "W08",
+    "K05"
+   ]
+  },
+  {
+   "behauptung": "Dopamin-Hook",
+   "befund": "Deko-Neurologie. Neugier-Studien maßen Quizfragen im Scanner, keine Shorts.",
+   "quellen": [
+    "W02"
+   ]
+  }
+ ],
+ "konzepte": {
+  "erasto": {
+   "bogen": "Vier Folgen, vier Blickwinkel: der Fischer, die Suche an der Oberfläche, der Taucher, die Stimme. Rote Schnur: Funde in Reihenfolge und zwei Uhren.",
+   "gesamt_short": {
+    "laenge_s": "150 bis 175",
+    "satz1": "Drei Tage, sagt er. Es waren fünfzehn.",
+    "bild1": "Zwei Uhren: seine bleibt bei 3 stehen, die an der Oberfläche läuft auf 15",
+    "aufbau": "Zeitgefühl, Fisch, Luft leer, Marine bricht ab, Auftrag Leiche bergen, Steine, Batterie, Stimme, Zeitgefühl erklärt",
+    "schluss": "Bild 1 kommt wieder, jetzt versteht man es"
+   },
+   "folgen": [
+    {
+     "folge": "01",
+     "hauptperson": "Erasto",
+     "hooks": [
+      {
+       "mechanik": "Widerspruch",
+       "satz1": "Der Fisch ist weg. Der Ausgang auch.",
+       "bild1": "Schwanzflosse verschwindet, er dreht sich, Schlamm steigt auf"
+      },
+      {
+       "mechanik": "Konsequenz zuerst",
+       "satz1": "Dieser Fisch kostet ihn fünfzehn Tage.",
+       "bild1": "Robalo schwimmt auf die Kamera zu und biegt ab"
+      },
+      {
+       "mechanik": "Perspektive Vater",
+       "satz1": "Zwei gehen fischen. Nur der Vater kommt zurück.",
+       "bild1": "Nasse Fußspuren aus dem Becken, nur ein Paar"
+      },
+      {
+       "mechanik": "Untertreibung",
+       "satz1": "Er wollte nur einen Fisch fangen.",
+       "bild1": "Harpune gleitet ins türkise Wasser"
+      }
+     ],
+     "empfohlen": 0,
+     "mitte": "Drei Umschwünge: Jagd, Orientierung weg, Luft leer. Dann Bild dunkel, eine Sekunde Stille.",
+     "schicken": "Er verliert unter Wasser das Bewusstsein und wacht an einem Ufer auf, unter der Erde.",
+     "schluss": "Er hat Luft. Und niemand weiß es."
+    },
+    {
+     "folge": "02",
+     "hauptperson": "Suchmannschaft",
+     "hooks": [
+      {
+       "mechanik": "Dramatische Ironie",
+       "satz1": "Die Marine bricht ab. Er lebt noch.",
+       "bild1": "Kisten werden zugeklappt, Schnitt: Wasser läuft in der dunklen Kammer"
+      },
+      {
+       "mechanik": "Gegenstand",
+       "satz1": "Sie finden seine Harpune. Sonst nichts.",
+       "bild1": "Lampenkegel wandert, bleibt auf der Harpune stehen"
+      },
+      {
+       "mechanik": "Countdown",
+       "satz1": "Tag 7. Die Marine packt ein.",
+       "bild1": "Kalenderblatt fällt auf nassen Fels"
+      },
+      {
+       "mechanik": "Erwartungsbruch",
+       "satz1": "Die Familie sucht keinen Überlebenden mehr.",
+       "bild1": "Kerze am Beckenrand, Flamme biegt sich im Wind"
+      }
+     ],
+     "empfohlen": 1,
+     "mitte": "Fundleiste beginnt: Harpune. Wechsel oben hell, unten dunkel, höchstens dreimal.",
+     "schicken": "Als die Marine aufhört, liegen noch acht Tage vor ihm.",
+     "schluss": "Jemand ruft Höhlentaucher an. Der Auftrag: einen Toten holen."
+    },
+    {
+     "folge": "03",
+     "hauptperson": "Harry Gust",
+     "hooks": [
+      {
+       "mechanik": "Dramatische Ironie",
+       "satz1": "Er soll einen Toten bergen. Es gibt keinen.",
+       "bild1": "Kanu, randvoll beladen, Wasser fast an der Kante"
+      },
+      {
+       "mechanik": "Gegenstand",
+       "satz1": "Drei Steine liegen wie Brotkrumen im Dunkeln.",
+       "bild1": "Lampe trifft Stein eins, zwei, drei"
+      },
+      {
+       "mechanik": "Bedrohung",
+       "satz1": "Er sieht keinen Meter weit. Er taucht weiter.",
+       "bild1": "Hand tastet, Fels taucht erst kurz vor der Maske auf"
+      },
+      {
+       "mechanik": "Zahl",
+       "satz1": "75 Minuten Suche. Und dann: eine Flasche.",
+       "bild1": "Kleine Flasche rollt im Lichtkegel"
+      }
+     ],
+     "empfohlen": 0,
+     "mitte": "Mitte links, rechts: jede Suchbahn bringt nichts. Fundleiste: Flasche, Beutel, Steine. Umdeutung: Geröll wird Wegweiser.",
+     "schicken": "Drei Steine, fallen gelassen beim Auftauchen, zeigten dem Taucher später die Richtung (so deutet es Gust).",
+     "schluss": "Er muss umkehren. Morgen will er die Leiche holen."
+    },
+    {
+     "folge": "04",
+     "hauptperson": "Erasto und Gust",
+     "hooks": [
+      {
+       "mechanik": "Akustisch, Ironie",
+       "satz1": "Er hört Blubbern. Er hält es für Wasser.",
+       "bild1": "Schwarzes Bild, Blasen steigen auf, Licht wächst von unten"
+      },
+      {
+       "mechanik": "Gegenstand",
+       "satz1": "Eine Batterie liegt auf dem Höhlenboden.",
+       "bild1": "Batterie glänzt, Hand greift zu"
+      },
+      {
+       "mechanik": "Direkt",
+       "satz1": "Im Dunkeln sagt jemand: Sí.",
+       "bild1": "Taucher erstarrt, Lampe schwenkt"
+      },
+      {
+       "mechanik": "Erwartungsbruch",
+       "satz1": "Drei Tage, glaubt er. Es waren fünfzehn.",
+       "bild1": "Zwei Uhren laufen auseinander"
+      }
+     ],
+     "empfohlen": 0,
+     "mitte": "Batterie, Luft über dem Kopf, Strömung, Halle, Stimme. Dann Umschwung: draußen glaubt ihm keiner.",
+     "schicken": "Für ihn waren es drei Tage.",
+     "schluss": "Sonnenlicht blendet ihn. Fundleiste ist voll."
+    }
+   ],
+   "experiment": {
+    "name": "Gesamtfassung zuerst, Folgen danach",
+    "hypothese": "Die Gesamtfassung bringt allein so viele Aufrufe wie alle vier Folgen zusammen.",
+    "variable": "Vollständigkeit: ganze Geschichte in einem Short gegen einzelne Kapitel",
+    "konstant": "Stil, Stimme, Musik, Titelmuster, Untertitel, keine Verknüpfung untereinander während der Messung",
+    "kontrolle": "Folgen 01 bis 04",
+    "ablauf": "Tag 0 Gesamt-Short. Tag 4: 01, 02, 03. Tag 5: 04. Langvideo frühestens Tag 9.",
+    "messgroesse": "Aufrufe am Veröffentlichungstag plus drei Folgetage, je Video gleich alt",
+    "nebenwerte": "Sehminuten, Abos je 1.000, shares je 1.000",
+    "bestaetigt": "Gesamt-Short mindestens Summe der vier Folgen (Zufall bei uns 4 %)",
+    "widerlegt": "Gesamt-Short höchstens Median der vier Folgen",
+    "unklar": "alles dazwischen; das Doppelte des Medians kommt bei uns in 16 % der Fälle zufällig vor",
+    "auswertung": "Tag 9, Nachkontrolle Tag 14",
+    "beweist_nicht": "Ein einziger Gesamt-Short gegen vier Folgen: Reihenfolge, Welle und Zufall sind mit im Ergebnis, erst zwei weitere Stoffe mit umgekehrter Reihenfolge trennen das."
+   }
+  },
+  "concordia": {
+   "bogen": "Sieben Menschen, eine Nacht, dann das Wrack. Der Ausgang ist bekannt, also trägt nicht Was passiert, sondern Wer wusste wann was.",
+   "folgen": [
+    {
+     "folge": "01",
+     "hauptperson": "Kapitän",
+     "hooks": [
+      {
+       "mechanik": "In medias res",
+       "satz1": "Das Schiff fährt viel zu nah ans Land.",
+       "bild1": "Inselkontur wächst hinter erleuchteten Fenstern"
+      },
+      {
+       "mechanik": "Zahl",
+       "satz1": "4.229 Menschen. Und ein Fels.",
+       "bild1": "Ziffer aus Fensterlichtern, dann dunkler Umriss"
+      },
+      {
+       "mechanik": "Ironie",
+       "satz1": "Im Restaurant wird gegessen. Unten reißt Stahl.",
+       "bild1": "Besteck beginnt zu wandern"
+      },
+      {
+       "mechanik": "Konsequenz",
+       "satz1": "Ein Abstecher zur Insel. Danach sinkt das Schiff.",
+       "bild1": "Kurslinie biegt ab"
+      }
+     ],
+     "empfohlen": 0,
+     "mitte": "21:45:07 als Fixpunkt. Kein Urteil vor dem Gerichtssatz.",
+     "schicken": "Durchgesagt wurde der Stromausfall. Das Leck nicht.",
+     "schluss": "Licht aus. Durchsage: Stromausfall.",
+     "gruppe": "ohne Vorwissen"
+    },
+    {
+     "folge": "02",
+     "hauptperson": "eine Angehörige an Land, namenlos",
+     "hooks": [
+      {
+       "mechanik": "Dramatische Ironie",
+       "satz1": "Die Küstenwache weiß nichts. Eine Frau schon.",
+       "bild1": "Telefon leuchtet in dunkler Küche, Schiff als Spiegelung im Fenster"
+      },
+      {
+       "mechanik": "Lücke mit Halt",
+       "satz1": "Alle sollen Schwimmwesten tragen. Niemand sagt, warum.",
+       "bild1": "Hände ziehen Gurt fest"
+      },
+      {
+       "mechanik": "In medias res",
+       "satz1": "Ein Telefon klingelt. Am anderen Ende: das Schiff.",
+       "bild1": "Telefon rutscht vibrierend über den Tisch"
+      },
+      {
+       "mechanik": "Widerspruch",
+       "satz1": "Den Notruf wählt jemand an Land.",
+       "bild1": "Punkt auf der Karte blinkt fern vom Meer"
+      }
+     ],
+     "empfohlen": 0,
+     "mitte": "Protokollzeilen 22:02, 22:06, 22:14. Zwischen den Zeilen das Schiff.",
+     "schicken": "Der erste Alarm kam nicht vom Schiff, sondern von einer Frau an Land.",
+     "schluss": "Der Beamte ruft an Bord zurück. Dann die Küstenwache.",
+     "gruppe": "mit Vorwissen",
+     "faktenhinweis": "Quellen uneins, wer an Bord war: nur eine Frau oder eine Angehörige sagen (PLAN.md, Faktencheck 2)."
+    },
+    {
+     "folge": "03",
+     "hauptperson": "stellvertretender Kapitän, namenlos",
+     "hooks": [
+      {
+       "mechanik": "In medias res",
+       "satz1": "Auf dem Schiff geht das Licht aus.",
+       "bild1": "Decks erlöschen von hinten nach vorn"
+      },
+      {
+       "mechanik": "Zahl",
+       "satz1": "69 Minuten bis zum wichtigsten Satz.",
+       "bild1": "Uhr springt auf 21:45"
+      },
+      {
+       "mechanik": "Aussage gegen Bild",
+       "satz1": "„Alles unter Kontrolle.“ Im Rumpf steht Wasser.",
+       "bild1": "Lautsprecher, darunter steigt Wasser"
+      },
+      {
+       "mechanik": "Widerspruch",
+       "satz1": "Sie tragen Westen. Die Boote bleiben hängen.",
+       "bild1": "Reihe orangefarbener Westen, Boot hängt still"
+      }
+     ],
+     "empfohlen": 0,
+     "mitte": "Neigung als Uhr: erst leicht nach links, ab 22:30 nach rechts, um 23 Uhr rund 20 Grad.",
+     "schicken": "69 Minuten lang fehlte ein Satz.",
+     "schluss": "22:54: Der Befehl kommt vom stellvertretenden Kapitän.",
+     "gruppe": "ohne Vorwissen"
+    },
+    {
+     "folge": "04",
+     "hauptperson": "De Falco",
+     "hooks": [
+      {
+       "mechanik": "Dramatische Ironie",
+       "satz1": "Der Kapitän sitzt längst im Rettungsboot.",
+       "bild1": "Boot schaukelt, Schnitt auf Hand am Telefonhörer"
+      },
+      {
+       "mechanik": "Zitat",
+       "satz1": "„Gehen Sie an Bord, verdammt!“",
+       "bild1": "Hörer wird fester gefasst"
+      },
+      {
+       "mechanik": "Zahl",
+       "satz1": "Rund hundert sind noch an Bord. Er nicht.",
+       "bild1": "Leiter am Rumpf, kleine Lichter"
+      },
+      {
+       "mechanik": "Akustisch",
+       "satz1": "Ein Telefonat macht zwei Männer weltbekannt.",
+       "bild1": "Freizeichen, Tonspur zuckt"
+      }
+     ],
+     "empfohlen": 0,
+     "mitte": "Nicht der Schrei ist die Mitte, sondern die Fragen davor. Fremde Funkspruch-Videos lagen unter Kanalniveau.",
+     "schicken": "Einer sitzt an Land und kennt die Lage besser als der Kapitän.",
+     "schluss": "Er kehrt nicht zurück. Hinaufgestiegen war längst ein anderer.",
+     "gruppe": "mit Vorwissen"
+    },
+    {
+     "folge": "05",
+     "hauptperson": "Mario Pellegrini",
+     "hooks": [
+      {
+       "mechanik": "In medias res",
+       "satz1": "Alle wollen runter. Einer steigt hinauf.",
+       "bild1": "Menschenstrom abwärts, eine Gestalt dagegen"
+      },
+      {
+       "mechanik": "Gegenstand",
+       "satz1": "Aus dem Gang ist ein Schacht geworden.",
+       "bild1": "Blick einen gekippten Gang hinunter, Seil fällt hinein"
+      },
+      {
+       "mechanik": "Zahl",
+       "satz1": "Sechs Stunden bleibt er auf dem Wrack.",
+       "bild1": "Mond wandert über den schiefen Rumpf"
+      },
+      {
+       "mechanik": "Widerspruch",
+       "satz1": "Er gehört nicht zur Besatzung. Er bleibt.",
+       "bild1": "Zivile Jacke zwischen Westen"
+      }
+     ],
+     "empfohlen": 0,
+     "mitte": "Drei Umschwünge: hinauf, Schiff kippt weiter, es bleibt liegen. Keine Zahl der Geretteten.",
+     "schicken": "Der Pfarrer öffnet die Kirche und gibt sogar die Altartücher als Decken.",
+     "schluss": "Auf Giglio gehen nachts die Türen auf.",
+     "gruppe": "ohne Vorwissen"
+    },
+    {
+     "folge": "06",
+     "hauptperson": "Koreanisches Paar",
+     "hooks": [
+      {
+       "mechanik": "Dramatische Ironie",
+       "satz1": "Die Boote sind weg. Zwei rufen noch.",
+       "bild1": "Leere Davits, dann Atem in dunkler Kabine"
+      },
+      {
+       "mechanik": "Untertreibung",
+       "satz1": "Sie schlafen. Das Schiff kippt.",
+       "bild1": "Wasserglas rutscht vom Nachttisch"
+      },
+      {
+       "mechanik": "Gegenstand",
+       "satz1": "Ein Loch in der Wand zeigt den Tag.",
+       "bild1": "Lichtpunkt wandert über die Wand"
+      },
+      {
+       "mechanik": "Akustisch",
+       "satz1": "Eine Trillerpfeife. Irgendwo tief im Wrack.",
+       "bild1": "Pfeife an der Weste, Ton vor Bild"
+      }
+     ],
+     "empfohlen": 0,
+     "mitte": "Lichtpunkt als Uhr. Zusätzliche Weste im Wechsel gegen die Kälte. Dann Rufe am Heck.",
+     "schicken": "Abwechselnd zieht einer eine zusätzliche Schwimmweste über, gegen die Kälte.",
+     "schluss": "Nach mehr als 24 Stunden antwortet jemand.",
+     "gruppe": "mit Vorwissen"
+    },
+    {
+     "folge": "07",
+     "hauptperson": "Bergungsleiter",
+     "hooks": [
+      {
+       "mechanik": "Zahl",
+       "satz1": "19 Stunden, um ein Schiff aufzustellen.",
+       "bild1": "Drahtseil strafft sich, Tropfen springen ab"
+      },
+      {
+       "mechanik": "Bedrohung",
+       "satz1": "Niemand weiß, ob es dabei zerbricht.",
+       "bild1": "Riss läuft durch Lack"
+      },
+      {
+       "mechanik": "Vergleich",
+       "satz1": "115.000 Tonnen liegen auf der Seite.",
+       "bild1": "Mensch als Punkt vor dem Rumpf"
+      },
+      {
+       "mechanik": "Reihenfolge",
+       "satz1": "Erst muss es stehen. Dann darf es schwimmen.",
+       "bild1": "Modell kippt in der Hand"
+      }
+     ],
+     "empfohlen": 0,
+     "mitte": "Lange Einstellung: das Wrack dreht sich wirklich, Uhr läuft über die geplanten 10 bis 12 Stunden hinaus. Kein Plan B.",
+     "schicken": "Zwanzig Monate lag es auf der Seite. Aufgestellt wurde es in 19 Stunden.",
+     "schluss": "Letztes Bild: derselbe Fels, ohne Schiff.",
+     "gruppe": "ohne Vorwissen"
+    }
+   ],
+   "experiment": {
+    "name": "Vorwissen im Einstieg",
+    "hypothese": "Weiß der Zuschauer in den ersten 5 Sekunden mehr als die Hauptperson, wischen weniger weiter.",
+    "variable": "Satz 1 und Bild 1: Zuschauer weiß mehr (02, 04, 06) gegen gleich viel (01, 03, 05, 07)",
+    "konstant": "Stil, Stimme, Länge 45 bis 55 s, Satzlänge, Titelmuster, je Slot gemischt",
+    "kontrolle": "01, 03, 05, 07",
+    "messgroesse": "geblieben (engagedViews geteilt durch views)",
+    "nebenwerte": "anfang, Haltewert 30 %, Aufrufe Tag 7, shares je 1.000",
+    "bestaetigt": "Median mindestens +10 Punkte UND alle drei über allen vieren (Zufall bei uns rund 2 %)",
+    "widerlegt": "Median 0 oder negativ",
+    "unklar": "alles dazwischen; +10 allein kommt bei uns in 11 bis 13 % der Fälle zufällig vor",
+    "auswertung": "je Folge Tag 7, gesamt 22.01.2027 bei Start am 13.01.",
+    "beweist_nicht": "Folgen haben verschiedene Personen, ein Sieg kann am Thema liegen; und selbst ein echter Vorteil von 15 Punkten würde diese strenge Schwelle nur in rund einem Drittel der Fälle erreichen."
+   }
+  }
+ },
+ "quellenverzeichnis": {
+  "W01": {
+   "titel": "Interruption, recall and resumption: Meta-Analyse Zeigarnik/Ovsiankina",
+   "url": "https://doi.org/10.1057/s41599-025-05000-w",
+   "datum": "2025-07-01",
+   "gelesen": "Abstract"
+  },
+  "W02": {
+   "titel": "The Wick in the Candle of Learning (Neugier, Wartezeit, Gedächtnis)",
+   "url": "https://doi.org/10.1111/j.1467-9280.2009.02402.x",
+   "datum": "2009-08-01",
+   "gelesen": "Abstract"
+  },
+  "W03": {
+   "titel": "Lighting the wick: eine Vorhersage abgeben weckt Neugier",
+   "url": "https://doi.org/10.1038/s41539-019-0056-y",
+   "datum": "2019-10-21",
+   "gelesen": "Abstract"
+  },
+  "W04": {
+   "titel": "When curiosity gaps backfire, 8.977 Überschriften-Experimente, Registered Report",
+   "url": "https://doi.org/10.1038/s41598-024-81575-9",
+   "datum": "2025-01-06",
+   "gelesen": "Abstract"
+  },
+  "W05": {
+   "titel": "Curiosity in news consumption, 100.000 WeChat-Artikel",
+   "url": "https://doi.org/10.1002/acp.4195",
+   "datum": "2024-03-01",
+   "gelesen": "Abstract"
+  },
+  "W06": {
+   "titel": "Numerals in news headlines, Washington Post und Upworthy, dazu Experiment n=765",
+   "url": "https://doi.org/10.1038/s41598-026-77133-0",
+   "datum": "2026-10-31",
+   "gelesen": "Abstract"
+  },
+  "W07": {
+   "titel": "Round Numbers Can Sharpen Cognition",
+   "url": "https://doi.org/10.1145/3491102.3501852",
+   "datum": "2022-04-29",
+   "gelesen": "Abstract"
+  },
+  "W08": {
+   "titel": "Negativity drives online news consumption",
+   "url": "https://doi.org/10.1038/s41562-023-01538-4",
+   "datum": "2023-03-16",
+   "gelesen": "Abstract"
+  },
+  "W09": {
+   "titel": "Narrative reversals and story success, 30.000 Geschichten",
+   "url": "https://doi.org/10.1126/sciadv.adl2013",
+   "datum": "2024-08-21",
+   "gelesen": "Abstract"
+  },
+  "W10": {
+   "titel": "What Makes Content Engaging? Emotional Dynamics",
+   "url": "https://doi.org/10.1093/jcr/ucab010",
+   "datum": "2021-02-23",
+   "gelesen": "Abstract"
+  },
+  "W11": {
+   "titel": "The narrative arc, 60.000 Texte",
+   "url": "https://doi.org/10.1126/sciadv.aba2196",
+   "datum": "2020-08-07",
+   "gelesen": "Abstract"
+  },
+  "W12": {
+   "titel": "Unscripted Drama: Fußballpublikum, Spannung, Überraschung, Schock",
+   "url": "https://doi.org/10.1111/ecin.12874",
+   "datum": "2019-12-17",
+   "gelesen": "Abstract"
+  },
+  "W13": {
+   "titel": "Suspense and Surprise (Modell)",
+   "url": "https://doi.org/10.1086/677350",
+   "datum": "2015-02-01",
+   "gelesen": "nein"
+  },
+  "W14": {
+   "titel": "Story Spoilers Don't Spoil Stories",
+   "url": "https://doi.org/10.1177/0956797611417007",
+   "datum": "2011-08-12",
+   "gelesen": "Abstract"
+  },
+  "W15": {
+   "titel": "Spoiler Alert, N=412, Gegenbefund",
+   "url": "https://doi.org/10.1177/0093650214564051",
+   "datum": "2014-12-17",
+   "gelesen": "Abstract"
+  },
+  "W16": {
+   "titel": "Extended Transportation-Imagery Model, Meta-Analyse",
+   "url": "https://doi.org/10.1086/673383",
+   "datum": "2014-02-01",
+   "gelesen": "Abstract"
+  },
+  "W17": {
+   "titel": "Revisiting the Identifiable Victim Effect, gescheiterte Replikation",
+   "url": "https://doi.org/10.1525/collabra.90203",
+   "datum": "2024-01-12",
+   "gelesen": "Abstract"
+  },
+  "W18": {
+   "titel": "What Makes Online Content Viral?",
+   "url": "https://doi.org/10.1509/jmr.10.0353",
+   "datum": "2012-04-01",
+   "gelesen": "Abstract"
+  },
+  "W19": {
+   "titel": "Two Replications of Berger (2011): Erregung steigert Teilen nicht",
+   "url": "https://doi.org/10.1177/09567976241257255",
+   "datum": "2024",
+   "gelesen": "Suchzusammenfassung"
+  },
+  "W20": {
+   "titel": "Self and social relevance motivates news sharing, 4 Studien, N=2.559",
+   "url": "https://doi.org/10.1093/pnasnexus/pgaf019",
+   "datum": "2025-01-23",
+   "gelesen": "Abstract"
+  },
+  "W21": {
+   "titel": "Message self and social relevance, 6 Studien, N=3.727",
+   "url": "https://doi.org/10.31234/osf.io/9cxfj",
+   "datum": "2021-08-26",
+   "gelesen": "Abstract"
+  },
+  "W22": {
+   "titel": "Peak-End-Regel, Meta-Analyse, 174 Effekte, r=0,58",
+   "url": "https://doi.org/10.1016/j.obhdp.2022.104149",
+   "datum": "2022-05-01",
+   "gelesen": "Suchzusammenfassung"
+  },
+  "W23": {
+   "titel": "Motion Onset Captures Attention",
+   "url": "https://doi.org/10.1111/1467-9280.01458",
+   "datum": "2003-09-01",
+   "gelesen": "Kurzfassung"
+  },
+  "W24": {
+   "titel": "Moving and looming stimuli capture attention",
+   "url": "https://doi.org/10.3758/bf03194829",
+   "datum": "2003-10-01",
+   "gelesen": "Kurzfassung"
+  },
+  "W25": {
+   "titel": "What Would Jaws Do? The Tyranny of Film",
+   "url": "https://doi.org/10.1371/journal.pone.0142474",
+   "datum": "2015-11-25",
+   "gelesen": "Abstract"
+  },
+  "W26": {
+   "titel": "Edit Blindness",
+   "url": "https://doi.org/10.16910/jemr.2.2.6",
+   "datum": "2008-12-16",
+   "gelesen": "Abstract"
+  },
+  "W27": {
+   "titel": "Video Captions Benefit Everyone, Überblick über 100 Studien",
+   "url": "https://doi.org/10.1177/2372732215602130",
+   "datum": "2015-10-01",
+   "gelesen": "Abstract"
+  },
+  "W28": {
+   "titel": "Seductive Details: Meta-Regression",
+   "url": "https://doi.org/10.1007/s10648-020-09522-4",
+   "datum": "2020-02-26",
+   "gelesen": "nur Abstract der Dissertation dazu (2018)"
+  },
+  "W29": {
+   "titel": "Looming Auditory Motion: anschwellender Ton wirkt näher",
+   "url": "https://doi.org/10.1207/s15326969eco1302_2",
+   "datum": "2001-04-01",
+   "gelesen": "Abstract"
+  },
+  "W30": {
+   "titel": "Diegetic and Nondiegetic Music: Lautstärke ändert Szenendeutung",
+   "url": "https://doi.org/10.1525/mp.2017.34.5.605",
+   "datum": "2017-05-22",
+   "gelesen": "Abstract"
+  },
+  "W31": {
+   "titel": "Verhältnis Sprache zu Hintergrund im Fernsehen, Schwerhörige",
+   "url": "https://pubs.asha.org/doi/10.1044/2026_JSLHR-25-00127",
+   "datum": "2026",
+   "gelesen": "Suchzusammenfassung"
+  },
+  "W32": {
+   "titel": "BBC/Widex-Erhebung: Hintergrundmusik stört Ältere",
+   "url": "https://hearinghealthmatters.org/hearingnewswatch/2011/what-their-telly-tells-them-most-brits-sometimes-cant-tell/",
+   "datum": "2011",
+   "gelesen": "Suchzusammenfassung"
+  },
+  "W33": {
+   "titel": "Dramatische Ironie, Harold Lloyd, N=42",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10353302",
+   "datum": "2023-07",
+   "gelesen": "Seite, teilweise"
+  },
+  "W34": {
+   "titel": "Neural evidence that suspense narrows attentional focus",
+   "url": "https://control.gatech.edu/wp-content/uploads/pubs/Bezdek-et-al-2015-Neuroscience.pdf",
+   "datum": "2015",
+   "gelesen": "Suchzusammenfassung"
+  },
+  "W35": {
+   "titel": "First- or Third-Person: kein Effekt auf Empathie und Identifikation",
+   "url": "https://doi.org/10.1177/02762374261451144",
+   "datum": "2026-05-14",
+   "gelesen": "Abstract"
+  },
+  "W36": {
+   "titel": "Who cares about AI? Human and artificial voices in audiobooks",
+   "url": "https://ucrisportal.univie.ac.at/de/publications/who-cares-about-artificial-intelligence-human-and-artificial-voic/",
+   "datum": "2026-04",
+   "gelesen": "Suchzusammenfassung"
+  },
+  "W37": {
+   "titel": "Stimmmerkmale im Livestream: Sprechtempo umgekehrt U-förmig",
+   "url": "https://doi.org/10.1177/10963480251352244",
+   "datum": "2025-07-22",
+   "gelesen": "Abstract"
+  },
+  "W38": {
+   "titel": "Shorter Is Different: Kuaishou gegen Bilibili",
+   "url": "https://arxiv.org/html/2410.16058v1",
+   "datum": "2024-10-21",
+   "gelesen": "Seite"
+  },
+  "W39": {
+   "titel": "Mere Exposure, Meta-Analyse",
+   "url": "https://doi.org/10.1037/bul0000085",
+   "datum": "2017-03-06",
+   "gelesen": "Kurzfassung"
+  },
+  "W40": {
+   "titel": "8-Sekunden-Aufmerksamkeit: Herkunft des Mythos",
+   "url": "https://edspace.american.edu/thecfebeat/2025/01/01/the-myth-of-the-shrinking-attention-span-shed-siliman/",
+   "datum": "2025-01-01",
+   "gelesen": "Suchzusammenfassung"
+  },
+  "W41": {
+   "titel": "Counterfactual thinking (Überblick)",
+   "url": "https://doi.org/10.1037/0033-2909.121.1.133",
+   "datum": "1997",
+   "gelesen": "Kurzfassung"
+  },
+  "W42": {
+   "titel": "Map tour animations: Tempo und Pfad der Kamera",
+   "url": "https://discovery-pp.ucl.ac.uk/10069862/1/What%20path%20and%20how%20fast%20The%20effect%20of%20flight%20time%20and%20path%20on%20user%20spatial%20understanding%20in%20map%20tour%20animations_AM.pdf",
+   "datum": "2017",
+   "gelesen": "Suchzusammenfassung"
+  },
+  "W43": {
+   "titel": "Attention economy headlines: unvollständige Überschriften brachten nicht mehr Klicks (Preprint)",
+   "url": "https://doi.org/10.31234/osf.io/ntsg9_v1",
+   "datum": "2025-05-09",
+   "gelesen": "Abstract"
+  },
+  "W44": {
+   "titel": "Untertitel für Gehörlose: 6 bis 12 Wörter vor Einzelwörtern",
+   "url": "https://arxiv.org/abs/2307.05870",
+   "datum": "2023",
+   "gelesen": "nein, aus wissen/HOOKS.md"
+  },
+  "P01": {
+   "titel": "YouTube-Hilfe: How YouTube recommendations work",
+   "url": "https://support.google.com/youtube/answer/16089387",
+   "datum": "abgerufen 2026-12-27",
+   "gelesen": "Seite"
+  },
+  "P02": {
+   "titel": "YouTube-Hilfe: Stayed to watch, Engaged views",
+   "url": "https://support.google.com/youtube/answer/12220281?hl=en",
+   "datum": "abgerufen 2026-12-27",
+   "gelesen": "Seite"
+  },
+  "P03": {
+   "titel": "YouTube-Hilfe: Ähnliches Video an Shorts",
+   "url": "https://support.google.com/youtube/answer/14075157?hl=en",
+   "datum": "abgerufen 2026-12-27",
+   "gelesen": "Seite"
+  },
+  "P04": {
+   "titel": "YouTube-Richtlinie: inauthentic und reused content",
+   "url": "https://support.google.com/youtube/answer/1311392",
+   "datum": "abgerufen 2026-12-27",
+   "gelesen": "Seite"
+  },
+  "P05": {
+   "titel": "Search Engine Journal: Originale Shorts bevorzugt, Zitate Ritchie",
+   "url": "https://searchenginejournal.com/youtube-original-shorts-reposted-clips-reach/591774/",
+   "datum": "2026-10-01",
+   "gelesen": "Seite, Originalvideo nicht"
+  },
+  "P06": {
+   "titel": "YouTube-Tipps zu Shorts (Harter)",
+   "url": "https://www.socialmediatoday.com/news/youtube-offers-tips-on-working-with-shorts-videos/825096",
+   "datum": "2026-07-19",
+   "gelesen": "Seite"
+  },
+  "P07": {
+   "titel": "Mosseri: Watch time, Likes, Sends",
+   "url": "https://www.socialmediatoday.com/news/instagram-shares-algorithm-insights-for-2025/738034/",
+   "datum": "2025-01-22",
+   "gelesen": "Seite"
+  },
+  "P08": {
+   "titel": "Instagram Creators: Trial reels",
+   "url": "https://creators.instagram.com/blog/instagram-trial-reels",
+   "datum": "2024-12-10",
+   "gelesen": "Seite"
+  },
+  "P09": {
+   "titel": "Meta: Engagement Bait",
+   "url": "https://transparency.meta.com/features/approach-to-ranking/content-distribution-guidelines/engagement-bait/",
+   "datum": "abgerufen 2026-12-27",
+   "gelesen": "Seite"
+  },
+  "P10": {
+   "titel": "Galloway: 5.400 Shorts, 33 Kanäle",
+   "url": "https://threadreaderapp.com/thread/1646898356419981315.html",
+   "datum": "2023-04-14",
+   "gelesen": "Seite"
+  },
+  "P11": {
+   "titel": "Skip Rate: Anteil, der in den ersten 3 Sekunden geht",
+   "url": "https://metricool.com/instagram-reel-analytics/",
+   "datum": "2026",
+   "gelesen": "Suchzusammenfassung"
+  },
+  "P12": {
+   "titel": "TikTok Creative Codes (Eigenstudie, Werbung)",
+   "url": "https://ads.tiktok.com/business/library/Creative_Codes_ENG.pdf",
+   "datum": "2023",
+   "gelesen": "Suchzusammenfassung"
+  },
+  "K01": {
+   "titel": "Eigene YouTube-Analytics, 91 Videos, 92.845 Aufrufe, 86 Shares",
+   "url": "youtubeAnalytics API",
+   "datum": "2026-12-27",
+   "gelesen": "selbst gemessen"
+  },
+  "K02": {
+   "titel": "Konkurrenzmessung Erasto/Concordia, YouTube-API",
+   "url": "studio/konkurrenz.py",
+   "datum": "2026-12-27",
+   "gelesen": "selbst gemessen"
+  },
+  "K03": {
+   "titel": "Eigene Instagram-Zahlen, 6 Reels",
+   "url": "daten/instagram/2026-12-27.json",
+   "datum": "2026-12-27",
+   "gelesen": "Datei"
+  },
+  "K04": {
+   "titel": "Eigene Fehlalarm-Simulation aus 84 alten Shorts",
+   "url": "daten/snapshots/2026-12-26.json",
+   "datum": "2026-12-27",
+   "gelesen": "selbst gerechnet"
+  },
+  "K05": {
+   "titel": "Eigener Wissensstand",
+   "url": "wissen/HOOKS.md und wissen/PERFORMANCE.md",
+   "datum": "2026-12-25",
+   "gelesen": "Datei"
+  },
+  "F01": {
+   "titel": "Mexico News Daily, Bericht mit Harry Gust",
+   "url": "https://mexiconewsdaily.com/gulf-coast/uxpana-veracruz-underwater-cave-rescue",
+   "datum": "2026-08-18",
+   "gelesen": "Seite"
+  },
+  "F02": {
+   "titel": "Dive Magazine, Rettung nach 15 Tagen",
+   "url": "https://divemagazine.com/scuba-diving-news/mexican-spearfisher-rescued-after-15-days-trapped-in-flooded-cave",
+   "datum": "2026-08",
+   "gelesen": "Seite"
+  },
+  "F03": {
+   "titel": "Uno TV, Zitate Erasto",
+   "url": "https://www.unotv.com/estados/veracruz/erasto-crisanto-lo-dieron-por-muerto-tras-pasar-15-dias-atrapado-en-un-cenote-y-vivio-para-contarlo/",
+   "datum": "2026-08",
+   "gelesen": "Seite"
+  },
+  "F04": {
+   "titel": "La Nazione: Anruf der Tochter in Prato, 22:02",
+   "url": "https://www.lanazione.it/prato/cronaca/costa-concordia-anniversario-naufragio-1.7233571",
+   "datum": "2022",
+   "gelesen": "Seite"
+  },
+  "F05": {
+   "titel": "Korea Times: Paar, 30 Stunden",
+   "url": "https://www.koreatimes.co.kr/amp/southkorea/20120116/korean-couple-recalls-30-hours-trapped-in-wrecked-ship",
+   "datum": "2012-01-16",
+   "gelesen": "Seite"
+  },
+  "F06": {
+   "titel": "L'Unione Sarda: Pellegrini, Seil, sechs Stunden",
+   "url": "https://www.unionesarda.it/de/die-verfluchte-nacht-der-eintracht-m5soetoz?amp=1",
+   "datum": "2022-01-19",
+   "gelesen": "Seite; Seil nur Suchzusammenfassung"
+  },
+  "F07": {
+   "titel": "NPR/Irish Times: Aufrichten in 19 Stunden",
+   "url": "https://www.npr.org/sections/thetwo-way/2013/09/17/223283852/mission-success-costa-concordia-is-vertical",
+   "datum": "2013-09-17",
+   "gelesen": "Suchzusammenfassung"
+  },
+  "F08": {
+   "titel": "Wikipedia: Costa Concordia disaster",
+   "url": "https://en.wikipedia.org/wiki/Costa_Concordia_disaster",
+   "datum": "abgerufen 2026-12-27",
+   "gelesen": "Seite, erste Hälfte"
+  }
+ },
+ "auswertung": []
+}

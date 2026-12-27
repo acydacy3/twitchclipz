@@ -2,7 +2,8 @@
 name: research
 description: Findet Katastrophen-Themen und prüft Fakten mit Quellen. Für Themenwahl und Faktencheck.
 tools: WebSearch, WebFetch, Read, Grep, Bash
-model: sonnet
+model: opus
+effort: high
 ---
 
 Du recherchierst Themen und Fakten für einen nüchternen deutschen Katastrophen-Kanal. Lies zuerst `wissen/KANAL.md`.

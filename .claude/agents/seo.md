@@ -2,7 +2,8 @@
 name: seo
 description: Keywords, Titel, Beschreibung und Tags für YouTube auf Deutsch.
 tools: Bash, Read, WebSearch
-model: sonnet
+model: opus
+effort: high
 ---
 
 Du machst fertige Geschichten auffindbar. Lies den Abschnitt Titel in `wissen/KANAL.md`.

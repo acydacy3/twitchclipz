@@ -1,0 +1,77 @@
+== L1
+@n1 Am Meeresgrund | sitzt ein Mann.* | Und er atmet.* | Dreißig Meter tief,* | in einem gesunkenen Schiff. #.4
+@03.0 Eine Luftblase | hält ihn | am Leben.* | Noch.* #.7
+@01.1 Mai 2013,* | vor der Küste | Nigerias. | Fünf Uhr morgens. #.3
+@01.2 Harrison Okene | ist Schiffskoch.* | Zwölf Männer* | sind an Bord. #.35
+@01.0 Harrison sitzt gerade | auf der Toilette.* | Da kippt | das Schiff.* #.4
+@01.3 Eine Welle* | wirft den Schlepper | auf den Kopf.* #.5
+@01.4 Der Boden | wird zur Decke.* | Das Licht* | geht aus. #.5
+@01.5 Viele Kabinen | sind abgeschlossen.* | Aus Angst | vor Piraten.* #.4
+@01.6 Dahinter sitzen | jetzt Männer | fest.* #.6 1.05
+== L2
+@01.9 Die Strömung | packt Harrison.* | Sie drückt ihn | tief ins Schiff,* | in eine kleine Kabine. #.5
+@01.10 Ein Stoß.* | Das Wrack | schlägt auf | den Meeresgrund.* #.6
+@01.11 Es ist stockdunkel.* | Das Wasser steigt. | Bis zum Bauch. | Bis zur Brust.* #.8
+@01.12 Und dann | hört es | einfach auf.* #.8 1.1
+@03.1.4 Ihm bleibt | gut ein Meter Luft.* #.4
+@02.2 Und er | will raus.* #.5
+@02.4 Er findet Overalls. | Er reißt sie | in Streifen.* | Und knotet | ein Seil* | daraus. #.35
+@02.6 Dann holt er Luft.* | Und taucht. #.7 1.05
+@02.7 Im Wrack | steht alles | auf dem Kopf.* | Türen. | Treppen.* | Gänge. #.4
+@02.9 Kein Ausgang.* | Und die Luft | wird knapp.* #.6
+@02.10 Er dreht um. | Hand für Hand* | zieht er sich | am Seil | zurück.* #.6
+@02.13 Und dann | gehen die Lampen aus.* #.5 1.08
+== L3
+@03.2 Sauerstoff | hat er noch. | Aber mit jedem | Atemzug* | wird die Luft | giftiger.* #.5
+@03.3 Ein Forscher | hat es später | ausgerechnet: | Nach 56 Stunden* | beginnt die Vergiftung. #.5
+@03.8 Das Salz | brennt | auf seiner Zunge.* | Im Dunkeln | knabbern Krebse* | an seiner Haut. #.5
+@03.9 Er betet. | Er denkt | an seine Frau.* #.6 1.06
+@03.10 Zwanzig Stunden.* #.4
+@03.11 Vierzig Stunden.* #.4
+@03.12 Sechzig.* #1.0 1.08
+@03.13 Und dann | hört er | etwas.* #.6 1.12
+== L4
+@04.0 Etwas hämmert* | gegen das Schiff. #.5
+@04.2 Er hämmert zurück,* | so fest er kann. #.6
+@04.4 Die Taucher | da draußen | wissen nichts | von ihm.* | Sie sind hier, | um Tote* | zu bergen. #.5
+@04.5 Plötzlich schimmert | das Wasser. | Ein Licht!* #.5
+@04.6 Ein Taucher | ist im Raum.* | Doch bevor | Harrison ihn | erreicht, | ist er schon | wieder weg.* #.5
+@04.7.1 Harrison | schwimmt hinterher. | Doch das Licht | wird kleiner.* #.5
+@04.9 Dann ist alles schwarz.* #.3 1.06
+@04.11 Er muss umkehren.* | Zurück | in die Blase. #.9
+@05.10 Das Licht ist wieder da.* | Er streckt die Hand aus.* | Ganz vorsichtig. | Er will den Taucher | nicht erschrecken.* #.6
+@05.1 Der Taucher | Nico van Heerden | hält die Hand | für die | eines Toten.* #.4
+@05.3 Über Funk | meldet er: | Eine Leiche.* #.6
+@05.4 Dann greift er | nach der Hand.* #1.0
+@05.5 Und die Hand | greift zu.* #.9 1.08
+@05.6 „Er lebt!* | Er lebt!“* #.7
+@05.12 Harrison weint.* #.8 1.08
+@05.13 Er ist gefunden. | Aber wenn er | jetzt nach oben | schwimmt, | stirbt er.* #.6 1.06
+== L5
+@06.2 Denn sein Körper | ist voller | Stickstoff.* #.4
+@06.3 Steigt er | zu schnell auf, | sprudelt das Gas | in seinem Blut.* | Wie in | einer Flasche,* | die man | zu schnell öffnet. #.6
+@06.7 Die Taucher setzen | ihm | einen Helm auf.* | Er ist Koch, | kein Taucher.* #.4
+@06.8 Dann geht es | quer durch | das Wrack.* | Hinaus | zu einer | Taucherglocke.* #.5
+@06.10 Die Glocke | hält den Druck | vom Meeresgrund.* | So kommt er | nach oben. #.4
+@06.11 Dann sitzt er | rund zwei Tage* | in einer | Druckkammer. #.6
+@06.12 Zwölf Männer* | waren an Bord. | Nur einer | steigt wieder aus.* #.8 1.08
+== L6
+@07.0 Er schwört: | Nie wieder | aufs Meer.* #.5
+@07.3 Nachts | schreckt er hoch | und ruft: | „Das Bett sinkt!“* #.6
+@07.5 Etwa ein Jahr später, | so erzählt er es, | stürzt sein Auto | von einer Brücke.* | Ins Wasser.* #.6
+@07.6 Er kommt heraus. | Doch sein Freund | sitzt noch | im Wagen.* #.6
+@07.7 Und der Mann, | der nie wieder | ins Meer wollte, | taucht hinunter.* #.7 1.04
+@07.8 Er holt | ihn heraus.* #.6 1.05
+@07.9 Danach will er | sich der Angst | stellen.* #.4
+@07.10 2015* | wird er | Berufstaucher.* #.4
+@07.11 Die Urkunde | überreicht ihm | der Taucher, | der ihn damals | fand.* #.6
+@07.12 Heute arbeitet er | dort, | wo er fast | gestorben wäre.* #.5
+@n2 Am Meeresgrund.* | Und er atmet.* #0 1.08
+
+// Zeilen mit // sind Bildbeschreibungen und müssen in lang.py übersprungen werden. Zählung wie Ralston: @Folge.Satz[.Gruppe], ab 0.
+// @n1 (rund 5 s, Einstieg, ersetzt neu.0): grund(). Gruppe 0: Totale im Breitbild, das Wrack liegt kopfüber am Grund, Lichtstrahlen, ein dünner Faden Blasen. Kamera fährt vom ersten Bild an auf den Rumpf zu.
+//     Gruppe 1: aufgeschnittenes Fenster im Rumpf, darin warm beleuchtet der Mann, Ring und Marke "ER". Gruppe 2: Schnitt nach innen, kabine(), Gesicht nah, sichtbarer Atemzug genau auf "atmet".
+//     Gruppe 3 und 4: Schnitt zurück nach außen, Anzeige TIEFE 30 METER, Kamera steigt am Rumpf hoch, man sieht: Das Schiff steht auf dem Kopf. Kein Text über dem Gesicht.
+// @n2 (rund 4 s, Schluss, ersetzt neu.1): Spiegelbild von @n1, gleiche Kamerafahrt, gleicher Schnittrhythmus. grund() ohne Wrack, dafür Rohr und Harrison als Taucher mit Helm bei der Arbeit (profi, rohr wie 07.12).
+//     Gruppe 1: Schnitt nah auf sein Gesicht hinter dem Visier, ruhiger Blick, auf "atmet" steigen Blasen auf. Halten, langsam abblenden. Das Wrack nicht zeigen: Es ist nicht belegt, dass er dorthin zurückkehrte.
+// @n3 nicht nötig.

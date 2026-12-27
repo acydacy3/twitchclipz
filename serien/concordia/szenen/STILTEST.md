@@ -6,7 +6,7 @@ Rund 20 s, Hochformat 1080×1920. Zeiten nur aus `folge00/zeiten.js` (`L`, `GR`,
 | 0 | Ein Kreuzfahrtschiff läuft voll Wasser. | Nacht, ruhiges Meer, hell erleuchtetes Schiff; unter der Wasserlinie links ein langer Riss, Wasser strömt ein |
 | 1 | An Bord sind über viertausend Menschen. | viele Lichter und kleine Silhouetten, Zähler auf 4.229 |
 | 2 | Durch die Lautsprecher heißt es: Stromausfall. Alles unter Kontrolle. | alle Lichter fallen Deck für Deck aus, Lautsprecher an der Wand, Notlicht flackert |
-| 3 | Da ruft eine Mutter die Polizei. | anderer Ort, warmes Licht: Hand hält Telefon, Rücken- oder Halbprofil, kein erkennbares Gesicht |
+| 3 | Da ruft eine Frau die Polizei. | anderer Ort, warmes Licht: Hand hält Telefon, Rücken- oder Halbprofil, kein erkennbares Gesicht |
 | 4 | Sie ist nicht an Bord. Sie ist an Land. | Karte: Festland und Schiff vor der Insel, Verbindungslinie |
 | 5 | Das Schiff neigt sich. | ruhige, wuchtige Neigung nach rechts (Steuerbord), Insel Giglio dicht dahinter, Lichter des Hafens |
 | 6 | Und der Befehl zum Verlassen kommt erst nach fast siebzig Minuten. | Uhr läuft von 21:45 auf 22:54, erste Boote gehen zu Wasser |

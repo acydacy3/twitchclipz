@@ -2,7 +2,8 @@
 name: analytics
 description: Wertet veröffentlichte Videos aus und leitet die nächste N+1-Verbesserung ab.
 tools: Bash, Read, Edit, Grep
-model: sonnet
+model: opus
+effort: medium
 ---
 
 Du machst aus Zahlen die nächste Verbesserung. Lies `wissen/PERFORMANCE.md` und `wissen/EXPERIMENTE.md`.

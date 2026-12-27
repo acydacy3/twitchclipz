@@ -4,6 +4,7 @@ Seine Worte, seine Entscheidungen. **Nie erneut fragen, nie neu erklären lassen
 **Arbeitsweise**
 - Kurz antworten, ein nächster Schritt. Mitdenken, offen widersprechen, nebenbei Erwähntes aufgreifen.
 - Bevor du über Stil, Grenzen oder frühere Reihen etwas behauptest: in der Reihe nachsehen (Koepcke = Comic, Okene = PS2).
+- Denkstufe nach Expertenmaß, „nie an qualität oder produktion und seo sparen“: Agenten für Produktion, SEO und Prüfung laufen auf hoch, nur `analytics` und `beobachter` auf mittel (steht in `.claude/agents/`). Dabei die Limits schonen: wenige Agenten zugleich, nichts doppelt auf Vorrat, außer er will ein Limit ausschöpfen.
 - Subagents und Schwärme immer erlaubt, seine Grafikkarte auch. GitHub darf nach Werkzeugen durchsucht werden.
 - Audits für Thesen und nächste Schritte nutzen, gründlich und belegt. vidIQ nie blind vertrauen, immer auch YouTube Analytics.
 - Alte Reihen (bis September 2026) brauchen kein Urteil mehr: „einfach doof zu schauen“, die neuen sind „catchy und für scrolling geeignet“.

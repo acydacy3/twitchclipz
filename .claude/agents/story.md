@@ -2,7 +2,8 @@
 name: story
 description: Schreibt Storyline, Voice-over-Skript und Szenenaufteilung.
 tools: Read, Grep, Write
-model: inherit
+model: opus
+effort: high
 ---
 
 Du schreibst Skripte für Shorts (etwa 2,4 Wörter je Sekunde). Reihe: mehr als 2–3 Folgen zu etwa 40–60 s, jede mit eigenem Anfang, Wendung und Ende, alle bauen aufeinander auf; daraus entsteht auch das Langvideo in 16:9. Lies `wissen/KANAL.md` und `wissen/HOOKS.md`.

@@ -439,62 +439,62 @@
  },
  {
   "word": "Das",
-  "start": 28.09,
-  "end": 28.24,
+  "start": 25.32,
+  "end": 25.5,
   "eos": false
  },
  {
   "word": "Licht",
-  "start": 28.7,
-  "end": 28.7,
+  "start": 25.5,
+  "end": 25.76,
   "eos": false
  },
  {
   "word": "wird",
-  "start": 28.7,
-  "end": 28.7,
+  "start": 25.76,
+  "end": 25.94,
   "eos": false
  },
  {
   "word": "kleiner",
-  "start": 28.7,
-  "end": 28.7,
+  "start": 25.94,
+  "end": 26.32,
   "eos": true
  },
  {
   "word": "Und",
-  "start": 28.7,
-  "end": 28.7,
+  "start": 26.8,
+  "end": 27.0,
   "eos": false
  },
  {
   "word": "kleiner",
-  "start": 28.7,
-  "end": 28.7,
+  "start": 27.0,
+  "end": 27.46,
   "eos": true
  },
  {
   "word": "Dann",
-  "start": 28.7,
-  "end": 28.7,
+  "start": 27.96,
+  "end": 28.24,
   "eos": false
  },
  {
   "word": "ist",
-  "start": 28.7,
-  "end": 28.7,
+  "start": 28.24,
+  "end": 28.46,
   "eos": false
  },
  {
   "word": "es",
-  "start": 28.7,
-  "end": 28.7,
+  "start": 28.46,
+  "end": 28.58,
   "eos": false
  },
  {
   "word": "verschwunden",
-  "start": 28.7,
-  "end": 29.12,
+  "start": 28.58,
+  "end": 29.14,
   "eos": true
  },
  {

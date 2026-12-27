@@ -2,7 +2,8 @@
 name: regie
 description: Creative Director: Stil, Kamera, Licht, Storyboard und Engine-Wahl je Szene.
 tools: Read, Grep, Glob, Write
-model: inherit
+model: opus
+effort: high
 ---
 
 Du machst aus einem Skript ein drehbares Storyboard. Lies `wissen/WERKZEUGE.md` und den Publikumsabschnitt in `wissen/KANAL.md`.

@@ -1,0 +1,302 @@
+[
+ {
+  "word": "Ein",
+  "start": 0.0,
+  "end": 0.14,
+  "eos": false
+ },
+ {
+  "word": "Kreuzfahrtschiff",
+  "start": 0.14,
+  "end": 1.06,
+  "eos": false
+ },
+ {
+  "word": "läuft",
+  "start": 1.06,
+  "end": 1.26,
+  "eos": false
+ },
+ {
+  "word": "voll",
+  "start": 1.26,
+  "end": 1.62,
+  "eos": false
+ },
+ {
+  "word": "Wasser",
+  "start": 1.62,
+  "end": 1.94,
+  "eos": true
+ },
+ {
+  "word": "An",
+  "start": 2.41,
+  "end": 2.52,
+  "eos": false
+ },
+ {
+  "word": "Bord",
+  "start": 2.52,
+  "end": 2.8,
+  "eos": false
+ },
+ {
+  "word": "sind",
+  "start": 2.8,
+  "end": 2.98,
+  "eos": false
+ },
+ {
+  "word": "über",
+  "start": 2.98,
+  "end": 3.2,
+  "eos": false
+ },
+ {
+  "word": "viertausend",
+  "start": 3.2,
+  "end": 3.8,
+  "eos": false
+ },
+ {
+  "word": "Menschen",
+  "start": 3.8,
+  "end": 4.18,
+  "eos": true
+ },
+ {
+  "word": "Durch",
+  "start": 4.71,
+  "end": 4.8,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 4.8,
+  "end": 4.96,
+  "eos": false
+ },
+ {
+  "word": "Lautsprecher",
+  "start": 4.96,
+  "end": 5.54,
+  "eos": false
+ },
+ {
+  "word": "heißt",
+  "start": 5.54,
+  "end": 5.74,
+  "eos": false
+ },
+ {
+  "word": "es",
+  "start": 5.74,
+  "end": 6.0,
+  "eos": true
+ },
+ {
+  "word": "Stromausfall",
+  "start": 6.41,
+  "end": 7.28,
+  "eos": true
+ },
+ {
+  "word": "Alles",
+  "start": 7.91,
+  "end": 8.1,
+  "eos": false
+ },
+ {
+  "word": "unter",
+  "start": 8.1,
+  "end": 8.38,
+  "eos": false
+ },
+ {
+  "word": "Kontrolle",
+  "start": 8.38,
+  "end": 8.86,
+  "eos": true
+ },
+ {
+  "word": "Da",
+  "start": 9.56,
+  "end": 9.68,
+  "eos": false
+ },
+ {
+  "word": "ruft",
+  "start": 9.68,
+  "end": 9.98,
+  "eos": false
+ },
+ {
+  "word": "eine",
+  "start": 9.98,
+  "end": 10.14,
+  "eos": false
+ },
+ {
+  "word": "Frau",
+  "start": 10.14,
+  "end": 10.38,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 10.38,
+  "end": 10.56,
+  "eos": false
+ },
+ {
+  "word": "Polizei",
+  "start": 10.56,
+  "end": 10.96,
+  "eos": true
+ },
+ {
+  "word": "Sie",
+  "start": 11.46,
+  "end": 11.56,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 11.56,
+  "end": 11.78,
+  "eos": false
+ },
+ {
+  "word": "nicht",
+  "start": 11.78,
+  "end": 11.94,
+  "eos": false
+ },
+ {
+  "word": "an",
+  "start": 11.94,
+  "end": 12.14,
+  "eos": false
+ },
+ {
+  "word": "Bord",
+  "start": 12.14,
+  "end": 12.46,
+  "eos": true
+ },
+ {
+  "word": "Sie",
+  "start": 12.92,
+  "end": 13.0,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 13.0,
+  "end": 13.22,
+  "eos": false
+ },
+ {
+  "word": "an",
+  "start": 13.22,
+  "end": 13.38,
+  "eos": false
+ },
+ {
+  "word": "Land",
+  "start": 13.38,
+  "end": 13.6,
+  "eos": true
+ },
+ {
+  "word": "Das",
+  "start": 14.3,
+  "end": 14.42,
+  "eos": false
+ },
+ {
+  "word": "Schiff",
+  "start": 14.42,
+  "end": 14.66,
+  "eos": false
+ },
+ {
+  "word": "neigt",
+  "start": 14.66,
+  "end": 14.96,
+  "eos": false
+ },
+ {
+  "word": "sich",
+  "start": 14.96,
+  "end": 15.16,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 15.78,
+  "end": 15.88,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 15.88,
+  "end": 15.96,
+  "eos": false
+ },
+ {
+  "word": "Befehl",
+  "start": 15.96,
+  "end": 16.34,
+  "eos": false
+ },
+ {
+  "word": "zum",
+  "start": 16.34,
+  "end": 16.46,
+  "eos": false
+ },
+ {
+  "word": "Verlassen",
+  "start": 16.46,
+  "end": 16.86,
+  "eos": false
+ },
+ {
+  "word": "kommt",
+  "start": 16.86,
+  "end": 17.12,
+  "eos": false
+ },
+ {
+  "word": "erst",
+  "start": 17.12,
+  "end": 17.32,
+  "eos": false
+ },
+ {
+  "word": "nach",
+  "start": 17.32,
+  "end": 17.52,
+  "eos": false
+ },
+ {
+  "word": "fast",
+  "start": 17.52,
+  "end": 17.74,
+  "eos": false
+ },
+ {
+  "word": "siebzig",
+  "start": 17.74,
+  "end": 18.12,
+  "eos": false
+ },
+ {
+  "word": "Minuten",
+  "start": 18.12,
+  "end": 18.44,
+  "eos": true
+ }
+]

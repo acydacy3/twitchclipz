@@ -26,4 +26,12 @@ Bei Widerspruch gelten `CLAUDE.md` und `wissen/VORGABEN.md`.
 
 ## Konkurrenz (27.12.2026, Aufrufe geteilt durch Kanalmedian; Zusammenhang, keine Ursache)
 Gewinner erzählen die **ganze** Geschichte in 137 bis 180 s: youtu.be/HRLlS6V96kA (1,62 Mio., 1387x), JuI1C-LMG5o (1,27 Mio.), g2qYonPpSAE (2,16 Mio., 25.12.). Teil 2 mit 79 s: 11.600. Flops mit gleicher Länge gibt es auch (0,7x, 0,9x). Die Welle lebt, ein deutsches Video wurde nicht gefunden (schwach geprüft). Stil trennt Gewinner und Flops nicht; abgegriffen sind Höhlenquerschnitt mit „15“ und fotoreale KI-Höhle, nicht gesehen: Comic, Pixel, PS2, Knete. Titelmuster: „15 Tage … Dann antwortete jemand“, „Sie suchten seine Leiche …“.
-**Offen:** zusätzlich die ganze Geschichte als ein Short bis 180 s? Antwort des Experten abwarten, dann dem Nutzer zeigen.
+**Vorschlag des Experten, Nutzer entscheidet:** beides. Erst ein Short mit der ganzen Geschichte (150 bis 175 s) an Tag 0, die vier Folgen ab Tag 4, Langvideo ab Tag 9. Preis: drei Tage Lücke im Dreier-Takt. Experiment dazu (Entwurf, noch nicht in `EXPERIMENTE.md`): Gesamtfassung gegen Kapitel, Aufrufe Tag 0 bis 3; bestätigt ab der Summe der vier Folgen, widerlegt bei höchstens deren Median. Hooks und Bilder je Folge: `serien/playbook/PLAYBOOK.json`, `konzepte`.
+
+## Skript: Entwürfe `entwurf/A` (Sicht der Suche) und `entwurf/B` (zwei Welten), Gegenprüfung 27.12.2026
+Empfehlung, noch nicht freigegeben: **01 B, 02 Mischung mit B als Gerüst, 03 B, 04 Mischung (Gerüst B, Fund aus A 03), ganze Geschichte A** (dort soll die Stimme überraschen).
+- 01 Anfang „Er folgt einem Fisch in eine Höhle. Und findet nicht mehr hinaus.“, Ende „Und draußen weiß keiner, dass er lebt.“; Datum später, Atemflasche nennen.
+- 02 Anfang „Sie finden seine Harpune. Ihn finden sie nicht.“, Ende „Sie sollen einen Toten holen. Und der Tote trinkt gerade Wasser.“
+- 03 Anfang „Er taucht nach einem Toten. Der Tote lebt.“, Ende „Irgendwo hinter ihm lebt der Mann, den er sucht.“
+- 04 Anfang „Ein Taucher ruft in die Dunkelheit. Und der Tote antwortet.“, Ende „In meinem Kopf waren es nur drei Tage.“
+**Fakten dazu:** Am 30.07. endete nur die Phase der Spezialisten, die Gemeinde suchte weiter. Finder der Harpune strittig: „Gefunden wird nur seine Harpune.“ Er erwachte „am Ufer, in der Höhle“, nicht draußen. Kanu nur „etwas überladen“. „Hielt das Blubbern für die Quelle“ vor dem Bau an der Originalstelle prüfen. Nur Gusts eigener Bericht: Beutel, Steine, Batterie.

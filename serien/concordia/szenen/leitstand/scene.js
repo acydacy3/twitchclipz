@@ -1,7 +1,7 @@
 // Protokoll: die Nacht auf den Monitoren der Kuestenwache. Bernstein = Menschen und Licht, Tuerkis = Meer, Land, Technik, Rot = Gefahr.
 // Nachleuchten ist echt: das Bild von vor 0,07 s und 0,16 s wird schwach mitgezeichnet, also bleibt alles eine reine Funktion der Zeit.
 const W=1080,H=1920,cv=document.getElementById('c'),X=cv.getContext('2d');
-const AM='#ffa032',AH='#ffd694',TL='#4fd8c8',TD='#1c7f7c',RT='#ff4433',BG='#03100f',WE='#f3fff9';
+const AM='#ff8a20',AH='#ffcb86',TL='#4fd8c8',TD='#1c7f7c',RT='#ff4433',BG='#03100f',WE='#f3fff9';
 const mk=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c.getContext('2d')};
 const S=mk(W,H),G1=mk(270,480),G2=mk(90,160),N=GR[6].length-1;
 const rgba=(h,a)=>`rgba(${parseInt(h.slice(1,3),16)},${parseInt(h.slice(3,5),16)},${parseInt(h.slice(5,7),16)},${a})`;
@@ -29,7 +29,7 @@ function schiff(c,t,z,o={}){const {an=()=>1,flut=0,sicht=[-1e4,1e4,-1e4,1e4],ris
  const ka=[];for(let r=0;r<RO;r++){const q=reihe(r);ka.push([q.a-7,q.y+1],[q.a-7,q.y-RH+1])}for(let r=RO-1;r>=0;r--){const q=reihe(r);ka.push([q.b+7,q.y-RH+1],[q.b+7,q.y+1])}fl(c,ka,'#061514');
  for(let r=0;r<RO;r++){const q=reihe(r);c.fillStyle=rgba(TL,z>2?.5:.16);c.fillRect(q.a-6,q.y,q.b-q.a+12,Math.max(px*1.5,.5))}
  const gr={};for(const p of LEUTE){if(p[0]<sicht[0]||p[0]>sicht[1]||p[1]<sicht[2]||p[1]>sicht[3]+10)continue;const h=clamp(an(p[2],p[0],p[3])),k=Math.round(h*4)*3+Math.floor(p[3]*3);(gr[k]=gr[k]||[]).push(p)}
- for(const k in gr){const h=Math.floor(k/3)/4,v=k%3;c.beginPath();c.fillStyle=h<.05?rgba(TL,.20+.06*v):v==2?rgba(AH,.3+.7*h):rgba(v?'#ffa032':'#f08a2a',.25+.75*h);
+ for(const k in gr){const h=Math.floor(k/3)/4,v=k%3;c.beginPath();c.fillStyle=h<.05?rgba(TL,.20+.06*v):v==2?rgba(AH,.3+.7*h):rgba(v?'#ff8a20':'#ee7a1c',.25+.75*h);
   if(z>2.2)for(const p of gr[k])mensch(c,p[0],p[1]-.3+.22*Math.sin(t*2.2+p[3]*40)*(p[3]>.6),7.2+1.4*p[3]);else for(const p of gr[k])c.rect(p[0]-1.5,p[1]-6.6,3,5.4);c.fill()}
  ln(c,ka,rgba(TL,.75),2.5*Math.max(px,.5),1);
  // Schornstein ohne Zeichen, Mast
@@ -77,7 +77,7 @@ function s2(c,t){const st=GR[2][2],en=GR[2][3],k=ss(seg(t,en-.1,en+1.3)),z=lerp(
  const b=[];for(let i=0;i<44;i++){const x=332+i*15.6,tt=t-(43-i)*.035,sp=tt>L[2]&&redet(tt)?1:.05,h=sp*(18+92*Math.abs(vn(tt*13))*(.5+.5*Math.abs(Math.sin(tt*31))))+4;b.push([x,h,i])}c.lineCap='round';for(const[x,h,i]of b){c.strokeStyle=rgba(i>41?AH:AM,.35+.65*i/43);c.lineWidth=8;c.beginPath();c.moveTo(x,470-h);c.lineTo(x,470+h);c.stroke()}
  tx(c,'DURCHSAGE AN BORD',540,310,56,AM,'center')}
 
-// ---------- 3: die Mutter am Telefon, von schraeg hinten ----------
+// ---------- 3: eine Frau am Telefon, von schraeg hinten ----------
 const kurve=(c,d,f,s,w=6)=>{const p=new Path2D(d);if(f){c.fillStyle=f;c.fill(p)}if(s){c.strokeStyle=s;c.lineWidth=w;c.lineCap=c.lineJoin='round';c.stroke(p)}};
 const DU='#1c1206',finger=(c,p,w)=>{for(const[b,f]of[[w+11,AM],[w,'#3a240c']]){c.beginPath();p.forEach((q,i)=>i?c.lineTo(...q):c.moveTo(...q));c.strokeStyle=f;c.lineWidth=b;c.lineJoin=c.lineCap='round';c.stroke()}};
 function s3(c,t){const u=seg(t,L[3],L[4]),z=lerp(1.0,1.09,ss(u)),nk=.012*Math.sin(t*1.7);
@@ -102,7 +102,7 @@ function s3(c,t){const u=seg(t,L[3],L[4]),z=lerp(1.0,1.09,ss(u)),nk=.012*Math.si
  // Telefon und Hand: Ruecken des Telefons zum Betrachter, Daumen an der hinteren Kante, vier Finger quer darueber und um die vordere Kante
  c.save();c.translate(716,800);c.rotate(-.30+nk*.6);
  // Unterarm mit Aermel, vor der Schulter
- kurve(c,'M-52 196 C-66 330 -40 560 40 760 L300 760 C250 560 150 380 92 180 Z',DU,AM,8);kurve(c,'M-62 262 C-10 292 70 288 124 256',null,AM,7);
+ kurve(c,'M-52 196 C-66 330 -40 560 30 720 C80 850 260 930 460 860 L460 640 C300 560 150 380 92 180 Z',DU,AM,8);kurve(c,'M-62 262 C-10 292 70 288 124 256',null,AM,7);
  // Handballen hinter dem Telefon
  kurve(c,'M-60 214 C-86 150 -92 90 -70 40 L60 30 C96 70 112 130 96 200 C50 232 -10 236 -60 214 Z','#3a240c',AM,8);
  c.beginPath();c.roundRect(-58,-168,116,300,20);c.fillStyle='#0b2424';c.fill();c.strokeStyle=TL;c.lineWidth=8;c.stroke();kr(c,-22,-132,11,null,TL,5);ln(c,[[6,-132],[30,-132]],TL,5);
@@ -115,8 +115,8 @@ function s3(c,t){const u=seg(t,L[3],L[4]),z=lerp(1.0,1.09,ss(u)),nk=.012*Math.si
  kurve(c,'M-52 160 C-20 176 20 172 52 150',null,rgba(AM,.45),5);c.restore();c.restore();
  // Leitung: erst Freizeichen, dann verbunden
  const v=GR[3][2],q=seg(t,v-.15,v+.12),xs=790,ys=560,ye=300;
- for(let i=0;i<3;i++){const w=(t*1.1+i/3)%1;c.beginPath();c.arc(780,600,40+w*130,-1.35,.15);c.strokeStyle=rgba(TL,(1-w)*.9);c.lineWidth=7;c.stroke()}
- const l=seg(t,GR[3][1],v),pp=[];const wg=s=>{const x=s<.4?lerp(830,900,s/.4):lerp(900,640,(s-.4)/.6),y=s<.4?lerp(520,330,s/.4):330;return[x,y+(s>.4?18*Math.sin(s*46-t*26)*q*Math.sin((s-.4)/.6*Math.PI):0)]};for(let s=0;s<=l;s+=.0125)pp.push(wg(s));if(pp.length>1)ln(c,pp,TL,8);
+ for(let i=0;i<3;i++){const w=(t*1.1+i/3)%1;c.beginPath();c.arc(770,610,50+w*140,-1.0,.35);c.strokeStyle=rgba(TL,(1-w)*.9);c.lineWidth=7;c.stroke()}
+ const l=seg(t,GR[3][1],v),pp=[];const wg=s=>{const v=1-s,x=v*v*760+2*v*s*1010+s*s*636,y=v*v*612+2*v*s*330+s*s*332;return[x,y+18*Math.sin(s*42-t*26)*q*Math.sin(s*Math.PI)]};for(let s=0;s<=l;s+=.0125)pp.push(wg(s));if(pp.length>1)ln(c,pp,TL,8);
  if(l>0&&l<1)kr(c,...wg(l),13,WE);
  const an=q>0;c.globalAlpha=l>0?1:.0;c.beginPath();c.roundRect(300,276,330,112,16);c.fillStyle=an?rgba(TL,.9*q):'#06201f';c.fill();c.strokeStyle=TL;c.lineWidth=6;c.stroke();tx(c,'POLIZEI',465,361,84,an?'#03201e':TL,'center');c.globalAlpha=1}
 
@@ -143,9 +143,9 @@ function s4(c,t){const a0=GR[4][1],a1=GR[4][3],f=ss(seg(t,a0+.25,a1+.05)),z=Math
  tx(c,'SCHIFF',s[0]+lerp(64,-60,f),s[1]+lerp(4,20,f),66,RT,f>.5?'right':'left');
  // nicht an Bord: leerer Platz am Schiff
  const n=seg(t,a0,a0+.12);
- // Leitung vom Schiff zur Mutter
- const l=seg(t,a0+.3,a1);if(l>0){const p=[];for(let u=0;u<=l+.001;u+=.02)p.push(T(bogen(u)));ln(c,p,AM,8);if(l<1)kr(c,...T(bogen(l)),15,AH);else for(let i=0;i<3;i++)kr(c,...T(bogen(1-((t*.8+i/3)%1))),11,AH)}
- if(t>a1){const e=back(clamp((t-a1)/.2)),k=T(MU);kr(c,...k,(34+8*Math.sin(t*6))*e,rgba(AM,.3),AM,6);c.beginPath();mensch(c,k[0],k[1]+34*e,74*e);c.fillStyle=AH;c.fill();tx(c,'MUTTER',k[0]+66,k[1]+22,74*e,AH)}
+ // Leitung vom Schiff zur Frau
+ const l=seg(t,a0+.55,a1);if(l>0){const p=[];for(let u=0;u<=l+.001;u+=.02)p.push(T(bogen(u)));ln(c,p,AM,8);if(l<1)kr(c,...T(bogen(l)),15,AH);else for(let i=0;i<3;i++)kr(c,...T(bogen(1-((t*.8+i/3)%1))),11,AH)}
+ if(t>a1){const e=back(clamp((t-a1)/.2)),k=T(MU);kr(c,...k,(34+8*Math.sin(t*6))*e,rgba(AM,.3),AM,6);c.beginPath();mensch(c,k[0],k[1]+34*e,74*e);c.fillStyle=AH;c.fill();tx(c,'FRAU',k[0]+66,k[1]+22,74*e,AH)}
  else if(t>GR[4][0]&&n>0&&t<a0+.75){// durchgestrichene Figur neben dem Schiff
   const x=s[0]+140,y=s[1]-170;c.globalAlpha=1-seg(t,a0+.5,a0+.75);c.beginPath();mensch(c,x,y+90,190);c.fillStyle=rgba(AM,.85);c.fill();ln(c,[[x-80,y+100],[lerp(x-80,x+80,n),lerp(y+100,y-105,n)]],RT,16);c.globalAlpha=1}
  else if(t<=a0){const x=s[0]+140,y=s[1]-170;c.beginPath();mensch(c,x,y+90,190);c.fillStyle=rgba(AM,.85*seg(t,L[4],L[4]+.12));c.fill()}}
@@ -157,7 +157,7 @@ const kipp=t=>{const a=GR[5][0]+.1,u=clamp((t-a)/1.9);return 21*(u<1?eio(u)*(1):
 function heck(c,t,wi,fuel){const w=wi*Math.PI/180;c.save();c.rotate(w);
  const D=14,dh=29;const p=[];for(let r=0;r<D;r++){p.push([-breite(r),-118-r*dh],[-breite(r),-118-(r+1)*dh])}for(let r=D-1;r>=0;r--)p.push([breite(r),-118-(r+1)*dh],[breite(r),-118-r*dh]);
  fl(c,p,'#061514');fl(c,QR,'#051a1a');
- for(let r=0;r<D;r++){const b=breite(r),y=-118-r*dh;ln(c,[[-b,y],[b,y]],rgba(TL,.42),2.4);const n=Math.floor(b*2/21);for(const h of[0,1]){c.beginPath();for(let i=0;i<n;i++){const q=hash(i*3.7+r*31);if((q>.62?1:0)!=h||q<.08)continue;mensch(c,-b+(i+.5)*2*b/n,y-1+.5*Math.sin(t*2.5+q*30),21+3*q)}c.fillStyle=h?AH:rgba(AM,.72);c.fill()}}
+ for(let r=0;r<D;r++){const b=breite(r),y=-118-r*dh;ln(c,[[-b,y],[b,y]],rgba(TL,.42),2.4);const n=Math.floor(b*2/21);for(const h of[0,1]){c.beginPath();for(let i=0;i<n;i++){const q=hash(i*3.7+r*31);if((q>.86?1:0)!=h||q<.08)continue;mensch(c,-b+(i+.5)*2*b/n,y-1+.5*Math.sin(t*2.5+q*30),21+3*q)}c.fillStyle=h?AH:rgba(AM,.30);c.fill()}}
  ln(c,p,rgba(TL,.9),4,1);
  fl(c,[[-52,-524],[-44,-606],[44,-606],[52,-524]],rgba(AM,.4));ln(c,[[-52,-524],[-44,-606],[44,-606],[52,-524]],AM,5,1);
  // Wasser im Rumpf bleibt waagerecht und sammelt sich rechts
@@ -179,7 +179,7 @@ function s6(c,t){const a=L[6]+.15,b=GR[6][N],u=seg(t,a,b),m=Math.min(69,69*(u<1?
  const bl=fe?1+.10*Math.sin(clamp((t-b)/.3)*Math.PI):1;tx(c,uhr(21*60+45+m),cx,cy+62,176*bl,fe?AH:WE,'center');tx(c,fe?'VERLASSEN!':'NOCH KEIN BEFEHL',cx,cy+142,fe?84:50,fe?AM:RT,'center');
  const Z=.66,sx=400,sy=1262;c.save();c.translate(sx,sy);c.scale(Z,Z);c.save();c.translate(330,0);c.scale(1.15,.62);insel5(c,t,.8);c.restore();heck(c,t,w,lerp(.6,1,u));
  // erste Boote: an Seilen von Steuerbord, dann zum Hafen
- for(let i=0;i<3;i++){const s=b+.05+i*.62,v=clamp((t-s)/.6),rad=w*Math.PI/180,ax=205*Math.cos(rad)+118*Math.sin(rad)+30,ay=205*Math.sin(rad)-118*Math.cos(rad)-20;if(t<s-.01){if(i==0)boot(c,ax+36,ay,t,.5);continue}const y=lerp(ay,-6,ss(v)),x=ax+36+(v>=1?(t-s-.6)*(190-i*25)+(1-Math.exp(-(t-s-.6)*3))*60:0);if(v<1){ln(c,[[ax+6,ay-34],[ax+6,y-20]],AM,3);ln(c,[[ax+66,ay-30],[ax+66,y-20]],AM,3)}boot(c,x,y+(v>=1?4*Math.sin(t*4+i):0),t,1)}
+ for(let i=0;i<3;i++){const s=b+.05+i*.8,v=clamp((t-s)/.6),rad=w*Math.PI/180,ax=205*Math.cos(rad)+118*Math.sin(rad)+30,ay=205*Math.sin(rad)-118*Math.cos(rad)-20;if(t<s-.01){if(i==0)boot(c,ax+36,ay,t,.5);continue}const y=lerp(ay,-6,ss(v)),x=ax+36+(v>=1?(t-s-.6)*225+(1-Math.exp(-(t-s-.6)*3))*60:0);if(v<1){ln(c,[[ax+6,ay-34],[ax+6,y-20]],AM,3);ln(c,[[ax+66,ay-30],[ax+66,y-20]],AM,3)}boot(c,x,y+(v>=1?4*Math.sin(t*4+i):0),t,1)}
  c.restore();meer(c,t,sy,1)}
 function boot(c,x,y,t,a){c.save();c.translate(x,y);c.scale(1.25,1.25);x=y=0;c.globalAlpha=a;c.beginPath();for(let i=0;i<5;i++)mensch(c,x-36+i*18,y-12,30);c.fillStyle=AH;c.fill();fl(c,[[x-60,y-18],[x+60,y-18],[x+44,y+14],[x-44,y+14]],'#4a2c0a');ln(c,[[x-60,y-18],[x+60,y-18],[x+44,y+14],[x-44,y+14]],AM,5,1);c.restore()}
 
@@ -193,7 +193,7 @@ function szene(c,t){c.fillStyle=BG;c.fillRect(0,0,W,H);const i=nr(t);c.save();SZ
 // ---------- Roehre: Zeilen, Randabfall, Glas ----------
 const ZEI=(()=>{const c=mk(W,H);for(let y=0;y<H;y+=4){c.fillStyle='rgba(0,8,8,.34)';c.fillRect(0,y,W,1.6)}const g=c.createRadialGradient(540,900,520,540,960,1240);g.addColorStop(0,'rgba(0,6,6,0)');g.addColorStop(1,'rgba(0,4,4,.80)');c.fillStyle=g;c.fillRect(0,0,W,H);c.fillStyle='#010404';c.beginPath();c.rect(0,0,W,H);const r=70,b=14;c.moveTo(b+r,b);c.arcTo(b,b,b,H-b,r);c.arcTo(b,H-b,W-b,H-b,r);c.arcTo(W-b,H-b,W-b,b,r);c.arcTo(W-b,b,b,b,r);c.closePath();c.fill('evenodd');c.strokeStyle='rgba(120,230,215,.20)';c.lineWidth=3;c.beginPath();c.roundRect(b,b,W-2*b,H-2*b,r);c.stroke();const q=c.createLinearGradient(0,0,700,900);q.addColorStop(0,'rgba(190,255,245,.055)');q.addColorStop(.5,'rgba(190,255,245,0)');c.fillStyle=q;c.fillRect(0,0,W,H);return c.canvas})();
 const KORN=(()=>{const c=mk(270,480),d=c.createImageData(270,480);for(let i=0;i<270*480;i++){const v=hash(i*1.31)*255;d.data[i*4]=v*.7;d.data[i*4+1]=d.data[i*4+2]=v;d.data[i*4+3]=13}c.putImageData(d,0,0);return c.canvas})();
-const FARB=[RT,AM,AM,AM,AM,RT,RT];
+const FARB=[RT,...Array(4).fill('#ffae3c'),RT,RT];
 function untertitel(t){const q=UT.find(q=>t>=q[0]&&t<q[2]);if(!q)return;let z=q[1].length<10?132:112;X.font=z+'px F';const b=X.measureText(q[1]).width;if(b>940)z=Math.floor(z*940/b);const f=clamp((t-q[0])/.07);X.font=z+'px F';X.textAlign='center';X.globalAlpha=q[0]<.05?1:.45+.55*f;X.lineJoin='round';X.strokeStyle='#020b0b';X.lineWidth=26;X.strokeText(q[1],540,1494);X.fillStyle=q[3]?FARB[nr(t)]:'#fff';X.fillText(q[1],540,1494);X.globalAlpha=1}
 window.render=t=>{t=Math.min(t,ENDE);const i=nr(t);S.setTransform(1,0,0,1,0,0);szene(S,t);X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;X.globalCompositeOperation='source-over';
  // kurzer Bildfang am Schnitt

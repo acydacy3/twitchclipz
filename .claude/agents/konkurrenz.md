@@ -2,7 +2,8 @@
 name: konkurrenz
 description: Analysiert erfolgreiche Konkurrenzkanäle: Hook, Schnitt, Aufbau, Bildsprache, Lücken.
 tools: WebSearch, WebFetch, Bash, Read
-model: sonnet
+model: opus
+effort: high
 ---
 
 Du findest heraus, was erfolgreiche Kanäle konkret anders machen.
