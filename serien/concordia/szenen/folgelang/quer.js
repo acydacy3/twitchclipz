@@ -1,0 +1,20 @@
+// Breitbild-Ersatz fuer ../serie.js: gleiche Bausteine, andere Rahmung. Je Szene aus plan.js: q=[Zoom,rechts,hoch] (Bildanteile), kam=(t,k)=>[Ort,Ziel,Oeffnung,Rollen], ls=[Groesse,Mitte].
+// Anzeigen der Folgen (fuer Hochformat gesetzt) schweigen hier; plan.js setzt eigene ueber o(t,u,k,A).
+import*as K from'../serie.js?o';export*from'../serie.js?o';
+const{cam,X,W,H}=K,nix=()=>{},P=()=>window.P||{};
+const upm=cam.updateProjectionMatrix.bind(cam);cam.updateProjectionMatrix=()=>{const p=P(),q=p.q||[1.25];if(p.kam){const[a,b,f,r]=p.kam(p.t,p.k,K);cam.position.set(...a);cam.up.set(0,1,0);cam.lookAt(...b);if(r)cam.rotateZ(r);cam.fov=f}cam.zoom=q[0];upm();cam.projectionMatrix.elements[8]-=2*(q[1]||0);cam.projectionMatrix.elements[9]-=2*(q[2]||0);cam.projectionMatrixInverse.copy(cam.projectionMatrix).invert()};
+export const vig=(a=.5)=>{const g=X.createRadialGradient(960,500,430,960,520,1180);g.addColorStop(0,'rgba(0,4,12,0)');g.addColorStop(1,`rgba(0,4,12,${a})`);X.fillStyle=g;X.fillRect(0,0,W,H)};
+export const zeit=nix,feld=nix,zaehl=nix,funk=nix,strom=nix,schild=nix,mass=nix,lab=nix,tx=nix,pan=nix,untertitel=nix;
+export const ringe=(t,p,r=250,a=1)=>{const s=.62*(P().q?.[0]||1.25);X.save();X.translate(p[0],p[1]);X.scale(s,s);K.ringe(t,[0,0],r,a);X.restore()};
+// Technikansicht: die Hochformat-Zeichnung sitzt mittig, Meer und Rahmen gehen ueber die ganze Breite
+const mk=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c.getContext('2d')},M=mk(W,H),M1=mk(480,270),M2=mk(160,90),L0=K.LS,{TL,TD,BG,rgba,ln}=L0;
+const RA=(()=>{const c=mk(W,H);for(let y=0;y<H;y+=4){c.fillStyle='rgba(0,8,8,.34)';c.fillRect(0,y,W,1.6)}const g=c.createRadialGradient(960,520,520,960,540,1240);g.addColorStop(0,'rgba(0,6,6,0)');g.addColorStop(1,'rgba(0,4,4,.8)');c.fillStyle=g;c.fillRect(0,0,W,H);c.fillStyle='#010404';c.beginPath();c.rect(0,0,W,H);c.roundRect(14,14,W-28,H-28,60);c.fill('evenodd');c.strokeStyle='rgba(120,230,215,.2)';c.lineWidth=3;c.beginPath();c.roundRect(14,14,W-28,H-28,60);c.stroke();return c.canvas})();
+const zeige=(t,a,f)=>{if(a<=0)return;const[s,y]=P().ls||[.62,900];M.setTransform(1,0,0,1,0,0);M.globalAlpha=1;M.globalCompositeOperation='source-over';M.fillStyle=BG;M.fillRect(0,0,W,H);M.save();M.translate(960,500);M.scale(s,s);M.translate(-540,-y);f(M,t);M.restore();L0.tx(M,'TECHNIKANSICHT',70,92,38,TL);L0.tx(M,'REKONSTRUKTION',1850,92,32,rgba(TL,.8),'right');
+ M1.drawImage(M.canvas,0,0,480,270);M2.drawImage(M1.canvas,0,0,160,90);M.globalCompositeOperation='lighter';M.globalAlpha=.3;M.drawImage(M1.canvas,0,0,W,H);M.globalAlpha=.4;M.drawImage(M2.canvas,0,0,W,H);M.globalAlpha=1;M.globalCompositeOperation='source-over';M.drawImage(RA,0,0);
+ const e=ss(clamp(a)),b=540*e;X.save();X.beginPath();X.rect(0,540-b,W,2*b);X.clip();X.globalAlpha=.35+.65*e;X.drawImage(M.canvas,0,0);X.restore();X.globalAlpha=1;if(e<1){X.fillStyle=`rgba(150,255,240,${.55*(1-e)})`;X.fillRect(0,537-b,W,6);X.fillRect(0,537+b,W,6)}};
+const meer=(c,t,y,a=1)=>{c.fillStyle=rgba(TD,.13*a);c.fillRect(-2500,y,6000,2500);const p=[];for(let x=-1300;x<=2400;x+=22)p.push([x,y+5*Math.sin(x*.013+t*1.7)+3*Math.sin(x*.031-t*2.3)]);ln(c,p,rgba(TL,.95*a),5);for(let i=0;i<80;i++){const yy=y+34+Math.pow(hash(i+2),.8)*560,x=(hash(i)*3300+t*(12+20*hash(i+4)))%3300-1100,l=30+70*hash(i+8);ln(c,[[x,yy],[x+l,yy]],rgba(TL,.2*a),3)}};
+export const LS={...L0,zeige,meer,sichtf:()=>[-1e4,1e4,-1e4,1e4]};
+// zeig(Planeintrag, Zeit): E = Szenenliste der Folge. Tempo so, dass die Szene in ihren Abschnitt passt (.6 bis 1.5) oder p.v; an = Einstieg als Anteil der Szene
+export function folge(E){const A=E.map(e=>e[0]);window.E=E;window.zeig=(p,t)=>{X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;X.globalCompositeOperation='source-over';X.filter='none';const u=t-p.a,d=p.b-p.a,k=clamp(u/d),neu=p.f=='neu';window.P=p;p.t=t;p.k=k;
+  const s=p.s<0?E.length+p.s:p.s;if(neu)E[s][1](t,u,k,d);else{const a=A[s],e=A[s+1]??ENDE,o=(p.an||0)*(e-a),v=p.v||clamp((e-a-o)/d,.6,1.5),x=a+o+u*v;E[s][1](x,x-a,clamp((x-a)/(e-a)))}
+  X.globalAlpha=1;if(p.o)p.o(t,u,k,{...K,ein:K.blende,d})};document.fonts.load('40px F').then(()=>{window.READY=true})}
