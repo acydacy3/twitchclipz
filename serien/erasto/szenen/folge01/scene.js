@@ -1,5 +1,5 @@
 // Folge 01, Der Ausgang ist weg (Sicht: Erasto). Eine Szene je Skriptzeile, Zeiten nur aus L, GR, UT, ENDE. Bausteine: ../comic/scene.js und ../serie.js
-folge('01',({L,GR,g,UT,ENDE,W})=>{
+folge('01',({L,GR,g,UT,ENDE,wo})=>{
 // 1: Schwanzflosse verschwindet im Schwarzen. Kopf herum: dort schliesst sich das Licht auch
 function z1(t){const w=g(0,2)-.10;
  if(t<w){const u=t/w,weg=nach(t,0,.62),ruck=t>.55?Math.exp(-(t-.55)*7)*Math.sin((t-.55)*30):0;kam(X,540+10*ruck,740,1.06+.05*u,()=>{
