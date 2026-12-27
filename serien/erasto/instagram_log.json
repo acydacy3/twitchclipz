@@ -1,0 +1,41 @@
+{
+ "_hinweis": "Im Wechsel mit Ralston. ganz ist fuer 31.12.2026 17:00 deutscher Zeit vorgesehen (2026-12-31T16:00:00Z). KI-Angabe nicht gesetzt wie bei den Reihen davor, dem Nutzer so berichten.",
+ "instagram": {
+  "01": {
+   "vidiq_upload_id": "269320b3-0c73-41a9-b7a3-1ce1d3fb1656",
+   "post_id": "3d911b2c-f990-4a3a-89df-bcb1850fe85c",
+   "revision": "6d1d63a8",
+   "publication_id": "e4e2cd07-48d8-4a9e-83de-23442958e3c1",
+   "publish_at": "2026-12-29T16:00:00Z",
+   "status": "eingeplant",
+   "stimme": 3
+  },
+  "02": {
+   "vidiq_upload_id": "ebe277ab-bdf0-4a46-a537-8cd6d5c8182c",
+   "post_id": "bec5eb26-a73a-4609-9cea-dca92b049fdb",
+   "revision": "8e43ca96",
+   "publication_id": "7e0fa75d-d67f-4350-aae8-2296ccc5426e",
+   "publish_at": "2026-12-29T20:00:00Z",
+   "status": "eingeplant",
+   "stimme": 3
+  },
+  "03": {
+   "vidiq_upload_id": "38e72549-0fe1-4016-8533-ed8b90bb7b6f",
+   "post_id": "8d6d3e15-b0e7-4d26-b0fd-ec38ee52468d",
+   "revision": "de290e37",
+   "publication_id": "6ff8677a-3ff6-4188-a3c3-821fb1ba6100",
+   "publish_at": "2026-12-30T16:00:00Z",
+   "status": "eingeplant",
+   "stimme": 3
+  },
+  "04": {
+   "vidiq_upload_id": "33134340-0760-4abc-aa02-2ea69bfa1e50",
+   "post_id": "2f15dea7-1e06-4e24-a0ee-ace657f519d9",
+   "revision": "866989eb",
+   "publication_id": "c6dd6b44-04fd-43e4-837b-55f9e1fe20b6",
+   "publish_at": "2026-12-30T20:00:00Z",
+   "status": "eingeplant",
+   "stimme": 3
+  }
+ }
+}
