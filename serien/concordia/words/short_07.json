@@ -1,0 +1,896 @@
+[
+ {
+  "word": "Neunzehn",
+  "start": 0.0,
+  "end": 0.46,
+  "eos": false
+ },
+ {
+  "word": "Stunden",
+  "start": 0.46,
+  "end": 0.96,
+  "eos": false
+ },
+ {
+  "word": "um",
+  "start": 1.16,
+  "end": 1.26,
+  "eos": false
+ },
+ {
+  "word": "ein",
+  "start": 1.26,
+  "end": 1.5,
+  "eos": false
+ },
+ {
+  "word": "Schiff",
+  "start": 1.5,
+  "end": 1.82,
+  "eos": false
+ },
+ {
+  "word": "aufzustellen",
+  "start": 1.82,
+  "end": 2.46,
+  "eos": true
+ },
+ {
+  "word": "Seit",
+  "start": 3.01,
+  "end": 3.2,
+  "eos": false
+ },
+ {
+  "word": "zwanzig",
+  "start": 3.2,
+  "end": 3.66,
+  "eos": false
+ },
+ {
+  "word": "Monaten",
+  "start": 3.66,
+  "end": 4.04,
+  "eos": false
+ },
+ {
+  "word": "liegt",
+  "start": 4.04,
+  "end": 4.44,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 4.44,
+  "end": 4.64,
+  "eos": false
+ },
+ {
+  "word": "Costa",
+  "start": 4.64,
+  "end": 4.94,
+  "eos": false
+ },
+ {
+  "word": "Concordia",
+  "start": 4.94,
+  "end": 5.64,
+  "eos": false
+ },
+ {
+  "word": "vor",
+  "start": 5.64,
+  "end": 5.82,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 5.82,
+  "end": 5.94,
+  "eos": false
+ },
+ {
+  "word": "Insel",
+  "start": 5.94,
+  "end": 6.2,
+  "eos": false
+ },
+ {
+  "word": "Giglio",
+  "start": 6.2,
+  "end": 6.68,
+  "eos": false
+ },
+ {
+  "word": "auf",
+  "start": 6.68,
+  "end": 6.94,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 6.94,
+  "end": 7.06,
+  "eos": false
+ },
+ {
+  "word": "Seite",
+  "start": 7.06,
+  "end": 7.34,
+  "eos": true
+ },
+ {
+  "word": "Sie",
+  "start": 7.8,
+  "end": 7.9,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 7.9,
+  "end": 8.1,
+  "eos": false
+ },
+ {
+  "word": "fast",
+  "start": 8.1,
+  "end": 8.3,
+  "eos": false
+ },
+ {
+  "word": "dreihundert",
+  "start": 8.3,
+  "end": 8.7,
+  "eos": false
+ },
+ {
+  "word": "Meter",
+  "start": 8.7,
+  "end": 9.06,
+  "eos": false
+ },
+ {
+  "word": "lang",
+  "start": 9.06,
+  "end": 9.38,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 9.8,
+  "end": 9.88,
+  "eos": false
+ },
+ {
+  "word": "niemand",
+  "start": 9.88,
+  "end": 10.18,
+  "eos": false
+ },
+ {
+  "word": "weiß",
+  "start": 10.18,
+  "end": 10.54,
+  "eos": false
+ },
+ {
+  "word": "ob",
+  "start": 10.74,
+  "end": 10.84,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 10.84,
+  "end": 10.96,
+  "eos": false
+ },
+ {
+  "word": "beim",
+  "start": 10.96,
+  "end": 11.1,
+  "eos": false
+ },
+ {
+  "word": "Aufrichten",
+  "start": 11.1,
+  "end": 11.58,
+  "eos": false
+ },
+ {
+  "word": "zerbricht",
+  "start": 11.58,
+  "end": 12.02,
+  "eos": true
+ },
+ {
+  "word": "Rund",
+  "start": 12.57,
+  "end": 12.8,
+  "eos": false
+ },
+ {
+  "word": "fünfhundert",
+  "start": 12.8,
+  "end": 13.16,
+  "eos": false
+ },
+ {
+  "word": "Menschen",
+  "start": 13.16,
+  "end": 13.6,
+  "eos": false
+ },
+ {
+  "word": "haben",
+  "start": 13.6,
+  "end": 13.88,
+  "eos": false
+ },
+ {
+  "word": "diesen",
+  "start": 13.88,
+  "end": 14.12,
+  "eos": false
+ },
+ {
+  "word": "Tag",
+  "start": 14.12,
+  "end": 14.36,
+  "eos": false
+ },
+ {
+  "word": "vorbereitet",
+  "start": 14.36,
+  "end": 14.98,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 15.46,
+  "end": 15.56,
+  "eos": false
+ },
+ {
+  "word": "Nick",
+  "start": 15.56,
+  "end": 15.82,
+  "eos": false
+ },
+ {
+  "word": "Sloane",
+  "start": 15.82,
+  "end": 16.26,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 16.4,
+  "end": 16.42,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 16.42,
+  "end": 16.56,
+  "eos": false
+ },
+ {
+  "word": "Bergung",
+  "start": 16.56,
+  "end": 16.9,
+  "eos": false
+ },
+ {
+  "word": "leitet",
+  "start": 16.9,
+  "end": 17.26,
+  "eos": false
+ },
+ {
+  "word": "sagt",
+  "start": 17.7,
+  "end": 17.88,
+  "eos": false
+ },
+ {
+  "word": "offen",
+  "start": 17.88,
+  "end": 18.16,
+  "eos": false
+ },
+ {
+  "word": "dass",
+  "start": 18.32,
+  "end": 18.4,
+  "eos": false
+ },
+ {
+  "word": "es",
+  "start": 18.4,
+  "end": 18.56,
+  "eos": false
+ },
+ {
+  "word": "nur",
+  "start": 18.56,
+  "end": 18.72,
+  "eos": false
+ },
+ {
+  "word": "diese",
+  "start": 18.72,
+  "end": 19.0,
+  "eos": false
+ },
+ {
+  "word": "eine",
+  "start": 19.0,
+  "end": 19.26,
+  "eos": false
+ },
+ {
+  "word": "Chance",
+  "start": 19.26,
+  "end": 19.52,
+  "eos": false
+ },
+ {
+  "word": "gibt",
+  "start": 19.52,
+  "end": 19.76,
+  "eos": true
+ },
+ {
+  "word": "Dann",
+  "start": 20.31,
+  "end": 20.54,
+  "eos": false
+ },
+ {
+  "word": "ziehen",
+  "start": 20.54,
+  "end": 20.8,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 20.8,
+  "end": 20.98,
+  "eos": false
+ },
+ {
+  "word": "Stahlseile",
+  "start": 20.98,
+  "end": 21.52,
+  "eos": false
+ },
+ {
+  "word": "an",
+  "start": 21.52,
+  "end": 21.76,
+  "eos": false
+ },
+ {
+  "word": "so",
+  "start": 22.08,
+  "end": 22.22,
+  "eos": false
+ },
+ {
+  "word": "langsam",
+  "start": 22.22,
+  "end": 22.52,
+  "eos": false
+ },
+ {
+  "word": "dass",
+  "start": 22.74,
+  "end": 22.84,
+  "eos": false
+ },
+ {
+  "word": "man",
+  "start": 22.84,
+  "end": 23.0,
+  "eos": false
+ },
+ {
+  "word": "beim",
+  "start": 23.0,
+  "end": 23.14,
+  "eos": false
+ },
+ {
+  "word": "Zusehen",
+  "start": 23.14,
+  "end": 23.64,
+  "eos": false
+ },
+ {
+  "word": "kaum",
+  "start": 23.64,
+  "end": 23.88,
+  "eos": false
+ },
+ {
+  "word": "eine",
+  "start": 23.88,
+  "end": 24.16,
+  "eos": false
+ },
+ {
+  "word": "Bewegung",
+  "start": 24.16,
+  "end": 24.6,
+  "eos": false
+ },
+ {
+  "word": "erkennt",
+  "start": 24.6,
+  "end": 24.96,
+  "eos": true
+ },
+ {
+  "word": "Nur",
+  "start": 25.49,
+  "end": 25.64,
+  "eos": false
+ },
+ {
+  "word": "ein",
+  "start": 25.64,
+  "end": 25.86,
+  "eos": false
+ },
+ {
+  "word": "brauner",
+  "start": 25.86,
+  "end": 26.24,
+  "eos": false
+ },
+ {
+  "word": "Streifen",
+  "start": 26.24,
+  "end": 26.62,
+  "eos": false
+ },
+ {
+  "word": "am",
+  "start": 26.62,
+  "end": 26.76,
+  "eos": false
+ },
+ {
+  "word": "Rumpf",
+  "start": 26.76,
+  "end": 27.1,
+  "eos": false
+ },
+ {
+  "word": "wird",
+  "start": 27.1,
+  "end": 27.2,
+  "eos": false
+ },
+ {
+  "word": "breiter",
+  "start": 27.2,
+  "end": 27.62,
+  "eos": false
+ },
+ {
+  "word": "dort",
+  "start": 28.01,
+  "end": 28.22,
+  "eos": false
+ },
+ {
+  "word": "wo",
+  "start": 28.36,
+  "end": 28.42,
+  "eos": false
+ },
+ {
+  "word": "das",
+  "start": 28.42,
+  "end": 28.6,
+  "eos": false
+ },
+ {
+  "word": "Schiff",
+  "start": 28.6,
+  "end": 28.82,
+  "eos": false
+ },
+ {
+  "word": "im",
+  "start": 28.82,
+  "end": 28.96,
+  "eos": false
+ },
+ {
+  "word": "Wasser",
+  "start": 28.96,
+  "end": 29.14,
+  "eos": false
+ },
+ {
+  "word": "lag",
+  "start": 29.14,
+  "end": 29.44,
+  "eos": true
+ },
+ {
+  "word": "Geplant",
+  "start": 29.87,
+  "end": 30.26,
+  "eos": false
+ },
+ {
+  "word": "sind",
+  "start": 30.26,
+  "end": 30.46,
+  "eos": false
+ },
+ {
+  "word": "zehn",
+  "start": 30.46,
+  "end": 30.72,
+  "eos": false
+ },
+ {
+  "word": "bis",
+  "start": 30.72,
+  "end": 30.88,
+  "eos": false
+ },
+ {
+  "word": "zwölf",
+  "start": 30.88,
+  "end": 31.24,
+  "eos": false
+ },
+ {
+  "word": "Stunden",
+  "start": 31.24,
+  "end": 31.52,
+  "eos": false
+ },
+ {
+  "word": "doch",
+  "start": 31.99,
+  "end": 32.08,
+  "eos": false
+ },
+ {
+  "word": "es",
+  "start": 32.08,
+  "end": 32.24,
+  "eos": false
+ },
+ {
+  "word": "wird",
+  "start": 32.24,
+  "end": 32.38,
+  "eos": false
+ },
+ {
+  "word": "Nacht",
+  "start": 32.38,
+  "end": 32.64,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 32.98,
+  "end": 33.06,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 33.06,
+  "end": 33.16,
+  "eos": false
+ },
+ {
+  "word": "sind",
+  "start": 33.16,
+  "end": 33.32,
+  "eos": false
+ },
+ {
+  "word": "noch",
+  "start": 33.32,
+  "end": 33.48,
+  "eos": false
+ },
+ {
+  "word": "nicht",
+  "start": 33.48,
+  "end": 33.64,
+  "eos": false
+ },
+ {
+  "word": "fertig",
+  "start": 33.64,
+  "end": 33.94,
+  "eos": true
+ },
+ {
+  "word": "Gegen",
+  "start": 34.76,
+  "end": 34.92,
+  "eos": false
+ },
+ {
+  "word": "vier",
+  "start": 34.92,
+  "end": 35.26,
+  "eos": false
+ },
+ {
+  "word": "Uhr",
+  "start": 35.26,
+  "end": 35.42,
+  "eos": false
+ },
+ {
+  "word": "morgens",
+  "start": 35.42,
+  "end": 35.84,
+  "eos": false
+ },
+ {
+  "word": "steht",
+  "start": 35.84,
+  "end": 36.06,
+  "eos": false
+ },
+ {
+  "word": "das",
+  "start": 36.06,
+  "end": 36.24,
+  "eos": false
+ },
+ {
+  "word": "Schiff",
+  "start": 36.24,
+  "end": 36.48,
+  "eos": true
+ },
+ {
+  "word": "Zwei",
+  "start": 37.19,
+  "end": 37.36,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 37.36,
+  "end": 37.56,
+  "eos": false
+ },
+ {
+  "word": "zweiunddreißig",
+  "start": 37.56,
+  "end": 38.16,
+  "eos": false
+ },
+ {
+  "word": "Toten",
+  "start": 38.16,
+  "end": 38.78,
+  "eos": false
+ },
+ {
+  "word": "werden",
+  "start": 38.78,
+  "end": 38.98,
+  "eos": false
+ },
+ {
+  "word": "da",
+  "start": 38.98,
+  "end": 39.22,
+  "eos": false
+ },
+ {
+  "word": "noch",
+  "start": 39.22,
+  "end": 39.36,
+  "eos": false
+ },
+ {
+  "word": "vermisst",
+  "start": 39.36,
+  "end": 39.8,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 40.31,
+  "end": 40.38,
+  "eos": false
+ },
+ {
+  "word": "erst",
+  "start": 40.38,
+  "end": 40.56,
+  "eos": false
+ },
+ {
+  "word": "jetzt",
+  "start": 40.56,
+  "end": 40.9,
+  "eos": false
+ },
+ {
+  "word": "kann",
+  "start": 40.9,
+  "end": 41.12,
+  "eos": false
+ },
+ {
+  "word": "man",
+  "start": 41.12,
+  "end": 41.26,
+  "eos": false
+ },
+ {
+  "word": "im",
+  "start": 41.26,
+  "end": 41.4,
+  "eos": false
+ },
+ {
+  "word": "Inneren",
+  "start": 41.4,
+  "end": 41.84,
+  "eos": false
+ },
+ {
+  "word": "wieder",
+  "start": 41.84,
+  "end": 42.0,
+  "eos": false
+ },
+ {
+  "word": "nach",
+  "start": 42.0,
+  "end": 42.2,
+  "eos": false
+ },
+ {
+  "word": "ihnen",
+  "start": 42.2,
+  "end": 42.38,
+  "eos": false
+ },
+ {
+  "word": "suchen",
+  "start": 42.38,
+  "end": 42.7,
+  "eos": true
+ },
+ {
+  "word": "Im",
+  "start": 43.33,
+  "end": 43.4,
+  "eos": false
+ },
+ {
+  "word": "Sommer",
+  "start": 43.4,
+  "end": 43.66,
+  "eos": false
+ },
+ {
+  "word": "darauf",
+  "start": 43.66,
+  "end": 44.0,
+  "eos": false
+ },
+ {
+  "word": "wird",
+  "start": 44.0,
+  "end": 44.2,
+  "eos": false
+ },
+ {
+  "word": "das",
+  "start": 44.2,
+  "end": 44.36,
+  "eos": false
+ },
+ {
+  "word": "Wrack",
+  "start": 44.36,
+  "end": 44.66,
+  "eos": false
+ },
+ {
+  "word": "weggeschleppt",
+  "start": 44.66,
+  "end": 45.28,
+  "eos": true
+ },
+ {
+  "word": "Am",
+  "start": 45.82,
+  "end": 45.92,
+  "eos": false
+ },
+ {
+  "word": "Hafen",
+  "start": 45.92,
+  "end": 46.28,
+  "eos": false
+ },
+ {
+  "word": "von",
+  "start": 46.28,
+  "end": 46.42,
+  "eos": false
+ },
+ {
+  "word": "Giglio",
+  "start": 46.42,
+  "end": 46.88,
+  "eos": false
+ },
+ {
+  "word": "erinnert",
+  "start": 46.88,
+  "end": 47.3,
+  "eos": false
+ },
+ {
+  "word": "eine",
+  "start": 47.3,
+  "end": 47.46,
+  "eos": false
+ },
+ {
+  "word": "Tafel",
+  "start": 47.46,
+  "end": 47.94,
+  "eos": false
+ },
+ {
+  "word": "an",
+  "start": 47.94,
+  "end": 48.06,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 48.06,
+  "end": 48.16,
+  "eos": false
+ },
+ {
+  "word": "Menschen",
+  "start": 48.16,
+  "end": 48.48,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 48.58,
+  "end": 48.72,
+  "eos": false
+ },
+ {
+  "word": "nicht",
+  "start": 48.72,
+  "end": 48.88,
+  "eos": false
+ },
+ {
+  "word": "zurückkamen",
+  "start": 48.88,
+  "end": 49.48,
+  "eos": true
+ }
+]

@@ -1,0 +1,806 @@
+[
+ {
+  "word": "Alle",
+  "start": 0.0,
+  "end": 0.26,
+  "eos": false
+ },
+ {
+  "word": "wollen",
+  "start": 0.26,
+  "end": 0.5,
+  "eos": false
+ },
+ {
+  "word": "runter",
+  "start": 0.5,
+  "end": 0.96,
+  "eos": true
+ },
+ {
+  "word": "Einer",
+  "start": 1.63,
+  "end": 1.9,
+  "eos": false
+ },
+ {
+  "word": "steigt",
+  "start": 1.9,
+  "end": 2.26,
+  "eos": false
+ },
+ {
+  "word": "hinauf",
+  "start": 2.26,
+  "end": 2.6,
+  "eos": true
+ },
+ {
+  "word": "Mario",
+  "start": 3.22,
+  "end": 3.6,
+  "eos": false
+ },
+ {
+  "word": "Pellegrini",
+  "start": 3.6,
+  "end": 4.22,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 4.22,
+  "end": 4.5,
+  "eos": false
+ },
+ {
+  "word": "Vizebürgermeister",
+  "start": 4.5,
+  "end": 5.38,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 5.38,
+  "end": 5.52,
+  "eos": false
+ },
+ {
+  "word": "kleinen",
+  "start": 5.52,
+  "end": 5.8,
+  "eos": false
+ },
+ {
+  "word": "Insel",
+  "start": 5.8,
+  "end": 6.22,
+  "eos": false
+ },
+ {
+  "word": "Giglio",
+  "start": 6.22,
+  "end": 6.66,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 7.13,
+  "end": 7.22,
+  "eos": false
+ },
+ {
+  "word": "vor",
+  "start": 7.22,
+  "end": 7.38,
+  "eos": false
+ },
+ {
+  "word": "seinem",
+  "start": 7.38,
+  "end": 7.62,
+  "eos": false
+ },
+ {
+  "word": "Hafen",
+  "start": 7.62,
+  "end": 8.08,
+  "eos": false
+ },
+ {
+  "word": "liegt",
+  "start": 8.08,
+  "end": 8.26,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 8.26,
+  "end": 8.44,
+  "eos": false
+ },
+ {
+  "word": "dieser",
+  "start": 8.44,
+  "end": 8.64,
+  "eos": false
+ },
+ {
+  "word": "Nacht",
+  "start": 8.64,
+  "end": 8.88,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 8.88,
+  "end": 9.06,
+  "eos": false
+ },
+ {
+  "word": "Costa",
+  "start": 9.06,
+  "end": 9.26,
+  "eos": false
+ },
+ {
+  "word": "Concordia",
+  "start": 9.26,
+  "end": 9.86,
+  "eos": false
+ },
+ {
+  "word": "auf",
+  "start": 9.86,
+  "end": 10.04,
+  "eos": false
+ },
+ {
+  "word": "Grund",
+  "start": 10.04,
+  "end": 10.3,
+  "eos": true
+ },
+ {
+  "word": "Rettungsboote",
+  "start": 10.8,
+  "end": 11.36,
+  "eos": false
+ },
+ {
+  "word": "bringen",
+  "start": 11.36,
+  "end": 11.58,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 11.58,
+  "end": 11.76,
+  "eos": false
+ },
+ {
+  "word": "Menschen",
+  "start": 11.76,
+  "end": 12.0,
+  "eos": false
+ },
+ {
+  "word": "an",
+  "start": 12.0,
+  "end": 12.22,
+  "eos": false
+ },
+ {
+  "word": "Land",
+  "start": 12.22,
+  "end": 12.46,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 12.83,
+  "end": 12.9,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 12.9,
+  "end": 13.08,
+  "eos": false
+ },
+ {
+  "word": "eines",
+  "start": 13.08,
+  "end": 13.4,
+  "eos": false
+ },
+ {
+  "word": "das",
+  "start": 13.4,
+  "end": 13.64,
+  "eos": false
+ },
+ {
+  "word": "zurückfährt",
+  "start": 13.64,
+  "end": 14.26,
+  "eos": false
+ },
+ {
+  "word": "steigt",
+  "start": 14.54,
+  "end": 14.82,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 14.82,
+  "end": 14.94,
+  "eos": false
+ },
+ {
+  "word": "ein",
+  "start": 14.94,
+  "end": 15.2,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 15.72,
+  "end": 15.82,
+  "eos": false
+ },
+ {
+  "word": "will",
+  "start": 15.82,
+  "end": 15.96,
+  "eos": false
+ },
+ {
+  "word": "nur",
+  "start": 15.96,
+  "end": 16.14,
+  "eos": false
+ },
+ {
+  "word": "nachsehen",
+  "start": 16.14,
+  "end": 16.68,
+  "eos": false
+ },
+ {
+  "word": "wer",
+  "start": 16.68,
+  "end": 16.96,
+  "eos": false
+ },
+ {
+  "word": "noch",
+  "start": 16.96,
+  "end": 17.12,
+  "eos": false
+ },
+ {
+  "word": "an",
+  "start": 17.12,
+  "end": 17.3,
+  "eos": false
+ },
+ {
+  "word": "Bord",
+  "start": 17.3,
+  "end": 17.5,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 17.5,
+  "end": 17.82,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 18.35,
+  "end": 18.42,
+  "eos": false
+ },
+ {
+  "word": "klettert",
+  "start": 18.42,
+  "end": 18.88,
+  "eos": false
+ },
+ {
+  "word": "über",
+  "start": 18.88,
+  "end": 19.0,
+  "eos": false
+ },
+ {
+  "word": "eine",
+  "start": 19.0,
+  "end": 19.22,
+  "eos": false
+ },
+ {
+  "word": "Strickleiter",
+  "start": 19.22,
+  "end": 19.78,
+  "eos": false
+ },
+ {
+  "word": "hinauf",
+  "start": 19.78,
+  "end": 20.21,
+  "eos": true
+ },
+ {
+  "word": "Dann",
+  "start": 20.76,
+  "end": 20.92,
+  "eos": false
+ },
+ {
+  "word": "kippt",
+  "start": 20.92,
+  "end": 21.26,
+  "eos": false
+ },
+ {
+  "word": "das",
+  "start": 21.26,
+  "end": 21.4,
+  "eos": false
+ },
+ {
+  "word": "Schiff",
+  "start": 21.4,
+  "end": 21.64,
+  "eos": false
+ },
+ {
+  "word": "weiter",
+  "start": 21.64,
+  "end": 22.02,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 22.6,
+  "end": 22.7,
+  "eos": false
+ },
+ {
+  "word": "bindet",
+  "start": 22.7,
+  "end": 23.04,
+  "eos": false
+ },
+ {
+  "word": "seinen",
+  "start": 23.04,
+  "end": 23.24,
+  "eos": false
+ },
+ {
+  "word": "Arm",
+  "start": 23.24,
+  "end": 23.62,
+  "eos": false
+ },
+ {
+  "word": "an",
+  "start": 23.62,
+  "end": 23.78,
+  "eos": false
+ },
+ {
+  "word": "einem",
+  "start": 23.78,
+  "end": 24.0,
+  "eos": false
+ },
+ {
+  "word": "Seil",
+  "start": 24.0,
+  "end": 24.32,
+  "eos": false
+ },
+ {
+  "word": "fest",
+  "start": 24.32,
+  "end": 24.54,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 25.02,
+  "end": 25.1,
+  "eos": false
+ },
+ {
+  "word": "wartet",
+  "start": 25.1,
+  "end": 25.42,
+  "eos": false
+ },
+ {
+  "word": "auf",
+  "start": 25.42,
+  "end": 25.64,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 25.64,
+  "end": 25.76,
+  "eos": false
+ },
+ {
+  "word": "große",
+  "start": 25.76,
+  "end": 26.06,
+  "eos": false
+ },
+ {
+  "word": "Welle",
+  "start": 26.06,
+  "end": 26.5,
+  "eos": true
+ },
+ {
+  "word": "Doch",
+  "start": 27.23,
+  "end": 27.32,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 27.32,
+  "end": 27.5,
+  "eos": false
+ },
+ {
+  "word": "kommt",
+  "start": 27.5,
+  "end": 27.74,
+  "eos": false
+ },
+ {
+  "word": "nicht",
+  "start": 27.74,
+  "end": 28.04,
+  "eos": false
+ },
+ {
+  "word": "das",
+  "start": 28.53,
+  "end": 28.64,
+  "eos": false
+ },
+ {
+  "word": "Schiff",
+  "start": 28.64,
+  "end": 28.92,
+  "eos": false
+ },
+ {
+  "word": "bleibt",
+  "start": 28.92,
+  "end": 29.16,
+  "eos": false
+ },
+ {
+  "word": "auf",
+  "start": 29.16,
+  "end": 29.36,
+  "eos": false
+ },
+ {
+  "word": "den",
+  "start": 29.36,
+  "end": 29.5,
+  "eos": false
+ },
+ {
+  "word": "Felsen",
+  "start": 29.5,
+  "end": 29.94,
+  "eos": false
+ },
+ {
+  "word": "liegen",
+  "start": 29.94,
+  "end": 30.16,
+  "eos": true
+ },
+ {
+  "word": "Aus",
+  "start": 30.7,
+  "end": 30.86,
+  "eos": false
+ },
+ {
+  "word": "den",
+  "start": 30.86,
+  "end": 31.06,
+  "eos": false
+ },
+ {
+  "word": "Gängen",
+  "start": 31.06,
+  "end": 31.36,
+  "eos": false
+ },
+ {
+  "word": "sind",
+  "start": 31.36,
+  "end": 31.62,
+  "eos": false
+ },
+ {
+  "word": "jetzt",
+  "start": 31.62,
+  "end": 31.9,
+  "eos": false
+ },
+ {
+  "word": "Schächte",
+  "start": 31.9,
+  "end": 32.32,
+  "eos": false
+ },
+ {
+  "word": "geworden",
+  "start": 32.32,
+  "end": 32.64,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 33.14,
+  "end": 33.22,
+  "eos": false
+ },
+ {
+  "word": "mit",
+  "start": 33.22,
+  "end": 33.4,
+  "eos": false
+ },
+ {
+  "word": "anderen",
+  "start": 33.4,
+  "end": 33.7,
+  "eos": false
+ },
+ {
+  "word": "Helfern",
+  "start": 33.7,
+  "end": 34.18,
+  "eos": false
+ },
+ {
+  "word": "zieht",
+  "start": 34.18,
+  "end": 34.52,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 34.52,
+  "end": 34.6,
+  "eos": false
+ },
+ {
+  "word": "Menschen",
+  "start": 34.6,
+  "end": 34.88,
+  "eos": false
+ },
+ {
+  "word": "an",
+  "start": 34.88,
+  "end": 35.14,
+  "eos": false
+ },
+ {
+  "word": "einem",
+  "start": 35.14,
+  "end": 35.38,
+  "eos": false
+ },
+ {
+  "word": "Seil",
+  "start": 35.38,
+  "end": 35.7,
+  "eos": false
+ },
+ {
+  "word": "heraus",
+  "start": 35.7,
+  "end": 36.02,
+  "eos": true
+ },
+ {
+  "word": "Im",
+  "start": 36.58,
+  "end": 36.7,
+  "eos": false
+ },
+ {
+  "word": "Hafen",
+  "start": 36.7,
+  "end": 37.12,
+  "eos": false
+ },
+ {
+  "word": "öffnet",
+  "start": 37.12,
+  "end": 37.42,
+  "eos": false
+ },
+ {
+  "word": "zur",
+  "start": 37.42,
+  "end": 37.62,
+  "eos": false
+ },
+ {
+  "word": "selben",
+  "start": 37.62,
+  "end": 37.96,
+  "eos": false
+ },
+ {
+  "word": "Zeit",
+  "start": 37.96,
+  "end": 38.18,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 38.18,
+  "end": 38.36,
+  "eos": false
+ },
+ {
+  "word": "Pfarrer",
+  "start": 38.36,
+  "end": 38.74,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 38.74,
+  "end": 38.84,
+  "eos": false
+ },
+ {
+  "word": "Kirche",
+  "start": 38.84,
+  "end": 39.24,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 39.24,
+  "end": 39.4,
+  "eos": false
+ },
+ {
+  "word": "verteilt",
+  "start": 39.4,
+  "end": 39.82,
+  "eos": false
+ },
+ {
+  "word": "Decken",
+  "start": 39.82,
+  "end": 40.16,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 40.56,
+  "end": 40.64,
+  "eos": false
+ },
+ {
+  "word": "sogar",
+  "start": 40.64,
+  "end": 40.9,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 40.9,
+  "end": 41.08,
+  "eos": false
+ },
+ {
+  "word": "Altartücher",
+  "start": 41.08,
+  "end": 41.76,
+  "eos": false
+ },
+ {
+  "word": "an",
+  "start": 41.76,
+  "end": 41.98,
+  "eos": false
+ },
+ {
+  "word": "alle",
+  "start": 41.98,
+  "end": 42.26,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 42.44,
+  "end": 42.52,
+  "eos": false
+ },
+ {
+  "word": "frieren",
+  "start": 42.52,
+  "end": 42.9,
+  "eos": true
+ },
+ {
+  "word": "Pellegrini",
+  "start": 43.46,
+  "end": 44.02,
+  "eos": false
+ },
+ {
+  "word": "wollte",
+  "start": 44.02,
+  "end": 44.28,
+  "eos": false
+ },
+ {
+  "word": "nur",
+  "start": 44.28,
+  "end": 44.56,
+  "eos": false
+ },
+ {
+  "word": "nachsehen",
+  "start": 44.56,
+  "end": 45.1,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 45.78,
+  "end": 45.86,
+  "eos": false
+ },
+ {
+  "word": "blieb",
+  "start": 45.86,
+  "end": 46.16,
+  "eos": false
+ },
+ {
+  "word": "bis",
+  "start": 46.16,
+  "end": 46.28,
+  "eos": false
+ },
+ {
+  "word": "zum",
+  "start": 46.28,
+  "end": 46.5,
+  "eos": false
+ },
+ {
+  "word": "Morgen",
+  "start": 46.5,
+  "end": 46.78,
+  "eos": true
+ }
+]

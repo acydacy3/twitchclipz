@@ -1,0 +1,836 @@
+[
+ {
+  "word": "Das",
+  "start": 0.0,
+  "end": 0.18,
+  "eos": false
+ },
+ {
+  "word": "Schiff",
+  "start": 0.18,
+  "end": 0.46,
+  "eos": false
+ },
+ {
+  "word": "fährt",
+  "start": 0.46,
+  "end": 0.7,
+  "eos": false
+ },
+ {
+  "word": "viel",
+  "start": 0.7,
+  "end": 0.98,
+  "eos": false
+ },
+ {
+  "word": "zu",
+  "start": 0.98,
+  "end": 1.2,
+  "eos": false
+ },
+ {
+  "word": "nah",
+  "start": 1.2,
+  "end": 1.42,
+  "eos": false
+ },
+ {
+  "word": "ans",
+  "start": 1.42,
+  "end": 1.66,
+  "eos": false
+ },
+ {
+  "word": "Land",
+  "start": 1.66,
+  "end": 1.88,
+  "eos": true
+ },
+ {
+  "word": "Es",
+  "start": 2.45,
+  "end": 2.54,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 2.54,
+  "end": 2.7,
+  "eos": false
+ },
+ {
+  "word": "ein",
+  "start": 2.7,
+  "end": 2.86,
+  "eos": false
+ },
+ {
+  "word": "Abend",
+  "start": 2.86,
+  "end": 3.14,
+  "eos": false
+ },
+ {
+  "word": "im",
+  "start": 3.14,
+  "end": 3.34,
+  "eos": false
+ },
+ {
+  "word": "Januar",
+  "start": 3.34,
+  "end": 3.7,
+  "eos": false
+ },
+ {
+  "word": "zweitausendzwölf",
+  "start": 3.7,
+  "end": 4.48,
+  "eos": true
+ },
+ {
+  "word": "Auf",
+  "start": 5.47,
+  "end": 5.56,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 5.56,
+  "end": 5.68,
+  "eos": false
+ },
+ {
+  "word": "Costa",
+  "start": 5.68,
+  "end": 5.94,
+  "eos": false
+ },
+ {
+  "word": "Concordia",
+  "start": 5.94,
+  "end": 6.56,
+  "eos": false
+ },
+ {
+  "word": "sind",
+  "start": 6.56,
+  "end": 6.72,
+  "eos": false
+ },
+ {
+  "word": "über",
+  "start": 6.72,
+  "end": 6.94,
+  "eos": false
+ },
+ {
+  "word": "viertausend",
+  "start": 6.94,
+  "end": 7.48,
+  "eos": false
+ },
+ {
+  "word": "Menschen",
+  "start": 7.48,
+  "end": 7.84,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 8.44,
+  "end": 8.52,
+  "eos": false
+ },
+ {
+  "word": "vor",
+  "start": 8.52,
+  "end": 8.8,
+  "eos": false
+ },
+ {
+  "word": "ihnen",
+  "start": 8.8,
+  "end": 8.98,
+  "eos": false
+ },
+ {
+  "word": "liegt",
+  "start": 8.98,
+  "end": 9.24,
+  "eos": false
+ },
+ {
+  "word": "im",
+  "start": 9.24,
+  "end": 9.38,
+  "eos": false
+ },
+ {
+  "word": "Dunkeln",
+  "start": 9.38,
+  "end": 9.72,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 9.72,
+  "end": 9.88,
+  "eos": false
+ },
+ {
+  "word": "kleine",
+  "start": 9.88,
+  "end": 10.1,
+  "eos": false
+ },
+ {
+  "word": "Insel",
+  "start": 10.1,
+  "end": 10.46,
+  "eos": false
+ },
+ {
+  "word": "Giglio",
+  "start": 10.46,
+  "end": 10.88,
+  "eos": true
+ },
+ {
+  "word": "Der",
+  "start": 11.4,
+  "end": 11.48,
+  "eos": false
+ },
+ {
+  "word": "Kapitän",
+  "start": 11.48,
+  "end": 11.96,
+  "eos": false
+ },
+ {
+  "word": "will",
+  "start": 11.96,
+  "end": 12.14,
+  "eos": false
+ },
+ {
+  "word": "dicht",
+  "start": 12.14,
+  "end": 12.36,
+  "eos": false
+ },
+ {
+  "word": "an",
+  "start": 12.36,
+  "end": 12.58,
+  "eos": false
+ },
+ {
+  "word": "ihr",
+  "start": 12.58,
+  "end": 12.68,
+  "eos": false
+ },
+ {
+  "word": "vorbeifahren",
+  "start": 12.68,
+  "end": 13.36,
+  "eos": false
+ },
+ {
+  "word": "als",
+  "start": 13.36,
+  "end": 13.64,
+  "eos": false
+ },
+ {
+  "word": "Gruß",
+  "start": 13.64,
+  "end": 14.04,
+  "eos": false
+ },
+ {
+  "word": "an",
+  "start": 14.04,
+  "end": 14.16,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 14.16,
+  "end": 14.26,
+  "eos": false
+ },
+ {
+  "word": "Insel",
+  "start": 14.26,
+  "end": 14.58,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 15.08,
+  "end": 15.16,
+  "eos": false
+ },
+ {
+  "word": "übernimmt",
+  "start": 15.16,
+  "end": 15.56,
+  "eos": false
+ },
+ {
+  "word": "das",
+  "start": 15.56,
+  "end": 15.78,
+  "eos": false
+ },
+ {
+  "word": "Kommando",
+  "start": 15.78,
+  "end": 16.22,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 16.22,
+  "end": 16.5,
+  "eos": false
+ },
+ {
+  "word": "lässt",
+  "start": 16.5,
+  "end": 16.68,
+  "eos": false
+ },
+ {
+  "word": "das",
+  "start": 16.68,
+  "end": 16.86,
+  "eos": false
+ },
+ {
+  "word": "Schiff",
+  "start": 16.86,
+  "end": 17.14,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 17.14,
+  "end": 17.28,
+  "eos": false
+ },
+ {
+  "word": "eine",
+  "start": 17.28,
+  "end": 17.48,
+  "eos": false
+ },
+ {
+  "word": "Kurve",
+  "start": 17.48,
+  "end": 17.82,
+  "eos": false
+ },
+ {
+  "word": "gehen",
+  "start": 17.82,
+  "end": 18.06,
+  "eos": false
+ },
+ {
+  "word": "doch",
+  "start": 18.54,
+  "end": 18.66,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 18.66,
+  "end": 18.84,
+  "eos": false
+ },
+ {
+  "word": "Kurve",
+  "start": 18.84,
+  "end": 19.18,
+  "eos": false
+ },
+ {
+  "word": "wird",
+  "start": 19.18,
+  "end": 19.36,
+  "eos": false
+ },
+ {
+  "word": "weiter",
+  "start": 19.36,
+  "end": 19.7,
+  "eos": false
+ },
+ {
+  "word": "als",
+  "start": 19.7,
+  "end": 19.88,
+  "eos": false
+ },
+ {
+  "word": "geplant",
+  "start": 19.88,
+  "end": 20.3,
+  "eos": true
+ },
+ {
+  "word": "Dann",
+  "start": 20.85,
+  "end": 20.98,
+  "eos": false
+ },
+ {
+  "word": "liegt",
+  "start": 20.98,
+  "end": 21.2,
+  "eos": false
+ },
+ {
+  "word": "ein",
+  "start": 21.2,
+  "end": 21.4,
+  "eos": false
+ },
+ {
+  "word": "Felsen",
+  "start": 21.4,
+  "end": 21.88,
+  "eos": false
+ },
+ {
+  "word": "vor",
+  "start": 21.88,
+  "end": 22.04,
+  "eos": false
+ },
+ {
+  "word": "dem",
+  "start": 22.04,
+  "end": 22.16,
+  "eos": false
+ },
+ {
+  "word": "Bug",
+  "start": 22.16,
+  "end": 22.4,
+  "eos": false
+ },
+ {
+  "word": "keine",
+  "start": 22.92,
+  "end": 23.16,
+  "eos": false
+ },
+ {
+  "word": "hundertfünfzig",
+  "start": 23.16,
+  "end": 23.64,
+  "eos": false
+ },
+ {
+  "word": "Meter",
+  "start": 23.64,
+  "end": 24.0,
+  "eos": false
+ },
+ {
+  "word": "entfernt",
+  "start": 24.0,
+  "end": 24.56,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 24.92,
+  "end": 25.0,
+  "eos": false
+ },
+ {
+  "word": "für",
+  "start": 25.0,
+  "end": 25.14,
+  "eos": false
+ },
+ {
+  "word": "ein",
+  "start": 25.14,
+  "end": 25.24,
+  "eos": false
+ },
+ {
+  "word": "Schiff",
+  "start": 25.24,
+  "end": 25.52,
+  "eos": false
+ },
+ {
+  "word": "dieser",
+  "start": 25.52,
+  "end": 25.7,
+  "eos": false
+ },
+ {
+  "word": "Größe",
+  "start": 25.7,
+  "end": 26.1,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 26.1,
+  "end": 26.28,
+  "eos": false
+ },
+ {
+  "word": "das",
+  "start": 26.28,
+  "end": 26.4,
+  "eos": false
+ },
+ {
+  "word": "zu",
+  "start": 26.4,
+  "end": 26.58,
+  "eos": false
+ },
+ {
+  "word": "wenig",
+  "start": 26.58,
+  "end": 26.84,
+  "eos": true
+ },
+ {
+  "word": "Um",
+  "start": 27.12,
+  "end": 27.4,
+  "eos": false
+ },
+ {
+  "word": "Viertel",
+  "start": 27.4,
+  "end": 27.84,
+  "eos": false
+ },
+ {
+  "word": "vor",
+  "start": 27.84,
+  "end": 27.98,
+  "eos": false
+ },
+ {
+  "word": "zehn",
+  "start": 27.98,
+  "end": 28.28,
+  "eos": false
+ },
+ {
+  "word": "reißt",
+  "start": 28.28,
+  "end": 28.68,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 28.68,
+  "end": 28.8,
+  "eos": false
+ },
+ {
+  "word": "Fels",
+  "start": 28.8,
+  "end": 29.06,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 29.06,
+  "end": 29.26,
+  "eos": false
+ },
+ {
+  "word": "linke",
+  "start": 29.26,
+  "end": 29.5,
+  "eos": false
+ },
+ {
+  "word": "Seite",
+  "start": 29.5,
+  "end": 29.72,
+  "eos": false
+ },
+ {
+  "word": "auf",
+  "start": 29.72,
+  "end": 30.0,
+  "eos": true
+ },
+ {
+  "word": "Das",
+  "start": 30.74,
+  "end": 30.88,
+  "eos": false
+ },
+ {
+  "word": "Licht",
+  "start": 30.88,
+  "end": 31.14,
+  "eos": false
+ },
+ {
+  "word": "geht",
+  "start": 31.14,
+  "end": 31.32,
+  "eos": false
+ },
+ {
+  "word": "aus",
+  "start": 31.32,
+  "end": 31.7,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 32.28,
+  "end": 32.38,
+  "eos": false
+ },
+ {
+  "word": "tief",
+  "start": 32.38,
+  "end": 32.66,
+  "eos": false
+ },
+ {
+  "word": "unten",
+  "start": 32.66,
+  "end": 32.96,
+  "eos": false
+ },
+ {
+  "word": "strömt",
+  "start": 32.96,
+  "end": 33.52,
+  "eos": false
+ },
+ {
+  "word": "Wasser",
+  "start": 33.52,
+  "end": 33.76,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 33.76,
+  "end": 33.98,
+  "eos": false
+ },
+ {
+  "word": "den",
+  "start": 33.98,
+  "end": 34.08,
+  "eos": false
+ },
+ {
+  "word": "Maschinenraum",
+  "start": 34.08,
+  "end": 34.8,
+  "eos": true
+ },
+ {
+  "word": "Knapp",
+  "start": 35.36,
+  "end": 35.62,
+  "eos": false
+ },
+ {
+  "word": "zehn",
+  "start": 35.62,
+  "end": 35.82,
+  "eos": false
+ },
+ {
+  "word": "Minuten",
+  "start": 35.82,
+  "end": 36.14,
+  "eos": false
+ },
+ {
+  "word": "später",
+  "start": 36.14,
+  "end": 36.54,
+  "eos": false
+ },
+ {
+  "word": "hören",
+  "start": 36.54,
+  "end": 37.0,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 37.0,
+  "end": 37.16,
+  "eos": false
+ },
+ {
+  "word": "Passagiere",
+  "start": 37.16,
+  "end": 37.8,
+  "eos": false
+ },
+ {
+  "word": "eine",
+  "start": 37.8,
+  "end": 38.02,
+  "eos": false
+ },
+ {
+  "word": "Durchsage",
+  "start": 38.02,
+  "end": 38.64,
+  "eos": true
+ },
+ {
+  "word": "Es",
+  "start": 39.29,
+  "end": 39.4,
+  "eos": false
+ },
+ {
+  "word": "sei",
+  "start": 39.4,
+  "end": 39.58,
+  "eos": false
+ },
+ {
+  "word": "ein",
+  "start": 39.58,
+  "end": 39.78,
+  "eos": false
+ },
+ {
+  "word": "Stromausfall",
+  "start": 39.78,
+  "end": 40.64,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 41.12,
+  "end": 41.2,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 41.2,
+  "end": 41.34,
+  "eos": false
+ },
+ {
+  "word": "Lage",
+  "start": 41.34,
+  "end": 41.62,
+  "eos": false
+ },
+ {
+  "word": "sei",
+  "start": 41.62,
+  "end": 41.84,
+  "eos": false
+ },
+ {
+  "word": "unter",
+  "start": 41.84,
+  "end": 42.12,
+  "eos": false
+ },
+ {
+  "word": "Kontrolle",
+  "start": 42.12,
+  "end": 42.64,
+  "eos": true
+ },
+ {
+  "word": "Den",
+  "start": 43.16,
+  "end": 43.28,
+  "eos": false
+ },
+ {
+  "word": "Stromausfall",
+  "start": 43.28,
+  "end": 44.04,
+  "eos": false
+ },
+ {
+  "word": "gibt",
+  "start": 44.04,
+  "end": 44.22,
+  "eos": false
+ },
+ {
+  "word": "es",
+  "start": 44.22,
+  "end": 44.42,
+  "eos": false
+ },
+ {
+  "word": "wirklich",
+  "start": 44.42,
+  "end": 44.74,
+  "eos": true
+ },
+ {
+  "word": "Aber",
+  "start": 45.25,
+  "end": 45.4,
+  "eos": false
+ },
+ {
+  "word": "vom",
+  "start": 45.4,
+  "end": 45.58,
+  "eos": false
+ },
+ {
+  "word": "Wasser",
+  "start": 45.58,
+  "end": 45.9,
+  "eos": false
+ },
+ {
+  "word": "sagt",
+  "start": 45.9,
+  "end": 46.18,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 46.18,
+  "end": 46.32,
+  "eos": false
+ },
+ {
+  "word": "Durchsage",
+  "start": 46.32,
+  "end": 46.84,
+  "eos": false
+ },
+ {
+  "word": "nichts",
+  "start": 46.84,
+  "end": 47.08,
+  "eos": true
+ }
+]
