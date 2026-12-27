@@ -27,6 +27,15 @@
    "publish_at": "2027-01-13T20:00:00Z",
    "status": "eingeplant",
    "stimme": 4
+  },
+  "05": {
+   "vidiq_upload_id": "674bbc94-cc80-4c96-a637-4c7ddb4549af",
+   "post_id": "f59c99e3-734e-4df9-a685-2bcf760e3208",
+   "revision": "7f242f1f",
+   "publication_id": "c6f2f4fa-940f-4d11-8b44-b411f97c9ebc",
+   "publish_at": "2027-01-14T11:30:00Z",
+   "status": "eingeplant",
+   "stimme": 4
   }
  }
 }

@@ -5,11 +5,11 @@
 
 ## Publikum (gemessen 25.12.2026)
 56 % sind **55 oder älter** (65+: 32 %, 55–64: 24 %), nur 6 % unter 25. Quelle: 76 % Shorts-Feed, 22 % YouTube-Suche.
-Folge für die Gestaltung (Schluss, noch nicht getestet): große ruhige Schrift, klare Bilder, ein Gedanke je Szene. Gaming- und Klötzchen-Stile passen vermutlich nicht.
+Folge für die Gestaltung (Schluss, noch nicht getestet): große ruhige Schrift, klare Bilder, ein Gedanke je Szene.
 
 ## Themen
 - Stärkste Serie: **Okene** (Luftblase am Meeresgrund). Gemeinsames Muster der besten Shorts: körperlich unvorstellbare Lage, Isolation, unerwartete Wendung.
-- Erledigt: Tham Luang, San José, Koepcke, Okene, Lengede, Nutty Putty, Prosperi, Ralston.
+- Erledigt: Tham Luang, San José, Koepcke, Okene, Lengede, Nutty Putty, Prosperi, Ralston, Erasto Valdez, Costa Concordia.
 - Vorgemerkt: Loveparade Duisburg 2010, Flugzeugabsturz Anden 1972, Vesna Vulović 1972. Vor Zusage neu recherchieren.
 - Lücke (Recherche 08/2026, vor Nutzung auffrischen): englische Faceless-Kanäle wuchsen in 3–5 Monaten auf 100.000+ Abos; ein deutscher war nicht in der Stichprobe.
 

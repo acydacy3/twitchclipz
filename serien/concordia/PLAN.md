@@ -1,9 +1,9 @@
 # Plan Costa Concordia
 
-**Auftrag (Nutzer, 27.12.2026):** Reihe für den Januar 2027 vorplanen, vier unterschiedliche Stiltests, bewährt und experimentell. Der Experte aus `serien/playbook/MASTERPROMPT.md` arbeitet mit (Experiment, nur diese beiden Reihen).
+**Auftrag (Nutzer, 27.12.2026):** Reihe für den Januar 2027 vorplanen, vier unterschiedliche Stiltests, bewährt und experimentell. Der Experte aus `serien/playbook/MASTERPROMPT.md` arbeitet mit (begonnen als Experiment bei Erasto und Concordia, seit 27.12. dauerhaft).
 **Anlass:** 15. Jahrestag am 13.01.2027. Veröffentlichen erst nach Freigabe des Nutzers.
 **Grenze:** 32 Tote, viele Beteiligte leben. Nur gerichtlich Belegtes über Personen, keine Toten im Bild, keine erfundenen Zitate.
-**Stand:** Faktencheck 1 fertig, Stiltests in Arbeit, der Nutzer wählt.
+**Stand:** Stil PS2 mit kurzen Leitstand-Einblendungen gewählt, Stimme 4 (`:4:2:klang`), Einplanung in `upload_log.json` und `instagram_log.json`.
 
 | Folge | Hauptperson | Frage | Wendung |
 |---|---|---|---|

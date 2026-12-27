@@ -1,7 +1,7 @@
 # Plan Erasto Crisanto Valdez, 15 Tage in der Höhle
 
 **Auftrag (Nutzer, 27.12.2026):** „wir werden den mexikaner und die costa concordia machen“, „jeweils 4 unterschiedliche stile, gern bewährtes und experimentell“. Der Experte aus `serien/playbook/MASTERPROMPT.md` arbeitet mit (Experiment, nur diese beiden Reihen).
-**Stand:** Stil Comic gewählt, 01 bis 04 und `ganz` fertig und eingeplant (`upload_log.json`, `instagram_log.json`), Langvideo 16:9 im Bau.
+**Stand:** Stil Comic gewählt, 01 bis 04 und `ganz` fertig und eingeplant (`upload_log.json`, `instagram_log.json`), Langvideo 16:9 am 03.01.2027 eingeplant (`WoaJ6LwmFPY`).
 
 | Folge | Inhalt | Wendung |
 |---|---|---|
