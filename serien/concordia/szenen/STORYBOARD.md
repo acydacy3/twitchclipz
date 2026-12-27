@@ -53,14 +53,14 @@ Z = Zeile im Skript. **U** = Umschwung, **Stille** = 0,4 bis 0,7 s ohne Stimme u
 ## 04 Der Anruf (00:34 bis 01:46) · Zuschauer weiß mehr
 | Z | Bild |
 |---|---|
-| 1 | Rettungsboot, Rücken im Halbdunkel, dahinter das liegende Schiff |
+| 1 | Uferfelsen, Rücken im Halbdunkel, Telefon am Ohr, dahinter das liegende Schiff |
 | 2 | Leitstelle: Hand am Hörer, Freizeichen, dann Verbindung |
 | 3 | Totale, Schiff auf der Seite, einzelne Lichter |
 | 4 | **U** Scheinwerfer wandert über die Bordwand und trifft Menschen, die stehen und warten |
 | 5 | Leitstelle, zweiter Anruf, Uhr 00:42 |
-| 6 | **U [LS]** Schiff von der Seite, Menschen als Punkte, aus siebzig werden rund vierhundert |
+| 6 | **U [LS]** Schiff von der Seite, Menschen als Punkte, aus siebzig wird „400?“, Punkte blass (Angabe eines Geretteten) |
 | 7 | Hörer in der Faust, der Satz groß als Untertitel, sonst leeres Bild. **Stille** danach |
-| 8 | Rettungsboot, der Rücken bewegt sich nicht |
+| 8 | Uferfelsen, der Rücken bewegt sich nicht |
 | 9 | Gerichtssaal leer, eine Mappe liegt auf dem Tisch |
 | 10 | **U** Strickleiter an der Bordwand, eine Lampe steigt aufwärts |
 

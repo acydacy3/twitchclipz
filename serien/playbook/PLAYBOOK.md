@@ -4,7 +4,7 @@ Buchstabe = Beleg im Feld der Quelle. **Für deutsche Shorts ist nichts davon A 
 
 ## Die zwölf wichtigsten
 1. **Lücke mit Halt (T01, A Überschriften):** ein Ding nennen, einen Punkt offen lassen. 8.977 Tests: zu vage schadet wie zu konkret. „Sie finden seine Harpune. Sonst nichts.“
-2. **Zuschauer weiß mehr (T02, C):** richtig, wenn der Ausgang bekannt ist (Concordia). „Der Kapitän sitzt längst im Rettungsboot.“
+2. **Zuschauer weiß mehr (T02, C):** richtig, wenn der Ausgang bekannt ist (Concordia). „Der Kapitän ist längst von Bord.“
 3. **Widerspruch in zwei Sätzen (T07, B):** stark, aber höchstens in jeder zweiten Folge.
 4. **Drei Umschwünge je Folge (T13, A Filme):** im Skript plus und minus markieren.
 5. **Funde statt Zeitstrahl (T15, C):** Harpune, Flasche, Steine, Batterie, Stimme.

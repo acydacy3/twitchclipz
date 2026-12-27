@@ -10,7 +10,7 @@
 | 01 | Kapitän | Warum so nah? | Sekunden später der Fels |
 | 02 | Angehörige an Land, namenlos | Wer alarmiert die Küstenwache? | jemand, der gar nicht an Bord ist |
 | 03 | stellvertretender Kapitän, namenlos | Wann darf man von Bord? | erst nach 69 Minuten |
-| 04 | De Falco, Küstenwache | Wo ist der Kapitän? | im Rettungsboot |
+| 04 | De Falco, Küstenwache | Wo ist der Kapitän? | längst von Bord, auf den Uferfelsen |
 | 05 | Mario Pellegrini, Vizebürgermeister | Wer geht freiwillig hinauf? | er bleibt und hilft |
 | 06 | Koreanisches Paar | Hört uns noch jemand? | nach über 24 Stunden |
 | 07 | Bergungsleiter | Kann man das Wrack aufstellen? | nach 19 Stunden steht es |
@@ -54,3 +54,6 @@ Bei Widerspruch gelten `CLAUDE.md` und `wissen/VORGABEN.md`.
 ## Skript und Experiment (Entwürfe, 27.12.2026, noch nicht freigegeben)
 `entwurf/A` (sieben Folgen, je eine Person; stärkste 02, schwächste 04) und `entwurf/B` (sechs Folgen „was gesagt wird gegen das, was geschieht“; stärkste 03, schwächste 06). Beide entstanden **vor** Faktencheck 2: „Mutter an Land“ in „eine Frau an Land“ ändern, Pellegrini ohne Gesamtzahl.
 Experiment des Experten (Entwurf): Der Zuschauer weiß mehr als die Figur (02, 04, 06) gegen gleich viel (01, 03, 05, 07); *geblieben*, Tag 7; bestätigt ab +10 Punkten im Median **und** alle drei über allen vieren. Termine Vorschlag 13. bis 15.01.2027 (15. Jahrestag). Hooks je Folge in `serien/playbook/PLAYBOOK.json`.
+
+## Endgültige Skripte (27.12.2026)
+Gewählt: Gerüst A (je Folge eine Person), geschrieben vom Playbook-Experten, gegengeprüft, sieben Stellen berichtigt: `skript/short_01` bis `07`, `short_lang` (2:55), Bilder `szenen/STORYBOARD.md`. **Kapitän im Rettungsboot ist nur seine Angabe am Telefon: Laut Urteil Grosseto stand er schon auf den Uferfelsen.** Notfall erst auf Drängen der Küstenwache. „Vierhundert an Bord“ ist die Angabe eines Geretteten. 07 ist die schwächste Folge. Neu zu bauen in PS2: Leitstelle, Brücke, Uferfelsen, Strickleiter, Schacht, Kabine, Hafen mit Kirche, Wrack mit Plattform. Durchsage im Original englisch. Hinweis zu 04, Bildzeilen: nach Zeile 3 kam eine Zeile dazu.
