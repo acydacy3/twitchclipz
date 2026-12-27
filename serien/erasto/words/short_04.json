@@ -1,0 +1,914 @@
+[
+ {
+  "word": "Er",
+  "start": 0.0,
+  "end": 0.14,
+  "eos": false
+ },
+ {
+  "word": "hört",
+  "start": 0.14,
+  "end": 0.28,
+  "eos": false
+ },
+ {
+  "word": "seine",
+  "start": 0.28,
+  "end": 0.52,
+  "eos": false
+ },
+ {
+  "word": "Rettung",
+  "start": 0.52,
+  "end": 0.88,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 1.33,
+  "end": 1.44,
+  "eos": false
+ },
+ {
+  "word": "erkennt",
+  "start": 1.44,
+  "end": 1.82,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 1.82,
+  "end": 2.0,
+  "eos": false
+ },
+ {
+  "word": "nicht",
+  "start": 2.0,
+  "end": 2.2,
+  "eos": true
+ },
+ {
+  "word": "Der",
+  "start": 2.66,
+  "end": 2.74,
+  "eos": false
+ },
+ {
+  "word": "Fischer",
+  "start": 2.74,
+  "end": 3.1,
+  "eos": false
+ },
+ {
+  "word": "Erasto",
+  "start": 3.1,
+  "end": 3.58,
+  "eos": false
+ },
+ {
+  "word": "Crisanto",
+  "start": 3.58,
+  "end": 4.08,
+  "eos": false
+ },
+ {
+  "word": "Valdez",
+  "start": 4.08,
+  "end": 4.56,
+  "eos": false
+ },
+ {
+  "word": "sitzt",
+  "start": 4.84,
+  "end": 5.0,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 5.0,
+  "end": 5.22,
+  "eos": false
+ },
+ {
+  "word": "einer",
+  "start": 5.22,
+  "end": 5.4,
+  "eos": false
+ },
+ {
+  "word": "überfluteten",
+  "start": 5.4,
+  "end": 6.04,
+  "eos": false
+ },
+ {
+  "word": "Höhle",
+  "start": 6.04,
+  "end": 6.38,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 6.38,
+  "end": 6.52,
+  "eos": false
+ },
+ {
+  "word": "Mexiko",
+  "start": 6.52,
+  "end": 7.02,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 7.3,
+  "end": 7.38,
+  "eos": false
+ },
+ {
+  "word": "einer",
+  "start": 7.38,
+  "end": 7.56,
+  "eos": false
+ },
+ {
+  "word": "stockdunklen",
+  "start": 7.56,
+  "end": 8.14,
+  "eos": false
+ },
+ {
+  "word": "Kammer",
+  "start": 8.14,
+  "end": 8.5,
+  "eos": false
+ },
+ {
+  "word": "voller",
+  "start": 8.5,
+  "end": 8.74,
+  "eos": false
+ },
+ {
+  "word": "Luft",
+  "start": 8.74,
+  "end": 8.98,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 9.54,
+  "end": 9.62,
+  "eos": false
+ },
+ {
+  "word": "betet",
+  "start": 9.62,
+  "end": 10.04,
+  "eos": false
+ },
+ {
+  "word": "als",
+  "start": 10.3,
+  "end": 10.42,
+  "eos": false
+ },
+ {
+  "word": "es",
+  "start": 10.42,
+  "end": 10.52,
+  "eos": false
+ },
+ {
+  "word": "im",
+  "start": 10.52,
+  "end": 10.64,
+  "eos": false
+ },
+ {
+  "word": "Wasser",
+  "start": 10.64,
+  "end": 10.84,
+  "eos": false
+ },
+ {
+  "word": "plötzlich",
+  "start": 10.84,
+  "end": 11.28,
+  "eos": false
+ },
+ {
+  "word": "blubbert",
+  "start": 11.28,
+  "end": 11.72,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 12.03,
+  "end": 12.12,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 12.12,
+  "end": 12.22,
+  "eos": false
+ },
+ {
+  "word": "denkt",
+  "start": 12.22,
+  "end": 12.44,
+  "eos": false
+ },
+ {
+  "word": "das",
+  "start": 12.78,
+  "end": 12.86,
+  "eos": false
+ },
+ {
+  "word": "sei",
+  "start": 12.86,
+  "end": 13.04,
+  "eos": false
+ },
+ {
+  "word": "nur",
+  "start": 13.04,
+  "end": 13.16,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 13.16,
+  "end": 13.28,
+  "eos": false
+ },
+ {
+  "word": "Quelle",
+  "start": 13.28,
+  "end": 13.6,
+  "eos": true
+ },
+ {
+  "word": "Doch",
+  "start": 14.07,
+  "end": 14.18,
+  "eos": false
+ },
+ {
+  "word": "es",
+  "start": 14.18,
+  "end": 14.32,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 14.32,
+  "end": 14.44,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 14.44,
+  "end": 14.56,
+  "eos": false
+ },
+ {
+  "word": "Atem",
+  "start": 14.56,
+  "end": 14.88,
+  "eos": false
+ },
+ {
+  "word": "eines",
+  "start": 14.88,
+  "end": 15.04,
+  "eos": false
+ },
+ {
+  "word": "Tauchers",
+  "start": 15.04,
+  "end": 15.48,
+  "eos": true
+ },
+ {
+  "word": "Harry",
+  "start": 16.2,
+  "end": 16.36,
+  "eos": false
+ },
+ {
+  "word": "Gust",
+  "start": 16.36,
+  "end": 16.6,
+  "eos": false
+ },
+ {
+  "word": "soll",
+  "start": 16.6,
+  "end": 16.88,
+  "eos": false
+ },
+ {
+  "word": "hier",
+  "start": 16.88,
+  "end": 17.06,
+  "eos": false
+ },
+ {
+  "word": "eine",
+  "start": 17.06,
+  "end": 17.28,
+  "eos": false
+ },
+ {
+  "word": "Leiche",
+  "start": 17.28,
+  "end": 17.54,
+  "eos": false
+ },
+ {
+  "word": "bergen",
+  "start": 17.54,
+  "end": 17.94,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 18.29,
+  "end": 18.36,
+  "eos": false
+ },
+ {
+  "word": "eben",
+  "start": 18.36,
+  "end": 18.66,
+  "eos": false
+ },
+ {
+  "word": "hat",
+  "start": 18.66,
+  "end": 18.8,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 18.8,
+  "end": 18.9,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 18.9,
+  "end": 19.0,
+  "eos": false
+ },
+ {
+  "word": "Batterie",
+  "start": 19.0,
+  "end": 19.4,
+  "eos": false
+ },
+ {
+  "word": "einer",
+  "start": 19.4,
+  "end": 19.62,
+  "eos": false
+ },
+ {
+  "word": "Taschenlampe",
+  "start": 19.62,
+  "end": 20.26,
+  "eos": false
+ },
+ {
+  "word": "gefunden",
+  "start": 20.26,
+  "end": 20.56,
+  "eos": true
+ },
+ {
+  "word": "Dann",
+  "start": 21.11,
+  "end": 21.24,
+  "eos": false
+ },
+ {
+  "word": "sieht",
+  "start": 21.24,
+  "end": 21.46,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 21.46,
+  "end": 21.56,
+  "eos": false
+ },
+ {
+  "word": "über",
+  "start": 21.56,
+  "end": 21.74,
+  "eos": false
+ },
+ {
+  "word": "sich",
+  "start": 21.74,
+  "end": 21.88,
+  "eos": false
+ },
+ {
+  "word": "Luft",
+  "start": 21.88,
+  "end": 22.2,
+  "eos": false
+ },
+ {
+  "word": "taucht",
+  "start": 22.68,
+  "end": 22.9,
+  "eos": false
+ },
+ {
+  "word": "auf",
+  "start": 22.9,
+  "end": 23.16,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 23.16,
+  "end": 23.38,
+  "eos": false
+ },
+ {
+  "word": "ruft",
+  "start": 23.38,
+  "end": 23.62,
+  "eos": false
+ },
+ {
+  "word": "ins",
+  "start": 23.62,
+  "end": 23.76,
+  "eos": false
+ },
+ {
+  "word": "Dunkle",
+  "start": 23.76,
+  "end": 24.06,
+  "eos": true
+ },
+ {
+  "word": "Ist",
+  "start": 24.74,
+  "end": 24.86,
+  "eos": false
+ },
+ {
+  "word": "da",
+  "start": 24.86,
+  "end": 25.02,
+  "eos": false
+ },
+ {
+  "word": "jemand",
+  "start": 25.02,
+  "end": 25.24,
+  "eos": true
+ },
+ {
+  "word": "Ja",
+  "start": 26.21,
+  "end": 26.38,
+  "eos": true
+ },
+ {
+  "word": "Hier",
+  "start": 26.96,
+  "end": 27.04,
+  "eos": false
+ },
+ {
+  "word": "bin",
+  "start": 27.04,
+  "end": 27.22,
+  "eos": false
+ },
+ {
+  "word": "ich",
+  "start": 27.22,
+  "end": 27.4,
+  "eos": true
+ },
+ {
+  "word": "Erasto",
+  "start": 28.12,
+  "end": 28.5,
+  "eos": false
+ },
+ {
+  "word": "lebt",
+  "start": 28.5,
+  "end": 28.84,
+  "eos": false
+ },
+ {
+  "word": "aber",
+  "start": 29.14,
+  "end": 29.32,
+  "eos": false
+ },
+ {
+  "word": "Gust",
+  "start": 29.32,
+  "end": 29.52,
+  "eos": false
+ },
+ {
+  "word": "muss",
+  "start": 29.52,
+  "end": 29.72,
+  "eos": false
+ },
+ {
+  "word": "noch",
+  "start": 29.72,
+  "end": 29.88,
+  "eos": false
+ },
+ {
+  "word": "einmal",
+  "start": 29.88,
+  "end": 30.18,
+  "eos": false
+ },
+ {
+  "word": "ohne",
+  "start": 30.18,
+  "end": 30.5,
+  "eos": false
+ },
+ {
+  "word": "ihn",
+  "start": 30.5,
+  "end": 30.68,
+  "eos": false
+ },
+ {
+  "word": "zurück",
+  "start": 30.68,
+  "end": 30.96,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 30.96,
+  "end": 31.2,
+  "eos": false
+ },
+ {
+  "word": "draußen",
+  "start": 31.2,
+  "end": 31.5,
+  "eos": false
+ },
+ {
+  "word": "erst",
+  "start": 31.5,
+  "end": 31.78,
+  "eos": false
+ },
+ {
+  "word": "alle",
+  "start": 31.78,
+  "end": 32.04,
+  "eos": false
+ },
+ {
+  "word": "davon",
+  "start": 32.04,
+  "end": 32.3,
+  "eos": false
+ },
+ {
+  "word": "überzeugen",
+  "start": 32.3,
+  "end": 32.92,
+  "eos": true
+ },
+ {
+  "word": "Dann",
+  "start": 33.56,
+  "end": 33.7,
+  "eos": false
+ },
+ {
+  "word": "kommt",
+  "start": 33.7,
+  "end": 33.98,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 33.98,
+  "end": 34.08,
+  "eos": false
+ },
+ {
+  "word": "mit",
+  "start": 34.08,
+  "end": 34.18,
+  "eos": false
+ },
+ {
+  "word": "seinem",
+  "start": 34.18,
+  "end": 34.36,
+  "eos": false
+ },
+ {
+  "word": "Partner",
+  "start": 34.36,
+  "end": 34.7,
+  "eos": false
+ },
+ {
+  "word": "Rivera",
+  "start": 34.7,
+  "end": 35.02,
+  "eos": false
+ },
+ {
+  "word": "zurück",
+  "start": 35.02,
+  "end": 35.5,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 36.13,
+  "end": 36.2,
+  "eos": false
+ },
+ {
+  "word": "auf",
+  "start": 36.2,
+  "end": 36.36,
+  "eos": false
+ },
+ {
+  "word": "dem",
+  "start": 36.36,
+  "end": 36.48,
+  "eos": false
+ },
+ {
+  "word": "Weg",
+  "start": 36.48,
+  "end": 36.68,
+  "eos": false
+ },
+ {
+  "word": "nach",
+  "start": 36.68,
+  "end": 36.86,
+  "eos": false
+ },
+ {
+  "word": "draußen",
+  "start": 36.86,
+  "end": 37.22,
+  "eos": false
+ },
+ {
+  "word": "atmet",
+  "start": 37.22,
+  "end": 37.66,
+  "eos": false
+ },
+ {
+  "word": "Erasto",
+  "start": 37.66,
+  "end": 38.12,
+  "eos": false
+ },
+ {
+  "word": "aus",
+  "start": 38.12,
+  "end": 38.3,
+  "eos": false
+ },
+ {
+  "word": "Riveras",
+  "start": 38.3,
+  "end": 38.82,
+  "eos": false
+ },
+ {
+  "word": "Flasche",
+  "start": 38.82,
+  "end": 39.14,
+  "eos": true
+ },
+ {
+  "word": "Nach",
+  "start": 39.57,
+  "end": 39.66,
+  "eos": false
+ },
+ {
+  "word": "wenigen",
+  "start": 39.66,
+  "end": 40.04,
+  "eos": false
+ },
+ {
+  "word": "Minuten",
+  "start": 40.04,
+  "end": 40.38,
+  "eos": false
+ },
+ {
+  "word": "blendet",
+  "start": 40.38,
+  "end": 40.86,
+  "eos": false
+ },
+ {
+  "word": "ihn",
+  "start": 40.86,
+  "end": 40.96,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 40.96,
+  "end": 41.12,
+  "eos": false
+ },
+ {
+  "word": "Sonne",
+  "start": 41.12,
+  "end": 41.38,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 41.69,
+  "end": 41.76,
+  "eos": false
+ },
+ {
+  "word": "das",
+  "start": 41.76,
+  "end": 41.9,
+  "eos": false
+ },
+ {
+  "word": "Erste",
+  "start": 41.9,
+  "end": 42.22,
+  "eos": false
+ },
+ {
+  "word": "was",
+  "start": 42.28,
+  "end": 42.34,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 42.34,
+  "end": 42.5,
+  "eos": false
+ },
+ {
+  "word": "sieht",
+  "start": 42.5,
+  "end": 42.7,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 43.01,
+  "end": 43.1,
+  "eos": false
+ },
+ {
+  "word": "seine",
+  "start": 43.1,
+  "end": 43.34,
+  "eos": false
+ },
+ {
+  "word": "Mutter",
+  "start": 43.34,
+  "end": 43.56,
+  "eos": true
+ },
+ {
+  "word": "Draußen",
+  "start": 44.13,
+  "end": 44.44,
+  "eos": false
+ },
+ {
+  "word": "haben",
+  "start": 44.44,
+  "end": 44.66,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 44.66,
+  "end": 44.8,
+  "eos": false
+ },
+ {
+  "word": "fünfzehn",
+  "start": 44.8,
+  "end": 45.1,
+  "eos": false
+ },
+ {
+  "word": "Tage",
+  "start": 45.1,
+  "end": 45.46,
+  "eos": false
+ },
+ {
+  "word": "gezählt",
+  "start": 45.46,
+  "end": 45.94,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 46.49,
+  "end": 46.56,
+  "eos": false
+ },
+ {
+  "word": "Erasto",
+  "start": 46.56,
+  "end": 46.98,
+  "eos": false
+ },
+ {
+  "word": "sagt",
+  "start": 46.98,
+  "end": 47.3,
+  "eos": true
+ },
+ {
+  "word": "In",
+  "start": 47.91,
+  "end": 48.0,
+  "eos": false
+ },
+ {
+  "word": "meinem",
+  "start": 48.0,
+  "end": 48.2,
+  "eos": false
+ },
+ {
+  "word": "Kopf",
+  "start": 48.2,
+  "end": 48.5,
+  "eos": false
+ },
+ {
+  "word": "waren",
+  "start": 48.5,
+  "end": 48.78,
+  "eos": false
+ },
+ {
+  "word": "es",
+  "start": 48.78,
+  "end": 48.94,
+  "eos": false
+ },
+ {
+  "word": "nur",
+  "start": 48.94,
+  "end": 49.06,
+  "eos": false
+ },
+ {
+  "word": "drei",
+  "start": 49.06,
+  "end": 49.3,
+  "eos": false
+ },
+ {
+  "word": "Tage",
+  "start": 49.3,
+  "end": 49.56,
+  "eos": true
+ }
+]
