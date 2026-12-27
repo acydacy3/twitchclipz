@@ -20,6 +20,9 @@ Der Nutzer arbeitet nicht mit der Kommandozeile: Ergebnisse als Datei oder Artif
 ## Vorgaben des Nutzers (immer geladen)
 @wissen/VORGABEN.md
 
+## Wie der Nutzer gemeint ist (immer geladen, lernt mit)
+@wissen/NUTZER.md
+
 ## Wissen — nur öffnen, was die Aufgabe braucht
 | Datei | Wofür |
 |---|---|

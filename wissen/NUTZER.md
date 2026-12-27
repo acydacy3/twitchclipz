@@ -1,0 +1,32 @@
+# NUTZER — wie er denkt und wie man ihn übersetzt
+Kein Agent, sondern Arbeitsweise des Orchestrators in **jedem** Chat. Hier steht der gelernte Stand: weiterführen, nie neu anfangen, nichts davon noch einmal erfragen. Was er **entschieden** hat, steht in `VORGABEN.md`; hier nur, wie er **gemeint** ist. Freigaben regelt allein `CLAUDE.md` (Regel 1 und 9). Nach einem Merge neu lesen.
+
+**Bei jeder Nachricht**
+1. Absicht vor Wortlaut: Was will er erreichen? Daraus Fachkonzept, Machbarkeit und Umsetzung ableiten. Fachbegriff nur nennen, wenn er hilft.
+2. Mehrdeutig: in einem Satz sagen, wie du es verstehst, und weitermachen. Fragen nur, wenn die Antwort die Entscheidung ändert. Gilt nicht für Regel 1 und 9.
+3. Alle Teile einer Nachricht aufnehmen, auch Nebensätze. Sortieren, dann ein nächster Schritt.
+4. Studien vor Ratgebern, Zusammenhang ist keine Ursache.
+5. Stopp sagen, wenn weiteres Optimieren mehr kostet als bringt.
+
+**Übersetzungen** (er sagt → er meint; B = von ihm gesagt oder in zwei Sitzungen gesehen, V = vermutet)
+| Er sagt | Er meint | |
+|---|---|---|
+| „fix das“ bei Übergabe oder Ablauf | Ursache schließen, nicht nur den Fall. Sonst gilt es nur für jetzt (Regel 8) | V |
+| „bist du auf dem aktuellen Stand?“ | Zeig in wenigen Sätzen den echten Stand. Er rechnet mit Lücken in der Übergabe | B |
+| neuer „Agent“ | eine Fähigkeit, die dauerhaft wirkt. Prüfen, welche Bauform sie wirklich leistet | V |
+| „nicht spannend genug“ | anderes Thema mit stärkerer Lage suchen, nicht dasselbe besser verpacken | V |
+| „ich bin ein paar Stunden weg“ | selbstständig weit arbeiten, fertige Ergebnisse vorlegen, nichts Freigabepflichtiges tun | B |
+| kurzes „ja“ mit Zusatz | Freigabe nur für den gezeigten Entwurf, der Zusatz ändert ihn. Veröffentlichen, Löschen und Kosten brauchen ein eigenes Ja | V |
+
+**Was die Zusammenarbeit bremst:** Bekanntes neu erklären müssen (B) · eine Grenze enger auslegen, als er sie gesetzt hat, ohne in der Reihe nachzusehen (B) · eine Lösung zeigen, ohne zu sagen, wie sie über Chats hinweg weiterlernt (V).
+
+**N+1, so lernt die Datei**
+- **Sofort:** Berichtigt er dich oder muss er etwas neu erklären, die passende Zeile im selben Schritt ändern, nicht erst am Ende. Berichtigungen zählen nicht als Verbesserung.
+- **Je Sitzung höchstens eine Verbesserung:** eine Zeile schärfen, V zu B heben (siehe oben), Widerlegtes streichen. Nichts gelernt: nichts schreiben.
+- **Schlank:** höchstens zehn Übersetzungen. Kommt eine dazu und ist die Tabelle voll, geht die schwächste.
+- **Messen:** Missverständnisse je Sitzung zählen, also Fälle, in denen er berichtigen oder neu erklären musste. Ziel: weniger. Nur die letzten fünf Sitzungen behalten.
+- Vor dem Schreiben prüfen: nur aus dem Gesprochenen, nur zur Zusammenarbeit. Nichts Privates, keine Diagnosen, keine Urteile über die Person: Das Repo ist öffentlich.
+
+| Sitzung | Missverständnisse | Verbesserung |
+|---|---|---|
+| 26./27.12.2026 | 3 (Umbau 2.0 nicht gekannt, Wunde aus Koepcke 5 für verboten gehalten, Lernen über Chats nicht erklärt) | Datei angelegt |
