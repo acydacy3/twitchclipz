@@ -32,7 +32,7 @@
   {
    "id": "02",
    "title": "Eine Frau an Land weiß mehr als die Küstenwache",
-   "description": "Die Küstenwache weiß an diesem Abend noch nichts von der Costa Concordia. Eine Frau in der Toskana schon: Eine Angehörige hat sie vom Schiff aus angerufen. An Bord heißt es Stromausfall, aber alle sollen Schwimmwesten anziehen. Sie ruft die Polizei an, und der Beamte hält das zuerst für einen Scherz.\n\nWahre Geschichte, animiert erzählt. 32 Menschen haben das Unglück nicht überlebt. Quellen: Untersuchungsbericht des italienischen Verkehrsministeriums, Urteil Grosseto, La Nazione, Il Tirreno.\n\n#costaconcordia #schiffsunglück #wahregeschichte",
+   "description": "Die Küstenwache weiß an diesem Abend noch nichts von der Costa Concordia. Eine Frau in der Toskana schon: Eine Angehörige hat sie vom Schiff aus angerufen. An Bord heißt es Stromausfall, aber alle sollen Schwimmwesten anziehen. Sie ruft die Polizei an, und der Beamte merkt schnell: Das ist kein Scherz.\n\nWahre Geschichte, animiert erzählt. 32 Menschen haben das Unglück nicht überlebt. Quellen: Untersuchungsbericht des italienischen Verkehrsministeriums, Urteil Grosseto, La Nazione, Il Tirreno.\n\n#costaconcordia #schiffsunglück #wahregeschichte",
    "tags": [
     "costa concordia",
     "costa concordia doku",
@@ -51,7 +51,7 @@
    "file": "../../output/concordia/concordia_02.mp4",
    "alternativen": [
     "Die Küstenwache weiß nichts. Eine Frau schon.",
-    "Ihr Anruf klingt für die Polizei wie ein Scherz"
+    "Eine Frau in der Toskana ruft die Polizei an"
    ],
    "bild": "SCHWIMMWESTEN",
    "seo_grund": "„costa concordia küstenwache“ ist Suchvorschlag (YouTube-Suchvorschläge de/DE, 27.12.2026), beide Wörter stehen im ersten Satz. Titel stellt eine Person gegen eine Behörde, der Name des Schiffs würde ihn über 60 Zeichen treiben."
@@ -86,7 +86,7 @@
   },
   {
    "id": "04",
-   "title": "Der Kapitän ist längst von Bord",
+   "title": "Der Kapitän ist schon von Bord",
    "description": "Der Kapitän der Costa Concordia sagt der Küstenwache am Telefon, es seien praktisch alle in Sicherheit. Ein Boot vor Ort meldet etwas anderes: Mindestens siebzig Menschen sind noch auf dem Schiff. Später ruft Gregorio de Falco aus der Leitstelle an. Was er sagt, kennt bald ganz Italien.\n\nWahre Geschichte, animiert erzählt. 32 Menschen haben das Unglück nicht überlebt. Quellen: Untersuchungsbericht des italienischen Verkehrsministeriums, Urteil Grosseto (2015), bestätigt vom Kassationsgericht (2017).\n\n#costaconcordia #schiffsunglück #wahregeschichte",
    "tags": [
     "costa concordia",
@@ -116,7 +116,7 @@
   {
    "id": "05",
    "title": "Alle wollen runter. Einer steigt hinauf.",
-   "description": "Rettung auf der Costa Concordia: Mario Pellegrini ist Vizebürgermeister der kleinen Insel Giglio. Während die Boote Menschen an Land bringen, fährt er in einem zurück zum Schiff und klettert über eine Strickleiter hinauf. Er will nur nachsehen, wer noch an Bord ist. Dann kippt das Schiff weiter.\n\nWahre Geschichte, animiert erzählt. 32 Menschen haben das Unglück nicht überlebt. Quellen: Interris, Avvenire, Untersuchungsbericht des italienischen Verkehrsministeriums.\n\n#costaconcordia #schiffsunglück #wahregeschichte",
+   "description": "Rettung auf der Costa Concordia: Mario Pellegrini ist Vizebürgermeister der kleinen Insel Giglio. Während die Boote Menschen an Land bringen, fährt er in einem zurück zum Schiff und klettert über eine Strickleiter hinauf. Er will nur nachsehen, wer noch an Bord ist. Dann kippt das Schiff weiter.\n\nWahre Geschichte, animiert erzählt. 32 Menschen haben das Unglück nicht überlebt. Quellen: La Nazione, Interris, Avvenire, Untersuchungsbericht des italienischen Verkehrsministeriums.\n\n#costaconcordia #schiffsunglück #wahregeschichte",
    "tags": [
     "costa concordia",
     "costa concordia doku",
@@ -172,7 +172,7 @@
   {
    "id": "07",
    "title": "19 Stunden, um die Costa Concordia aufzurichten",
-   "description": "Die Bergung der Costa Concordia: Seit zwanzig Monaten liegt das fast dreihundert Meter lange Schiff vor Giglio auf der Seite. Niemand weiß, ob es beim Aufrichten zerbricht, und einen Plan B gibt es nicht. Zwei der 32 Toten werden noch vermisst. Dann ziehen die Stahlseile an, so langsam, dass man kaum etwas sieht.\n\nWahre Geschichte, animiert erzählt. Quellen: gCaptain, Christian Science Monitor, NPR.\n\n#costaconcordia #schiffsunglück #wahregeschichte",
+   "description": "Die Bergung der Costa Concordia: Seit zwanzig Monaten liegt das fast dreihundert Meter lange Schiff vor Giglio auf der Seite. Niemand weiß, ob es beim Aufrichten zerbricht, und es gibt nur diese eine Chance. Zwei der 32 Toten werden noch vermisst. Dann ziehen die Stahlseile an, so langsam, dass man kaum etwas sieht.\n\nWahre Geschichte, animiert erzählt. Quellen: gCaptain, Christian Science Monitor, NPR.\n\n#costaconcordia #schiffsunglück #wahregeschichte",
    "tags": [
     "costa concordia",
     "costa concordia doku",
@@ -193,10 +193,10 @@
    "publish_at": "2027-01-15T11:30:00Z",
    "file": "../../output/concordia/concordia_07.mp4",
    "alternativen": [
-    "Kein Plan B: Ein Schiff soll wieder aufstehen",
+    "Nur eine Chance: Ein Schiff soll wieder aufstehen",
     "So langsam, dass man die Bewegung kaum sieht"
    ],
-   "bild": "KEIN PLAN B",
+   "bild": "EINE CHANCE",
    "seo_grund": "„costa concordia bergung“ ist der erste Zusatz in den Vorschlägen, dazu „bergung doku“ und „schiff bergung doku“ (YouTube-Suchvorschläge de/DE, 27.12.2026). Bergungsvideos liefen bei fremden Kanälen über deren Schnitt („The $1.5 Billion Shipwreck“ 11,6 Mio., 3,7x; „How they Raised Costa Concordia“ 5,1 Mio., 2,7x; YouTube-API, nur Gewinner)."
   }
  ],
