@@ -9,7 +9,7 @@ def flur(a,b,g=1): d=b-a+.1; f(norm(flt(nz(d),'low',240))*hu(d,.2,.2),a,.05*g)
 def meerruhig(a,b,g=1): d=b-a+.1; t=T(d); f(norm(flt(nz(d),'band',[90,1100])*(1+.6*np.sin(2*np.pi*.22*t+2)))*hu(d,.5,.9),a,.11*g)
 def technik(a): f(sq(84,.05,.5,30),a,.035); f(whoosh(.3,500,3000,True),a-.05,.08); f(sq(91,.05,.5,30),a+.08,.03)
 def seilton(t,g=.3,p=92): f(metal(2.0,p),t,g*.6,r(-.4,.4)); f(flt(creak(1.2,28),'low',900),t,g*.6)
-LSA=G(2,3)-.10; LTA=G(4,2)-.10
+LSA=G(2,3)-.10; LTA=G(4,3)-.10
 szenen([(0,see),(G(0,1),zugkraft),(L[1],see),(G(1,2),see,.8),(L[2],see,.6),(LSA,still),(L[3],arbeit),(G(3,2),raum_),(G(3,5),raum_),(L[4],zugkraft,1.1),(LTA,still),(L[5],zugkraft,.8),(G(5,2),zugkraft,.7),(L[6],see),(G(6,2),zugkraft,.9),(LEISE,still),(L[7],zugkraft,1.3),(G(7,1),see,.7),(L[8],flur),(L[9],see),(G(9,2),see,.8),(L[10],meerruhig)])
 # 1
 f(boom(2.4,33,2.2),0,.50); anzeige(.1); seilton(G(0,1)-.03,.40); zaehl(G(0,1)+.05,9,.11); f(boom(1.6,38,2.6),G(0,1)+1.0,.34)

@@ -19,7 +19,7 @@
 | Punkt | Stand |
 |---|---|
 | An Bord | 4.229 (3.206 Passagiere, 1.023 Besatzung), 32 Tote |
-| Ablauf 13.01.2012 | 21:45:07 Fels bei Le Scole, links · 21:54 Durchsage Stromausfall, Lage unter Kontrolle · 22:06 Carabinieri melden den Anruf der Mutter an Livorno · ca. 22:14 Brücke meldet nur Blackout · 22:26 Leck erstmals gemeldet · 22:33 Generalalarm · gegen 23:00 aufgelaufen · 22:54 Befehl zum Verlassen (2. Offizier), 22:55 erste Boote · 00:34 Kapitän meldet sich aus einem Rettungsboot · 01:46 Funkspruch De Falco · 06:17 Evakuierung der Erreichbaren beendet |
+| Ablauf 13.01.2012 | 21:45:07 Fels bei Le Scole, links · 21:54 Durchsage Stromausfall, Lage unter Kontrolle · 22:06 Carabinieri melden den Anruf der Mutter an Livorno · ca. 22:14 Brücke meldet nur Blackout · 22:26 Leck erstmals gemeldet · 22:33 Generalalarm · gegen 23:00 aufgelaufen · 22:54 Befehl zum Verlassen (2. Offizier), 22:55 erste Boote · 00:28 Kapitän meldet sich aus einem Rettungsboot · 01:46 Funkspruch De Falco · 06:17 Evakuierung der Erreichbaren beendet |
 | Danach | 15.01. früh koreanisches Paar (Kabine, Rufe) · Aufrichten 16./17.09.2013, rund 19 h · Juli 2014 nach Genua |
 | Strittig, vorsichtig sagen | Leck: 52,9 m beschädigte Länge, Hauptriss 35,9 m · Abstand zum Ufer · Zahl der von Pellegrini Geretteten · Drehung zur Insel: laut Bericht Wind und blockiertes Ruder, kein Beleg für ein Manöver |
 | Gericht | 16 Jahre (Grosseto 2015, Florenz 2016, Kassation 12.05.2017 rechtskräftig): fahrlässiger Schiffbruch, fahrlässige Tötung und Körperverletzung, Verlassen des Schiffs. Fünf weitere Verfahrensabsprachen |

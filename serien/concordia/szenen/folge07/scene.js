@@ -2,7 +2,7 @@
 import*as K from'../serie.js';import*as O from'../folge06/ort.js';
 const{T3,G,wort,W,H,X,v3,PI,GO,RO,BL,GRAD,mix,kam,auf,vig,ganglicht,gang,spricht,leute,feld,schild,mass,male,LS,blende,folge,add,box,cyl,col,bas,bild,Rueck,tx,lab}=K;
 const{NACHT,MORGEN,TAG,ABEND,himmel,wrack,lege,nurBoote,amRumpf,kippe,paar2,lampen,wehren,greif,kai,KAI,quer,FG,LM,noise,S,FA,kegel,fleck,weste}=O;
-const W63=wort(6,4),AUF=W63[2]-.45,LEISE=Math.max(AUF+.03,L[7]-.62),LSa=G(2,3)-.10,LSb=L[3],LTa=G(4,2)-.10,LTb=L[5];
+const W63=wort(6,4),AUF=W63[2]-.45,LEISE=Math.max(AUF+.03,L[7]-.62),LSa=G(2,3)-.10,LSb=L[3],LTa=G(4,3)-.10,LTb=L[5];
 const uhr=(s,a='SEIT BEGINN',c='#fff')=>feld(a,s,60,430,205,c),HI={kurs:PI,insel:null};          // Decks und rechte Seite zur Kamera
 var leit,schl,taf,rah;
 // ---- Arbeitsponton mit Leuten, Kran, Masten fuer Scheinwerfer
@@ -44,7 +44,7 @@ folge([
  // Stille: nur das Schiff im Licht
  [LEISE,(t,u,k)=>{nacht(t,lerp(12.8,12.3,k),0);vig(.5)}],
  // 8 Das letzte Stueck
- [L[7],(t,u,k)=>{const n=lerp(12.3,0,ss(clamp(k*1.02)));nacht(t,n,k);vig(.45);feld('NEIGUNG',Math.round(n)+'°',60,300);feld('17. SEPTEMBER 2013','04:00',600,420)}],
+ [L[7],(t,u,k)=>{const n=lerp(12.3,0,ss(clamp(k*1.02)));nacht(t,n,k);vig(.45);if(n<.5)feld('NEIGUNG','0°',60,300);feld('17. SEPTEMBER 2013','04:00',600,420)}],
  [G(7,1),(t,u,k)=>{weg();himmel(NACHT);const e=ss(k);kam(t,mix([17.5,2.2,14.5],[19,3.4,18],e),mix([7,2.1,0],[4.5,2.0,0],e),54);strahler([[[17,.5,7],[11,1.8,1]],[[9,.4,9],[5,1.8,1]],[[1,.4,9.5],[-1,1.8,1]]],1);wrack(t,{...HI,neig:0,braun:1,kasten:1,fn:40,ff:140});vig(.45);uhr('19 STUNDEN','SEIT BEGINN',GO);feld('NEIGUNG','0°',600,300)}],
  // 9 Ruhig: Helfer gehen mit Lampen in den dunklen Eingang
  [L[8],(t,u,k)=>{weg();const g=eingang(t,k);kam(t,mix([.10,1.50,5.2],[.05,1.50,4.5],k),[0,1.22,0],50);male(t,g);vig(.55)}],
@@ -86,4 +86,4 @@ function tafel(){if(taf)return taf;const g=taf=new T3.Group();S.add(g);const ST=
 function lsBruch(c,t){const u=t-LSa,{ln,tx,rgba,RT,AH,TL}=LS,z=.93,y=980,x0=540,b=ss(seg(u,.35,1.6))*.030*(1+.10*Math.sin(t*7));LS.meer(c,t,y);for(const s of[-1,1]){c.save();c.translate(x0,y);c.rotate(s*b);c.beginPath();c.rect(s<0?-700:0,-700,700,1000);c.clip();c.scale(z,z);c.translate(-504,0);LS.schiff(c,t,z,{riss:0,sicht:[1e6,1e6,1e6,1e6],an:()=>.35});c.restore()}
  const e=seg(u,.6,1.7);if(e>0){const p=.6+.4*Math.sin(t*11),P=[];for(let i=0;i<=14;i++)P.push([x0+(i%2?13:-13)*(1-.4*hash(i)),lerp(y+122,y-322,i/14)]);const m=Math.max(2,Math.ceil(15*e));ln(c,P.slice(0,m),rgba(RT,.35*p),26);ln(c,P.slice(0,m),RT,8);c.globalAlpha=clamp((e-.4)*4);tx(c,'HÄLT DER RUMPF?',540,470,82,RT,'center');c.globalAlpha=1}}
 // ---- [LS] Querschnitt: Seil zieht die linke Kante nach unten, der Winkel aendert sich kaum
-function lsZug(c,t){const u=t-LTa,d=LTb-LTa,n=65-1.6*seg(u,.3,d),{tx,AH,TL,rgba,ln,kr}=LS;quer(c,t,n,{z:8.2,x:500,y:1010,cx:6,cy:0,platt:1,kasten:1,seil:1});tx(c,n.toFixed(1).replace('.',',')+'°',540,440,150,AH,'center');tx(c,'NEIGUNG',540,300,46,TL,'center')}
+function lsZug(c,t){const u=t-LTa,d=LTb-LTa,n=65-1.6*seg(u,.3,d),{tx,AH,TL,rgba,ln,kr}=LS;quer(c,t,n,{z:8.2,x:500,y:1010,cx:6,cy:0,platt:1,kasten:1,seil:1});tx(c,'65°',540,440,150,AH,'center');tx(c,'NEIGUNG',540,300,46,TL,'center')}

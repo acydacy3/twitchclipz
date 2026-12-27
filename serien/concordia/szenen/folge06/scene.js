@@ -10,7 +10,7 @@ const rufe=(t,p,r,a=1,c='#fff0c0')=>{for(let i=0;i<3;i++){const q=(t*.9+i/3)%1;X
 const VW={kurs:PI-.42,insel:null};                                                    // Decks zeigen zur Kamera (Blick von der Insel aufs Meer)
 folge([
  // 1 Die Boote fahren weg, im Wrack ruft jemand
- [0,(t,u,k)=>{himmel(NACHT,MORGEN,.38);kam(t,mix([-19.5,2.0,10.8],[-19.9,2.3,11.6],k),mix([-7,1.3,.4],[-7.4,1.4,.4],k),56);boote(t,[[lerp(-13.6,-16.9,k),lerp(5.3,7.3,k),.55,1.05],[lerp(-9.0,-11.6,k),lerp(5.6,6.8,k),.42,1.0],[lerp(-4.6,-6.6,k),lerp(5.2,6.0,k),.36,1.0]]);wrack(t,{fn:30,ff:110,insel:{p:[6,0,-30],r:0,h:1.2}});vig(.5);zeit('06:00','14. JANUAR 2012')}],
+ [0,(t,u,k)=>{himmel(NACHT,MORGEN,.38);kam(t,mix([-19.5,2.0,10.8],[-19.9,2.3,11.6],k),mix([-7,1.3,.4],[-7.4,1.4,.4],k),56);boote(t,[[lerp(-13.6,-16.9,k),lerp(5.3,7.3,k),.55,1.05],[lerp(-9.0,-11.6,k),lerp(5.6,6.8,k),.42,1.0],[lerp(-4.6,-6.6,k),lerp(5.2,6.0,k),.36,1.0]]);wrack(t,{fn:30,ff:110,insel:{p:[6,0,-30],r:0,h:1.2}});vig(.5);K.feld('14. JANUAR 2012','MORGEN',60,400)}],
  [G(0,1),(t,u,k)=>{himmel(NACHT,MORGEN,.38);nurBoote();const e=ss(k);kam(t,mix([4.6,5.4,7.6],[3.2,4.3,4.2],e),mix([1.8,1.7,-1.2],[1.8,1.9,-1.3],e),46);wrack(t,{insel:{p:[0,0,-27],r:0,h:1.3},fn:22,ff:90});vig(.6);const p=auf(amRumpf(1.8,2.30,1.86).toArray());rufe(t,p,lerp(70,150,e),clamp(u/.25))}],
  // 2 Samstagmorgen im Hafen, die Boote sind leer
  [L[1],(t,u,k)=>{himmel(NACHT,MORGEN,.9);kam(t,mix([.30,1.12,15.8],[-.10,1.30,15.2],k),mix([.05,1.15,4],[-.05,1.25,4],k),56);boote(t,[[lerp(2.6,.6,k),8.6,.1,.95,0]]);kai(t,{kai:[0,0,12],see:{...VW,pos:[-2,-9]}});nurBoote();vig(.4);zeit('06:17','14. JANUAR 2012')}],
@@ -20,7 +20,7 @@ folge([
  [LSa,(t,u,k)=>{const a=blende(t,LSa,LSb+.02);if(a<1){himmel(NACHT,MORGEN,1);kam(t,[9,5.6,15],[-2,1.2,.6],52);wrack(t,{kurs:PI})}LS.zeige(t,a,lsZwei)},1],
  // 4 Schlaf, Schraeglage, der Gang als Rutsche
  [L[3],(t,u,k)=>{const n=lerp(2,13,ss(k));kabinenbild(t,{neig:n,schlaf:1,warm:.55,blau:.9,loch:0,koffer:lerp(0,.12,ss(clamp(k*2-1)))});kam(t,mix([-.35,.55,3.5],[-.10,.45,3.1],k),mix([.25,-.35,-.6],[.45,-.45,-.7],k),54);male(t,kabine());vig(.55)}],
- [G(3,3),(t,u,k)=>{const n=lerp(15,34,ss(k));kabinenbild(t,{neig:n,warm:.0,blau:1.15,loch:0,koffer:ei(clamp(k*1.15))});kam(t,mix([-.10,.25,3.3],[.05,.05,3.0],k),mix([.05,-.35,-.5],[.0,-.45,-.5],k),58,k>.8?.2:0);male(t,kabine());vig(.55);K.feld('NEIGUNG',Math.round(n)+'°',60,300)}],
+ [G(3,3),(t,u,k)=>{const n=lerp(15,34,ss(k));kabinenbild(t,{neig:n,warm:.0,blau:1.15,loch:0,koffer:ei(clamp(k*1.15))});kam(t,mix([-.10,.25,3.3],[.05,.05,3.0],k),mix([.05,-.35,-.5],[.0,-.45,-.5],k),58,k>.8?.2:0);male(t,kabine());vig(.55)}],
  [G(3,6),(t,u,k)=>{const n=lerp(33,38,k),g=rutsch(t,n,k);kam(t,mix([.62,1.75,2.75],[.55,1.62,2.5],k),mix([-.22,1.0,-.9],[-.12,.9,-.9],k),60);male(t,g);vig(.55)}],
  // 5 Warten in der dunklen Kabine
  [L[4],(t,u,k)=>{kabinenbild(t,{neig:65,paar:1,vorrat:1,strahl:.42,weg:.12,blau:.95});kam(t,mix([.75,-.35,3.5],[.55,-.62,2.9],ss(k)),mix([.20,-.75,0],[.22,-.95,0],k),54);male(t,kabine());vig(.6)}],
@@ -73,8 +73,8 @@ function KP(){if(kp)return kp;const g=kp=new T3.Group();KAI.add(g);const D=c=>LM
 function am_kai(t,k){const g=KP();g.visible=true;const r=.62,x=lerp(.10,-.34,k);g.p.concat(g.w).forEach((f,i)=>{f.scale.setScalar(.36);const dx=[0,.20,.46][i];f.position.set(x+dx*Math.cos(.45),.13+.006*Math.abs(Math.sin(t*4.6+i)),.62+dx*.42-.22*k);f.rotation.y=r;f.o.rotation.z=.025*Math.sin(t*4.6+i*.6);f.kopf.rotation.set(-.12,[-.35,.30,.35][i],0);const q=Math.sin(t*4.6+i*.5)*.20;f.children.filter(c=>c!==f.o).forEach((c,j)=>{c.rotation.x=(j<2?1:-1)*q})});g.updateMatrixWorld(true);
  const a=g.p[0].o.localToWorld(v3(.225,1.37,0)),b=g.p[1].o.localToWorld(v3(-.225,1.37,0)),m=a.add(b).multiplyScalar(.5);m.y-=.17;greif(g.p[0],1,m,[.05,-.03,.05]);greif(g.p[1],0,m,[-.05,-.03,.05])}
 // ---- [LS] Querschnitt: 65 Grad, zwei Lichtpunkte tief im dunklen Rumpf
-function lsZwei(c,t){const u=t-LSa,e=eio(seg(u,.85,1.75)),{ln,tx,rgba,AM,AH,TL}=LS,z=lerp(8.4,40,e),co=Math.cos(65*GRAD),si=Math.sin(65*GRAD),P=[15.4,17.5],q0=[P[0]*co+P[1]*si,-P[0]*si+P[1]*co-4.3],o={z,x:540,y:lerp(960,900,e),cx:lerp(12,q0[0],e),cy:lerp(-4,q0[1],e)};const{p}=quer(c,t,65,o),m=p(...P),g=.5+.5*Math.sin(t*5);
+function lsZwei(c,t){const u=t-LSa,e=eio(seg(u,.85,1.75)),{ln,tx,rgba,AM,AH,TL}=LS,z=lerp(8.4,40,e),co=Math.cos(65*GRAD),si=Math.sin(65*GRAD),P=[-15.3,17.4],q0=[P[0]*co+P[1]*si,-P[0]*si+P[1]*co-4.3],o={z,x:540,y:lerp(960,900,e),cx:lerp(12,q0[0],e),cy:lerp(-4,q0[1],e)};const{p}=quer(c,t,65,o),m=p(...P),g=.5+.5*Math.sin(t*5);
  // Kabine
- const q=[[12.6,16],[18,16],[18,19.2],[12.6,19.2]].map(k=>p(...k));ln(c,q,rgba(AH,.35+.6*e),3+5*e,1);const G_=c.createRadialGradient(m[0],m[1],0,m[0],m[1],60+190*e);G_.addColorStop(0,rgba(AM,.55+.2*g));G_.addColorStop(1,rgba(AM,0));c.fillStyle=G_;c.fillRect(m[0]-260,m[1]-260,520,520);
+ const q=[[-18,16],[-12.6,16],[-12.6,19.2],[-18,19.2]].map(k=>p(...k));ln(c,q,rgba(AH,.35+.6*e),3+5*e,1);const G_=c.createRadialGradient(m[0],m[1],0,m[0],m[1],60+190*e);G_.addColorStop(0,rgba(AM,.55+.2*g));G_.addColorStop(1,rgba(AM,0));c.fillStyle=G_;c.fillRect(m[0]-260,m[1]-260,520,520);
  const h=lerp(15,78,e);for(const k of[-1,1]){const x=m[0]+k*h*.30,y=m[1]+h*.30;c.fillStyle=AH;c.beginPath();c.arc(x,y-h*.72,h*.17,0,TAU);c.fill();c.beginPath();c.roundRect(x-h*.20,y-h*.52,h*.40,h*.58,h*.14);c.fill()}
- const a=clamp((u-.35)/.3)*(1-e);c.globalAlpha=a;tx(c,'65° NEIGUNG',540,430,70,TL,'center');c.globalAlpha=clamp((e-.75)*4);tx(c,'NOCH ZWEI AN BORD',540,430,78,AH,'center');c.globalAlpha=1}
+ const a=clamp((u-.35)/.3)*(1-e);c.globalAlpha=a;tx(c,'65° NEIGUNG',540,430,70,TL,'center');c.globalAlpha=clamp((e-.75)*4);tx(c,'EIN PAAR IN DER KABINE',540,430,78,AH,'center');c.globalAlpha=1}
