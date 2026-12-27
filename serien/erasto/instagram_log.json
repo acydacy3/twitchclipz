@@ -1,5 +1,5 @@
 {
- "_hinweis": "Im Wechsel mit Ralston. ganz ist fuer 31.12.2026 17:00 deutscher Zeit vorgesehen (2026-12-31T16:00:00Z). KI-Angabe nicht gesetzt wie bei den Reihen davor, dem Nutzer so berichten.",
+ "_hinweis": "Im Wechsel mit Ralston. KI-Angabe nicht gesetzt wie bei den Reihen davor, dem Nutzer am 27.12.2026 so berichtet.",
  "instagram": {
   "01": {
    "vidiq_upload_id": "269320b3-0c73-41a9-b7a3-1ce1d3fb1656",
@@ -34,6 +34,15 @@
    "revision": "866989eb",
    "publication_id": "c6dd6b44-04fd-43e4-837b-55f9e1fe20b6",
    "publish_at": "2026-12-30T20:00:00Z",
+   "status": "eingeplant",
+   "stimme": 3
+  },
+  "ganz": {
+   "vidiq_upload_id": "23228035-aa83-475d-bee8-46a28aa390b4",
+   "post_id": "50a38fda-e592-47a3-a005-7ae1f238dc4c",
+   "revision": "1124a978",
+   "publication_id": "21985827-14ed-4148-90f5-7c6424895c4a",
+   "publish_at": "2026-12-31T16:00:00Z",
    "status": "eingeplant",
    "stimme": 3
   }
