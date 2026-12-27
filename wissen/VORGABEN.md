@@ -22,7 +22,7 @@ Seine Worte, seine Entscheidungen. **Nie erneut fragen, nie neu erklären lassen
 - Erst kurze Stiltests, er wählt, dann ein finaler Testclip (Logik, Stimme, Musik, Optik), dann Produktion.
 - Anmerkungen zu Tests vermerken und in der Produktion beachten, Tests nicht neu rendern.
 - Mehr als 2–3 Folgen, nicht zwingend zehn, logische Mindestlänge. Dazu ein Langvideo mit 2–4 Minuten.
-- Trends, Hooks, Titel und Beschreibung laufen automatisch mit, ohne dass er es erwähnt.
+- Trends, Hooks, Titel und Beschreibung laufen automatisch mit, ohne dass er es erwähnt. Jeder YouTube-Upload mit SEO-Expertise bei Titel, Keywords, Beschreibung und Tags, dafür immer kostenlose Recherche (YouTube-API oder vidIQ ohne Credits).
 
 **Veröffentlichen**
 - YouTube drei am Tag, bündig an die vorige Reihe, direkt über die API, kein Buffer. Instagram vier am Tag, chronologisch. Titel nie ändern. Playlists logisch ordnen.
