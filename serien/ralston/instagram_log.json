@@ -1,0 +1,68 @@
+{
+ "_hinweis": "vidiq_upload_id = Ablage der fertigen Datei. Status entwurf: angelegt, aber NICHT eingeplant, wartet auf das Ja des Nutzers zu Text und Zeit. Dann vidiq_social_post_publish mit post_id, revision und publication_id. Ohne KI-Angabe auf Wunsch des Nutzers (27.12.2026).",
+ "instagram": {
+  "01": {
+   "vidiq_upload_id": "35b9ccf0-86f0-4869-8b25-6f83c816313e",
+   "post_id": "86b2101e-3d02-437b-a092-9adffc75e0a5",
+   "revision": "b9141e74",
+   "publication_id": "b1b5f71a-324a-4be1-8242-54d26f0430ed",
+   "publish_at": "2026-12-29T11:30:00Z",
+   "status": "entwurf",
+   "stimme": 3
+  },
+  "02": {
+   "vidiq_upload_id": "48eff83d-8c8e-433d-9f8f-a48fbf4053f7",
+   "post_id": "c333618e-b5d1-4677-8c43-4e504f7de396",
+   "revision": "6773870f",
+   "publication_id": "1001223d-5313-45e2-88d5-45b8604eb7dd",
+   "publish_at": "2026-12-29T16:00:00Z",
+   "status": "entwurf",
+   "stimme": 3
+  },
+  "03": {
+   "vidiq_upload_id": "4fb322c3-9209-4852-a869-95d32c404343",
+   "post_id": "9fa4fa44-2ef3-48d6-901c-3940eb7503ec",
+   "revision": "5dd6a8ad",
+   "publication_id": "5b88aaae-60b0-437f-b6ae-f12e4fc3883d",
+   "publish_at": "2026-12-29T18:00:00Z",
+   "status": "entwurf",
+   "stimme": 3
+  },
+  "04": {
+   "vidiq_upload_id": "232ae3f9-8346-405e-890d-10e7c4aee837",
+   "post_id": "f41f212d-c185-42f5-9192-b74e4e04fc7d",
+   "revision": "768387fe",
+   "publication_id": "c9496674-24e7-43bf-953c-d3a6f1c5d9b9",
+   "publish_at": "2026-12-29T20:00:00Z",
+   "status": "entwurf",
+   "stimme": 3
+  },
+  "05": {
+   "vidiq_upload_id": "22152bda-92b1-4e0f-a210-491ee08be4aa",
+   "post_id": "f0c84655-b9dc-41f7-8806-a4c2604968df",
+   "revision": "17a294fb",
+   "publication_id": "7a350b58-881d-4fae-a86f-429adb22f441",
+   "publish_at": "2026-12-30T11:30:00Z",
+   "status": "entwurf",
+   "stimme": 3
+  },
+  "06": {
+   "vidiq_upload_id": "cc5ea6a4-c6cd-4c42-854a-3b578f79f92f",
+   "post_id": "bd8f5253-7597-45cf-b04e-9dd21cc900d1",
+   "revision": "3af7139b",
+   "publication_id": "27247166-f2cb-4b12-bd7b-b6561e724beb",
+   "publish_at": "2026-12-30T16:00:00Z",
+   "status": "entwurf",
+   "stimme": 3
+  },
+  "07": {
+   "vidiq_upload_id": "381839a7-e362-4b68-8f5d-0c21f9c0a3fa",
+   "post_id": "6648e6c4-5520-4a5f-9fe1-cac7a3975adf",
+   "revision": "6ef64d2f",
+   "publication_id": "5e99d6c4-5ed0-4848-b850-7f79b58185d1",
+   "publish_at": "2026-12-30T18:00:00Z",
+   "status": "entwurf",
+   "stimme": 3
+  }
+ }
+}
