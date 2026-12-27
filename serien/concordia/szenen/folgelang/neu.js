@@ -33,7 +33,7 @@ K.folge([
  // 0 Der stumme Lautsprecher im leeren Gang
  [0,(t,u,k)=>{lautsprecher(t,.70+.25*(hash(Math.floor(t*12))>.3),0,mix([.42,1.55,2.5],[-.10,1.74,1.18],ss(k)),mix([-.75,1.66,-.4],[-1.05,1.79,.33],ss(k)),50);vig(.6)}],
  // 1 Ohne Antrieb: das dunkle Schiff schiebt sich quer durchs Bild
- [1,(t,u,k)=>{B.leer();const x=lerp(3.5,-1.5,k),z=lerp(1.5,-2.5,k);kam(t,mix([-23,1.1,15],[-21.5,1.5,14],k),mix([-4,1.9,0],[-4.5,1.8,-1],k),34,.02);see(t,{...treib(t),pos:[x,z],kurs:.12*Math.sin(t*.35),insel:{p:[26,0,-26],r:-.35,h:1.3}});vig(.5)}],
+ [1,(t,u,k)=>{B.leer();const x=lerp(3.5,-1.5,k),z=lerp(1.5,-2.5,k);kam(t,mix([25,1.0,12],[22.5,1.5,13],k),mix([3.5,1.9,0],[2,1.9,-1],k),36,.02);see(t,{...treib(t),pos:[x,z],kurs:.12*Math.sin(t*.35),insel:{p:[-24,0,-27],r:.35,h:1.3}});vig(.5)}],
  // 2 Von oben: Wind und Stroemung schieben es zur Insel
  [2,(t,u,k)=>{B.leer();const z=lerp(8.5,2.0,ss(k)),kt=lerp(-.32,.10,k);kam(t,mix([1.5,30,25],[.5,27,19.5],k),mix([0,0,1.5],[0,0,-2],k),46);see(t,{...treib(t),pos:[0,z],kurs:kt,insel:{p:[0,0,-15.5],r:0,h:1.3},fn:80,ff:220});vig(.4);
   for(let i=0;i<20;i++){const w=(t*.42+hash(i))%1,x=-23+i*2.4+1.2*hash(i+4),z0=lerp(15,5,w)+2.4*hash(i+7)+(Math.abs(x)<13?z*.5:-3),a=Math.sin(PI*w),q=[0,1,2,3,4,5].map(j=>auf([x+.35*Math.sin(j*.9+t*2+i),.25,z0-j*.8]));X.globalAlpha=.8*a;pfad(q,'#cfe9ff',8,[]);const e=q[5],d=q[4],g=Math.atan2(e[1]-d[1],e[0]-d[0]);X.strokeStyle='#cfe9ff';X.lineWidth=9;X.beginPath();for(const s of[2.5,-2.5]){X.moveTo(e[0],e[1]);X.lineTo(e[0]+Math.cos(g+s)*24,e[1]+Math.sin(g+s)*24)}X.stroke();X.globalAlpha=1}}],

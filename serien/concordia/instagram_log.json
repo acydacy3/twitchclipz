@@ -1,0 +1,32 @@
+{
+ "_hinweis": "KI-Angabe nicht gesetzt wie bei den Reihen davor. Stimme 4 mit klang, Startwert 2 (wie Koepcke). Takt 12:30/17/19/21 Uhr.",
+ "instagram": {
+  "01": {
+   "vidiq_upload_id": "f85ab263-7328-4d4c-9c9a-88b6aec0a838",
+   "post_id": "745a2d99-5eae-4807-b8c2-4c6631e4ecb5",
+   "revision": "50aa0283",
+   "publication_id": "c45eb2a9-8b95-4d5b-bd58-163d7bf57ecc",
+   "publish_at": "2027-01-13T11:30:00Z",
+   "status": "eingeplant",
+   "stimme": 4
+  },
+  "03": {
+   "vidiq_upload_id": "ed29756a-3666-4612-8274-3a4ded7a57fc",
+   "post_id": "6960cb42-3670-4fef-b6a8-9a611be56458",
+   "revision": "0142e4a6",
+   "publication_id": "1ff4fec4-6dcd-4d3d-866c-e2465ac88647",
+   "publish_at": "2027-01-13T18:00:00Z",
+   "status": "eingeplant",
+   "stimme": 4
+  },
+  "04": {
+   "vidiq_upload_id": "6815b611-ddee-4015-bc64-f7ed42552518",
+   "post_id": "c86b0187-1efa-4468-80df-64420e6c378b",
+   "revision": "d97f3ea9",
+   "publication_id": "9129c532-837e-4542-a943-6310c044641d",
+   "publish_at": "2027-01-13T20:00:00Z",
+   "status": "eingeplant",
+   "stimme": 4
+  }
+ }
+}

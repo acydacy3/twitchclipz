@@ -25,7 +25,7 @@ const PLAN=[
 {z:9,g:4,f:'02',s:2,q:[.78,0,.03],o:(t,u,k,A)=>{const S=A.ORT.schiff,P=A.ORT.haus,s=A.auf([S.x,S.y,S.z]),p=A.auf([P.x,P.y,P.z]);A.schild([p[0]+190,p[1]-30],'TOSKANA','#ffcf5a',44);A.schild([s[0]-170,s[1]-40],'SCHIFF','#ff5a3c',44,cl(u-.5))}},
 {z:9,g:5,f:'02',s:9,q:[1.2],o:(t,u,k,A)=>A.feld('AN LAND','POLIZEI',70,400,60)},
 {z:10,g:0,f:'02',s:4,q:[1.25]},
-{z:10,g:2,f:'02',s:8,q:[1.2],an:.62},
+{z:10,g:2,f:'02',s:8,q:[1.2],an:.80},
 {z:10,g:3,f:'02',s:6,q:[1.25]},
 {z:11,g:0,f:'02',s:17,q:[1.75,0,.03]},
 {z:12,g:0,f:'neu',s:1,q:[1]},
