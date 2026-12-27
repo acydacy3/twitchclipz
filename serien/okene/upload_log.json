@@ -12,12 +12,16 @@
   "ersetzt": "TRaowmJDx6E"
  },
  "03": {
-  "video_id": "kP3iK_vLs9k",
-  "publish_at": "2026-12-28T11:30:00Z"
+  "video_id": "Ra5WdNDiFJc",
+  "publish_at": "2026-12-28T11:30:00Z",
+  "stimme": 3,
+  "ersetzt": "kP3iK_vLs9k"
  },
  "04": {
-  "video_id": "Nvy-KveiSX4",
-  "publish_at": "2026-12-28T15:30:00Z"
+  "video_id": "ZjvnOLPEH4s",
+  "publish_at": "2026-12-28T15:30:00Z",
+  "stimme": 3,
+  "ersetzt": "Nvy-KveiSX4"
  },
  "05": {
   "video_id": "RcqzF1jcTqA",
@@ -26,12 +30,16 @@
   "ersetzt": "kXbpFsNgX8w"
  },
  "06": {
-  "video_id": "21RKs0YT1H4",
-  "publish_at": "2026-12-29T11:30:00Z"
+  "video_id": "sy271SBjDJk",
+  "publish_at": "2026-12-29T11:30:00Z",
+  "stimme": 3,
+  "ersetzt": "21RKs0YT1H4"
  },
  "07": {
-  "video_id": "Y4Bm3eIJ8uk",
-  "publish_at": "2026-12-29T15:30:00Z"
+  "video_id": "6bZKRi6ppDk",
+  "publish_at": "2026-12-29T15:30:00Z",
+  "stimme": 3,
+  "ersetzt": "Y4Bm3eIJ8uk"
  },
  "longform": {
   "uploaded": true,
