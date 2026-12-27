@@ -38,3 +38,8 @@ Empfehlung, noch nicht freigegeben: **01 B, 02 Mischung mit B als Gerüst, 03 B,
 
 ## Endgültige Skripte (27.12.2026)
 Geschrieben vom Playbook-Experten, gegengeprüft von `contrary`, sechs Stellen berichtigt: `skript/short_01` bis `04` und `short_ganz`, Bilder in `szenen/STORYBOARD.md`, Stil Comic, Stimme 3. Marinetaucher kamen erst am 29.07., Ende 30.07. (eine Zeitung nennt spätere Suche). Gust sah Erasto nicht, er saß etwa 10 m weiter in einer Nische, Rivera ging zu ihm (Divernet). Gust rief zuerst. Mutter als erstes Bild: eigene öffentliche Aussage, ohne Namen. „In meinem Kopf waren es nur drei Tage“ ist sinngemäß übersetzt. `short_ganz` braucht beim Sprechen sechs bis sieben Teile statt drei.
+
+## Finaler Testclip Folge 01 (27.12.2026), wartet auf Freigabe
+`bash serien/erasto/szenen/folgen.sh 01` baut `output/erasto/erasto_01.mp4` (47,96 s, Stimme 3, Startwert 1, gate.py grün, Ton vom Orchestrator nicht angehört). Gemeinsame Bausteine in `szenen/serie.js`; Fundleiste, Kalender und Trage fehlen noch für 02 bis 04.
+**Vor der Endfassung verbessern:** rote Hose im Sitzen (Zeile 9) wirkt wie ein loses Stück, Hinsetzen in Zeile 8 steif, Hände dort geballt, Arm des Vaters am Hut (Zeile 12) schwer lesbar.
+**Darstellung, nicht belegt:** Lampe am Kopf, sinkende Harpune, Druckanzeige, Strohhut des Vaters, genaue Lage des Punkts auf der Karte.

@@ -1,7 +1,7 @@
 """Ton der Ralston-Folgen, vollstaendig erzeugt. DAUER=46.8 python3 folgenklang.py 01 stimme48.wav bild.mp4 ziel.mp4
 Je Folge folgeNN/ton.py: nutzt L (Satzanfaenge), U('UNTERTITEL'), Raumklaenge, Musik M/folgeM/puls und f(klang,zeit,staerke,seite). Kein Laut fuer die Befreiung."""
 import os,sys,re,json
-H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,os.path.join(H,'../../../studio/stile'))
+H=os.environ.get('SZENEN') or os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,os.path.join(H,'../../../studio/stile'))   # SZENEN: andere Reihe, z. B. erasto
 from tonlib import *
 NR=sys.argv[1]; Q=open(f'{H}/folge{NR}/zeiten.js').read(); L=json.loads(re.search(r'L=(\[.*?\]),GR',Q)[1])+[D]; UT=json.loads(re.search(r'UT=(\[\[.*\]\]),ENDE',Q)[1])
 GRP=json.loads(re.search(r'GR=(\[\[.*?\]\])',Q)[1]); G=lambda i,j=0:GRP[i][j]
@@ -58,4 +58,8 @@ def puls(a,b,m=26,s=.23,g=.28):
 def motiv(t,g=.15,ms=(62,69,70,65),s=.6): [MU.add(pluck(m,1.7,.25),t+i*s,g) for i,m in enumerate(ms)]
 MOLL=[[26,38,41,50],[34,41,50,53],[31,38,46,50],[33,40,45,49]]; ENG=[[25,37,44],[24,36,43],[25,37,44,50]]; HELL=[[26,38,45,50,54],[31,43,50,59],[33,45,52,61],[26,38,50,57,62,66]]
 exec(compile(open(f'{H}/folge{NR}/ton.py').read(),f'folge{NR}/ton.py','exec'))
-hall(MU,2.2,.24); hall(FX,1.7,.22); mische(MU,FX,sys.argv[2],sys.argv[3],sys.argv[4],float(os.environ.get('MUSIK',globals().get('MUSIK',.56))))
+hall(MU,2.2,.24); hall(FX,1.7,.22)
+for a,b in globals().get('STILLE',[]):                                                         # auch der Nachhall schweigt
+    t=np.arange(len(MU.l))/SR; k=1-np.clip((t-a)/.06,0,1)*np.clip((b-t)/.04,0,1)
+    for B in(MU,FX): B.l*=k; B.r*=k
+mische(MU,FX,sys.argv[2],sys.argv[3],sys.argv[4],float(os.environ.get('MUSIK',globals().get('MUSIK',.56))))
