@@ -1,5 +1,5 @@
 {
- "_hinweis": "vidiq_upload_id = Ablage der fertigen Datei. Status entwurf: angelegt, aber NICHT eingeplant, wartet auf das Ja des Nutzers zu Text und Zeit. Dann vidiq_social_post_publish mit post_id, revision und publication_id. Ohne KI-Angabe auf Wunsch des Nutzers (27.12.2026).",
+ "_hinweis": "vidiq_upload_id = Ablage der fertigen Datei. ZURÜCKGESTELLT vom Nutzer am 27.12.2026: erst posten, wenn eine zweite Reihe fertig ist, dann beide im Wechsel wie Okene und Koepcke. Status entwurf = angelegt, NICHT eingeplant; publish_at ist nur die alte Planung und muss neu gesetzt werden (vidiq_social_post_draft_update, neue revision). Ohne KI-Angabe auf Wunsch des Nutzers.",
  "instagram": {
   "01": {
    "vidiq_upload_id": "35b9ccf0-86f0-4869-8b25-6f83c816313e",
