@@ -1,0 +1,812 @@
+[
+ {
+  "word": "Sie",
+  "start": 0.0,
+  "end": 0.2,
+  "eos": false
+ },
+ {
+  "word": "finden",
+  "start": 0.2,
+  "end": 0.5,
+  "eos": false
+ },
+ {
+  "word": "seine",
+  "start": 0.5,
+  "end": 0.76,
+  "eos": false
+ },
+ {
+  "word": "Harpune",
+  "start": 0.76,
+  "end": 1.22,
+  "eos": true
+ },
+ {
+  "word": "Ihn",
+  "start": 1.77,
+  "end": 1.9,
+  "eos": false
+ },
+ {
+  "word": "finden",
+  "start": 1.9,
+  "end": 2.16,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 2.16,
+  "end": 2.32,
+  "eos": false
+ },
+ {
+  "word": "nicht",
+  "start": 2.32,
+  "end": 2.56,
+  "eos": true
+ },
+ {
+  "word": "Seit",
+  "start": 3.02,
+  "end": 3.18,
+  "eos": false
+ },
+ {
+  "word": "Tagen",
+  "start": 3.18,
+  "end": 3.54,
+  "eos": false
+ },
+ {
+  "word": "suchen",
+  "start": 3.54,
+  "end": 3.76,
+  "eos": false
+ },
+ {
+  "word": "Taucher",
+  "start": 3.76,
+  "end": 4.16,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 4.16,
+  "end": 4.34,
+  "eos": false
+ },
+ {
+  "word": "einer",
+  "start": 4.34,
+  "end": 4.52,
+  "eos": false
+ },
+ {
+  "word": "überfluteten",
+  "start": 4.52,
+  "end": 5.14,
+  "eos": false
+ },
+ {
+  "word": "Höhle",
+  "start": 5.14,
+  "end": 5.5,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 5.5,
+  "end": 5.64,
+  "eos": false
+ },
+ {
+  "word": "Mexiko",
+  "start": 5.64,
+  "end": 6.08,
+  "eos": false
+ },
+ {
+  "word": "nach",
+  "start": 6.08,
+  "end": 6.22,
+  "eos": false
+ },
+ {
+  "word": "dem",
+  "start": 6.22,
+  "end": 6.36,
+  "eos": false
+ },
+ {
+  "word": "Fischer",
+  "start": 6.36,
+  "end": 6.68,
+  "eos": false
+ },
+ {
+  "word": "Erasto",
+  "start": 6.68,
+  "end": 7.1,
+  "eos": false
+ },
+ {
+  "word": "Crisanto",
+  "start": 7.1,
+  "end": 7.6,
+  "eos": false
+ },
+ {
+  "word": "Valdez",
+  "start": 7.6,
+  "end": 8.02,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 8.54,
+  "end": 8.6,
+  "eos": false
+ },
+ {
+  "word": "einem",
+  "start": 8.6,
+  "end": 8.82,
+  "eos": false
+ },
+ {
+  "word": "Fisch",
+  "start": 8.82,
+  "end": 9.12,
+  "eos": false
+ },
+ {
+  "word": "gefolgt",
+  "start": 9.12,
+  "end": 9.5,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 10.02,
+  "end": 10.08,
+  "eos": false
+ },
+ {
+  "word": "nicht",
+  "start": 10.08,
+  "end": 10.3,
+  "eos": false
+ },
+ {
+  "word": "wieder",
+  "start": 10.3,
+  "end": 10.48,
+  "eos": false
+ },
+ {
+  "word": "aufgetaucht",
+  "start": 10.48,
+  "end": 10.98,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 10.98,
+  "end": 11.18,
+  "eos": true
+ },
+ {
+  "word": "Die",
+  "start": 11.73,
+  "end": 11.8,
+  "eos": false
+ },
+ {
+  "word": "Harpune",
+  "start": 11.8,
+  "end": 12.2,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 12.2,
+  "end": 12.38,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 12.38,
+  "end": 12.5,
+  "eos": false
+ },
+ {
+  "word": "erste",
+  "start": 12.5,
+  "end": 12.74,
+  "eos": false
+ },
+ {
+  "word": "echte",
+  "start": 12.74,
+  "end": 13.04,
+  "eos": false
+ },
+ {
+  "word": "Spur",
+  "start": 13.04,
+  "end": 13.42,
+  "eos": false
+ },
+ {
+  "word": "doch",
+  "start": 13.97,
+  "end": 14.06,
+  "eos": false
+ },
+ {
+  "word": "zu",
+  "start": 14.06,
+  "end": 14.3,
+  "eos": false
+ },
+ {
+  "word": "ihm",
+  "start": 14.3,
+  "end": 14.48,
+  "eos": false
+ },
+ {
+  "word": "führt",
+  "start": 14.48,
+  "end": 14.76,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 14.76,
+  "end": 14.94,
+  "eos": false
+ },
+ {
+  "word": "nicht",
+  "start": 14.94,
+  "end": 15.16,
+  "eos": true
+ },
+ {
+  "word": "Eine",
+  "start": 15.69,
+  "end": 15.88,
+  "eos": false
+ },
+ {
+  "word": "Woche",
+  "start": 15.88,
+  "end": 16.14,
+  "eos": false
+ },
+ {
+  "word": "nach",
+  "start": 16.14,
+  "end": 16.34,
+  "eos": false
+ },
+ {
+  "word": "seinem",
+  "start": 16.34,
+  "end": 16.58,
+  "eos": false
+ },
+ {
+  "word": "Verschwinden",
+  "start": 16.58,
+  "end": 17.1,
+  "eos": false
+ },
+ {
+  "word": "bricht",
+  "start": 17.1,
+  "end": 17.38,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 17.38,
+  "end": 17.54,
+  "eos": false
+ },
+ {
+  "word": "Marine",
+  "start": 17.54,
+  "end": 17.74,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 17.74,
+  "end": 18.04,
+  "eos": false
+ },
+ {
+  "word": "Suche",
+  "start": 18.04,
+  "end": 18.42,
+  "eos": false
+ },
+ {
+  "word": "ab",
+  "start": 18.42,
+  "end": 18.6,
+  "eos": true
+ },
+ {
+  "word": "Doch",
+  "start": 19.26,
+  "end": 19.36,
+  "eos": false
+ },
+ {
+  "word": "Erasto",
+  "start": 19.36,
+  "end": 19.8,
+  "eos": false
+ },
+ {
+  "word": "lebt",
+  "start": 19.8,
+  "end": 20.06,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 20.7,
+  "end": 20.78,
+  "eos": false
+ },
+ {
+  "word": "sitzt",
+  "start": 20.78,
+  "end": 20.98,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 20.98,
+  "end": 21.18,
+  "eos": false
+ },
+ {
+  "word": "derselben",
+  "start": 21.18,
+  "end": 21.56,
+  "eos": false
+ },
+ {
+  "word": "Höhle",
+  "start": 21.56,
+  "end": 21.9,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 22.19,
+  "end": 22.28,
+  "eos": false
+ },
+ {
+  "word": "einer",
+  "start": 22.28,
+  "end": 22.44,
+  "eos": false
+ },
+ {
+  "word": "Kammer",
+  "start": 22.44,
+  "end": 22.78,
+  "eos": false
+ },
+ {
+  "word": "voller",
+  "start": 22.78,
+  "end": 23.02,
+  "eos": false
+ },
+ {
+  "word": "Luft",
+  "start": 23.02,
+  "end": 23.28,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 23.65,
+  "end": 23.72,
+  "eos": false
+ },
+ {
+  "word": "es",
+  "start": 23.72,
+  "end": 23.84,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 23.84,
+  "end": 24.0,
+  "eos": false
+ },
+ {
+  "word": "so",
+  "start": 24.0,
+  "end": 24.18,
+  "eos": false
+ },
+ {
+  "word": "dunkel",
+  "start": 24.18,
+  "end": 24.52,
+  "eos": false
+ },
+ {
+  "word": "dass",
+  "start": 24.64,
+  "end": 24.74,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 24.74,
+  "end": 24.86,
+  "eos": false
+ },
+ {
+  "word": "nicht",
+  "start": 24.86,
+  "end": 24.98,
+  "eos": false
+ },
+ {
+  "word": "einmal",
+  "start": 24.98,
+  "end": 25.22,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 25.22,
+  "end": 25.42,
+  "eos": false
+ },
+ {
+  "word": "Wände",
+  "start": 25.42,
+  "end": 25.6,
+  "eos": false
+ },
+ {
+  "word": "sieht",
+  "start": 25.6,
+  "end": 25.88,
+  "eos": true
+ },
+ {
+  "word": "Zu",
+  "start": 26.4,
+  "end": 26.54,
+  "eos": false
+ },
+ {
+  "word": "essen",
+  "start": 26.54,
+  "end": 26.76,
+  "eos": false
+ },
+ {
+  "word": "hat",
+  "start": 26.76,
+  "end": 27.0,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 27.0,
+  "end": 27.1,
+  "eos": false
+ },
+ {
+  "word": "nichts",
+  "start": 27.1,
+  "end": 27.34,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 27.89,
+  "end": 27.96,
+  "eos": false
+ },
+ {
+  "word": "trinkt",
+  "start": 27.96,
+  "end": 28.28,
+  "eos": false
+ },
+ {
+  "word": "aus",
+  "start": 28.28,
+  "end": 28.36,
+  "eos": false
+ },
+ {
+  "word": "einem",
+  "start": 28.36,
+  "end": 28.56,
+  "eos": false
+ },
+ {
+  "word": "Bach",
+  "start": 28.56,
+  "end": 28.78,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 28.78,
+  "end": 29.04,
+  "eos": false
+ },
+ {
+  "word": "betet",
+  "start": 29.04,
+  "end": 29.45,
+  "eos": false
+ },
+ {
+  "word": "dass",
+  "start": 29.71,
+  "end": 29.8,
+  "eos": false
+ },
+ {
+  "word": "ihn",
+  "start": 29.8,
+  "end": 29.98,
+  "eos": false
+ },
+ {
+  "word": "jemand",
+  "start": 29.98,
+  "end": 30.2,
+  "eos": false
+ },
+ {
+  "word": "findet",
+  "start": 30.2,
+  "end": 30.54,
+  "eos": true
+ },
+ {
+  "word": "Als",
+  "start": 31.08,
+  "end": 31.2,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 31.2,
+  "end": 31.38,
+  "eos": false
+ },
+ {
+  "word": "Marine",
+  "start": 31.38,
+  "end": 31.58,
+  "eos": false
+ },
+ {
+  "word": "aufhört",
+  "start": 31.58,
+  "end": 32.16,
+  "eos": false
+ },
+ {
+  "word": "liegen",
+  "start": 32.34,
+  "end": 32.48,
+  "eos": false
+ },
+ {
+  "word": "noch",
+  "start": 32.48,
+  "end": 32.68,
+  "eos": false
+ },
+ {
+  "word": "acht",
+  "start": 32.68,
+  "end": 32.94,
+  "eos": false
+ },
+ {
+  "word": "Tage",
+  "start": 32.94,
+  "end": 33.2,
+  "eos": false
+ },
+ {
+  "word": "vor",
+  "start": 33.2,
+  "end": 33.46,
+  "eos": false
+ },
+ {
+  "word": "ihm",
+  "start": 33.46,
+  "end": 33.66,
+  "eos": true
+ },
+ {
+  "word": "Doch",
+  "start": 34.27,
+  "end": 34.36,
+  "eos": false
+ },
+ {
+  "word": "seine",
+  "start": 34.36,
+  "end": 34.56,
+  "eos": false
+ },
+ {
+  "word": "Gemeinde",
+  "start": 34.56,
+  "end": 34.96,
+  "eos": false
+ },
+ {
+  "word": "sucht",
+  "start": 34.96,
+  "end": 35.24,
+  "eos": false
+ },
+ {
+  "word": "weiter",
+  "start": 35.24,
+  "end": 35.48,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 35.48,
+  "end": 35.84,
+  "eos": false
+ },
+ {
+  "word": "schließlich",
+  "start": 35.84,
+  "end": 36.26,
+  "eos": false
+ },
+ {
+  "word": "ruft",
+  "start": 36.26,
+  "end": 36.54,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 36.54,
+  "end": 36.64,
+  "eos": false
+ },
+ {
+  "word": "Bürgermeister",
+  "start": 36.64,
+  "end": 37.2,
+  "eos": false
+ },
+ {
+  "word": "zwei",
+  "start": 37.2,
+  "end": 37.44,
+  "eos": false
+ },
+ {
+  "word": "erfahrene",
+  "start": 37.44,
+  "end": 37.98,
+  "eos": false
+ },
+ {
+  "word": "Höhlentaucher",
+  "start": 37.98,
+  "end": 38.58,
+  "eos": false
+ },
+ {
+  "word": "an",
+  "start": 38.58,
+  "end": 38.8,
+  "eos": true
+ },
+ {
+  "word": "Der",
+  "start": 39.32,
+  "end": 39.4,
+  "eos": false
+ },
+ {
+  "word": "Auftrag",
+  "start": 39.4,
+  "end": 39.82,
+  "eos": true
+ },
+ {
+  "word": "Sie",
+  "start": 40.18,
+  "end": 40.28,
+  "eos": false
+ },
+ {
+  "word": "sollen",
+  "start": 40.28,
+  "end": 40.5,
+  "eos": false
+ },
+ {
+  "word": "einen",
+  "start": 40.5,
+  "end": 40.7,
+  "eos": false
+ },
+ {
+  "word": "Toten",
+  "start": 40.7,
+  "end": 41.14,
+  "eos": false
+ },
+ {
+  "word": "holen",
+  "start": 41.14,
+  "end": 41.43,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 41.91,
+  "end": 41.98,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 41.98,
+  "end": 42.1,
+  "eos": false
+ },
+ {
+  "word": "Tote",
+  "start": 42.1,
+  "end": 42.38,
+  "eos": false
+ },
+ {
+  "word": "trinkt",
+  "start": 42.38,
+  "end": 42.7,
+  "eos": false
+ },
+ {
+  "word": "gerade",
+  "start": 42.7,
+  "end": 42.82,
+  "eos": false
+ },
+ {
+  "word": "Wasser",
+  "start": 42.82,
+  "end": 43.16,
+  "eos": true
+ }
+]
