@@ -3,10 +3,10 @@ Rund 17 bis 20 s, Hochformat 1080×1920. Zeiten kommen aus `folge00/zeiten.js` (
 
 | Zeile | Text | Bild |
 |---|---|---|
-| 0 | Zwei Taucher suchen einen Toten. | trübes Wasser, zwei Lampen kommen auf uns zu, scharfe Steine, ab Bild 1 Bewegung |
+| 0 | Ein Taucher sucht einen Toten. | trübes Wasser, EINE Lampe kommt auf uns zu, scharfe Steine, ab Bild 1 Bewegung |
 | 1 | Fünfzehn Tage war er verschwunden. | Zähler läuft auf 15, dazu Harpune oder leere Flasche am Grund |
 | 2 | In einer überfluteten Höhle. | Schnittbild: Quelle am Hang, langer Gang unter Wasser, kleine Luftkammer weit hinten |
-| 3 | Dann tauchen sie in einer Kammer auf. | Kopf mit Maske bricht durch die Wasserfläche |
+| 3 | Dann stößt der Taucher auf eine Kammer voller Luft. | Kopf mit Maske bricht durch die Wasserfläche |
 | 4 | Alles ist schwarz. | fast ganz dunkel, nur der Lampenkegel, Tropfen; Stille |
 | 5 | Und aus der Dunkelheit kommt eine Stimme. | Kegel tastet Fels ab, erfasst zuerst eine Hand, dann die Silhouette |
 | 6 | Er lebt. | Gesicht im Licht, erschöpft, blinzelt; stärkster Moment |

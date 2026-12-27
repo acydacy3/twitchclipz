@@ -7,11 +7,12 @@
 |---|---|---|
 | 01 | Er taucht einem Robalo nach und findet nicht mehr hinaus | Luft über ihm |
 | 02 | Die Suche: Marine, Harpune bei etwa 65 m | Suche bricht ab |
-| 03 | Zwei Höhlentaucher sollen einen Toten bergen | nur die Flasche, Umkehr |
-| 04 | Eine Stimme antwortet | für ihn waren es drei Tage |
+| 03 | Ein Höhlentaucher soll einen Toten bergen, erster Tauchgang allein, 75 Minuten | nur eine Flasche, ein Beutel und drei Steine, Umkehr |
+| 04 | Zweiter Tag: eine Batterie, Luft, eine Stimme antwortet | für ihn waren es drei Tage |
 
 **Belegt:** 31 Jahre, Fischer aus Uxpanapa. Vermisst ab 23.07.2026, gerettet 07.08.2026. Höhle bei San Francisco La Paz, Santa María Chimalapa, Oaxaca. Trockene Kammer mit Wasserlauf, daraus trank er. Kein Essen (eigene Angabe).
 **Nicht sagen:** „100 Meter tief“ (gemeint ist die Strecke, Tiefe 6 bis 15 m), einzelne Tage in der Höhle, erfundene Gedanken, Temperatur, „Deutscher rettet ihn“. Frau, Kinder und frühere Trauerfälle weglassen: lebende Privatperson. Keine Tauchtechnik zum Nachmachen.
+**Faktencheck 2 (27.12.):** Gust fand ihn allein, tauchte zurück und musste die Leute überzeugen, erst dann gingen er und Rivera gemeinsam hinein. Austauchen in wenigen Minuten an Riveras zweitem Atemregler, ohne Flossen. Erasto sagt selbst: Luft ging aus, bewusstlos, zu sich kam er am Ufer; nur Wasser, gebetet; „In meinem Kopf waren es nur drei Tage“ (N+, sicherer Wortlaut). Er hielt das Blubbern erst für die Quelle. Aussehen: türkises Becken unter dunklem Felsüberhang, 900 m Fußweg, überladenes Kanu, Sicht unter 1 m, Taucher mit blauen Helmen. Wer zuerst rief, ist strittig. Strecken der Flasche (75/100 m) nicht nennen. Quellen: mexiconewsdaily.com (Pint), divernet.com, nmas.com.mx, unotv.com, aztecaveracruz.com, istmoalternativo.com.
 **Nähe zu Okene:** anderer Stil als PS2, Schwerpunkt auf Spurensuche und Zeitgefühl.
 
 ## Experte (Masterprompt) in jedem Schritt, nur diese beiden Reihen
