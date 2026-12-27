@@ -1,6 +1,6 @@
 # Folgenplan Ralston (Neuauflage im PS2-Stil)
 
-**Auftrag 26.12.2026:** ganze Short-Reihe und Langvideo (16:9, 2–4 min), Stil **PS2** („ps2 is wirklich gut geworden“), Stimme 3. Nichts veröffentlichen, der Nutzer sieht erst alles. Die zehn alten Texte liegen in `alt/` (Gore, Sachfehler), die neuen in `skript/`.
+**Auftrag 26.12.2026:** ganze Short-Reihe und Langvideo (16:9, 2–4 min), Stil **PS2** („ps2 is wirklich gut geworden“), Stimme 3. Vom Nutzer am 27.12. freigegeben, YouTube eingeplant, Instagram zurückgestellt (`wissen/STAND.md`). Die zehn alten Texte liegen in `alt/` (Gore, Sachfehler), die neuen in `skript/`.
 
 | Folge | Inhalt | Frage | Auflösung |
 |---|---|---|---|
