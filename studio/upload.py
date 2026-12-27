@@ -46,6 +46,8 @@ def main():
             if not os.path.exists(os.path.join(a.serie, rel)):
                 sys.exit(f"ABBRUCH: {rel} fehlt, Untertitel nicht pruefbar.")
             pruefen += [opt, os.path.join(a.serie, rel)]
+        if e.get("laenge_max"):
+            pruefen += ["--max", str(e["laenge_max"])]
     if subprocess.run([sys.executable, f"{HIER}/gate.py", mp4, *pruefen]).returncode:
         sys.exit("ABBRUCH: Gate rot, nichts hochgeladen.")
     if not a.wirklich:

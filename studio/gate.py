@@ -71,6 +71,7 @@ def main():
     a.add_argument("--stimme")
     a.add_argument("--words")
     a.add_argument("--skript")
+    a.add_argument("--max", type=int, default=60)      # Hochformat, Sekunden; mehr nur je Video ueber laenge_max in metadata.json (hoechstens 180)
     a = a.parse_args()
     aus = []
 
@@ -81,7 +82,7 @@ def main():
     d, w, h, pix, ton = info(a.video)
     kurz = h > w
     p("Format", (w, h) in ((1080, 1920), (1920, 1080)) and pix == "yuv420p", f"{w}x{h} {pix}")
-    p("Laenge", 13 <= d <= 60 if kurz else d >= 60, f"{d:.1f}s")
+    p("Laenge", 13 <= d <= min(a.max, 180) if kurz else d >= 60, f"{d:.1f}s")
     if a.stimme:
         s = info_dauer(a.stimme)
         p("Deckt Stimme", -0.1 <= d - s <= 2.5, f"Bild {d:.1f}s, Stimme {s:.1f}s")
