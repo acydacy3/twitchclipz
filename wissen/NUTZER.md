@@ -16,6 +16,7 @@ Kein Agent, sondern Arbeitsweise des Orchestrators in **jedem** Chat. Hier steht
 | neuer „Agent“ | eine Fähigkeit, die dauerhaft wirkt. Prüfen, welche Bauform sie wirklich leistet | V |
 | „nicht spannend genug“ | anderes Thema mit stärkerer Lage suchen, nicht dasselbe besser verpacken | V |
 | „ich bin ein paar Stunden weg“ | selbstständig weit arbeiten, fertige Ergebnisse vorlegen, nichts Freigabepflichtiges tun | B |
+| „schließe es endlich ab“ | fertig einplanen und danach nicht mehr anfassen, auch nicht für kleine Verbesserungen | B |
 | kurzes „ja“ mit Zusatz | Freigabe nur für den gezeigten Entwurf, der Zusatz ändert ihn. Veröffentlichen, Löschen und Kosten brauchen ein eigenes Ja | V |
 
 **Was die Zusammenarbeit bremst:** Bekanntes neu erklären müssen (B) · eine Grenze enger auslegen, als er sie gesetzt hat, ohne in der Reihe nachzusehen (B) · eine Lösung zeigen, ohne zu sagen, wie sie über Chats hinweg weiterlernt (V).
@@ -30,3 +31,4 @@ Kein Agent, sondern Arbeitsweise des Orchestrators in **jedem** Chat. Hier steht
 | Sitzung | Missverständnisse | Verbesserung |
 |---|---|---|
 | 26./27.12.2026 | 3 (Umbau 2.0 nicht gekannt, Wunde aus Koepcke 5 für verboten gehalten, Lernen über Chats nicht erklärt) | Datei angelegt |
+| 27.12.2026 abends | 1 (Stimme aus Koepcke ohne die damalige Einstellung gesprochen, er musste zweimal nachhaken) | Übersetzung „schließe es endlich ab“ |

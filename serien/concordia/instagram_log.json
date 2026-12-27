@@ -36,6 +36,24 @@
    "publish_at": "2027-01-14T11:30:00Z",
    "status": "eingeplant",
    "stimme": 4
+  },
+  "06": {
+   "vidiq_upload_id": "3289c0aa-d035-4731-b41f-410cbbf073c4",
+   "post_id": "ca4f903f-7131-4ae3-94d9-daef9728b8d3",
+   "revision": "cbe4f8eb",
+   "publication_id": "82ffafeb-b1cd-405c-9757-8123a747c4f6",
+   "publish_at": "2027-01-14T16:00:00Z",
+   "status": "eingeplant",
+   "stimme": 4
+  },
+  "07": {
+   "vidiq_upload_id": "38a83004-dd73-4325-9b17-1815c791bb42",
+   "post_id": "60f7d28b-66fb-4410-b9a3-9a02b56255f3",
+   "revision": "4c146969",
+   "publication_id": "f22b9f89-9169-44c0-9357-bcac34ad7daa",
+   "publish_at": "2027-01-14T18:00:00Z",
+   "status": "eingeplant",
+   "stimme": 4
   }
  }
 }
