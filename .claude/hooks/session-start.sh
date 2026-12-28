@@ -22,7 +22,7 @@ echo "Katastrophenprotokoll · Messpunkt $s ($alt Tage alt)${fehlt:+ · FEHLT:$f
 grep -E '^\| E[0-9]+ .*(läuft|gestartet)' wissen/EXPERIMENTE.md | cut -c1-110
 [ -f wissen/STAND.md ] && sed -n '2,$p' wissen/STAND.md
 # Arbeit, die noch nicht in main ist: Stand von dort gleich mitzeigen. Gepruefte alte Zweigspitzen bleiben still, neue Commits darauf nicht.
-alt_ok="e170168b49c0 92a7bcfea709 d5f5f11724be bddb6a2d7690 a7c5631b78ed e62608bd9f42 8d7ff4e53fca 531d58a42866"
+alt_ok="e170168b49c0 92a7bcfea709 d5f5f11724be bddb6a2d7690 a7c5631b78ed e62608bd9f42 8d7ff4e53fca 531d58a42866 2dc2f05c6c00"
 timeout 5 git ls-remote --heads origin main 'claude/*' 2>/dev/null | while read -r sha ref; do
   case " $alt_ok " in *" ${sha:0:12} "*) continue;; esac
   git merge-base --is-ancestor "$sha" HEAD 2>/dev/null && continue
