@@ -29,6 +29,8 @@
 - Stärkster Verlust bei 80 Shorts im Median um Sekunde 4, in allen Längen und auch bei Gewinnern (Zusammenhang mit Aufrufen −0,10). Vermutlich normal für Shorts, keine Regel daraus ableiten.
 
 ## Vermutung — nicht als Regel behandeln
+- **Was Abos begleitet (72 überwiegend deutsche Shorts-Kanäle, 28.12.2026, Zusammenhang):** mehr Likes je Aufruf geht mit besserer Abo-Quote einher (−0,46 zu Aufrufen je Abo; 5 von 5 Paaren). Abo-Bitten nicht: Black Sails mit Bitte in 95 % der Shorts braucht 872 Aufrufe je Abo, Strichmann Geschichten ohne nur 218. Shorts ab 50 s haben im selben Kanal in 38 von 47 Fällen mehr Likes je Aufruf (1,24×). Mehr Videos am Tag hilft der Quote nicht (+0,26). Unsere neuen neun: 13,6 Likes je 1.000, alte 7,9, aber jünger und wenige.
+- Übernehmbar als Versuch: Zuschauer nach Themen fragen und ihnen danken (Info Regen), Entscheidungsfrage zur Szene (Wahr und krass), kein „Teil X“ im Titel. Lücke, vermutet: kein deutscher Kanal nur für Höhlen- und Tauchunglücke gefunden (Vorbild The Last Line, Median 331.000).
 - **Themenwahl ist der stärkste Hebel.** Passt zum Serienbefund, aber Zeitpunkt und Stil wechselten mit.
 - *geblieben* zu heben bringe mehr Aufrufe. Unbelegt; Diagnosewert, kein Erfolgsnachweis.
 - Standbilder seien der Grund für den Rückgang. V4 Okene war auch mit Standbildern stark.
