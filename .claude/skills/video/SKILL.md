@@ -19,7 +19,7 @@ Du orchestrierst. Agent nur einsetzen, wenn der Schritt es verlangt; vorhandene 
 | 7 | Szenen bauen und schneiden | `animation` | Einzelbilder angesehen |
 | 8 | Ton | `sound` | gemessen |
 | 9 | Kontrolle | `qualitaet` | freigabereif |
-| 10 | Titel, Bildtext, Beschreibung, Tags | `seo` mit `wissen/HOOKS.md`, eigenen besten Titeln (`daten/snapshots/`), Gewinnern aus Schritt 1, Skill `youtube`; `playbook` prüft Titel gegen Video | `titel.py` gelaufen, `metadata.json` vollständig |
+| 10 | Titel, Bildtext, Beschreibung, Tags | `seo` mit `wissen/HOOKS.md`, eigenen besten Titeln (`daten/snapshots/`), Gewinnern aus Schritt 1, Skill `youtube`; `playbook` prüft Titel gegen Video und schreibt die Aufrufe (`HOOKS.md` Regel 6) | `titel.py` gelaufen, `metadata.json` und `aufrufe.json` vollständig, Aufrufzeile steht in der Beschreibung |
 | 11 | Vorlage an den Nutzer | du | **Nutzer gibt frei**, dann `upload.py … --wirklich` |
 | 12 | Auswertung an Tag 7 | Skill `/n1`, Ergebnis über `contrary` an `playbook` (Feld `auswertung`) | |
 
