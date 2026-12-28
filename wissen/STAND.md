@@ -12,4 +12,4 @@ Stand 28.12.2026, Tagesabschluss. Kein Auftrag für den nächsten Container, nur
 - **Vor der nächsten Produktion:** `PERFORMANCE.md` und offene Experimente lesen. Themenideen ohne Festlegung in `KANAL.md`.
 - **Nur der Nutzer kann:** im Studio `TFKW6rNtCfo` auf das neue Okene 01 verlinken, Reihenfolge der Playlists San José und Tham Luang.
 - **Fragen:** Followerzahl Instagram (Test-Reels wohl erst ab 200) · NRW-Bezug für die Förderung (Frist 03.02.2027)? · GitHub-Repo ist öffentlich, privat stellen?
-- **Offene Wünsche:** Geld nur über Wege am Kanal (`KANAL.md`) · TikTok direkt (Texte in `serien/*/tiktok_texte.txt`) · wöchentlicher Trend-Check · zweiter Kanal · zehn alte Wüsten-Shorts mit falschen Untertiteln noch online.
+- **Offene Wünsche:** **Reichweite, Community und Coach (Nutzer, 28.12.; Vorschlag gezeigt, Ja fehlt, Zahlen in `KANAL.md`)** · Beobachter 28.12.: zu viele Tests zugleich, E8 ohne Daten, Vorschlag Ausdünnen, Ja fehlt · Geld nur über Wege am Kanal (`KANAL.md`) · TikTok direkt (Texte in `serien/*/tiktok_texte.txt`) · wöchentlicher Trend-Check · zweiter Kanal · zehn alte Wüsten-Shorts mit falschen Untertiteln noch online.
