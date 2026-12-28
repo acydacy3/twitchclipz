@@ -3,7 +3,7 @@
 cd "${CLAUDE_PROJECT_DIR:-$(dirname "$0")/../..}" || exit 0
 z=$(git branch --show-current); case $z in claude/*) ;; *) exit 0;; esac
 [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ] || [ -f .git/MERGE_HEAD ] && exit 0
-git add -A serien wissen studio .claude CLAUDE.md 2>/dev/null
+git add -A serien wissen studio daten .claude CLAUDE.md 2>/dev/null
 # Nichts Grosses und nichts, das nach Schluessel aussieht
 git diff --cached --name-only -z | while IFS= read -r -d '' f; do
   [ -f "$f" ] || continue
