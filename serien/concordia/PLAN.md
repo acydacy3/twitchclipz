@@ -1,7 +1,7 @@
 # Plan Costa Concordia
 
 **Auftrag (Nutzer, 27.12.2026):** Reihe für den Januar 2027 vorplanen, vier unterschiedliche Stiltests, bewährt und experimentell. Der Experte aus `serien/playbook/MASTERPROMPT.md` arbeitet mit (begonnen als Experiment bei Erasto und Concordia, seit 27.12. dauerhaft).
-**Anlass:** 15. Jahrestag am 13.01.2027. Veröffentlichen erst nach Freigabe des Nutzers.
+**Anlass:** 15. Jahrestag am 13.01.2027. **Stand:** alle sieben Folgen und das Langvideo sind fertig und eingeplant, 13. bis 15.01.2027 (`upload_log.json`, `instagram_log.json`).
 **Grenze:** 32 Tote, viele Beteiligte leben. Nur gerichtlich Belegtes über Personen, keine Toten im Bild, keine erfundenen Zitate.
 **Stand:** Stil PS2 mit kurzen Leitstand-Einblendungen gewählt, Stimme 4 (`:4:2:klang`), Einplanung in `upload_log.json` und `instagram_log.json`.
 
@@ -51,9 +51,9 @@ Bei Widerspruch gelten `CLAUDE.md` und `wissen/VORGABEN.md`.
 ## Konkurrenz (27.12.2026, Aufrufe geteilt durch Kanalmedian; Zusammenhang, keine Ursache)
 Über Kanalniveau: Bergung (QbHX7xtf3aA, 70x), „The $1.5 Billion Shipwreck“ (Z3LFGLY4c_g, 11,6 Mio., 139x), eine Person als Held (jF90qViktdU, 15x). Darunter: Funkspruch (g_9zUswySqQ, 0,9x; uQIgCMfVdiA, 0,5x), „Warum verließ der Kapitän das Schiff?“ (IZ8Q6lEBgh0, 0,7x). Nicht gesehen: Comic, PS2, Modell, Bauplan. Auf Deutsch nicht gefunden: Bewohner von Giglio, eingeschlossene Überlebende.
 
-## Skript und Experiment (Entwürfe, 27.12.2026, noch nicht freigegeben)
+## Skript und Experiment (Entwürfe vom 27.12.2026, gebaut wurde `skript/`)
 `entwurf/A` (sieben Folgen, je eine Person; stärkste 02, schwächste 04) und `entwurf/B` (sechs Folgen „was gesagt wird gegen das, was geschieht“; stärkste 03, schwächste 06). Beide entstanden **vor** Faktencheck 2: „Mutter an Land“ in „eine Frau an Land“ ändern, Pellegrini ohne Gesamtzahl.
-Experiment des Experten (Entwurf): Der Zuschauer weiß mehr als die Figur (02, 04, 06) gegen gleich viel (01, 03, 05, 07); *geblieben*, Tag 7; bestätigt ab +10 Punkten im Median **und** alle drei über allen vieren. Termine Vorschlag 13. bis 15.01.2027 (15. Jahrestag). Hooks je Folge in `serien/playbook/PLAYBOOK.json`.
+Experiment des Experten (Entwurf): Der Zuschauer weiß mehr als die Figur (02, 04, 06) gegen gleich viel (01, 03, 05, 07); gemessen wird nach E14 in `wissen/EXPERIMENTE.md`. Hooks je Folge in `serien/playbook/PLAYBOOK.json`.
 
 ## Endgültige Skripte (27.12.2026)
 Gewählt: Gerüst A (je Folge eine Person), geschrieben vom Playbook-Experten, gegengeprüft, sieben Stellen berichtigt: `skript/short_01` bis `07`, `short_lang` (2:55), Bilder `szenen/STORYBOARD.md`. **Kapitän im Rettungsboot ist nur seine Angabe am Telefon: Laut Urteil Grosseto stand er schon auf den Uferfelsen.** Notfall erst auf Drängen der Küstenwache. „Vierhundert an Bord“ ist die Angabe eines Geretteten. 07 ist die schwächste Folge. Neu zu bauen in PS2: Leitstelle, Brücke, Uferfelsen, Strickleiter, Schacht, Kabine, Hafen mit Kirche, Wrack mit Plattform. Durchsage im Original englisch. Hinweis zu 04, Bildzeilen: nach Zeile 3 kam eine Zeile dazu.

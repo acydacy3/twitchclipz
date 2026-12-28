@@ -12,6 +12,7 @@ Folge für die Gestaltung (Schluss, noch nicht getestet): große ruhige Schrift,
 - Erledigt: Tham Luang, San José, Koepcke, Okene, Lengede, Nutty Putty, Prosperi, Ralston, Erasto Valdez, Costa Concordia.
 - Vorgemerkt: Loveparade Duisburg 2010, Flugzeugabsturz Anden 1972, Vesna Vulović 1972. Vor Zusage neu recherchieren.
 - Lücke (Recherche 08/2026, vor Nutzung auffrischen): englische Faceless-Kanäle wuchsen in 3–5 Monaten auf 100.000+ Abos; ein deutscher war nicht in der Stichprobe.
+- Unverbindliche Ideen, Stoff nicht geprüft: Leonow (Weltraumausstieg), Pisces III (Tauchboot), BA 009 (Flugzeug).
 
 ## Titel
 - Ein ganzer Satz, Kernaussage bis Zeichen 35, höchstens 60 Zeichen. Der Ausgang bleibt offen.

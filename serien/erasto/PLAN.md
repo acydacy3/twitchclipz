@@ -45,4 +45,4 @@ Geschrieben vom Playbook-Experten, gegengeprüft von `contrary`, sechs Stellen b
 **Darstellung, nicht belegt:** Lampe am Kopf, sinkende Harpune, Druckanzeige, Strohhut des Vaters, genaue Lage des Punkts auf der Karte.
 
 ## Freigabe (Nutzer, 27.12.2026)
-„fischer sieht sehr stark aus, gern voll produzieren und schedulen für insta und youtube“, danach „arbeite weitesgehend ohne freigabe“. Gebaut werden 01 (Endfassung mit den drei Verbesserungen), 02, 03, 04 und `ganz`. YouTube bündig an Ralston ab 01.01.2027 16:30 deutscher Zeit, die ganze Geschichte zuerst, keine Tageslücke (Vorgabe Dreier-Takt vor Expertenvorschlag). Instagram im Wechsel mit Ralston ab 29.12.2026.
+„fischer sieht sehr stark aus, gern voll produzieren und schedulen für insta und youtube“, danach „arbeite weitesgehend ohne freigabe“. Gebaut werden 01 (Endfassung mit den drei Verbesserungen), 02, 03, 04 und `ganz`. YouTube bündig an Ralston ab 01.01.2027 12:30 deutscher Zeit, die ganze Geschichte zuerst, keine Tageslücke (Vorgabe Dreier-Takt vor Expertenvorschlag). Instagram im Wechsel mit Ralston ab 29.12.2026.
