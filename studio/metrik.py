@@ -4,6 +4,7 @@
     python3 studio/metrik.py             Serienbilanz + beste/schwaechste Shorts
     python3 studio/metrik.py --snapshot  zusaetzlich daten/snapshots/<datum>.json
     python3 studio/metrik.py --kurve ID  Haltekurve eines Videos
+    python3 studio/metrik.py --reichweite  Abos, Likes, Kommentare je 1.000 Aufrufe (Agent reichweite)
 
 geblieben%  = engagedViews/views: wer nicht sofort weiterwischt. Trennt starke von
               schwachen SERIEN, sagt innerhalb einer Serie aber fast nichts (siehe PERFORMANCE.md).
@@ -18,6 +19,7 @@ import json
 import os
 import re
 import statistics as st
+from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KANAL = "UC1KCzLNlgGiYsLNQ7Z0HA-g"
@@ -87,6 +89,39 @@ def videos(yt):
     return sorted(out, key=lambda v: v["published"])
 
 
+def reichweite(yt, ya):
+    """Letzte 7 volle Tage gegen die 7 davor und gegen den Schnitt seit START, dann Kommentare je Video."""
+    q = lambda von, bis: (ya.reports().query(ids="channel==MINE", startDate=von.isoformat(), endDate=bis.isoformat(),
+                          metrics="views,subscribersGained,subscribersLost,likes,comments,shares").execute(num_retries=3).get("rows") or [[0] * 6])[0]
+    ende = dt.date.today() - dt.timedelta(3)      # Analytics hinkt etwa drei Tage nach
+    T = lambda n: ende - dt.timedelta(n)
+    print(f"{'Zeitraum':<26}{'Aufrufe':>9}{'Abos +':>8}{'Abos -':>8}{'je 1.000 Aufrufe: Abos':>25}{'Likes':>7}{'Komm.':>7}{'Geteilt':>9}")
+    for name, von, bis in (("letzte 7 volle Tage", T(6), ende), ("die 7 Tage davor", T(13), T(7)), ("seit " + START, dt.date.fromisoformat(START), ende)):
+        n, plus, minus, li, ko, ge = q(von, bis)
+        je = lambda x: f"{1000 * x / n:.2f}" if n else "-"
+        print(f"{name:<26}{n:>9}{plus:>8}{minus:>8}{je(plus):>25}{je(li):>7}{je(ko):>7}{je(ge):>9}")
+    print(f"bis {ende}; unter etwa 5.000 Aufrufen ist die Abo-Quote Zufall")
+    V = videos(yt)
+    K = {}
+    for i in range(0, len(V), 50):
+        for v in yt.videos().list(part="statistics", id=",".join(v["id"] for v in V[i:i + 50])).execute()["items"]:
+            K[v["id"]] = int(v["statistics"].get("commentCount", 0))
+    print(f"KOMMENTARE gesamt {sum(K.values())}, neueste Videos zuerst (lesen und antworten nur in YouTube Studio)")
+    for v in [v for v in V[::-1] if K.get(v["id"])][:12]:
+        print(f"  {K[v['id']]:>3}  {v['published'][:10]}  {v['id']}  {v['title'][:60]}")
+    jetzt = dt.datetime.now(dt.timezone.utc)
+    print("ANPINNEN (von Hand in YouTube, letzte 36 und naechste 24 Stunden)")
+    for r in NEU.values():
+        a, u = (f"{ROOT}/serien/{r}/{n}.json" for n in ("aufrufe", "upload_log"))
+        if not os.path.exists(a) or not os.path.exists(u):
+            continue
+        U = json.load(open(u, encoding="utf-8"))
+        for k, x in json.load(open(a, encoding="utf-8")).items():
+            t = dt.datetime.fromisoformat(U[k]["publish_at"].replace("Z", "+00:00"))
+            if -36 <= (t - jetzt).total_seconds() / 3600 <= 24:
+                print(f"  {r} {k}, {t.astimezone(ZoneInfo('Europe/Berlin')):%d.%m. %H:%M} Uhr, {U[k]['video_id']}: {x['pin']}")
+
+
 def abgang(R, sek):
     """Verlust je Sekunde als ln(vorher/nachher): unabhaengig davon, wie viele noch da sind."""
     w = lambda s: R[min(len(R) - 1, max(0, round(s / sek * len(R)) - 1))][1]
@@ -97,9 +132,12 @@ def main():
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     a.add_argument("--snapshot", action="store_true")
     a.add_argument("--kurve")
+    a.add_argument("--reichweite", action="store_true")
     a.add_argument("--words", help="mit --kurve: nennt, was an den staerksten Abspruengen gesagt wurde")
     a = a.parse_args()
     yt, ya = zugang()
+    if a.reichweite:
+        return reichweite(yt, ya)
     heute = dt.date.today().isoformat()
     frage = lambda **k: ya.reports().query(ids="channel==MINE", startDate=START, endDate=heute, **k).execute().get("rows", [])
     if a.kurve:

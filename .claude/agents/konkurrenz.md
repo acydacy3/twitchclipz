@@ -1,6 +1,6 @@
 ---
 name: konkurrenz
-description: Analysiert erfolgreiche Konkurrenzkanäle: Hook, Schnitt, Aufbau, Bildsprache, Lücken.
+description: Analysiert erfolgreiche Konkurrenzkanäle, etwa Hook, Schnitt, Aufbau, Bildsprache, Lücken.
 tools: WebSearch, WebFetch, Bash, Read
 model: opus
 effort: high

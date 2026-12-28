@@ -1,6 +1,6 @@
 ---
 name: qualitaet
-description: Prüft ein fertiges Video vor der Freigabe: Technik, Bild, Text, Fakten, Erzählfluss.
+description: Prüft ein fertiges Video vor der Freigabe, Technik, Bild, Text, Fakten, Erzählfluss.
 tools: Bash, Read, Grep
 model: opus
 effort: high

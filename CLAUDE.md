@@ -38,7 +38,7 @@ Der Nutzer arbeitet nicht mit der Kommandozeile: Ergebnisse als Datei oder Artif
 Produktion: Skill `/video`. Auswertung und Sichern: Skill `/n1`.
 
 ## Agenten (`.claude/agents/`) — nur einsetzen, wenn die Aufgabe es verlangt
-research · **playbook** · seo · konkurrenz · story · regie · animation · sound · qualitaet · analytics · **contrary** · **beobachter**
+research · **playbook** · seo · konkurrenz · story · regie · animation · sound · qualitaet · analytics · **reichweite** · **contrary** · **beobachter**
 
 Kleine Aufgaben selbst erledigen. Ein Auftrag nennt Ziel, Dateien und gewünschte Rückgabe; Agenten antworten knapp.
 Contrary prüft jede neue Regel und jede Erfolgsbehauptung, bevor sie in `wissen/` landet. Beobachter schaut am Sitzungsende auf das Konstrukt und trägt nie zum Inhalt bei.

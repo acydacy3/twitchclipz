@@ -1,6 +1,6 @@
 ---
 name: regie
-description: Creative Director: Stil, Kamera, Licht, Storyboard und Engine-Wahl je Szene.
+description: Creative Director, Stil, Kamera, Licht, Storyboard und Engine-Wahl je Szene.
 tools: Read, Grep, Glob, Write
 model: opus
 effort: high
