@@ -23,7 +23,7 @@ else:
         subprocess.run(['ffmpeg','-v','error','-y',*ein,'-filter_complex',filt+''.join(f'[a{i}]' for i in range(len(S)))+f'concat=n={len(S)}:v=0:a=1','-b:a','192k',f'{R}/voiceover/short_lang.mp3'],check=True)
         json.dump(W,open(f'{R}/words/short_lang.json','w'),ensure_ascii=False)
     Z=[z for k in S for z in S[k]]; open(f'{H}/folgelang/text.txt','w').write('\n'.join(z[1] for z in Z)+'\n'); open(f'{R}/skript/short_lang.txt','w').write('\n'.join(klar(z[1]) for z in Z)+'\n')
-    subprocess.run(['python3',H+'/folgen.py','zeiten','lang',f'{R}/words/short_lang.json'] if sys.argv[1]=='plan' else ['python3',H+'/schaetz.py','lang'],check=True)   # 'probe' = geschaetzte Zeiten
+    subprocess.run(['env','SZENEN='+H,'python3',H+'/../../../studio/stile/folgen.py','zeiten','lang',f'{R}/words/short_lang.json'] if sys.argv[1]=='plan' else ['python3',H+'/schaetz.py','lang'],check=True)   # 'probe' = geschaetzte Zeiten
     q=open(H+'/folgelang/zeiten.js').read(); GR=json.loads(re.search(r'GR=(\[\[.*?\]\])',q)[1]); L=json.loads(re.search(r'L=(\[.*?\]),GR',q)[1]); E=float(re.search(r'ENDE=([\d.]+)',q)[1]); LP=[]
     for i,(r,_) in enumerate(Z):
         f,s,*j=r.split('.'); s=int(s); j=int(j[0]) if j else 0; g=open(f'{H}/folge{f}/zeiten.js').read(); g2=json.loads(re.search(r'GR=(\[\[.*?\]\])',g)[1]); e=float(re.search(r'ENDE=([\d.]+)',g)[1])

@@ -1,7 +1,7 @@
-"""Ton der Ralston-Folgen, vollstaendig erzeugt. DAUER=46.8 python3 folgenklang.py 01 stimme48.wav bild.mp4 ziel.mp4
-Je Folge folgeNN/ton.py: nutzt L (Satzanfaenge), U('UNTERTITEL'), Raumklaenge, Musik M/folgeM/puls und f(klang,zeit,staerke,seite). Kein Laut fuer die Befreiung."""
+"""Ton der Folgen aller Reihen, vollstaendig erzeugt. SZENEN=serien/<reihe>/szenen DAUER=46.8 python3 folgenklang.py 01 stimme48.wav bild.mp4 ziel.mp4
+Je Folge folgeNN/ton.py: nutzt L (Satzanfaenge), U('UNTERTITEL'), Raumklaenge, Musik M/folgeM/puls und f(klang,zeit,staerke,seite)."""
 import os,sys,re,json
-H=os.environ.get('SZENEN') or os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,os.path.join(H,'../../../studio/stile'))   # SZENEN: andere Reihe, z. B. erasto
+H=os.environ.get('SZENEN') or sys.exit('SZENEN fehlt: Ordner serien/<reihe>/szenen angeben')
 from tonlib import *
 NR=sys.argv[1]; Q=open(f'{H}/folge{NR}/zeiten.js').read(); L=json.loads(re.search(r'L=(\[.*?\]),GR',Q)[1])+[D]; UT=json.loads(re.search(r'UT=(\[\[.*\]\]),ENDE',Q)[1])
 GRP=json.loads(re.search(r'GR=(\[\[.*?\]\])',Q)[1]); G=lambda i,j=0:GRP[i][j]

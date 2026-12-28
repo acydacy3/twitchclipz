@@ -21,7 +21,7 @@ Hier steht nur, was für jede Geschichte taugt. Was ein einzelnes Video betraf, 
 - Untertitel im unteren Drittel, Größe 104 (Hochformat) oder 76 (16:9), aktives Wort gold.
 - Dramaturgie: bewegte Gefahr 0–2 s · Ort und Zeit bis 5 s · Verschärfung mit räumlichem Schnittbild · Wendung · Auflösung. Etwa alle 1–2 s ändert sich etwas Sichtbares.
 - KI-Bilder nur für Schlüsselszenen, sonst Quellen mit Lizenz (`HERKUNFT.json`).
-- Stimme: Stimme 3 und 4 (`VORGABEN.md`). Falsche Wörter aussortieren, im Zweifel Hörprobe an den Nutzer (Tonspanne taugt nicht als Maß, ein Fall). **Stimme 4 mit `:klang`, Startwert 2 zuerst (so klang Koepcke), Stimme 3 ohne.** Referenzen `studio/material/stimmtest/runde3/`, einrichten mit `bash studio/setup.sh erzaehler`, sprechen mit `okene05_stimme3/klonen.py`, Wortlaut mit `wortlaut.py`, einbauen mit `stimme.sh`. Piper (`tts.py`) nur noch als Rückfall und für Proben.
+- Stimme: Stimme 3 und 4 (`VORGABEN.md`). Falsche Wörter aussortieren, im Zweifel Hörprobe. **Die Einstellung sitzt fest in `klonen.py`**: nur `serie:folge:stimme` angeben. Referenzen `studio/material/stimmtest/runde3/`, einrichten mit `bash studio/setup.sh erzaehler`, sprechen mit `okene05_stimme3/klonen.py`, Wortlaut mit `wortlaut.py`, einbauen mit `stimme.sh`. Piper (`tts.py`) nur noch als Rückfall und für Proben.
 - Jahreszahlen: 1971 wird „neunzehnhundert einundsiebzig“ gesprochen, `tts.py` wandelt das selbst um. Aussprache von Zahlen und Namen vor dem Render selbst nachhören, Whisper verdeckt Fehler.
 - Musik: ernst und leise, nie albern (Rückmeldung zum Zeichentrick). Bei Koepcke waren 12 dB unter der Stimme zu laut, danach 17–20 dB (ein Fall).
 - Arme und Hände in normaler Größe: „eine Hand ist nur eine Hand“. Hände, die sich halten, müssen wirklich greifen: Finger um die andere Hand, nie Handrücken an Handrücken.
@@ -40,7 +40,7 @@ Hier steht nur, was für jede Geschichte taugt. Was ein einzelnes Video betraf, 
 6. **Riegel mit Fehlalarm** wird abgeschaltet. Lieber wenige, die treffen.
 7. **Mehrteiliges abgebrochen**, Rest vergessen: Element für Element protokollieren.
 8. YouTube begrenzt Uploads pro Tag; Thumbnails brachen nach etwa 9 Stück mit Fehler 429 ab.
-9. **Fertiges ging mit dem Container verloren** (25.12.2026). Nach jedem fertigen Schritt committen und pushen, nicht erst am Ende. Nach der Freigabe: Stimme nach `voiceover/` (Git), Video in die vidIQ-Ablage (`vidiq_video_upload`, 0 Credits), `uploadId` in `serien/<serie>/instagram_log.json`. Rückholung nach Tagen noch ungeprüft. Neubau nur bei benanntem Fehler oder auf Wunsch.
+9. **Fertiges ging mit dem Container verloren** (25.12.2026). Nach jedem fertigen Schritt committen und pushen, nicht erst am Ende. Nach der Freigabe: Stimme nach `voiceover/` (Git), Video in die vidIQ-Ablage (`vidiq_video_upload`, 0 Credits), `uploadId` in `instagram_log.json`, Langvideo in `upload_log.json`. Rückholung nach 3 Tagen geprüft (28.12.): `vidiq_video_upload` mit `uploadId`, dann `videoUrl` laden. Neubau nur bei benanntem Fehler oder auf Wunsch.
 10. **Update zerbrach Werkzeuge** (Stimme, Spracherkennung, 25.12.2026). Versionen in `studio/setup.sh` festnageln.
 
 ## Eichung der Bewegungsprüfung (25.12.2026)

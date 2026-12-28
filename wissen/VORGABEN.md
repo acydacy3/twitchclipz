@@ -16,7 +16,7 @@ Seine Worte, seine Entscheidungen. **Nie erneut fragen, nie neu erklären lassen
 - Hände in normaler Größe; wer greift, greift wirklich.
 
 **Stimme**
-- Stimme 3 (Mann) und 4 (Frau) behalten und verfeinern, mehr Betonung. Chatterbox abgelehnt. Jahreszahlen als „neunzehnhundert…“.
+- **Stimme 3 (Mann) und 4 (Frau) sind fest, aber verbesserungsfähig** (28.12.2026), mehr Betonung. Hörproben der Runden 1 und 2 behalten. Chatterbox abgelehnt. Jahreszahlen als „neunzehnhundert…“.
 
 **Ablauf je Reihe**
 - Erst kurze Stiltests, er wählt, dann ein finaler Testclip (Logik, Stimme, Musik, Optik), dann Produktion.
@@ -25,7 +25,7 @@ Seine Worte, seine Entscheidungen. **Nie erneut fragen, nie neu erklären lassen
 - Trends, Hooks, Titel und Beschreibung laufen automatisch mit, ohne dass er es erwähnt. Jeder YouTube-Upload mit SEO-Expertise bei Titel, Keywords, Beschreibung und Tags, dafür immer kostenlose Recherche (YouTube-API oder vidIQ ohne Credits).
 
 **Veröffentlichen**
-- YouTube drei am Tag, bündig an die vorige Reihe, direkt über die API, kein Buffer. Instagram vier am Tag, chronologisch. Titel nie ändern. Playlists logisch ordnen.
+- YouTube: täglich drei **Shorts**, bündig, auch beim Start einer neuen Reihe. Das Langvideo ist immer nur ein Zusatz, zu einer von dir gewählten viralen Zeit. Direkt über die API, kein Buffer. Instagram vier am Tag, chronologisch. Titel nie ändern. Playlists logisch ordnen.
 - Fertige Shorts eigenständig auf Drive verwalten, Fertiges nicht unnötig neu bauen.
 
 **Konstrukt**

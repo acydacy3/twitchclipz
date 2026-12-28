@@ -1,11 +1,12 @@
-"""Eine Datei je Folge: folgeNN/text.txt. | trennt Untertitel, * = Schluesselwort (gelb), Zeilenende "#Pause Tempo".
-python3 zeiten.py sprich NN ziel.txt        Sprechfassung fuer tts.py
-python3 zeiten.py pruef NN                  gleich dem Skript?
-python3 zeiten.py zeiten NN words.json      schreibt folgeNN/zeiten.js"""
+"""Fuer alle Reihen, SZENEN=serien/<reihe>/szenen setzen. Eine Datei je Folge: folgeNN/text.txt. | trennt Untertitel, * = Schluesselwort (gelb), Zeilenende "#Pause Tempo".
+python3 folgen.py sprich NN ziel.txt        Sprechfassung fuer tts.py
+python3 folgen.py pruef NN                  gleich dem Skript?
+python3 folgen.py zeiten NN words.json      schreibt folgeNN/zeiten.js"""
 import json,os,re,sys
-H=os.environ.get('SZENEN') or os.path.dirname(os.path.abspath(__file__)); was,nn=sys.argv[1:3]; Z=[l.strip() for l in open(f'{H}/folge{nn}/text.txt',encoding='utf-8') if l.strip()]
+H=os.environ.get('SZENEN') or sys.exit('SZENEN fehlt: Ordner serien/<reihe>/szenen angeben'); was,nn=sys.argv[1:3]; Z=[l.strip() for l in open(f'{H}/folge{nn}/text.txt',encoding='utf-8') if l.strip()]
 ab=[re.split(r'\s+#',z) for z in Z]; grp=[[g.strip() for g in a[0].split('|')] for a in ab]
-zif=lambda s:s.replace('DREIHUNDERTSECHZIG','360').replace('ZWEITAUSENDDREI','2003').replace('ZWEITAUSENDZEHN','2010').replace('SIEBENUNDZWANZIG','27').replace('EINUNDDREISSIG','31').replace('FÜNFUNDSIEBZIG','75').replace('DREIUNDZWANZIGSTEN','23.').replace('NEUNHUNDERT','900').replace('EINUNDDREIßIG','31')
+ZIF={'DREIHUNDERTSECHZIG':'360','ZWEITAUSENDDREI':'2003','ZWEITAUSENDZEHN':'2010','SIEBENUNDZWANZIG':'27','EINUNDDREISSIG':'31','FÜNFUNDSIEBZIG':'75','DREIUNDZWANZIGSTEN':'23.','NEUNHUNDERT':'900','EINUNDDREIßIG':'31'}
+zif=lambda s:re.sub(r'\b('+'|'.join(ZIF)+r')\b',lambda m:ZIF[m[0]],s)      # nur ganze Woerter: aus ZWEITAUSENDDREIZEHN wurde sonst 2003ZEHN
 rein=lambda g:re.sub(r'\*$','',g)
 if was=='sprich':
     aus=[]

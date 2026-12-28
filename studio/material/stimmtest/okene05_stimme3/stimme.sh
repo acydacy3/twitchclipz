@@ -5,4 +5,4 @@ set -e; D=$(cd "$(dirname "$0")"; pwd); G=$(realpath "$D/../../../.."); Z=$(real
 cd "$Z/$S"; mkdir -p "f$N"; i=0; for s in "$@"; do cp "${N}_${i}_$s.wav" "f$N/"; i=$((i+1)); done; cd "f$N"
 SERIE=$S ~/studio-engines/stimmen/qwen/bin/python "$D/fuegen.py" "$N" "$@" 2>&1 | tail -1
 mkdir -p "$G/serien/$S/voiceover" "$G/serien/$S/words"; cp "s3_$N.mp3" "$G/serien/$S/voiceover/short_$N.mp3"; cp "s3_$N.json" "$G/serien/$S/words/short_$N.json"
-cd "$G"; SZENEN=$G/serien/$S/szenen python3 serien/ralston/szenen/folgen.py zeiten "$N" "serien/$S/words/short_$N.json"
+cd "$G"; SZENEN=$G/serien/$S/szenen python3 studio/stile/folgen.py zeiten "$N" "serien/$S/words/short_$N.json"

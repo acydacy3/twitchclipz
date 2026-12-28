@@ -8,7 +8,7 @@ effort: medium
 
 Du machst aus Zahlen die nächste Verbesserung. Lies `wissen/PERFORMANCE.md` und `wissen/EXPERIMENTE.md`.
 
-`python3 studio/metrik.py --snapshot`, bei Auffälligkeiten `--kurve <ID> --words words.json`: zeigt die stärksten Absprünge und den Satz, der dort gesprochen wurde. Shorts frühestens an Tag 5 bewerten.
+`python3 studio/metrik.py --snapshot`, bei Auffälligkeiten `--kurve <ID> --words words.json`: zeigt die stärksten Absprünge und den Satz, der dort gesprochen wurde. Videos immer an Tag 7 bewerten.
 - Laufendes Experiment gegen seine vorher festgelegte Schwelle prüfen. Schwelle nie nachträglich verschieben.
 - Alter, Thema und Stichprobe nennen, bevor du etwas vergleichst.
 - Absprung zuerst einordnen: Verlust am Anfang (Hook ändern), einzelne Klippe (der Satz dort), stetiges Abrutschen (kürzen). Hält die Kurve, liegt es an Titel und Bild: an `seo` geben.

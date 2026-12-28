@@ -6,5 +6,5 @@ T=$(mktemp -d); (cd lang; node $R/studio/stile/render.mjs "index.html?thumb" sti
 E=$(grep -o 'ENDE=[0-9.]*' folgeganz/zeiten.js | cut -d= -f2)
 [ "$1" = ton ] || { (cd lang; node $R/studio/stile/render.mjs index.html video "$M/bildlang.mp4" $E ${B:-30} ${W:-3}); rm -rf "$M/bildlang.mp4.parts"; }
 ffmpeg -v error -y -i ../voiceover/short_ganz.mp3 -ar 48000 -ac 1 -c:a pcm_s16le "$M/vlang.wav"
-SZENEN=$PWD DAUER=$E CRF=${C:-19} python3 ../../ralston/szenen/folgenklang.py ganz "$M/vlang.wav" "$M/bildlang.mp4" "$Z/erasto_lang.mp4"; rm -f "$Z/erasto_lang.mp4.wav"
+SZENEN=$PWD DAUER=$E CRF=${C:-19} python3 $R/studio/stile/folgenklang.py ganz "$M/vlang.wav" "$M/bildlang.mp4" "$Z/erasto_lang.mp4"; rm -f "$Z/erasto_lang.mp4.wav"
 python3 $R/studio/gate.py "$Z/erasto_lang.mp4" --stimme ../voiceover/short_ganz.mp3 --words ../words/short_ganz.json --skript ../skript/short_ganz.txt

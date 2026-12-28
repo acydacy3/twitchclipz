@@ -29,6 +29,8 @@ Vollständiger alter Stand: Commit **`bfc209e`**. Einzelnes zurückholen: `git s
 | Bilder, Konfigurationen, Animationen alter Serien | bereits veröffentlicht | `prosperi/`, `ralston/`, `lengede/`, `nuttyputty/`, `okene/`, `sanjose/` |
 | Reste | ohne Funktion | `katastrophenprotokollupdate (1).zip`, `short_02.txt`, `audit-videos.csv` |
 
+Am 28.12.2026 entfernt: Agent `viralitaet`, Aufgaben in `playbook` (zurück: `git show 09e312f:.claude/agents/viralitaet.md`).
+
 ## 5. Was wurde bewusst beibehalten?
 - Skripte und Sprachaufnahmen von Nutty Putty, Prosperi und Ralston; für die übrigen Serien lagen keine im Repo.
 - Metadaten, vorhandene Upload-Protokolle und alle Messpunkte.

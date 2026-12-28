@@ -15,4 +15,4 @@ if [ "$1" != ton ]; then : > "$M/l.txt"
  while read -r i f a d; do (cd folgelang; AB=$a node ../$R/studio/stile/render.mjs "index.html?f=$f" video "$M/$i.mp4" $d $F ${W:-4} </dev/null); echo "file '$M/$i.mp4'" >> "$M/l.txt"; done < "$M/liste.txt"
  ffmpeg -v error -y -f concat -safe 0 -i "$M/l.txt" -c copy "$M/bild.mp4"; fi
 ffmpeg -v error -y -i ../voiceover/short_lang.mp3 -ar 48000 -ac 1 -c:a pcm_s16le "$M/v.wav"
-DAUER=$E CRF=${C:-19} python3 folgenklang.py lang "$M/v.wav" "$M/bild.mp4" "$Z/ralston_lang.mp4"
+DAUER=$E CRF=${C:-19} SZENEN=$PWD python3 $R/studio/stile/folgenklang.py lang "$M/v.wav" "$M/bild.mp4" "$Z/ralston_lang.mp4"

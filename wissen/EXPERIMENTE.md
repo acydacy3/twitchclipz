@@ -3,7 +3,7 @@
 ## N+1-Standard (gilt ab der nächsten Produktion)
 1. **Eine** Änderung je Produktion, vor dem Bau eingetragen: Hypothese, Messgröße, Schwelle, Auswertungstag.
 2. Verglichen wird **innerhalb einer Serie**: 5 Shorts mit, 5 ohne die Änderung, Reihenfolge gemischt. Vergleiche zwischen Serien messen vor allem das Thema.
-3. Auswertung ab Tag 5, alle gleich alt, Median. Mit 5 gegen 5 sind nur große Unterschiede erkennbar (grob ab 10 Punkten *geblieben*). Darunter: „kein Ergebnis“, nicht „kein Effekt“.
+3. Auswertung an Tag 7, alle gleich alt, Median. Mit 5 gegen 5 sind nur große Unterschiede erkennbar (grob ab 10 Punkten *geblieben*). Darunter: „kein Ergebnis“, nicht „kein Effekt“.
 4. Erst nach Wiederholung in einer zweiten Serie wird daraus eine Regel, vorher prüft `contrary`.
 5. Ausgang ist übernehmen, verwerfen oder wiederholen. Die Schwelle wird nie nachträglich geändert.
 
@@ -15,7 +15,7 @@
 | E1 | Einstieg mitten in der Gefahr schlägt Einstieg mit einer Frage | *geblieben*, Median 5 gegen 5, ab +10 Punkten | geplant, noch keiner Reihe zugeordnet |
 | E2 | Eine neue Wendung bei 25–30 % Laufzeit bremst den Abfall | Haltewert bei 30 %, ab +0,10 | geplant, nach E1 |
 | E3 | Welche Bildsprache passt zum Publikum 55+? | je Stil 1 ganzes Short, *geblieben* und Aufrufe an Tag 7 | Vortest fertig (Okene 6, Koepcke 5 Stile). Favoriten des Nutzers: PS2, Comic, Pixel. Geschmacksurteil, keine Messung |
-| E4 | „Lebend gefunden, wo niemand mehr sucht“ ist das stärkste Thema (V4 und V5 führen) | nächste zwei Themen aus dieser Richtung, Serienmedian ab Tag 5 mindestens 1.400 | These aus Audit 25.12.2026 |
+| E4 | „Lebend gefunden, wo niemand mehr sucht“ ist das stärkste Thema (V4 und V5 führen) | nächste zwei Themen aus dieser Richtung, Serienmedian an Tag 7 mindestens 1.400 | These aus Audit 25.12.2026 |
 | E5 | Titel mit Gattungswort („Schiffsunglück Doku“) bringen mehr Aufrufe aus der Suche. Ereignisnamen wurden seit Oktober kaum gesucht | Suchanteil 5 gegen 5 in einer Serie, ab +10 Punkten | These aus Audit 25.12.2026, nach E1, umgestellt 26.12.2026 nach den Suchbegriffen; nur neue Titel |
 | E6 | Weniger, längere und in sich geschlossene Folgen (Vorschlag 5–7 zu 40–60 s) schlagen zehn kurze Ausschnitte | Serienmedian der Aufrufe an Tag 7 gegen den alten Median desselben Stoffs (Koepcke 1.290), ab 2×. Stil und Zeitpunkt ändern sich mit, deshalb Urteil erst nach 3 Stoffen. Langvideo getrennt auswerten | läuft. Koepcke: 6 Shorts, 25.–27.12.2026, Auswertung ab 03.01.2027. Okene: 7, PS2, 27.–29.12., alter Median 2.214, ab 06.01. Ralston: 7, PS2, 29.–31.12., alter Median 40, ab 07.01. |
 | E7 | Mehr Betonung und Pausen in der Stimme halten besser | Haltewert bei 30 %, ab +0,10 | Pausen und Tempo je Zeile in allen sechs Koepcke-Shorts eingebaut, Messung mit E6 nicht trennbar |

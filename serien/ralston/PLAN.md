@@ -34,5 +34,5 @@
 Quellen: NBC wbna5954087, 5956900, 8409508 · outsideonline.com „Trapped“ · CNN-Transkripte 02., 05. und 08.05.2003 · npshistory.com/morningreport/2003/05-05.htm · climb-utah.com/Roost/bluejohn2.htm · Deseret News 09.05. und 07.11.2003 · Guardian 15.12.2010
 
 ## Bauen
-Je Folge `szenen/folgeNN/` mit `text.txt`, `scene.js`, `ton.py`, dazu `szenen/welt.js` (Bühnen). `python3 szenen/folgen.py zeiten NN ../words/short_NN.json`, `bash szenen/bogen.sh NN ziel.jpg` (Kontaktbogen), `bash szenen/folgen.sh NN`. Langvideo: `szenen/lang.py`, `szenen/folgelang/plan.txt`, `bash szenen/lang.sh`.
+Je Folge `szenen/folgeNN/` mit `text.txt`, `scene.js`, `ton.py`, dazu `szenen/welt.js` (Bühnen). `SZENEN=serien/ralston/szenen python3 studio/stile/folgen.py zeiten NN serien/ralston/words/short_NN.json`, `bash szenen/bogen.sh NN ziel.jpg` (Kontaktbogen), `C=20 bash studio/stile/folgen.sh ralston NN` (die Reihe lief mit CRF 20). Langvideo: `szenen/lang.py`, `szenen/folgelang/plan.txt`, `bash szenen/lang.sh`.
 Stiltest (sechs Stile): `bash szenen/bauen.sh zielordner [stil]`, Zeiten `szenen/zeiten.py`.
