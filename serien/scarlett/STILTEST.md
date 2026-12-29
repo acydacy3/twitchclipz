@@ -43,3 +43,19 @@ Noch offen an der Lichtfigur: Die Flecken der Katze überstrahlen teils ins Wei�
 - Die Stile sollen sich „wirklich austoben“: auf den Beat, Aufflackern, Licht, nicht nur andere Zeichnung. An die vier laufenden Stile weitergegeben; Grenze: höchstens drei helle Blitze je Sekunde (Fotosensibilität).
 - **Geschichte:** „sieht im ersten clip ganz schön langweilig aus, eine katze die ihre jungen rettet?“, eventuell machen es die anderen Stile spannender. Offen, bis er alle fünf gesehen hat.
 - Vermutung, warum: Der Ausgang ist ab Bild 1 zu ahnen, jede Runde sieht gleich aus, und die Gefahr wächst nicht. Gegenentwurf aus `daten/trend_2026-12-29.json`: Taylor 1935, klettert im Flug sechsmal auf die Strebe hinaus.
+
+## Was die drei stärksten Trend-Reels rund um den großen Einsatz tun (am Bild gesehen; Reels DhehsHIunbG, Dharee_u4-v, DhXsdyqM6h3)
+Inspiration, keine Kopie: Machart übernehmen, keine Figuren, Texte oder Bilder.
+1. **5,8 Mio. (Krokodil):** Fast einfarbige Welt (Bernstein), genau EINE Figur in Signalfarbe. Vor dem Einsatz Griff ganz nah, dann ihr Gesicht mit klarem Gefühl, dann auf den Einsatz die Tat groß in der Totalen, Wasser spritzt. Jede Einstellung hat eine ganz andere Größe.
+2. **4,5 Mio. (Glocke):** Vor dem Einsatz GETEILTES BILD: oben scheitert sie, unten fährt das ahnungslose Schiff auf den Felsen zu. Man sieht, was auf dem Spiel steht. Auf den Einsatz füllt sie das ganze Bild, die Welt wechselt die Farbe, ein Lichtkegel streicht durch, jeder Hammerschlag wirft Funken und einen leuchtenden Ring. DIE TAT SELBST ist der Beat, nicht ein Effekt darüber.
+3. **3,5 Mio. (Tor):** Lange dunkel und kalt, dann ein einziger weißer Lichtausbruch, danach ist die GANZE Welt warm und hell. Ein großer Umschlag statt vieler kleiner Blitze.
+Gemessen: nur 0,2 bis 0,65 Blitze je Sekunde. Also wenige, dafür gewaltige Lichtmomente.
+
+### Für Scarlett heißt das
+- Die Handlung sitzt auf dem Schlag: Pfote setzt auf, Tür schlägt, Balken kracht, Sprung. Jeder Aufprall wirft Funken, Druckring, Lichtstoß.
+- Mindestens einmal geteiltes Bild: sie draußen, darunter die vier Jungen und das Feuer, das näher kommt.
+- Ein großer Welt-Umschlag beim Drop 8,10: kalt und dunkel draußen, glühend drinnen. Sonst sparsam.
+- Vor dem Drop das Gesicht ganz nah mit eindeutigem Gefühl.
+- Jede der drei Runden muss anders aussehen und schlimmer sein als die davor, nie dieselbe Einstellung.
+
+Vergleich: fünf starke Reels im Mittel (Median) 0,20 Blitze je Sekunde, fünf schwache 1,18 (`daten/trend_2026-12-29.json`). Die schwachen stammen alle von einem Account, also nur ein Zusammenhang.

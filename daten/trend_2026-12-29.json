@@ -1,1 +1,289 @@
-{"stand":"2026-12-29T10:55Z","quelle":"vidIQ, oeffentliche Reels, 30 Credits (4 Accounts, 2 deutsche Suchen)","accounts":{"loudhistorytv":[{"id":"DhhF8lvuIk_","aufrufe":148600,"likes":15700},{"id":"Dhf9fSsuDNl","aufrufe":2000000,"likes":301700},{"id":"DhehsHIunbG","aufrufe":5800000,"likes":471800},{"id":"DhdTGb9uj8S","aufrufe":824100,"likes":77300},{"id":"DhcKssEuP1X","aufrufe":465600,"likes":21600},{"id":"Dhbj-6puFPx","aufrufe":670200,"likes":57200},{"id":"Dharee_u4-v","aufrufe":4500000,"likes":511400}],"zevrin_animations":[{"id":"Dhg7CH9sCX8","aufrufe":1500000,"likes":134500},{"id":"Dhei_xBM-us","aufrufe":1600000,"likes":134400},{"id":"Dhb-WaEMF0r","aufrufe":250600,"likes":7900},{"id":"DhZ2vlcMxGm","aufrufe":135000,"likes":3900},{"id":"DhZODgIsRg9","aufrufe":32299,"likes":1400},{"id":"DhYPHj9s1G5","aufrufe":403900,"likes":14500},{"id":"DhXsdyqM6h3","aufrufe":3500000,"likes":162900},{"id":"DhVUvzUsYnS","aufrufe":908100,"likes":68300},{"id":"DhUcUlkMkWt","aufrufe":134000,"likes":8800},{"id":"DhTC21gspKf","aufrufe":25800,"likes":559}],"historylore1":[{"id":"DhhF1lhtU8g","aufrufe":2600,"likes":30},{"id":"Dhgs9F0MHOp","aufrufe":11000,"likes":218},{"id":"DhgCU45v3kg","aufrufe":64599,"likes":1400},{"id":"DheYNZQSQHs","aufrufe":5100,"likes":94},{"id":"Dhd29bdhzbl","aufrufe":310100,"likes":29600},{"id":"DhbyiZ0hAzE","aufrufe":2300,"likes":65},{"id":"DhbBrnYPCw8","aufrufe":30600,"likes":506},{"id":"DhWcyPbPcCr","aufrufe":3300,"likes":97},{"id":"DhWA8_0OqCL","aufrufe":3000,"likes":44},{"id":"DhVpLixsjal","aufrufe":1700,"likes":47}]},"follower":{"loudhistorytv":9024,"zevrin_animations":1714,"historylore1":19,"katastrophenprotokoll":9,"uzwnzy":68700},"messung":{"Versatile Slowed":["Dharee_u4-v","DhehsHIunbG","Dhf9fSsuDNl","DhcKssEuP1X","Dhbj-6puFPx","Dhd29bdhzbl","DhgCU45v3kg","DheYNZQSQHs","DhhF1lhtU8g","DhVpLixsjal","DhWA8_0OqCL","DhWcyPbPcCr","DhbBrnYPCw8","DhbyiZ0hAzE"],"ELECTROSOULS Slowed":["Dhei_xBM-us","Dhg7CH9sCX8","DhhXF8xOFex","DhhR9rfOT_c"],"X-COOL Ultra Slowed":["DhgaADzOQ8T","DhhWcyRutU3"],"schnitte":{"Dharee_u4-v":26,"DhehsHIunbG":94,"Dhf9fSsuDNl":54,"DhcKssEuP1X":59,"Dhd29bdhzbl":30,"Dhei_xBM-us":33,"Dhg7CH9sCX8":22,"DhhR9rfOT_c":29,"DhgaADzOQ8T":14,"DhhWcyRutU3":13,"DhhXF8xOFex":23},"Freaks (Timmy Trumpet, Shazam)":["DhdTGb9uj8S","DhhF8lvuIk_","Dhgs9F0MHOp"],"FUNK UNIVERSO Slowed (Shazam)":["DhXsdyqM6h3","Dhb-WaEMF0r"]},"geschichten_ideen":{"hinweis":"nur Ideen, nichts entschieden; von research geprueft 29.12.2026, vor Bau Fakten erneut pruefen","1 Katze Scarlett, Brooklyn 1996":{"hook":"Wenn sie jetzt aufhoert, bleiben ihre Jungen im Feuer.","belegt":"fuenf Junge einzeln aus brennender Garage getragen, ueberlebte, starb 2008","offen":"29. oder 30.03.; wann die Augen zuschwollen; Zaehlen mit der Nase strittig; ein Junges starb spaeter an einem Virus, also nur „alle fuenf aus dem Feuer geholt“","quellen":["https://www.spokesman.com/stories/1997/dec/09/scarlett-the-fire-cat-stray-cats-devotion-to/","https://www.spokesman.com/stories/1996/jun/28/courageous-cat-finds-home-saved-kittens-from-fire/","https://content.time.com/time/specials/packages/article/0,28804,2059858_2059863_2060460,00.html"]},"2 P. G. Taylor, Tasmansee 1935":{"hook":"Wenn er nicht wieder hinausklettert, stuerzen sie ins Meer.","belegt":"kletterte sechsmal auf die Strebe, holte Oel vom toten zum laufenden Motor","offen":"welcher Motor zuerst ausfiel","quellen":["https://www.awm.gov.au/collection/C114064","https://victoriacrossonline.co.uk/sir-patrick-gordon-taylor-gc-kbe-mc-egm-exchanger/"]},"3 Graf Zeppelin, Atlantik 1928":{"hook":"Wenn sie den Stoff nicht festbinden, kann der Zeppelin nicht mehr steuern.","belegt":"vier Mann mit Knut Eckener flicken die Flosse in der Luft, Ankunft nach 111 h 44 min","offen":"Ablauf und Dauer; Eckeners Buch pruefen","quellen":["https://www.airships.net/blog/anniversary-graf-zeppelins-transatlantic-flight/","https://www.historynet.com/?p=4575202"]},"Reserve 96 Minuten Herzdruckmassage, Goodhue 2011":{"quellen":["https://pmc.ncbi.nlm.nih.gov/articles/PMC3104913"]},"verworfen":"Fridthorsson 1984, Austin Appelbee, Schwestern Naekel, Kopenhagen 1952"}}
+{
+ "stand": "2026-12-29T10:55Z",
+ "quelle": "vidIQ, oeffentliche Reels, 30 Credits (4 Accounts, 2 deutsche Suchen)",
+ "accounts": {
+  "loudhistorytv": [
+   {
+    "id": "DhhF8lvuIk_",
+    "aufrufe": 148600,
+    "likes": 15700
+   },
+   {
+    "id": "Dhf9fSsuDNl",
+    "aufrufe": 2000000,
+    "likes": 301700
+   },
+   {
+    "id": "DhehsHIunbG",
+    "aufrufe": 5800000,
+    "likes": 471800
+   },
+   {
+    "id": "DhdTGb9uj8S",
+    "aufrufe": 824100,
+    "likes": 77300
+   },
+   {
+    "id": "DhcKssEuP1X",
+    "aufrufe": 465600,
+    "likes": 21600
+   },
+   {
+    "id": "Dhbj-6puFPx",
+    "aufrufe": 670200,
+    "likes": 57200
+   },
+   {
+    "id": "Dharee_u4-v",
+    "aufrufe": 4500000,
+    "likes": 511400
+   }
+  ],
+  "zevrin_animations": [
+   {
+    "id": "Dhg7CH9sCX8",
+    "aufrufe": 1500000,
+    "likes": 134500
+   },
+   {
+    "id": "Dhei_xBM-us",
+    "aufrufe": 1600000,
+    "likes": 134400
+   },
+   {
+    "id": "Dhb-WaEMF0r",
+    "aufrufe": 250600,
+    "likes": 7900
+   },
+   {
+    "id": "DhZ2vlcMxGm",
+    "aufrufe": 135000,
+    "likes": 3900
+   },
+   {
+    "id": "DhZODgIsRg9",
+    "aufrufe": 32299,
+    "likes": 1400
+   },
+   {
+    "id": "DhYPHj9s1G5",
+    "aufrufe": 403900,
+    "likes": 14500
+   },
+   {
+    "id": "DhXsdyqM6h3",
+    "aufrufe": 3500000,
+    "likes": 162900
+   },
+   {
+    "id": "DhVUvzUsYnS",
+    "aufrufe": 908100,
+    "likes": 68300
+   },
+   {
+    "id": "DhUcUlkMkWt",
+    "aufrufe": 134000,
+    "likes": 8800
+   },
+   {
+    "id": "DhTC21gspKf",
+    "aufrufe": 25800,
+    "likes": 559
+   }
+  ],
+  "historylore1": [
+   {
+    "id": "DhhF1lhtU8g",
+    "aufrufe": 2600,
+    "likes": 30
+   },
+   {
+    "id": "Dhgs9F0MHOp",
+    "aufrufe": 11000,
+    "likes": 218
+   },
+   {
+    "id": "DhgCU45v3kg",
+    "aufrufe": 64599,
+    "likes": 1400
+   },
+   {
+    "id": "DheYNZQSQHs",
+    "aufrufe": 5100,
+    "likes": 94
+   },
+   {
+    "id": "Dhd29bdhzbl",
+    "aufrufe": 310100,
+    "likes": 29600
+   },
+   {
+    "id": "DhbyiZ0hAzE",
+    "aufrufe": 2300,
+    "likes": 65
+   },
+   {
+    "id": "DhbBrnYPCw8",
+    "aufrufe": 30600,
+    "likes": 506
+   },
+   {
+    "id": "DhWcyPbPcCr",
+    "aufrufe": 3300,
+    "likes": 97
+   },
+   {
+    "id": "DhWA8_0OqCL",
+    "aufrufe": 3000,
+    "likes": 44
+   },
+   {
+    "id": "DhVpLixsjal",
+    "aufrufe": 1700,
+    "likes": 47
+   }
+  ]
+ },
+ "follower": {
+  "loudhistorytv": 9024,
+  "zevrin_animations": 1714,
+  "historylore1": 19,
+  "katastrophenprotokoll": 9,
+  "uzwnzy": 68700
+ },
+ "messung": {
+  "Versatile Slowed": [
+   "Dharee_u4-v",
+   "DhehsHIunbG",
+   "Dhf9fSsuDNl",
+   "DhcKssEuP1X",
+   "Dhbj-6puFPx",
+   "Dhd29bdhzbl",
+   "DhgCU45v3kg",
+   "DheYNZQSQHs",
+   "DhhF1lhtU8g",
+   "DhVpLixsjal",
+   "DhWA8_0OqCL",
+   "DhWcyPbPcCr",
+   "DhbBrnYPCw8",
+   "DhbyiZ0hAzE"
+  ],
+  "ELECTROSOULS Slowed": [
+   "Dhei_xBM-us",
+   "Dhg7CH9sCX8",
+   "DhhXF8xOFex",
+   "DhhR9rfOT_c"
+  ],
+  "X-COOL Ultra Slowed": [
+   "DhgaADzOQ8T",
+   "DhhWcyRutU3"
+  ],
+  "schnitte": {
+   "Dharee_u4-v": 26,
+   "DhehsHIunbG": 94,
+   "Dhf9fSsuDNl": 54,
+   "DhcKssEuP1X": 59,
+   "Dhd29bdhzbl": 30,
+   "Dhei_xBM-us": 33,
+   "Dhg7CH9sCX8": 22,
+   "DhhR9rfOT_c": 29,
+   "DhgaADzOQ8T": 14,
+   "DhhWcyRutU3": 13,
+   "DhhXF8xOFex": 23
+  },
+  "Freaks (Timmy Trumpet, Shazam)": [
+   "DhdTGb9uj8S",
+   "DhhF8lvuIk_",
+   "Dhgs9F0MHOp"
+  ],
+  "FUNK UNIVERSO Slowed (Shazam)": [
+   "DhXsdyqM6h3",
+   "Dhb-WaEMF0r"
+  ]
+ },
+ "geschichten_ideen": {
+  "hinweis": "nur Ideen, nichts entschieden; von research geprueft 29.12.2026, vor Bau Fakten erneut pruefen",
+  "1 Katze Scarlett, Brooklyn 1996": {
+   "hook": "Wenn sie jetzt aufhoert, bleiben ihre Jungen im Feuer.",
+   "belegt": "fuenf Junge einzeln aus brennender Garage getragen, ueberlebte, starb 2008",
+   "offen": "29. oder 30.03.; wann die Augen zuschwollen; Zaehlen mit der Nase strittig; ein Junges starb spaeter an einem Virus, also nur „alle fuenf aus dem Feuer geholt“",
+   "quellen": [
+    "https://www.spokesman.com/stories/1997/dec/09/scarlett-the-fire-cat-stray-cats-devotion-to/",
+    "https://www.spokesman.com/stories/1996/jun/28/courageous-cat-finds-home-saved-kittens-from-fire/",
+    "https://content.time.com/time/specials/packages/article/0,28804,2059858_2059863_2060460,00.html"
+   ]
+  },
+  "2 P. G. Taylor, Tasmansee 1935": {
+   "hook": "Wenn er nicht wieder hinausklettert, stuerzen sie ins Meer.",
+   "belegt": "kletterte sechsmal auf die Strebe, holte Oel vom toten zum laufenden Motor",
+   "offen": "welcher Motor zuerst ausfiel",
+   "quellen": [
+    "https://www.awm.gov.au/collection/C114064",
+    "https://victoriacrossonline.co.uk/sir-patrick-gordon-taylor-gc-kbe-mc-egm-exchanger/"
+   ]
+  },
+  "3 Graf Zeppelin, Atlantik 1928": {
+   "hook": "Wenn sie den Stoff nicht festbinden, kann der Zeppelin nicht mehr steuern.",
+   "belegt": "vier Mann mit Knut Eckener flicken die Flosse in der Luft, Ankunft nach 111 h 44 min",
+   "offen": "Ablauf und Dauer; Eckeners Buch pruefen",
+   "quellen": [
+    "https://www.airships.net/blog/anniversary-graf-zeppelins-transatlantic-flight/",
+    "https://www.historynet.com/?p=4575202"
+   ]
+  },
+  "Reserve 96 Minuten Herzdruckmassage, Goodhue 2011": {
+   "quellen": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104913"
+   ]
+  },
+  "verworfen": "Fridthorsson 1984, Austin Appelbee, Schwestern Naekel, Kopenhagen 1952"
+ },
+ "bildmessung_gewinner": {
+  "stand": "2026-12-29, 24 B/s, eigene Messung; Blitz = Bild kurz deutlich heller und gleich wieder dunkler",
+  "stark_2.0M_bis_5.8M_plus_1.6M": {
+   "DhehsHIunbG": {
+    "blitze_s": 0.19,
+    "schnitte_s": 1.65
+   },
+   "Dharee_u4-v": {
+    "blitze_s": 0.21,
+    "schnitte_s": 0.79
+   },
+   "DhXsdyqM6h3": {
+    "blitze_s": 0.17,
+    "schnitte_s": 0.2
+   },
+   "Dhf9fSsuDNl": {
+    "blitze_s": 0.65,
+    "schnitte_s": 1.39
+   },
+   "Dhei_xBM-us": {
+    "blitze_s": 0.2,
+    "schnitte_s": 0.79
+   }
+  },
+  "schwach_2k_bis_65k": {
+   "DhgCU45v3kg": {
+    "blitze_s": 1.31,
+    "schnitte_s": 1.63
+   },
+   "Dhgs9F0MHOp": {
+    "blitze_s": 1.18,
+    "schnitte_s": 1.55
+   },
+   "DheYNZQSQHs": {
+    "blitze_s": 1.31,
+    "schnitte_s": 1.63
+   },
+   "DhWA8_0OqCL": {
+    "blitze_s": 0.6,
+    "schnitte_s": 1.56
+   },
+   "DhbyiZ0hAzE": {
+    "blitze_s": 0.92,
+    "schnitte_s": 1.67
+   }
+  },
+  "grenze": "nur zehn Videos, die schwachen alle von einem Account (historylore1): Zusammenhang, keine Ursache"
+ }
+}
