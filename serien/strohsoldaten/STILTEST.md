@@ -27,6 +27,7 @@ Familienfreundlich: Pfeile treffen nur Stroh, Gegner fliehen oder fallen um, nie
 ## Rückmeldung des Nutzers
 - **Schulheft** (29.12.): „sound und alles passt perfekt zusammen, nur der stil überzeugt mich nochnicht so“. Also Zeitraster, Schnitt und Sound behalten, Look nicht. Nicht neu rendern.
 - **Tusche** (29.12.): „auch gut getroffen, aber der schnitt ist so dass man die geschichte nicht wirklich mitverfolgen kann, es passieren einfach dinge, aber vlt ist das nur im test so“. Tests nicht neu rendern, in der langen Fassung lösen. Die übrigen Stiltests laufen im selben Raster, dort nur den Look beurteilen.
+- **3D-Schlacht** (29.12.): „3d schlacht ist auch ebenfalls großartig wie tuscge“. Favoriten damit: Tusche und 3D-Schlacht.
 
 ## Lange Fassung: Geschichte vom Nutzer bestätigt (29.12.: „Geschichte passt so“), Stil offen, Bau und Veröffentlichung nicht freigegeben
 **Befund:** Der Test hat 16 Einstellungen in 15,4 s, die Auflösung „aus Stroh“ steht unter 1 s. Zwei Glieder der Kette fehlen im Text ganz: dass er die Pfeile **einsammelt** und dass der Gegner beim zweiten Mal **lacht**. Mehr Länge allein behebt das nicht. Sechs nachgemessene Reels (466.000 bis 5,8 Mio.) dauern 45 bis 58 s; zwei davon am Bild gelesen (`Dhf9fSsuDNl`, `Dharee_u4-v`): ganze Sätze mit Folge („Then the machine broke“ → „So she rang it by hand“), dieselbe Figur, wenige Orte. Schnell schneiden sie auch (Median 0,79 Schnitte je Sekunde). Ob das die Aufrufe erklärt, ist nicht belegt.
@@ -70,3 +71,13 @@ Offen: Lachen des Gegners bei 7,49–8,10 kaum zu erkennen, Pfeile kreuzen bei 3
 | Unscharfe Lichter verschmolzen zu „Lava“ | in Nahaufnahmen nur ein Fünftel der Lichter |
 | Flucht von oben nicht lesbar | Boden fast schwarz, Kamera höher, Fluchtfront schiebt die Lichter |
 Offen: Figuren wirken wie Spielzeug, eher freundlich als bedrohlich; Fackelwurf bei 11,15–11,76 unklar; Pfeilritt bei 4,43 zu dunkel. Schrift Cinzel (OFL).
+
+**Schattentheater** (`szenen/schatten/`, am Bild gesehen, Wirkung nur vermutet)
+| Fehler | Lösung |
+|---|---|
+| Seil könnte wie erhängt wirken | Tragholz wie bei einer Marionette, zwei Seile seitlich unter die Arme, Brustgurt |
+| Krone wirkte europäisch | Goldhelm mit zwei langen Fasanenfedern |
+| Puppen kippten bei Treffern fast waagerecht | Ausschlag auf rund 40 % gesenkt |
+| Fackeln wie weiße Blasen, Brandrand wie Neonröhre | kleine Flammen in Bernstein, ungleich breite Glut |
+| Brennendes Loch schnitt das Drop-Gesicht an | Loch größer, Kopf kleiner |
+Offen: Pfeilwolke bei 4,43–5,04 ein rotes Gewirr, Welle läuft nicht frontal, alle Figuren im Profil. Schrift Rakkas (OFL).
