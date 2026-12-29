@@ -41,3 +41,14 @@ Familienfreundlich: Pfeile treffen nur Stroh, Gegner fliehen oder fallen um, nie
 | Schütze verschwand mitten im Bild (Auswahl hing an der Kamera) | Auswahl steht für die ganze Einstellung fest |
 | Puppe blinzelte im stärksten Moment | Blinzeln nur als Schlusspointe |
 Offen: Ortszeile klein (31 px), 8,71–9,07 viele kleine Figuren zugleich, unteres Drittel oft leer, harter Sprung vom letzten zum ersten Bild.
+
+**Tusche** (`szenen/tusche/`, am Bild gesehen, Wirkung nur vermutet)
+| Fehler | Lösung |
+|---|---|
+| Seil, das sich über dem Kopf gabelt, sah hier weiter wie eine Schlinge aus | zwei parallele Seile neben dem Kopf in einen Brustgurt, echte Männer halten sie mit beiden Händen |
+| Tuscheflut deckte die Augen kurz zu | Augen während der Flut über das Bild zeichnen |
+| Lichtblitz auf Dunkel wurde grau | Helligkeit vervielfachen statt Weiß beimischen |
+| Pfeile auf schwarzem Gewand unsichtbar | heller Papierrand |
+| Feuer wie eine zweistöckige Torte | beide Flammenreihen am selben Boden |
+| Kanten zerfetzt, Lavierung wie Schwamm | Verzerrung und Körnung deutlich gesenkt |
+Offen: Lachen des Gegners bei 7,49–8,10 kaum zu erkennen, Pfeile kreuzen bei 3,9 und 4,5 kurz die Köpfe, Glieder teils eher Scherenschnitt als Pinsel, unteres Drittel im dunklen Teil fast leer. Siegel am Ende (Name des Generals) ist eine Zugabe. Schriften: Protest Revolution und Yuji Boku (OFL).
