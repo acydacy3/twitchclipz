@@ -46,8 +46,8 @@ class Film:
         """Teilbilder von Bild t: [(Funktion, Oberkante, Hoehe)]"""
         i=max(k for k,c in enumerate(SCHNITT) if t>=c-1e-6)
         return [(s.s2oben,0,1065),(s.s2unten,1315,605)] if i==1 else [(getattr(s,'s%d'%(i+1)),0,1920)]
-    def grund(s,t,innen,aussen,russ,himmel=1.):
-        w=s.w; w.neu(t,innen,aussen); s.mut.zeig(True); [p.zeig(False) for p in s.j.values()]; s.russ(russ); w.himmel.inputs[1].default_value=himmel; w.glueh(t>=DROP-1e-6); w.m['glutholz'].node_tree.nodes['glut'].outputs[0].default_value=4+7*beat(t); return w
+    def grund(s,t,innen,aussen,russ,himmel=1.,seite=0):
+        w=s.w; w.neu(t,innen,aussen); [setattr(o,'hide_render',True) for o in w.kisten if o.location.y*seite>0]; s.mut.zeig(True); [p.zeig(False) for p in s.j.values()]; s.russ(russ); w.himmel.inputs[1].default_value=himmel; w.glueh(t>=DROP-1e-6); w.m['glutholz'].node_tree.nodes['glut'].outputs[0].default_value=4+7*beat(t); return w
     def torfeuer(s,w,t,st=1.,hoch=1.,frei=0.):
         r=np.random.default_rng(8)
         for k in range(9):
@@ -56,20 +56,20 @@ class Film:
         for k in range(4): w.feuer((-17,-7+4.6*k,-.3),11,19*hoch,st*.8,k%3,k%2)
     # 1: sie kommt aus Rauch und Glut auf uns zu, auf 1,38 schlaegt das Feuer aus dem Tor
     def s1(s,t):
-        w=s.grund(t,True,True,.35); b=beat(t); T=.52; L=1.55; v=V_TRAB(L,T); x=1.2+v*t*.92; auf=sw(1.36,1.46,t)*(1-.35*sw(1.5,2.3,t)); p=trab(t/T,L*.92,hoch=.05); p.update(pup=.55,blick=(0,.02))
-        w.kam((19.5-1.6*sw(0,2.6,t),1.5-1.0*sw(0,2.6,t),1.05),(0,.25,2.15+.45*sw(1.2,2.6,t)),27,(x+1.9,0,2.5),.30,ruck=.8*ex(t-1.38,.22)); st=(.9+.25*b+1.2*auf)*flick(t)
-        o=s.mut.stelle(p,np.eye(3),(x,0,0)); s.trage(o,'orange',.75,.16*np.sin(2*pi*t/T)); s.torfeuer(w,t,st,.85+.4*auf)
+        w=s.grund(t,True,True,.35); b=beat(t); T=.52; L=1.55; v=V_TRAB(L,T); x=9.+v*t*.92; auf=sw(1.36,1.46,t)*(1-.35*sw(1.5,2.3,t)); p=trab(t/T,L*.92,hoch=.05); p.update(pup=.55,blick=(0,.02))
+        w.kam((23.2+8.6*t/2.6,1.9-1.3*sw(0,2.6,t),1.0),(5,.2,2.4+.25*sw(1.2,2.6,t)),27,(x+1.9,0,2.5),.30,ruck=.8*ex(t-1.38,.22)); st=(.8+.15*b+.8*auf)*flick(t)
+        o=s.mut.stelle(p,np.eye(3),(x,0,0)); s.trage(o,'orange',.95,.16*np.sin(2*pi*t/T),tief=.30); s.torfeuer(w,t,st,.85+.4*auf)
         if auf>.02: [w.feuer((1.2,-7.5+5*k,14.5-3.5*(1-auf)),7.5,13*auf,1.5*auf,k%3,k%2,min(1,auf*2)) for k in range(4)]
         r=np.random.default_rng(2)
-        for k in range(8): w.rauch((-2+1.8*k,r.uniform(-7,7),2+r.uniform(0,9)),13+5*r.random(),(.14+.30*auf,.055+.10*auf,.030),.62*(1-sw(0,2.2,t)*.55)*(1 if k<5 else .5),r.random()*6)
-        for k in range(3): w.rauch((9,(-9,9,0)[k],15+2*k),17,(.018,.030,.065),.8,k)
-        w.strahl((-1.5,0,8),52,(1.,.36,.09),.22+.3*b+.55*auf)
-        w.lampe((-2,0,9),(12,0,2),15000*st,F1,9); w.lampe((14,-9,9),(x,0,2),3600,BL,6); w.lampe((17,4,5),(x,0,2.6),800,(.75,.82,1.),4)
-        w.glut(190,(-3,-9,0),(16,9,1),8,1.7,1,.05,wind=(2.5,0)); w.glut(28,(12,-3,0),(17,4,2),6,1.8,2,.06); w.stoss(1.38,(0,0,16),150,20,6,.07); w.stoss(1.38,(-1,0,3),90,20,7,.06,richt=(1,0,.4)); w.fertig()
+        for k in range(8): w.rauch((1+2.*k,(-1)**k*(3+r.uniform(0,6)),2+r.uniform(0,7)),13+5*r.random(),(.05+.30*auf,.035+.07*auf,.050-.02*auf),.62*(1-sw(0,2.2,t)*.55)*(1 if k<5 else .5),r.random()*6)
+        for k in range(3): w.rauch((9,(-9,9,0)[k],16+2*k),17,(.018,.030,.065),.8,k)
+        w.strahl((-1.5,0,8),52,(1.,.30,.06),.10+.1*b+.45*auf)
+        w.lampe((x-9,1,8),(x,0,2.2),7500*st,F1,6); w.lampe((x+3,-9,9),(x,0,2),3400,BL,6); w.lampe((x+7,4,5),(x,0,2.6),800,(.75,.82,1.),4); w.lampe((12,-26,22),(0,-4,14),9000,BL,8); w.lampe((-2,0,9),(14,0,0),9000*st,F1,9)
+        w.glut(190,(-3,-9,0),(20,9,1),8,1.7,1,.05,wind=(4,0)); w.glut(40,(x-1,-3,0),(x+4,4,2),6,1.8,2,.04); w.stoss(1.38,(0,0,16),150,20,6,.07); w.stoss(1.38,(-1,0,3),90,20,7,.06,richt=(1,0,.4)); w.fertig()
     # 2 oben: vier Junge drinnen, auf 3,82 kracht der Balken; unten: draussen laeuft sie mit dem ersten
     def s2oben(s,t):
-        w=s.grund(t,True,False,.35,.05); s.mut.zeig(False); b=beat(t); u=t-2.6; f=S(6); nah=sw(2.6,5.0,t); sch=ex(t-f,.35)
-        w.kam((-47.3+.5*u,.6+.5*u,2.0),(-57.5,1.95,1.55),41,(-56.6,1.9,1.),.28,ruck=.75*ex(t-f,.2)); st=(.9+.4*b+.9*sch)*flick(t)
+        w=s.grund(t,True,False,.35,.05,1); s.mut.zeig(False); b=beat(t); u=t-2.6; f=S(6); nah=sw(2.6,5.0,t); sch=ex(t-f,.35)
+        w.kam((-49.6-.35*u,.5+.45*u,2.5),(-56.8,1.95,1.25),38,(-56.5,1.9,1.1),.28,hoch=-.02,ruck=.75*ex(t-f,.2)); st=(.9+.4*b+.9*sch)*flick(t)
         for k,(n,x,y,yaw) in enumerate((('grau',-56.4,.55,.10),('weissorange',-57.1,1.45,-.05),('schwarz',-56.5,2.45,-.12),('gescheckt',-57.2,3.35,-.35))):
             z=.03*np.sin(t*38+k*2); p={**HOCK,'z':HOCK['z']-.18*sch,'kopf':(.25*np.sin(t*2.2+k*1.9)*(1-sch)+.05,.22+.10*np.sin(t*3+k)-.35*sch,z),'sy':(0,0,z*.4),'zu':(.05+.6*sch,)*2,'ohr':(.25+.6*sch,)*2,'maul':.22*max(0,np.sin(t*4.2+k*2.3))**3,'blick':(0,.12)}
             s.j[n].zeig(True); s.j[n].stelle(p,rz(yaw),(x,y,.25),KS)
@@ -83,7 +83,7 @@ class Film:
         w.glut(120,(-62,-7,0),(-51,9,1),5,1.6,3,.035); w.stoss(f,(-59,1.5,3.2),170,13,9,.045,leben=1.0); w.fertig()
     def s2unten(s,t):
         w=s.grund(t,True,True,.35); b=beat(t); T=.50; L=1.6; v=V_TRAB(L,T); y=5.5-v*(t-2.6)*.72; p=trab(t/T,L*.72); p['kopf']=(-.42*sw(3.75,4.05,t),.05,0)
-        o=s.mut.stelle(p,rz(-pi/2),(11,y,0)); s.trage(o,'orange',.35,.14*np.sin(2*pi*t/T)); w.kam((23.5,y-1.6,1.7),(11,y-1.3,2.15),52,(11,y,2.4),.25,ruck=.4*ex(t-S(6),.2)); st=(.95+.3*b)*flick(t)
+        o=s.mut.stelle(p,rz(-pi/2),(11,y,0)); s.trage(o,'orange',.35,.14*np.sin(2*pi*t/T)); w.kam((23.5,y-1.6,1.7),(11,y-1.3,2.0),50,(11,y,2.4),.25,hoch=0.,ruck=.4*ex(t-S(6),.2)); st=(.95+.3*b)*flick(t)
         s.torfeuer(w,t,st,1.1); w.strahl((-1.5,0,8),46,(1.,.36,.09),.25+.3*b); w.lampe((-1,y*.4,7),(11,y,2),9500*st,F1,7); w.lampe((22,y-7,8),(11,y,2),3000,BL,6); w.lampe((21,y+6,4),(11,y,2),600,(.75,.82,1),5)
         for k in range(3): w.rauch((4,-9+9*k,7),15,(.08,.045,.045),.5,k)
         w.glut(110,(-2,-10,0),(15,10,2),7,1.6,4,.05); w.fertig()
@@ -94,7 +94,7 @@ class Film:
         o=s.mut.stelle(p,R,wo); k=sw(-.05,.34,u); lieg={**HOCK,'z':-.30,'pitch':.12,'kopf':(.5,.25,0),'zu':(.1,.1)}
         if u<.42: s.trage(o,'orange',.25-.1*k,0,misch(HAENG,lieg,k),1.0*(1-k))
         else: q=s.ablage(3,{**unten,'maul':.17,'zu':(.5,.5)},R,wo,'orange',lieg,rz(.15)); s.j['orange'].zeig(True); s.j['orange'].stelle({**lieg,'kopf':(.5+.5*hoch,.25+.25*hoch,.03*np.sin(t*3))},rz(.15),q,KS)
-        w.kam((25.2-.7*sw(5.04,6.27,t),-2.6+.7*sw(5.04,6.27,t),1.25+.35*hoch),(17,.75,1.55+.55*hoch),38,(17.3,.2,1.8),.22,ruck=.25*ex(t-S(9),.2)); st=(.85+.5*b)*flick(t)
+        w.kam((25.2-.7*sw(5.04,6.27,t),-2.6+.7*sw(5.04,6.27,t),1.25+.35*hoch),(17,1.35,1.35+.55*hoch),35,(17.3,.2,1.8),.22,ruck=.25*ex(t-S(9),.2)); st=(.85+.5*b)*flick(t)
         s.torfeuer(w,t,st,1.1); w.strahl((-1.5,0,8),46,(1.,.36,.09),.2+.3*b); w.lampe((3,(8 if t<S(9) else -7),9),(17,1,1),6000*st,F1,4.5); w.lampe((27,-9,8),(17,1,1),3300,BL,6); w.lampe((26,3,4),(17,0,1.5),420,(.8,.88,1),5)
         for q in range(3): w.rauch((5,-8+8*q,8),15,(.06,.045,.055),.45,q)
         w.glut(90,(-2,-10,0),(20,10,3),5,2.,5,.05); w.fertig()
@@ -106,24 +106,24 @@ class Film:
     def s4(s,t):
         w=s.grund(t,False,True,.55); u=t-6.27; d=sw(.12,.62,u); still=sw(7.42,7.62,t); b=beat(t)*(1-still); at=.012*np.sin(t*5)*(1-still); k=1-.88*still; w.himmel.inputs[1].default_value=1-.75*still
         p=dict(STEH,hp=-.02,kopf=(-.62+.70*d,.02+.05*d+at,-.07+.05*d),ohr=(.35-.35*d+.12*still,)*2,zu=(.26-.18*d+.10*still,)*2,pup=.85-.72*sw(.55,1.15,u),blick=(-.20*(1-d),.03),glimm=.10+.10*still)
-        o=s.mut.stelle(p,np.eye(3),(17,0,0)); h=o['kopf'][1]; w.kam((h[0]+4.5-.75*sw(6.27,8.1,t),h[1]+.5,h[2]+.10),(h[0]+.1,h[1],h[2]-.33),50,(h[0]+.45,h[1]+.1,h[2]),.19,ruck=.10*b)
+        o=s.mut.stelle(p,np.eye(3),(17,0,0)); h=o['kopf'][1]; w.kam((h[0]+4.5-.75*sw(6.27,8.1,t),h[1]+.5,h[2]+.10),(h[0]+.1,h[1],h[2]-.12),46,(h[0]+.45,h[1]+.1,h[2]),.19,ruck=.10*b)
         for q in range(7): w.feuer((h[0]+15,-9+3*q,-1),7,12+q%3*2,(2.2+1.6*b)*k,q%3,q%2)
         w.lampe((h[0]+6,h[1]+6.5,2.6),h,1500*(.45+.9*d+.9*b)*k*flick(t),(1,.40,.11),2.6); w.lampe((h[0]-3,h[1]-5,h[2]+4),h,2300*(1-.70*still),BL,3); w.lampe((h[0]+4,h[1]-5,h[2]+1),h,240*k,(.5,.65,1),4)
         for q in range(4): w.rauch((h[0]-7,-6+4*q,3.5),10,(.022,.034,.066),.6,q)
         w.glut(70,(h[0]-8,-6,-1),(h[0]+2.6,6,3),3.2*(1-.6*still),2.4,6,.032,hell=16*(1-.8*still)); w.fertig()
     # 5 DROP: Sprung durch die Feuerwand, die Welt schlaegt von kalt auf gluehend um
     def s5(s,t):
-        w=s.grund(t,True,True,.55); u=t-DROP; x=3.4-13.5*u; p=dict(SPRUNG); g=np.sin(pi*min(u/.61+.18,1)); p.update(z=.35+1.15*g,pitch=.38-.75*u,kopf=(-.18,-.05,0)); o=s.mut.stelle(p,rz(pi),(x,0,.3)); st=(1.3+3.2*ex(u,.10))*flick(t)
-        w.kam((x-9.2+2.6*u,3.9-1.2*u,.9),(x-.6,.1,3.0),25,(x-1.6,0,3.3),.35,roll=.10-.12*u,ruck=1.5*ex(u,.18)); r=np.random.default_rng(31)
+        w=s.grund(t,True,True,.55); u=t-DROP; x=3.4-13.5*u; p=dict(SPRUNG); g=np.sin(pi*min(u/.61+.18,1)); p.update(z=.35+1.15*g,pitch=.38-.75*u,kopf=(-.18,-.05,0)); o=s.mut.stelle(p,rz(pi),(x,0,.3)); st=(.95+1.3*ex(u,.10))*flick(t)
+        w.kam((x-7.9+1.6*u,3.6-1.2*u,1.0),(x-.4,.1,2.7),24,(x-1.6,0,3.3),.35,roll=.10-.12*u,ruck=1.4*ex(u,.18)); r=np.random.default_rng(31)
         for k in range(12): w.feuer((3.2+2.5*r.random()-6*u*(k%2),-10+1.85*k,-.5),6.5,11+7*r.random(),st*.9,k%3,k%2)
-        for k in range(3): w.feuer((x-3.2-.8*k,(-3.6,4.4,-5.4)[k],-.6),4.2,(4.5+3*r.random()),st*.7,k,k%2,.9)
-        w.strahl((3,0,4.5),60,(1.,.42,.12),.7+3.*ex(u,.12)); [w.rauch((x+4,-7+5*k,9),12,(.28,.10,.03),.6,k) for k in range(4)]
+        for k in range(3): w.feuer((x-2.2-.8*k,(-3.6,4.6,-5.4)[k],-.6),3.6,(3.4+2*r.random()),st*.8,k,k%2,.9)
+        w.strahl((3,0,4.5),60,(1.,.36,.08),.30+.8*ex(u,.12)); [w.rauch((x+4,-7+5*k,9),12,(.16,.05,.015),.45,k) for k in range(4)]
         w.lampe((x+4.5,-2,5),(x,0,2.5),7500*st,(1,.40,.11),5); w.lampe((x-6,5,5),(x-1,0,2.8),1500+2500*ex(u,.12),AM,4); w.lampe((x-7,-6,6),(x,0,3),700,BL,4)
-        w.glut(160,(x-8,-7,0),(x+5,8,4),7,1.2,7,.05,wind=(-9,0)); w.stoss(DROP-.05,(2,0,3.5),330,30,8,.075,hell=26,richt=(-.7,0,.3),leben=1.1); w.ring(DROP-.03,(1.,0,.25),26,8); w.fertig()
+        w.glut(160,(x-8,-7,0),(x+5,8,4),7,1.2,7,.05,wind=(-9,0)); w.stoss(DROP-.05,(2,0,3.5),300,30,8,.055,hell=20,richt=(-.25,0,.3),leben=1.1); w.ring(DROP-.03,(1.,0,.25),26,8); w.fertig()
     # 6: Pfoten; jeder Aufsatz wirft Funken und einen Ring, hinter ihr schlaegt Glutholz ein
     def s6(s,t):
-        w=s.grund(t,True,False,.6,.05); u=t-8.71; T=.40; L=2.2; v=V_GAL(L,T); x=-8-v*u; p=galopp(u/T+.50,L,.8); o=s.mut.stelle(p,rz(pi),(x,0,0)); st=(1.1+.6*beat(t))*flick(t)
-        w.kam((x-3.0-1.2*u,6.6,.62),(x-.55,0,1.02),33,(x-.4,.3,.8),.26,roll=-.07,ruck=.75*beat(t)+.2)
+        w=s.grund(t,True,False,.6,.05,1); u=t-8.71; T=.40; L=2.2; v=V_GAL(L,T); x=-8-v*u; p=galopp(u/T+.50,L,.8); o=s.mut.stelle(p,rz(pi),(x,0,0)); st=(1.1+.6*beat(t))*flick(t)
+        w.kam((x-2.6-1.0*u,6.9,.75),(x-.35,0,.95),28,(x-.4,.3,.9),.30,hoch=.10,roll=-.07,ruck=.75*beat(t)+.2)
         for k in range(8): w.feuer((-10-4.5*k,-7.2+(k%3)*.7,-.2),6,8+3*(k%3),st*1.1,k%3,k%2)
         for k in range(3): w.feuer((x+4+2.4*k,1.8-1.8*k,-.2),3.6,5.2,st,k,k%2)
         q=min(max((u+.05)/.36,0),1)**2; w.balken((-11.5,-1.8,.6+8*(1-q)),(6,.9,.9),(0,.25*(1-q)+.06,.7)); w.stoss(8.71+.31,(-11.5,-1.8,.6),150,14,11,.05); w.ring(8.71+.31,(-11.5,-1.8,.1),15,14)
@@ -132,7 +132,7 @@ class Film:
     # 7: Lauf durch den brennenden Gang, die Decke stuerzt Stueck um Stueck hinter ihr ein
     def s7(s,t):
         w=s.grund(t,True,False,.65,.05); u=t-9.32; T=.40; L=2.3; v=V_GAL(L,T); x=-22-v*u; p=galopp(u/T+.30,L); p['kopf']=(0,.10,0); o=s.mut.stelle(p,rz(pi),(x,0,0)); st=(1.1+.7*beat(t))*flick(t)
-        w.kam((x-9.4+2.8*u,-1.2+1.2*u,1.5),(x+2,.1,3.1),25,(x-1.8,0,2.6),.34,roll=.05,ruck=.9*beat(t)+.2)
+        w.kam((x-8.2+2.2*u,-1.2+1.2*u,1.4),(x+2,.1,2.7),25,(x-1.8,0,2.6),.34,roll=.05,ruck=.9*beat(t)+.2)
         for k in range(6): w.feuer((x+8+4.5*k,-7.4,-.2),7,12,st,k%3,k%2); w.feuer((x+5+4.5*k,7.4,-.2),7,12,st,(k+1)%3,k%2)
         for k in range(4): w.feuer((x+20,-6+4*k,-.2),8,17,st*1.2,k%3,k%2)
         for k in range(5):
@@ -142,46 +142,46 @@ class Film:
         w.glut(170,(x-8,-7,0),(x+14,7,3),6,1.3,14,.05,wind=(-6,0)); w.fertig()
     # 8: der Biss ins Nackenfell sitzt auf dem Schlag, dann hebt sie es hoch
     def s8(s,t):
-        w=s.grund(t,True,False,.7,.05); u=t-9.93; b=beat(t); zu=sw(.03,.11,u); hoch=sw(.17,.55,u); tief=(.86+.14*sw(-.05,.08,u))*(1-hoch*.62); R=rz(pi); wo=(-52.2,0,0); Rj=rz(pi+.5)
+        w=s.grund(t,True,False,.7,.05,1); u=t-9.93; b=beat(t); zu=sw(.03,.11,u); hoch=sw(.17,.55,u); tief=(.86+.14*sw(-.05,.08,u))*(1-hoch*.62); R=rz(pi); wo=(-52.2,0,0); Rj=rz(pi+.5)
         unten=dict(STEH,pitch=-.16,z=-.34,sp=(-.05,-.06,-.06),hp=-.92,kopf=(0,-.72,0),fL=(.45,0,0),fR=(.05,0,0)); p=misch(dict(STEH,hp=-.3,kopf=(0,-.3,0)),unten,tief); p.update(maul=.45*(1-zu)+.17*zu,zu=(.28+.25*zu*(1-hoch),)*2,ohr=(.35,.35),pup=.4)
         for o in w.versteck: o.hide_render=True
         o=s.mut.stelle(p,R,wo); sitz={**HOCK,'kopf':(-.3,.10-.25*zu,.04*np.sin(t*30)*(1-zu)),'zu':(.1+.5*zu*(1-hoch),)*2}
         if u<.11: q=s.ablage(8,{**unten,'maul':.17},R,wo,'grau',{**HOCK,'kopf':(-.3,-.15,0)},Rj); s.j['grau'].zeig(True); s.j['grau'].stelle(sitz,Rj,q,KS)
         else: s.trage(o,'grau',pi+.5-.25*hoch,.1*hoch,misch(sitz,HAENG,hoch),1.0*hoch)
-        m=o['maulp']; w.kam((-56.4,7.4,1.45),(-55.35+.35*hoch,0,1.62+.35*hoch),40,(m[0],.2,m[2]),.20,roll=-.04,ruck=.75*b); st=(1.05+.7*b)*flick(t)
+        m=o['maulp']; w.kam((-56.6,7.4,1.5),(-54.9+.25*hoch,0,1.30+.30*hoch),35,(m[0],.2,m[2]),.22,hoch=.10,roll=-.04,ruck=.75*b); st=(1.05+.7*b)*flick(t)
         for k in range(7): w.feuer((-62+3.2*k,-7.4,-.2),6,8+4*(k%3)+3*u,st,k%3,k%2)
         w.feuer((-60.5,3.4,-.2),4,5.5,st*.9,1,True); fa=min(max((u+.05)/.42,0),1)**2; w.balken((-57.2,-4.6,12*(1-fa)+2.2),(9,1.,1.),(0,.35*fa+.1,.1)); w.stoss(9.93+.37,(-57,-4.6,2),130,12,31,.045); w.stoss(9.93,(m[0],.3,.2),40,7,32,.03)
         for k in range(4): w.rauch((-60+3*k,-3.5,6.5),8,(.22,.08,.03),.6,k)
         w.lampe((-58,-5,4.5),(-54.5,0,1.6),2600*st,F1,3.5); w.lampe((-53,7,4.5),(-54.8,0,1.5),360*st,AM,3); w.lampe((-60,6,3),(-55,0,1.3),220,BL,3.5); w.glut(110,(-62,-6,0),(-49,5,1),4,1.4,15,.035); w.fertig()
     # 9: raus mit dem zweiten, schraeg an uns vorbei, das Tor brennt jetzt auch aussen
     def s9(s,t):
-        w=s.grund(t,True,True,.7); u=t-10.54; b=beat(t); T=.42; L=2.0; v=V_GAL(L,T); x=-3.+v*u*.8; p=galopp(u/T+.35,L*.8,.6); p['kopf']=(0,.12,0); yaw=-.55; pos=A([x*np.cos(yaw)+2.5,x*np.sin(yaw)+1.6,0]); o=s.mut.stelle(p,rz(yaw),pos); s.trage(o,'grau',yaw+.95,.25*np.sin(2*pi*u/T))
-        w.kam((16.5,-7.6+1.2*u,1.0),(pos[0]*.75+.5,pos[1]*.8+.2,3.0),28,o['kopf'][1],.32,roll=.07,ruck=1.0*b+.15); st=(1.2+.8*b)*flick(t); s.torfeuer(w,t,st,1.2)
+        w=s.grund(t,True,True,.7); u=t-10.54; b=beat(t); T=.42; L=2.0; v=V_GAL(L,T); x=1.5+v*u*.8; p=galopp(u/T+.35,L*.8,.6); p['kopf']=(0,.12,0); yaw=-.55; pos=A([x*np.cos(yaw)+2.5,x*np.sin(yaw)+1.6,0]); o=s.mut.stelle(p,rz(yaw),pos); s.trage(o,'grau',yaw+.95,.25*np.sin(2*pi*u/T))
+        w.kam((pos[0]+8.0-1.5*u,pos[1]-5.6+1.2*u,.9),(pos[0]-.2,pos[1]+.2,2.4),27,o['kopf'][1],.32,roll=.07,ruck=1.0*b+.15); st=(1.2+.8*b)*flick(t); s.torfeuer(w,t,st,1.2)
         for k in range(4): w.feuer((1.3,-7.5+5*k,14.8),7,11,st,k%3,k%2); w.rauch((3-k,-5+4*k,6),13,(.26,.10,.035),.65*(1-.5*u),k)
         w.strahl((-1.5,0,8),52,(1.,.36,.09),.4+.5*b); w.lampe((-1,2,8),(pos[0],pos[1],2),11000*st,F1,7); w.lampe((15,-9,6),(pos[0],pos[1],2),1000,BL,5); w.lampe((14,1,3),(pos[0],pos[1],2),900*st,AM,4)
-        w.glut(170,(-3,-9,0),(12,9,3),7,1.4,16,.05,wind=(5,0)); w.stoss(10.54,(0,0,5),170,22,17,.06,richt=(1,-.3,.3)); w.fertig()
+        w.glut(170,(-3,-9,0),(12,9,3),7,1.4,16,.05,wind=(5,0)); w.stoss(10.54,(0,0,13),150,16,17,.05,richt=(1,-.3,.1)); w.ring(10.54,(pos[0],pos[1],.1),14,17); w.fertig()
     # 10: wieder rein, von hinten: der Torbalken stuerzt und verklemmt sich, sie taucht drunter durch
     def s10(s,t):
         w=s.grund(t,True,True,.78); u=t-11.15; b=beat(t); T=.40; L=2.3; v=V_GAL(L,T); x=9.-v*u*.95; p=galopp(u/T+.1,L*.95); p['z']-=.18*sw(.2,.4,u); o=s.mut.stelle(p,rz(pi),(x,0,0)); fa=min(max((u+.05)/.35,0),1)**2; kr=ex(u-.30,.15); st=(1.2+.5*b+.9*kr)*flick(t)
-        w.kam((x+7.4+3*u,2.0-1.2*u,1.0+.5*u),(x-7,0,3.6),25,(x-.5,0,2),.4,roll=-.06,ruck=.6*b+1.2*kr+.15); s.torfeuer(w,t,st,1.25,3.)
+        w.kam((x+7.2+2.2*u,2.2-1.2*u,1.2+.4*u),(x-6,.1,3.0),25,(x-.5,0,2),.4,roll=-.06,ruck=.6*b+1.2*kr+.15); s.torfeuer(w,t,st,1.25,3.)
         w.balken((.8,1.2,18-12.4*fa),(1.2,17,1.3),(.30*fa,0,.05)); w.feuer((1.2,3,17.5-12.*fa),6,5,st*1.2,0); w.feuer((1.2,-3,17-13.4*fa),6,5,st*1.2,2,True); w.stoss(11.45,(1,0,5.4),190,17,18,.06)
         w.strahl((-3,0,6.5),58,(1.,.38,.10),.45+.4*b+.6*kr); w.lampe((-3,0,7),(x,0,2),12000*st,F1,7); w.lampe((x+8,-7,8),(x,0,2),1300,BL,6); w.lampe((x+7,5,3),(x,0,2),800,AM,4)
         for k in range(5): w.rauch((2,-7+3.5*k,11-6*u),11,(.17,.065,.028),.75,k)
         w.glut(170,(-4,-9,0),(x+6,9,2),7,1.5,19,.05,wind=(4,0)); w.fertig()
     # 11: Rauch schluckt alles, sie ist weg, dann bricht sie mit dem dritten hervor
     def s11(s,t):
-        w=s.grund(t,True,True,.88); u=t-11.76; b=beat(t); da=sw(.10,.30,u); T=.42; L=2.1; v=V_GAL(L,T); x=1.6+v*u*.72; p=galopp(u/T+.45,L*.72,.6); p.update(kopf=(0,.06,0),zu=(.35,.35)); o=s.mut.stelle(p,np.eye(3),(x,0,0)); s.trage(o,'gescheckt',-1.15,.25*np.sin(2*pi*u/T))
-        w.kam((18.2,-1.2+.6*u,1.0),(x*.5,.0,2.7),31,(x+2,0,2.4),.32,roll=.04,ruck=.9*b+.15); st=(1.0+.7*b+.6*ex(u-.12,.15))*flick(t); s.torfeuer(w,t,st,1.25)
+        w=s.grund(t,True,True,.88); u=t-11.76; b=beat(t); da=sw(.10,.30,u); T=.42; L=2.1; v=V_GAL(L,T); x=4.6+v*u*.72; p=galopp(u/T+.45,L*.72,.6); p.update(kopf=(0,.06,0),zu=(.35,.35)); o=s.mut.stelle(p,np.eye(3),(x,0,0)); s.trage(o,'gescheckt',-1.15,.25*np.sin(2*pi*u/T),tief=.28)
+        w.kam((x+8.6-1.6*u,-1.4+.8*u,.95),(x,.0,2.5),29,(x+2,0,2.4),.32,roll=.04,ruck=.9*b+.15); st=(1.0+.7*b+.6*ex(u-.12,.15))*flick(t); s.torfeuer(w,t,st,1.25)
         for k in range(9): w.rauch((x+3.5+.45*k-3*da,(-1)**k*(.5+.66*k+7*da),2.6+(k%3)*1.5+2*da),8.5+2*da,(.20+.15*b,.075+.05*b,.032),.97*(1-.80*da),k*1.1)
         for k in range(4): w.rauch((-1,-7+4.6*k,12),14,(.16,.06,.03),.85,k)
-        w.strahl((-1.5,0,7),52,(1.,.36,.09),.35+.4*b); w.lampe((x-6,1,7),(x+2,0,2),7500*st,F1,6); w.lampe((17,-8,7),(x,0,2),1200,BL,5); w.lampe((18,4,3),(x,0,2.4),800*st,AM,4)
-        w.glut(190,(-3,-9,0),(16,9,2),7,1.4,22,.05,wind=(7,0)); w.stoss(11.88,(x,0,3),170,18,23,.06,richt=(1,0,.3)); w.fertig()
+        w.strahl((-1.5,0,7),52,(1.,.36,.09),.35+.4*b); w.lampe((x-6,1,7),(x+2,0,2),7500*st,F1,6); w.lampe((x+5,-7,7),(x,0,2),1200,BL,5); w.lampe((x+7,4,3),(x,0,2.4),800*st,AM,4)
+        w.glut(190,(-3,-9,0),(16,9,2),7,1.4,22,.05,wind=(7,0)); w.stoss(11.88,(2,0,6),150,18,23,.05,richt=(1,0,.1)); w.ring(11.88,(x,0,.1),18,23); w.fertig()
     # 12: wieder rein, der Weg ist zu: Sprung ueber brennende Balken, waehrend die Decke kommt
     def s12(s,t):
-        w=s.grund(t,True,False,.92,.04); u=t-12.37; b=beat(t); x=-26.5-17*u; g=np.clip((u+.04)/.56,0,1); p=dict(SPRUNG,z=.05+2.1*np.sin(pi*g),pitch=.42-.95*g,kopf=(0,.06,0))
+        w=s.grund(t,True,False,.92,.04,1); u=t-12.37; b=beat(t); x=-26.5-17*u; g=np.clip((u+.04)/.56,0,1); p=dict(SPRUNG,z=.05+2.1*np.sin(pi*g),pitch=.42-.95*g,kopf=(0,.06,0))
         if g>.6: q=(g-.6)/.4; p.update(fL=lerp(SPRUNG['fL'],(1.3,1.0,.1),q),fR=lerp(SPRUNG['fR'],(1.0,.7,.1),q))
-        o=s.mut.stelle(p,rz(pi),(x,0,0)); st=(1.1+.8*b)*flick(t); w.kam((-31.5,8.4,1.7),(-31.3-1.5*u,0,3.3),24,(x,0,2.8),.36,roll=-.06,ruck=1.1*b+.2)
-        w.balken((-31.2,0,1.3),(1.3,14,1.3),(.10,0,.12)); w.balken((-30.4,-1,.6),(1.2,11,1.1),(-.06,.2,-.4)); [w.feuer((-31.4,-3.4+2.2*k,1.5),3.6,3.3+1.2*(k%2),st*1.1,k,k%2) for k in range(3)]
+        o=s.mut.stelle(p,rz(pi),(x,0,0)); st=(1.1+.8*b)*flick(t); w.kam((-31.5,8.4,1.7),(-31.3-1.5*u,0,3.3),24,(x,0,2.8),.36,hoch=.09,roll=-.06,ruck=1.1*b+.2)
+        w.balken((-31.2,-1.5,1.3),(1.3,8.5,1.3),(.10,0,.12)); w.balken((-30.4,-1,.6),(1.2,11,1.1),(-.06,.2,-.4)); [w.feuer((-31.4,-3.4+2.2*k,1.5),3.6,3.3+1.2*(k%2),st*1.1,k,k%2) for k in range(3)]
         for k in range(8): w.feuer((-19-3.5*k,-7.6,-.2),6.5,12+3*(k%3),st*1.1,k%3,k%2)
         for k in range(3): w.balken((-27.5-3.6*k,-1.5,17-46*max(u-.02,0)**2+1.6*k),(1.3,15,1.4),(.2-.18*k,0,.2*k-.2))
         for k in range(5): w.rauch((-38+3.6*k,-3+.5*k,12-9*u),11,(.22,.08,.03),.85,k)
@@ -201,11 +201,11 @@ class Film:
         w.glut(80,(h[0]-8,-5,-1),(h[0]+2.8,5,3),3.5,2.,26,.03); w.fertig()
     # 14: kleine Silhouette vor der Feuerwand, auf 14,81 kracht das Tor zusammen, sie geht; letztes Bild greift das erste auf
     def s14(s,t):
-        w=s.grund(t,True,True,1.); u=t-14.20; b=beat(t); f=S(24); kr=ex(t-f,.2); T=.62; L=1.35; v=V_TRAB(L,T); x=5.6-v*u*.9; p=trab(u/T,L*.9,.35); p['kopf']=(0,.10,0); s.mut.stelle(p,rz(pi),(x,0,0)); st=(1.2+.4*b+1.3*kr)*flick(t)
-        w.kam((21.5-2.*sw(14.2,15.42,t),1.2,1.05),(0,.25,3.4-.6*sw(14.6,15.4,t)),25,(x,0,2),.6,ruck=1.1*kr); s.torfeuer(w,t,st,1.3,2.)
+        w=s.grund(t,True,True,1.); u=t-14.20; b=beat(t); f=S(24); kr=ex(t-f,.2); T=.62; L=1.35; v=V_TRAB(L,T); x=12.6-v*u*.9; p=trab(u/T,L*.9,.35); p['kopf']=(0,.10,0); s.mut.stelle(p,rz(pi),(x,0,0)); st=(1.2+.4*b+1.3*kr)*flick(t)
+        w.kam((24.-1.5*sw(14.2,15.42,t),1.4,1.05),(4,.2,2.9),27,(x,0,2),.6,ruck=1.1*kr); s.torfeuer(w,t,st,1.3,2.)
         for k in range(5): w.feuer((1.3,-8+4*k,15.),8,13+5*kr,st,k%3,k%2)
         for k in range(4): w.feuer((1.,(-14,-11,11.5,14.5)[k],-.2),5,8+2*k%3,st*.9,k%3,k%2)
-        w.strahl((-1.5,0,8),60,(1.,.36,.09),.4+.3*b+.9*kr); w.lampe((-2,0,9),(12,0,1),17000*st,F1,9); w.lampe((20,-10,9),(x,0,2),1500,BL,6)
+        w.strahl((-1.5,0,8),60,(1.,.36,.09),.4+.3*b+.9*kr); w.lampe((-2,0,9),(12,0,1),17000*st,F1,9); w.lampe((20,-10,9),(x,0,2),900,BL,6)
         q=max(t-f+.38,0); w.balken((.9,-4.4,max(18-125*q*q,1.)),(1.1,8,1.1),(.45,0,.1)); w.balken((1.2,5.2,max(18-115*q*q,.8)),(1.1,7,1.1),(-.35,0,-.1)); w.stoss(f,(1,0,3),230,20,27,.07,richt=(.7,0,.6)); w.ring(f,(1.5,0,.15),22,28)
         for k in range(5): w.rauch((2,-9+4.5*k,14),17,(.15,.055,.026),.7,k)
         w.glut(230,(-3,-12,0),(17,12,1),8,1.7,28,.055,wind=(2.5,0)); w.fertig()

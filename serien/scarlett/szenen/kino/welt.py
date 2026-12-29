@@ -37,7 +37,7 @@ class Welt:
         def feuer(n):
             uv=n('SeparateXYZ',{0:n('TexCoord',aus='UV')},aus=None); u,v=uv.outputs[0],uv.outputs[1]; tx=n('TexImage',aus=None,interpolation='Cubic',extension='CLIP'); tx.image=s.img; rgb=n('SeparateColor',{0:tx.outputs[0]},aus=None); oi=n('ObjectInfo',aus=None); oc=n('SeparateColor',{0:oi.outputs['Color']},aus=None); k=oc.outputs[1]
             T=n.mix(n.m('GREATER_THAN',k,.66),n.mix(n.m('GREATER_THAN',k,.33),rgb.outputs[0],rgb.outputs[1]),rgb.outputs[2]); T=n('RGBToBW',{0:T}); T=n.m('MULTIPLY',T,n('MapRange',{0:v,1:.62,2:.98,3:1.,4:0.},interpolation_type='SMOOTHSTEP')); T=n.m('MULTIPLY',T,n('MapRange',{0:v,1:.0,2:.05,3:.0,4:1.}))
-            c=n.rampe(T,[(.05,(.10,.006,.0)),(.25,(.60,.045,.002)),(.50,(1.,.17,.008)),(.78,(1.,.40,.035)),(1.,(1.,.66,.16))]); a=n('MapRange',{0:T,1:.04,2:.55,3:0.,4:.94},interpolation_type='SMOOTHSTEP'); st=n.m('MULTIPLY',oc.outputs[0],n.m('MULTIPLY_ADD',T,1.5,.35))
+            c=n.rampe(T,[(.05,(.08,.004,.0)),(.28,(.50,.028,.001)),(.55,(1.,.13,.005)),(.82,(1.,.33,.022)),(1.,(1.,.58,.11))]); a=n('MapRange',{0:T,1:.04,2:.55,3:0.,4:.94},interpolation_type='SMOOTHSTEP'); st=n.m('MULTIPLY',oc.outputs[0],n.m('MULTIPLY_ADD',T,1.35,.25))
             return n('MixShader',{0:n.m('MULTIPLY',a,oi.outputs['Alpha']),1:n('BsdfTransparent'),2:n('Emission',{'Color':c,'Strength':st})})
         def rauch(n):
             uv=n('TexCoord',aus='UV'); oi=n('ObjectInfo',aus=None); q=n('SeparateXYZ',{0:uv},aus=None); x=n.m('SUBTRACT',q.outputs[0],.5); y=n.m('SUBTRACT',q.outputs[1],.5); r=n.m('SQRT',n.m('ADD',n.m('MULTIPLY',x,x),n.m('MULTIPLY',y,y)))
@@ -88,17 +88,19 @@ class Welt:
         for y,h in((13.6,5.8),(16.6,5.4)): a.append(zyl('tonne',(4.,y,h/2),1.45,h,m['blech'],r2=1.6)); a.append(zyl('deckel',(4.,y,h+.15),1.75,.35,m['blech']))
         for k in range(3): a.append(reifen((4.2,-13.4,.85+1.7*k),m['gummi']))
         # innen
+        s.kisten=[]
         i.append(q('boden',(-34,0,-.5),(68,60,1),m['beton'])); i.append(q('decke',(-34,0,20),(68,60,1),m['holz']))
         for y in(-1,1): i.append(q('wand',(-34,y*9.6,10),(68,1,20),m['ziegelX']))
         i.append(q('ende',(-66,0,10),(1,60,20),m['ziegelY']))
         for x in np.arange(-6,-64,-7.5):
             i.append(q('deckbalken',(x,0,18.4),(1.3,19,1.8),m['holz']))
             for y in(-1,1): i.append(q('stuetze',(x,y*8.7,9),(1.2,1.,18),m['holz']))
-        for x,y,g in((-13,7.,(4,3,5)),(-20,-7.,(5,3,3.4)),(-28,6.9,(3.4,3,7)),(-36,-6.8,(4,3.2,4.4)),(-44,7,(5,2.8,3))): i.append(q('kiste',(x,y,g[2]/2),g,m['holz'],(0,0,r.uniform(-.2,.2))))
+        for x,y,g in((-13,7.,(4,3,5)),(-20,-7.,(5,3,3.4)),(-28,6.9,(3.4,3,7)),(-36,-6.8,(4,3.2,4.4)),(-44,7,(5,2.8,3))): s.kisten.append(q('kiste',(x,y,g[2]/2),g,m['holz'],(0,0,r.uniform(-.2,.2))))
         for k in range(2): i.append(reifen((-24,-6.2,.85+1.7*k),m['gummi'])); i.append(reifen((-41,6.,.85+1.7*k),m['gummi']))
+        s.kisten+=[o for o in i if o.name.startswith('reifen')]; i+=[o for o in s.kisten if o not in i]
         s.versteck=[]                                                                                                  # Kiste vor den Jungen (Latten)
-        for k in range(3): s.versteck.append(q('latte',(-55.0,1.9,.42+.62*k),(.22,4.6,.5),m['holz'],(.02*(k-1),0,0)))
-        for y in(-.3,4.1): s.versteck.append(q('pf',(-55.2,y,.95),(.3,.35,2.),m['holz']))
+        s.versteck.append(q('latte',(-55.35,1.9,.30),(.2,4.8,.42),m['holz'],(.03,0,0)))
+        for y in(-.35,4.15): s.versteck.append(q('pf',(-55.5,y,.45),(.3,.3,.9),m['holz']))
         s.versteck.append(q('tuch',(-58,2,.10),(5,6.4,.3),m['dunkel'])); i+=s.versteck
     # ---- je Bild ----
     def neu(s,t,innen,aussen):
@@ -121,10 +123,10 @@ class Welt:
     def balken(s,c,g,rot=(0,0,0)): o=s.pool['balken'][s.ix['balken']]; s.ix['balken']+=1; o.hide_render=False; o.matrix_world=Matrix.Translation(c)@Euler(rot).to_matrix().to_4x4()@Matrix.Diagonal((*g,1))
     def lampe(s,p,z,e,f,g): 
         o=s.licht[s.ixl]; s.ixl+=1; o.hide_render=False; o.data.energy=max(e,0); o.data.color=f; o.data.size=g; o.location=p; o.rotation_euler=(Vector(z)-Vector(p)).to_track_quat('-Z','Y').to_euler()
-    def kam(s,p,z,mm=35,scharf=None,blende=0.,roll=0.,ruck=0.):
+    def kam(s,p,z,mm=35,scharf=None,blende=0.,roll=0.,ruck=0.,hoch=.07):
         t=s.t; r=lambda i:np.sin(t*47+i*2.1)*.6+np.sin(t*71+i*4.7)*.4; w=lambda i:np.sin(t*2.1+i*1.7)*.6+np.sin(t*3.3+i)*.4; p=A(p,float); z=A(z,float); d=np.linalg.norm(z-p)
         z=z+d*(ruck*.030*A([r(0),r(1),r(2)])+.004*A([w(0),w(1),w(2)])); p=p+d*ruck*.012*A([r(3),r(4),r(5)]); s.cam.location=p; q=(Vector(z)-Vector(p)).to_track_quat('-Z','Y'); s.cam.rotation_euler=(q.to_matrix()@Matrix.Rotation(roll+ruck*.02*r(6),3,'Z')).to_euler()
-        c=s.cam.data; c.lens=mm; c.dof.use_dof=blende>0; c.dof.focus_distance=np.linalg.norm(A(scharf if scharf is not None else z)-p); c.dof.aperture_fstop=max(blende,.001); bpy.context.view_layer.update()
+        c=s.cam.data; c.lens=mm; c.shift_y=-hoch; c.dof.use_dof=blende>0; c.dof.focus_distance=np.linalg.norm(A(scharf if scharf is not None else z)-p); c.dof.aperture_fstop=max(blende,.001); bpy.context.view_layer.update()
     # Funken: geschlossene Formeln, kein Zustand
     def glut(s,n,lo,hi,auf=9.,leben=1.6,seed=1,g=.045,hell=14.,wind=(0,0)):
         r=np.random.default_rng(seed); lo,hi=A(lo,float),A(hi,float); p0=lo+(hi-lo)*r.random((n,3)); ph=r.random(n); lb=leben*r.uniform(.6,1.4,n); sp=auf*r.uniform(.5,1.4,n); w=r.uniform(3,8,(n,2)); a=r.uniform(.15,.8,(n,2)); gr=g*.62*r.lognormal(0,.45,n)
@@ -146,6 +148,6 @@ class Welt:
     def fertig(s):
         P=np.zeros((s.nf,4,3),np.float32); C=np.zeros((s.nf,4,3),np.float32); i=0; k=A(s.cam.location)
         for p,v,g,h in s.fl:
-            n=min(len(p),s.nf-i); p,v,g,h=p[:n],v[:n],g[:n],h[:n]; b=N(p-k); vp=v-np.einsum('ij,ij->i',v,b)[:,None]*b; l=np.linalg.norm(vp,axis=1); e=N(vp+1e-4); q=np.cross(b,e); lg=np.maximum(g,l*.011)[:,None]; g=g[:,None]
+            n=min(len(p),s.nf-i); p,v,g,h=p[:n],v[:n],g[:n],h[:n]; b=N(p-k); vp=v-np.einsum('ij,ij->i',v,b)[:,None]*b; l=np.linalg.norm(vp,axis=1); e=N(vp+1e-4); q=np.cross(b,e); lg=np.maximum(g,l*.007)[:,None]; g=g[:,None]
             P[i:i+n]=np.stack([p-e*lg,p-q*g*.8,p+e*lg,p+q*g*.8],1); H=h[:,None]*np.clip(g/lg*1.6,.35,1); C[i:i+n]=(A([1.,.36,.07])*H+A([0,.25,.12])*np.maximum(H-9,0)*.12)[:,None]; i+=n
         setze(s.fk,P.reshape(-1,3)); s.fk.data.color_attributes['col'].data.foreach_set('color',np.concatenate([C,np.ones((s.nf,4,1),np.float32)],-1).ravel())

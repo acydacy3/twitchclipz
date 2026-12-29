@@ -154,7 +154,7 @@ class Katze:
         R=rz(y*(.42+.55*falt))@rx(-y*(.30+.55*falt))@ry(.06+.75*falt)
         return p@R.T+A([.02,y*.285,.385])
     def lid(s,q,oben,zu,phi,t,off=0.):
-        y=1 if q=='L' else -1; C=s.eL[q]; f=N(A([1,y*.36,.05])); la=N(A([-.36,y*1,.24])); la=N(la-f*(la@f)); u=np.cross(f,la)*(-y); u=u if u[2]>0 else -u
+        y=1 if q=='L' else -1; C=s.eL[q]; zu=min(zu*1.14,1.02); f=N(A([1,y*.36,.05])); la=N(A([-.36,y*1,.24])); la=N(la-f*(la@f)); u=np.cross(f,la)*(-y); u=u if u[2]>0 else -u
         a0,a1=(np.radians(50*(1-zu)-9*zu),np.radians(140)) if oben else (np.radians(-44*(1-zu)-11*zu),np.radians(-140)); th=a0+t*(a1-a0); r=s.eR*(1.075 if oben else 1.06)+off
         d=np.cos(phi)[:,None]*la+np.sin(phi)[:,None]*(np.cos(th)[:,None]*f+np.sin(th)[:,None]*u); return C+d*np.asarray(r).reshape(-1,1),d
     # ---------- Pose ----------
