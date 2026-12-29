@@ -82,3 +82,15 @@ Offen: Figuren wirken wie Spielzeug, eher freundlich als bedrohlich; Fackelwurf 
 | Fackeln wie weiße Blasen, Brandrand wie Neonröhre | kleine Flammen in Bernstein, ungleich breite Glut |
 | Brennendes Loch schnitt das Drop-Gesicht an | Loch größer, Kopf kleiner |
 Offen: Pfeilwolke bei 4,43–5,04 ein rotes Gewirr, Welle läuft nicht frontal, alle Figuren im Profil. Schrift Rakkas (OFL).
+
+**Manga** (`szenen/manga/`, am Bild gesehen, Wirkung nur vermutet; fertig und geschickt am 29.12., Urteil des Nutzers offen)
+| Fehler | Lösung |
+|---|---|
+| Rote Pfeilfedern über dem Puppenkopf wirkten wie eine Wunde | Pfeile kommen von unten, Treffer nur an Rumpf und Beinen |
+| Ausgebreitete Puppenarme wirkten wie ein Kreuz | Arme hängen schräg wie bei einer Vogelscheuche |
+| Gesichter in Nahaufnahmen zu klein | lange Brennweite, Kopf füllt das Panel |
+| Bogenhand verdeckte das Gesicht des Schützen | Kamera seitlich, Bogenarm nach außen |
+| Seil lag über den Fäusten | Seil läuft hinter den Fingern durch die Faust |
+| Klinge verschwand nahe der Kamera | wird vor der Kamera gekürzt |
+| Tempolinien wechselten zu schnell | rote Linien stehen fest, nur feine wechseln |
+Offen: Oberarme wirken in Nahaufnahmen wie glatte Röhren; feine Rasterpunkte könnten nach dem Hochladen flimmern (nicht getestet). Schrift Protest Strike (OFL).
