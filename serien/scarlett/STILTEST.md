@@ -106,3 +106,24 @@ Offen: Textkasten bei 10,54 kurz leer; Deckenstücke wirken wie Kisten; feines R
 Offen: Körper von hinten und oben glatt und steif; Gesicht mit dunklen Lidern etwas unheimlich; Feuerwand teils flach gelb; Kopf gerät kurz unter die Anzeige; um 13,8 s kurz fast schwarz.
 
 **Alle:** Bei Comic, Pixel und PS2 sitzt der orange Fleck von vorn rechts im Bild, bei der Lichtfigur links. Vor einer Produktion festlegen. Alle fertigen Dateien: −14,1 LUFS, Spitze −2,2 dBFS, 15,4 s.
+
+**3D-Kino** (`szenen/kino/`, Blender, alles am Bild gesehen; fertig und geschickt am 29.12., Urteil des Nutzers offen)
+| Fehler | Lösung |
+|---|---|
+| EEVEE über Software-GL (xvfb, llvmpipe) braucht 68/50 s für ein Testbild mit einem Affenkopf bei 540x960 | Cycles CPU genommen |
+| Fell wirkte wie Pinselborsten, Kopf und Pfoten kahl (kurze Haare steckten in der Haut) | Haare duenner (.0088->.0068), mehr (160 Tsd statt 115), steiler, Mindestlaenge .05 |
+| Pfoten waren Klumpen, Zehen verschmolzen | Verschmelzung (smin) am Boden haerter, Zehen weiter auseinander |
+| Erste Flammensimulation bildete Pilzkoepfe statt Zungen | Grundstroemung nach oben, mehr und schmalere Quellen, staerkere Abkuehlung |
+| Zweite Simulation mit Kammzacken an den Flammenraendern | Wirbelverstaerkung .42 -> .10, dafür weiche Seitenboeen |
+| Junges verdeckte Maul und Nase der Mutter (hing zu hoch, zu gross) | Massstab .44->.40, Kopf gesenkt, Nacken .20 tiefer mit gezogener Nackenfalte, je Einstellung eigener Drehwinkel |
+| AgX liess das Feuer lachsrosa ausbleichen | Khronos PBR Neutral, Feuerstaerke auf rund ein Viertel |
+| Bordstein im Vordergrund verdeckte das Bild | weit nach hinten versetzt |
+| Rauch mit 4D-Rauschen je Karte machte Bilder teuer | vorgerechnete kachelbare Wolkentextur, zwei Lagen gegeneinander verschoben |
+| Erster Bogen: Katze zu klein, Schrift über Pfoten und Jungem | Kamera naeher, Bildausschnitt global nach unten verschoben (shift_y), Boden rund 58 % |
+| Kisten der Kulisse verdeckten 8,9 und 12,6 fast ganz | Kisten auf der Kameraseite je Einstellung ausblenden |
+| Drop bei 8,2 voellig überstrahlt, Katze unsichtbar | Lichtstoss, Strahlen und Funkengroesse gedrittelt |
+| Vier Junge verschwanden hinter der Lattenkiste | nur noch eine niedrige Latte, Kamera naeher und hoeher |
+| Vor dem Drop war schon alles orange, kein Umschlag | Kamera weiter vom Tor, blaue Fassade im Bild, Feuer davor gedrosselt |
+| Zugekniffene Augen liessen leuchtenden Schlitz offen | Lider schliessen schon bei 88 % ganz |
+| Balken bei 12,6 verdeckte das halbe Bild | Balken kürzer gesetzt |
+Aufwand: 429 Einzelbilder zu rund 33 s je Prozess auf vier Kernen, also Stunden je 15 s. Für eine lange Fassung nur mit der Grafikkarte des Nutzers sinnvoll (Schätzung).
