@@ -26,6 +26,13 @@ Familienfreundlich: Pfeile treffen nur Stroh, Gegner fliehen oder fallen um, nie
 
 ## Rückmeldung des Nutzers
 - **Schulheft** (29.12.): „sound und alles passt perfekt zusammen, nur der stil überzeugt mich nochnicht so“. Also Zeitraster, Schnitt und Sound behalten, Look nicht. Nicht neu rendern.
+- **Tusche** (29.12.): „auch gut getroffen, aber der schnitt ist so dass man die geschichte nicht wirklich mitverfolgen kann, es passieren einfach dinge, aber vlt ist das nur im test so“. Tests nicht neu rendern, in der langen Fassung lösen. Die übrigen Stiltests laufen im selben Raster, dort nur den Look beurteilen.
+
+## Lange Fassung: Entwurf, nicht freigegeben
+**Befund:** Der Test hat 16 Einstellungen in 15,4 s, die Auflösung „aus Stroh“ steht unter 1 s. Zwei Glieder der Kette fehlen im Text ganz: dass er die Pfeile **einsammelt** und dass der Gegner beim zweiten Mal **lacht**. Mehr Länge allein behebt das nicht. Sechs nachgemessene Reels (466.000 bis 5,8 Mio.) dauern 45 bis 58 s; zwei davon am Bild gelesen (`Dhf9fSsuDNl`, `Dharee_u4-v`): ganze Sätze mit Folge („Then the machine broke“ → „So she rang it by hand“), dieselbe Figur, wenige Orte. Schnell schneiden sie auch (Median 0,79 Schnitte je Sekunde). Ob das die Aufrufe erklärt, ist nicht belegt.
+**Regel nur für dieses Reel:** jede Szene ist die Folge der vorigen, ein Satz je Szene, 3 bis 4 s, der General ist der rote Faden. Der Zuschauer kennt den Plan, der Gegner nicht (passt zu E14).
+**Text (rund 55 s):** Wenn er keine Pfeile auftreibt, könnte seine Stadt fallen. · 2.000 Mann gegen 40.000. · Also lässt er Puppen aus Stroh bauen. · Er zieht ihnen schwarze Kleider an. · Nachts lässt er sie von der Mauer. · Der Feind hält sie für Soldaten. Und schießt. · Er zieht die Puppen wieder hoch. · Hunderttausende Pfeile. Jetzt gehören sie IHM. · Später kommen wieder Gestalten die Mauer herunter. · Der Feind lacht. Er denkt, es ist wieder nur Stroh. · Keiner greift zur Waffe. · **(Drop)** Diesmal sind sie ECHT! · 500 Mann stürmen das Lager. · Das ganze Heer flieht. · Er hat sie mit Stroh besiegt.
+Offen: Unser Sound liegt nur als 30-s-Datei vor, für 55 s längere Fassung nötig.
 
 ## Fehler und Lösungen
 **Alle Stile:** Seil am Kopf der Puppen wirkte wie erhängt (belegt, im Schulheft-Bild gesehen) → Tragegurt: Seil gabelt sich über dem Kopf und läuft unter beiden Armen um die Brust, Männer halten es mit den Händen.

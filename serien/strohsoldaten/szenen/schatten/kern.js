@@ -1,0 +1,50 @@
+// Schattentheater: Lampe, Leinwand, Unschaerfe-Ebenen, Feuer, Texttafeln. Schrift: Skranji (OFL)
+const W=1080,H=1920,C=document.getElementById('c'),X=C.getContext('2d',{willReadFrequently:true}),PI=Math.PI;
+const mk=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c.getContext('2d',{willReadFrequently:true})};
+let M=0; // 0 = Durchlicht hinter der Leinwand, 1 = leuchtend davor
+const BT=.6105,schl=(t,d=6)=>Math.exp(-(((t-.16)%BT+BT)%BT)*d),puls=(t,t0,d=6)=>t<t0?0:Math.exp(-(t-t0)*d);
+const pol=(g,P,zu=1)=>{g.beginPath();P.forEach((p,i)=>i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1]));zu&&g.closePath()};
+const POOL={};
+// eine Ebene: nah an der Lampe = grosses blur (klein rechnen, dann weichzeichnen)
+function lage(op,blur,fn,a=1,schwarz){const s=blur<=2?1:blur<=7?.5:blur<=18?.25:.125,P=POOL[s]||(POOL[s]=[mk(W*s,H*s),mk(W*s,H*s)]),g=P[0];g.setTransform(1,0,0,1,0,0);g.globalCompositeOperation='source-over';g.globalAlpha=1;g.clearRect(0,0,W*s,H*s);g.setTransform(s,0,0,s,0,0);g.save();fn(g);g.restore();
+ if(schwarz){g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;g.globalCompositeOperation='source-in';g.fillStyle=schwarz;g.fillRect(0,0,W*s,H*s)}
+ let q=g.canvas;if(blur>2){const h=P[1];h.setTransform(1,0,0,1,0,0);h.clearRect(0,0,W*s,H*s);h.filter=`blur(${blur*s}px)`;h.drawImage(q,0,0);h.filter='none';q=h.canvas}
+ X.save();X.setTransform(1,0,0,1,0,0);X.globalAlpha=a;X.globalCompositeOperation=op;X.drawImage(q,0,0,W,H);if(op=='multiply'&&blur<=2){X.globalCompositeOperation='source-over';X.globalAlpha=a*.3;X.drawImage(q,0,0,W,H)}X.restore()}
+// Figuren vor der Leinwand: weicher Schlagschatten, dann scharf
+function vorn(fn,dx=46,dy=40,a=.75){lage('source-over',16,g=>{g.translate(dx,dy);fn(g)},a,'#04020c');X.save();fn(X);X.restore()}
+const mit=(g,[cx,cy,z,r=0],fn)=>{g.save();g.translate(540,860);g.rotate(r);g.scale(z,z);g.translate(-cx,-cy);fn(g);g.restore()};
+const spiegel=(g,y,a,fn)=>{g.save();g.globalAlpha=a;g.translate(0,2*y);g.scale(1,-1);fn(g);g.restore()};
+// Leinwandgewebe, einmal gerechnet
+const WEB=(()=>{const g=mk(W,H),I=g.createImageData(W,H),d=I.data,rx=[],ry=[];for(let i=0;i<W;i++)rx[i]=hash(i>>1)*.5+vn(i*.02)*.35;for(let i=0;i<H;i++)ry[i]=hash((i>>1)+999)*.5+vn(i*.017+50)*.35;
+ for(let y=0,k=0;y<H;y++)for(let x=0;x<W;x++,k+=4){const u=((x>>1)+(y>>1))&1,v=237+(u?rx[x]:ry[y])*30-8*((x*7919+y*104729)%97/97)-(x%4==3?9:0)-(y%4==3?9:0)-(Math.abs(x-846-3*Math.sin(y*.01))<2?40:0);d[k]=v;d[k+1]=v-2;d[k+2]=v-6;d[k+3]=255}g.putImageData(I,0,0);return g.canvas})();
+const TUCH=(()=>{const g=mk(W,H),q=g.createLinearGradient(0,0,0,H);q.addColorStop(0,'#1c1552');q.addColorStop(.5,'#2a1a5e');q.addColorStop(1,'#120b30');g.fillStyle=q;g.fillRect(0,0,W,H);g.globalCompositeOperation='multiply';g.drawImage(WEB,0,0);g.drawImage(WEB,0,0);g.globalCompositeOperation='screen';for(let i=0;i<14;i++){const x=i*86+hash(i)*40,q=g.createLinearGradient(x-40,0,x+40,0);q.addColorStop(0,'#0000');q.addColorStop(.5,'rgba(90,70,190,.16)');q.addColorStop(1,'#0000');g.fillStyle=q;g.fillRect(x-40,0,80,H)}return g.canvas})();
+const VIG=(()=>{const g=mk(270,480),q=g.createRadialGradient(135,205,90,135,220,290);q.addColorStop(0,'#fff');q.addColorStop(.5,'#d9b6a8');q.addColorStop(.8,'#5a2c3c');q.addColorStop(1,'#120610');g.fillStyle=q;g.fillRect(0,0,270,480);return g.canvas})();
+const VIG2=(()=>{const g=mk(270,480),q=g.createRadialGradient(135,215,130,135,225,300);q.addColorStop(0,'#fff');q.addColorStop(1,'#1a1030');g.fillStyle=q;g.fillRect(0,0,270,480);return g.canvas})();
+const GEL={amber:['#fff3d2','#ffcf7c','#e0782c','#7a2030'],mond:['#f2fbdc','#a8dcae','#2f8f94','#1d2a6e'],glut:['#fff0c4','#ffbc5a','#d8482c','#5c1440']};
+function lampe(x,y,r,c){const q=X.createRadialGradient(x,y,0,x,y,r);[0,.28,.62,1].forEach((s,i)=>q.addColorStop(s,GEL[c][i]));X.fillStyle=q;X.fillRect(0,0,W,H)}
+const scheibe=(x,y,r,c,a)=>{X.save();X.globalCompositeOperation='screen';X.globalAlpha=a;const q=X.createRadialGradient(x,y,0,x,y,r);q.addColorStop(0,c);q.addColorStop(1,'#000');X.fillStyle=q;X.fillRect(x-r,y-r,2*r,2*r);X.restore()};
+const BL=mk(135,240),BL2=mk(135,240);
+function bloom(a){BL.globalCompositeOperation='source-over';BL.drawImage(C,0,0,135,240);BL.globalCompositeOperation='multiply';BL.drawImage(BL.canvas,0,0);BL2.clearRect(0,0,135,240);BL2.filter='blur(4px)';BL2.drawImage(BL.canvas,0,0);BL2.filter='none';X.save();X.globalCompositeOperation='screen';X.globalAlpha=a;X.drawImage(BL2.canvas,0,0,W,H);X.restore()}
+// Abschluss einer Leinwandszene: Gewebe, Rand, Lampenstaerke i (1 = normal)
+function leinwand(t,i,lx=540,ly=640){X.save();X.setTransform(1,0,0,1,0,0);X.globalCompositeOperation='multiply';X.drawImage(WEB,0,0);X.drawImage(VIG,lx-540-120,ly-820-200,W+240,H+400);if(lx!=540||ly!=640){}
+ const f=clamp(i*(.97+.03*vn(t*11)));if(f<1){X.fillStyle=`rgb(${255*f|0},${255*Math.pow(f,1.25)|0},${255*Math.pow(f,1.2)|0})`;X.fillRect(0,0,W,H)}X.restore();if(i>1)scheibe(lx,ly,1100,'#ffb860',Math.min(.6,i-1));bloom(.34)}
+const atem=t=>.84+.2*schl(t,5);
+// Flammen: geschwungene Zungen mit rundem Fuss
+function zunge(g,x,y,w,h,l){g.beginPath();g.moveTo(x-w*.5,y);g.bezierCurveTo(x-w*.75,y-h*.35,x-w*.05+l*.3,y-h*.5,x+l,y-h);g.bezierCurveTo(x+w*.12+l*.6,y-h*.62,x+w*.8,y-h*.4,x+w*.5,y);g.bezierCurveTo(x+w*.4,y+w*.35,x-w*.4,y+w*.35,x-w*.5,y);g.fill()}
+function flamme(g,x,y,w,h,t,s=0,n=5){[['#e01838',1.12,1],['#ff7a14',.86,.8],['#ffc93a',.6,.6],['#fff3c0',.34,.36]].forEach(([c,hh,ww],k)=>{g.fillStyle=c;for(let i=0;i<n;i++){const q=n>1?i/(n-1)*2-1:0,a=1-.55*q*q,z=vn(t*(5+k)+i*7.3+s*13+k*3);zunge(g,x+q*w*.4*ww,y,w/n*1.9*ww,h*hh*a*(.8+.35*z),w*.16*vn(t*4+i*3+s))}})}
+function funken(g,t,n,s,x0,x1,y0,y1,v=1,col='#ffc64a'){g.save();g.globalCompositeOperation='lighter';for(let i=0;i<n;i++){const u=(hash(i+s)+t*v*(.35+.5*hash(i+s+40)))%1,x=lerp(x0,x1,hash(i*3+s))+60*vn(t*1.7+i),y=lerp(y0,y1,u),r=(1.5+4.5*hash(i+s+9))*(1-u*.7);g.globalAlpha=(1-u)*.95;g.fillStyle=i%3?col:'#ff5a2a';g.beginPath();g.ellipse(x,y,r*.7,r*1.5,.4*vn(t*3+i),0,TAU);g.fill()}g.restore()}
+// gebranntes Loch im Tuch
+const lochP=(x,y,rx,ry,s,t,n=84)=>[...Array(n)].map((_,i)=>{const a=i/n*TAU,k=1+.16*vn(3+s+4*Math.cos(a)+2*s)*1+.13*vn(9+s+5*Math.sin(a))+.09*vn(i*.9+s*7)+.035*vn(i*2.7+s)+.01*vn(t*8+i);return[x+Math.cos(a)*rx*k,y+Math.sin(a)*ry*k]});
+function glutrand(g,P,t,k=1,fl=1){g.save();g.lineJoin='round';pol(g,P);g.strokeStyle='#07030a';g.lineWidth=64*k;g.stroke();g.strokeStyle='#8a1420';g.lineWidth=26*k;g.stroke();g.strokeStyle='#ff6a1a';g.lineWidth=13*k;g.stroke();g.strokeStyle='#ffe28a';g.lineWidth=5*k;g.stroke();if(fl)P.forEach((p,i)=>{if(i%3)return;const z=.5+.5*vn(t*3+i*1.7);if(z<.32)return;flamme(g,p[0],p[1]+8,52*k,(60+120*z)*k*fl,t,i,2)});g.restore()}
+// Buehne nach dem Umschlag: dunkles Tuch, brennendes Loch, Lohe dahinter
+function brandtuch(t,{x=540,y=560,rx=360,ry=330,s=1,fl=1,k=1,hell=1}){const q=X.createRadialGradient(x,y+ry*.25,0,x,y,Math.max(rx,ry)*1.35);q.addColorStop(0,'#fff2c0');q.addColorStop(.3,'#ffc244');q.addColorStop(.62,'#ff6a1c');q.addColorStop(1,'#a3122e');X.fillStyle=q;X.fillRect(0,0,W,H);
+ const P=lochP(x,y,rx,ry,s,t);X.save();X.beginPath();X.rect(0,0,W,H);P.forEach((p,i)=>i?X.lineTo(p[0],p[1]):X.moveTo(p[0],p[1]));X.closePath();X.clip('evenodd');X.drawImage(TUCH,0,0);X.restore();scheibe(x,y,Math.max(rx,ry)*2.3,'#ff7a30',.5*hell+.25*schl(t));glutrand(X,P,t,k,fl);return P}
+function boden(y,x=540,c='#ff8a34'){const q=X.createLinearGradient(0,y,0,H);q.addColorStop(0,'#2c1546');q.addColorStop(.25,'#170c30');q.addColorStop(1,'#07040f');X.fillStyle=q;X.fillRect(0,y,W,H-y);X.save();X.beginPath();X.rect(0,y,W,H-y);X.clip();X.globalCompositeOperation='screen';X.translate(x,y);X.scale(1,.42);const r=X.createRadialGradient(0,0,0,0,0,760);r.addColorStop(0,c);r.addColorStop(1,'#000');X.globalAlpha=.6;X.fillStyle=r;X.fillRect(-1100,0,2200,1500);X.restore();X.strokeStyle='rgba(8,3,14,.6)';X.lineWidth=5;X.beginPath();for(let i=-9;i<10;i++){X.moveTo(540+i*70,y);X.lineTo(540+i*330,H)}X.stroke()}
+function schluss(t,i=1){X.save();X.setTransform(1,0,0,1,0,0);X.globalCompositeOperation='multiply';X.drawImage(VIG2,0,0,W,H);X.restore();bloom(.5)}
+// Texttafeln: dunkles Leder an Staeben, Buchstaben ausgestanzt, Licht faellt durch
+function tafel(txt,y,t,t0,akz,px=96){const u=t-t0;if(u<0)return;const g=X;g.save();g.setTransform(1,0,0,1,0,0);g.font=px+'px Leder';let b=g.measureText(txt).width;const f=Math.min(1,856/b);b*=f;const pb=b+72,ph=px*f+34,s=t0<=0?1:u<.14?lerp(1.35,1,eo(u/.14)):1+.03*Math.exp(-u*9)*Math.sin(u*40),dr=t0<=0?.004*Math.sin(t*3):.05*Math.exp(-u*5)*Math.sin(u*19+1.2);
+ g.translate(510,y);g.rotate(dr);g.scale(s,s);g.globalAlpha=t0<=0?1:clamp(u/.05);const x=pb/2,h=ph/2,n=16;g.beginPath();g.moveTo(-x+n,-h);g.lineTo(x-n,-h);g.quadraticCurveTo(x-n,-h+n,x,-h+n);g.lineTo(x,h-n);g.quadraticCurveTo(x-n,h-n,x-n,h);g.lineTo(-x+n,h);g.quadraticCurveTo(-x+n,h-n,-x,h-n);g.lineTo(-x,-h+n);g.quadraticCurveTo(-x+n,-h+n,-x+n,-h);g.closePath();
+ g.fillStyle=akz?'#2a0716':'#170a1e';g.globalAlpha*=.94;g.fill();g.lineWidth=3.5;g.strokeStyle=akz?'#ff9e2a':'#c98a3c';g.stroke();g.globalAlpha=t0<=0?1:clamp(u/.05);g.fillStyle='#ffd27a';for(const a of[-1,1])for(const q of[-.3,0,.3]){g.beginPath();g.arc(a*(x-17),q*ph,4.5,0,TAU);g.fill()}
+ g.font=px*f+'px Leder';g.textAlign='center';g.textBaseline='alphabetic';g.lineJoin='round';g.lineWidth=9;g.strokeStyle='#0a0308';g.strokeText(txt,0,px*f*.35);const q=g.createLinearGradient(0,-h,0,h);(akz?['#ffe27a','#ff9a1c']:['#fffbe6','#ffe2a0']).forEach((c,i)=>q.addColorStop(i,c));g.fillStyle=q;g.shadowColor=akz?'#ff7a10':'#ffb850';g.shadowBlur=u<.25&&t0>0?30:12;g.fillText(txt,0,px*f*.35);g.restore()}
+function texte(t){for(const[a,b,z1,z2,t2,gr]of TXT)if(t>=a&&t<b){const px=gr?104:92;X.save();X.strokeStyle='#1a0a10';X.lineWidth=9;X.globalAlpha=.75;X.beginPath();for(const s of[-1,1]){X.moveTo(510+s*210,1150);X.lineTo(510+s*250,H)}if(!gr)X.stroke();X.restore();tafel(z2,1246,t,t2,1,px);tafel(z1,1118,t,a==2.6||a>0?a:0,0,px)}
+ if(t<ORT[1]){const u=t-1.38,y=u<0?1212:lerp(1212,1342,back(clamp(u/.16)));tafel(ORT[2],y,t,0,0,43)}}
