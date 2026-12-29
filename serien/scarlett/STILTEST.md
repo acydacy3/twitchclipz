@@ -127,3 +127,5 @@ Offen: Körper von hinten und oben glatt und steif; Gesicht mit dunklen Lidern e
 | Zugekniffene Augen liessen leuchtenden Schlitz offen | Lider schliessen schon bei 88 % ganz |
 | Balken bei 12,6 verdeckte das halbe Bild | Balken kürzer gesetzt |
 Aufwand: 429 Einzelbilder zu rund 33 s je Prozess auf vier Kernen, also Stunden je 15 s. Für eine lange Fassung nur mit der Grafikkarte des Nutzers sinnvoll (Schätzung).
+
+**Wahl des Nutzers (29.12.):** Comic, lange Fassung (`szenen/lang.js`), heute 21:30 Uhr auf Instagram und YouTube.

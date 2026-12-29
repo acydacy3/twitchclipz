@@ -12,7 +12,7 @@ Seine Worte, seine Entscheidungen. **Nie erneut fragen, nie neu erklären lassen
 
 **Inhalt und Bild**
 - Immer familienfreundlich, „niemals gore“. Erlaubt: offene Cartoon-Wunde wie in Koepcke Folge 5 (Benzin). Ein roter Tropfen bei einem Strichmännchen ist kein Gore (29.12.2026). Nie im Bild: Abschneiden, Verstümmeln. Dafür eine Lösung finden.
-- Stil passend zur Geschichte. Am meisten gelobt: PS2-Stiltest, Comic mit Panels, Pixel mit Textkasten. Kleine grafische Elemente in Vielfalt, keines ist Pflicht.
+- Stil passend zur Geschichte. Am meisten gelobt: PS2-Stiltest, Comic mit Panels, Pixel mit Textkasten, **Manga** („extrem gut“, 29.12.2026, für künftige Tests merken). Kleine grafische Elemente in Vielfalt, keines ist Pflicht.
 - Hände in normaler Größe; wer greift, greift wirklich.
 
 **Stimme**

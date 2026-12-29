@@ -30,7 +30,10 @@ Familienfreundlich: Pfeile treffen nur Stroh, Gegner fliehen oder fallen um, nie
 - **3D-Schlacht** (29.12.): „3d schlacht ist auch ebenfalls großartig wie tuscge“. Favoriten damit: Tusche und 3D-Schlacht.
 - **Schattentheater** (29.12.): „auch gut geworden aber eher für ein anderes thema“. Für eine passende andere Geschichte aufheben.
 
-## Lange Fassung: Geschichte vom Nutzer bestätigt (29.12.: „Geschichte passt so“), Stil offen, Bau und Veröffentlichung nicht freigegeben
+- **Manga** (29.12.): „auch extrem gut geworden! merken für zukünftige tests“.
+- **Wahl** (29.12.): „stroh in tusche und katze mit comic, beides soll heute noch auf insta und youtube hochkommen bis 21:30“, „mit ca 30 min abstand zu den anderen geplanten posts für heute“ → 20:30 und 21:30 Uhr.
+
+## Lange Fassung: Geschichte vom Nutzer bestätigt (29.12.: „Geschichte passt so“), Stil Tusche, Bau und Veröffentlichung freigegeben (29.12.)
 **Befund:** Der Test hat 16 Einstellungen in 15,4 s, die Auflösung „aus Stroh“ steht unter 1 s. Zwei Glieder der Kette fehlen im Text ganz: dass er die Pfeile **einsammelt** und dass der Gegner beim zweiten Mal **lacht**. Mehr Länge allein behebt das nicht. Sechs nachgemessene Reels (466.000 bis 5,8 Mio.) dauern 45 bis 58 s; zwei davon am Bild gelesen (`Dhf9fSsuDNl`, `Dharee_u4-v`): ganze Sätze mit Folge („Then the machine broke“ → „So she rang it by hand“), dieselbe Figur, wenige Orte. Schnell schneiden sie auch (Median 0,79 Schnitte je Sekunde). Ob das die Aufrufe erklärt, ist nicht belegt.
 **Regel nur für dieses Reel:** jede Szene ist die Folge der vorigen, ein Satz je Szene, 3 bis 4 s, der General ist der rote Faden. Der Zuschauer kennt den Plan, der Gegner nicht (passt zu E14).
 **Text (rund 55 s):** Wenn er keine Pfeile auftreibt, könnte seine Stadt fallen. · 2.000 Mann gegen 40.000. · Also lässt er Puppen aus Stroh bauen. · Er zieht ihnen schwarze Kleider an. · Nachts lässt er sie von der Mauer. · Der Feind hält sie für Soldaten. Und schießt. · Er zieht die Puppen wieder hoch. · Hunderttausende Pfeile. Jetzt gehören sie IHM. · Später kommen wieder Gestalten die Mauer herunter. · Der Feind lacht. Er denkt, es ist wieder nur Stroh. · Keiner greift zur Waffe. · **(Drop)** Diesmal sind sie ECHT! · 500 Mann stürmen das Lager. · Das ganze Heer flieht. · Er hat sie mit Stroh besiegt.
@@ -83,7 +86,7 @@ Offen: Figuren wirken wie Spielzeug, eher freundlich als bedrohlich; Fackelwurf 
 | Brennendes Loch schnitt das Drop-Gesicht an | Loch größer, Kopf kleiner |
 Offen: Pfeilwolke bei 4,43–5,04 ein rotes Gewirr, Welle läuft nicht frontal, alle Figuren im Profil. Schrift Rakkas (OFL).
 
-**Manga** (`szenen/manga/`, am Bild gesehen, Wirkung nur vermutet; fertig und geschickt am 29.12., Urteil des Nutzers offen)
+**Manga** (`szenen/manga/`, am Bild gesehen, Wirkung nur vermutet; fertig und geschickt am 29.12.)
 | Fehler | Lösung |
 |---|---|
 | Rote Pfeilfedern über dem Puppenkopf wirkten wie eine Wunde | Pfeile kommen von unten, Treffer nur an Rumpf und Beinen |
