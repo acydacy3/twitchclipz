@@ -59,3 +59,14 @@ Gemessen: nur 0,2 bis 0,65 Blitze je Sekunde. Also wenige, dafür gewaltige Lich
 - Jede der drei Runden muss anders aussehen und schlimmer sein als die davor, nie dieselbe Einstellung.
 
 Vergleich: fünf starke Reels im Mittel (Median) 0,20 Blitze je Sekunde, fünf schwache 1,18 (`daten/trend_2026-12-29.json`). Die schwachen stammen alle von einem Account, also nur ein Zusammenhang.
+
+## Virale Gewinner, eigene Suche (Agent `konkurrenz`, 29.12.2026, 0 Credits; von mir nicht einzeln nachgeprüft)
+37 YouTube-Kanäle und 15 weitere Reels. YouTube-Videos nur über Zahlen und Vorschaubilder, daher Bildtricks nur von Instagram.
+- **Accounts zum Ansehen** (Median / Spitze der letzten bis zu 50 Shorts): Grit Club 29.314 / 8,7 Mio., Mind Draw 57.364 / 6,4 Mio., LifeInMotion 62.892 / 8,1 Mio., True Frames 9.893 / 11,8 Mio., Stick To It 24.294 / 4,9 Mio., Drawn Grit 6.934 / 1,88 Mio. (ohne Erzähler gemessen). Fast alle leben von 1 bis 4 Ausreißern.
+- **Geschichten, Zusammenhang, keine Ursache:** Titel zu Ausbruch, Flucht oder Rückkehr 9 von 25 über 1 Mio., alle übrigen 26 von 247 (21. bis 27.12.). „Motivation gegen Disziplin“ 1 von 24. Länge 50 bis 65 s: 13 von 65 über 1 Mio., unter 30 s: 0 von 32.
+- **Muster:** Jemand geht zurück, obwohl er schon frei ist · jemand darf nicht aufhören · ein Opfer wird erst am Ende verstanden · ein Gegenstand trägt die Geschichte.
+- **Licht:** Krokodil 42,0 s: 0,37 s fast schwarz, dann feuerroter Himmel. Shiba 27,2 s: 0,3 s ganz schwarz, dann Licht. „26 Marks“: fast 2 s schwarz, nur ein runder Ausschnitt hell. Schwache Reels blitzen gleich viel oder öfter.
+- **Scarlett gibt es schon:** The Odd Reason (Cartoon, 79 s) 26.330 Aufrufe bei Kanalmedian 42.781, brave Reihenfolge. Vermutung: Nicht die Katze ist das Problem, sondern fünfmal derselbe Vorgang.
+- **Drei Wege, Scarlett spannender zu erzählen (Ideen):** (1) „Sie war schon draußen“: Beginn im Freien, sie dreht um; nur Gang 1 und 5 ausspielen, 2 bis 4 als drei harte Schläge. (2) Das Licht stirbt mit jedem Gang, vor dem fünften ganz schwarz, nur zwei Augen, dann Farbwechsel zum kalten Morgen; als Rauch erzählen, nicht als Blindheit. (3) Rätsel zuerst: Anfang und Ende zeigen dasselbe Bild, erst am Schluss versteht man es.
+- **Deutsch:** animiert, aber vermutlich mit Sprecher: Zufallsgedanke (Median 34.817), Lost History (37.944). Ohne Erzähler nichts gefunden, die Lücke ist damit nicht bewiesen.
+- Technik: YouTube-Suche mit zwei bis drei Wörtern, lange Begriffe liefern fast nichts. Die Shorts-Seite nennt oft den Musiktitel.
