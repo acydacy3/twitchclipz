@@ -1,4 +1,4 @@
-// Schattentheater: Lampe, Leinwand, Unschaerfe-Ebenen, Feuer, Texttafeln. Schrift: Skranji (OFL)
+// Schattentheater: Lampe, Leinwand, Unschaerfe-Ebenen, Feuer, Texttafeln. Schrift: Rakkas (OFL)
 const W=1080,H=1920,C=document.getElementById('c'),X=C.getContext('2d',{willReadFrequently:true}),PI=Math.PI;
 const mk=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c.getContext('2d',{willReadFrequently:true})};
 let M=0; // 0 = Durchlicht hinter der Leinwand, 1 = leuchtend davor
