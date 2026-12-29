@@ -97,3 +97,14 @@ Offen: Pfeilwolke bei 4,43–5,04 ein rotes Gewirr, Welle läuft nicht frontal, 
 | Klinge verschwand nahe der Kamera | wird vor der Kamera gekürzt |
 | Tempolinien wechselten zu schnell | rote Linien stehen fest, nur feine wechseln |
 Offen: Oberarme wirken in Nahaufnahmen wie glatte Röhren; feine Rasterpunkte könnten nach dem Hochladen flimmern (nicht getestet). Schrift Protest Strike (OFL).
+
+## Lange Fassung in Tusche (52 s): Fehler und Lösungen (nur dieses Experiment)
+| Fehler | Lösung |
+|---|---|
+| Puppengesicht mit aufgehenden Augen nur 0,13 s zu sehen | ganzer Musikeinsatz (35,57 bis 36,18 s), „ECHT!“ fällt mit der Welle zusammen |
+| Erster Einsatz traf eine fast leere Wand | der General lässt die erste Puppe groß selbst hinab, dann hart Hunderte |
+| Bauen und Anziehen sahen gleich aus | Nahaufnahme der Hände am Gewand |
+| Nach dem Pfeilberg keine offene Frage | dahinter erscheint das Lichtermeer des Feindes |
+| Lachen wirkte wie Schreien | Augen zu, Zähne, Lachfalte |
+
+Noch schwach: Gähnen kaum zu erkennen; beim Sprung sind oben kurz Figuren vom Bildrand angeschnitten.

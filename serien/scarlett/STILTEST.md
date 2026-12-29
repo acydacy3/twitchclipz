@@ -129,3 +129,12 @@ Offen: Körper von hinten und oben glatt und steif; Gesicht mit dunklen Lidern e
 Aufwand: 429 Einzelbilder zu rund 33 s je Prozess auf vier Kernen, also Stunden je 15 s. Für eine lange Fassung nur mit der Grafikkarte des Nutzers sinnvoll (Schätzung).
 
 **Wahl des Nutzers (29.12.):** Comic, lange Fassung (`szenen/lang.js`), heute 21:30 Uhr auf Instagram und YouTube.
+
+## Lange Fassung im Comic (52 s): Fehler und Lösungen (nur dieses Experiment)
+| Fehler | Lösung |
+|---|---|
+| „UND DREHT UM.“ stand 3,7 s allein, der Titel hatte es verraten | „SIE KÖNNTE BLEIBEN.“, dann „ABER SIE DREHT UM.“: man sieht die Entscheidung |
+| Nach „NUMMER FÜNF!“ rund 7 s ohne offene Frage | „ALLE FÜNF SIND DA. ABER SIE …“, Lider schwer, sie schwankt, dann der Zusammenbruch |
+| Wiedersehen wirkte grimmig | runde Lider, größere Pupillen, keine Zornfalten |
+| Weißes Junges verschwamm vor weißer Mutter | cremefarbenes Fell |
+| Rauchpunkte wie Perlen, Handschuhe wie nackte Hände | größere Ballen mit gemeinsamer Kontur; gelbe Handschuhe |
