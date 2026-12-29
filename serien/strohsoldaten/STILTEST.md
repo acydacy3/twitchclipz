@@ -24,6 +24,9 @@ Quellen: https://zh.wikisource.org/wiki/資治通鑑/卷218 · https://en.wikipe
 
 Familienfreundlich: Pfeile treffen nur Stroh, Gegner fliehen oder fallen um, niemand wird sichtbar verletzt. Kein Stroboskop (höchstens drei helle Blitze je Sekunde).
 
+## Rückmeldung des Nutzers
+- **Schulheft** (29.12.): „sound und alles passt perfekt zusammen, nur der stil überzeugt mich nochnicht so“. Also Zeitraster, Schnitt und Sound behalten, Look nicht. Nicht neu rendern.
+
 ## Fehler und Lösungen
 **Alle Stile:** Seil am Kopf der Puppen wirkte wie erhängt (belegt, im Schulheft-Bild gesehen) → Tragegurt: Seil gabelt sich über dem Kopf und läuft unter beiden Armen um die Brust, Männer halten es mit den Händen.
 

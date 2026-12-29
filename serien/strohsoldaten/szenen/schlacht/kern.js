@@ -1,7 +1,7 @@
 // Miniatur-Kino: ein Beleuchtungs-Shader fuer alles, Massen als Instanzen mit gebackenen Posen (figur.js), Nachbearbeitung im 2D-Canvas.
 import * as T from '../../../../studio/stile/three.js';
 const W=1080,H=1920,cv=document.getElementById('c'),X=cv.getContext('2d'),V=T.Vector3,v3=(a,b,c)=>new V(a,b,c);
-const Q=+(new URLSearchParams(location.search).get('q')||0.75);
+const Q=+(new URLSearchParams(location.search).get('q')||1);
 const R=new T.WebGLRenderer({antialias:true,alpha:true,stencil:true,preserveDrawingBuffer:true});R.setSize(Math.round(W*Q),Math.round(H*Q),false);R.autoClear=false;R.setClearColor(0,0);
 const cam=new T.PerspectiveCamera(50,W/H,.05,2600);
 const U={uT:{value:0},uCam:{value:v3()},uMoon:{value:v3(-.35,.62,.5).normalize()},uMoonC:{value:v3()},uSky:{value:v3()},uGnd:{value:v3()},uRim:{value:v3()},uRimD:{value:v3(0,.3,-1).normalize()},uFog:{value:v3()},uFogD:{value:.003},uFogH:{value:0},uExp:{value:1},uLP:{value:[0,1,2,3,4].map(()=>new T.Vector4(0,-99,0,1))},uLC:{value:[0,1,2,3,4].map(()=>v3())},uShY:{value:0},uPx:{value:1},tBone:{value:null}};
