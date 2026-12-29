@@ -1,0 +1,27 @@
+# Stiltest „Strohsoldaten“ (zweites Trend-Experiment, 29.12.2026)
+Nur eine Idee, keine Regel und nichts Festes im Konstrukt. Fünf Stile zu 15,4 s, stumm mit Musik; fertige Clips nur an den Nutzer, nie ins Repo. Zeiten und Texte: `szenen/zeiten.js`, Bewegung: `szenen/figur.js`.
+
+**Warum diese Geschichte (gemessen 29.12., YouTube-Suche):** dieselbe Tat hat auf Englisch 20,3 Mio. Aufrufe (Kanal mit 22.500 Abos, 31,7× Kanalschnitt, `oJmlFufLHgY`, Strichmännchen); „1.000 falsche Soldaten“ auf Hindi 18,1 Mio. (`4NM6ewQTWqU`, der Titel legt dieselbe Geschichte nahe, Video nicht gesehen). Viele Nachahmer liegen unter 30.000, das Thema allein reicht also nicht. In zwei deutschen Suchen kam nichts zurück; das ist kein Beleg für eine Lücke.
+**Weitere Kandidaten:** blinder König Johann von Böhmen (bis 415.000, schon mehrfach auf Deutsch), ein Mann hält eine Brücke (1,36 Mio.), Desmond Doss (2,5 Mio.), Flieger Taylor 1935.
+
+**Fakten** (Zizhi Tongjian, Buch 217 und 218, Song-Zeit, 1084; Szene steht nur dort, Zahlen gerundet, daher „nach alter Chronik“): 756, Yongqiu (heute Kreis Qi, Henan). Zhang Xun hält die Stadt mit rund 2.000 (Zahl: Wikipedia) gegen „über 40.000“ unter Linghu Chao. Pfeile aufgebraucht; über 1.000 Strohpuppen in schwarzer Kleidung nachts die Mauer hinab, Gegner schießen, „mehrere hunderttausend“ Pfeile erbeutet. Später nachts echte Männer: Gegner lachen und rüsten sich nicht, 500 stürmen das Lager, Heer in Aufruhr, verbrennt das Lager und flieht. Nicht erzählen: Suiyang 757 (Hungersnot), Opferzahlen.
+Quellen: https://zh.wikisource.org/wiki/資治通鑑/卷218 · https://en.wikipedia.org/wiki/Siege_of_Yongqiu
+
+| Zeit | Bild | Zweck |
+|---|---|---|
+| 0–1,38 | Der General (roter Umhang) klein auf der riesigen Mauer, gegenüber ein Lichtermeer aus Fackeln bis zum Horizont | Größenvergleich in einem Bild |
+| 1,38–2,60 | Nah: er greift in den Köcher, leer; der letzte Pfeil zerbricht oder fällt | Notlage |
+| 2,60–3,82 | Nacht: dunkle Gestalten sinken an Seilen die Mauer hinab, erst eine, dann Hunderte | Was tut er da? |
+| 3,82–5,04 | Unten: Bogenschützen legen an, Schuss genau auf 3,82 und 4,43 | Gefahr |
+| 5,04–6,27 | Pfeilhagel schlägt in die Gestalten ein, sie schwanken, keiner schreit | „oh nein“ |
+| 6,27–7,49 | Ganz nah: Stroh rieselt, Puppengesicht aus Sack; der General zieht grinsend einen Pfeil heraus, volle Köcher | Wendung 1 |
+| 7,49–8,10 | Wieder Nacht, fast dunkel und still: Puppen hängen reglos, ein Gegner winkt ab und lacht | Falle |
+| **8,10** | **DROP: die Puppe öffnet die Augen**, ab 8,71 fallen alle vom Seil und rennen los | größter Moment |
+| 9,32–10,54 | Welle schwarzer Gestalten auf den Zuschauer zu | Kraft |
+| 10,54–12,98 | Sturm durchs Lager, auf jeden Schlag etwas Neues: Zeltleine durch, Zelt fällt; Fackel fliegt, Zelt brennt; Gegner im Nachthemd schreckt hoch; der General springt durchs Feuer | Tempo |
+| 12,98–14,20 | Von oben: das Lichtermeer reißt auf, Tausende Fackeln fliehen | Umkehr von Bild 1 |
+| 14,20–15,42 | General auf der Mauer neben einer Strohpuppe; Musik aus, die Puppe blinzelt | Pointe, Anfang schließt an |
+
+Familienfreundlich: Pfeile treffen nur Stroh, Gegner fliehen oder fallen um, niemand wird sichtbar verletzt. Kein Stroboskop (höchstens drei helle Blitze je Sekunde).
+
+## Fehler und Lösungen
