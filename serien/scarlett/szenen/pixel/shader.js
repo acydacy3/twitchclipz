@@ -57,7 +57,7 @@ vec3 kcol(float c,vec3 q,float hd){float n=n3(q*4.+c);
 // Gesicht: Augen, Nase, Maul auf die Kopfform gemalt
 float face(vec3 q,float kit,vec4 e,float es,float rf,float mo,inout vec3 al){float mt=1.;float sg=q.z<0.?-1.:1.,az=q.z-sg*(.43+.02*kit);
  float ew=(.27+.05*kit)*es,eh=(.235+.075*kit)*es,a=az*sg,b=q.y-(.07-.05*kit)-.24*a;
- if(q.x>.15&&abs(a)<ew*1.35&&abs(b)<eh*1.5){float k=1.-a*a/(ew*ew),u=eh*e.x*max(k,0.),l=-u*.85;float ln=.055*es;
+ if(q.x>.15&&abs(a)<ew*1.35&&abs(b)<eh*1.5){float k=1.-a*a/(ew*ew),u=eh*e.x*max(k,0.),l=-u*.85;float ln=(.055-.022*kit)*es;
   if(k>-.45&&b<u+ln&&b>l-ln*.8){al=vec3(.10,.07,.13);mt=3.;}
   if(k>0.&&b<u&&b>l){mt=2.;float r=length(vec2(az-e.z*.12,(b-e.w*.1)*.9))/ew;al=r<.34?vec3(.98,.90,.36):r<.62?vec3(.72,.82,.24):r<.86?vec3(.42,.62,.22):vec3(.20,.36,.20);
    if(kit>.5)al=r<.45?vec3(.62,.86,.98):r<.8?vec3(.36,.62,.90):vec3(.18,.34,.62);
@@ -102,7 +102,7 @@ void main(){vec2 p=pix();vec3 rd=ray(p),ro=uRo;float t=.05;bool hit=false;float 
 const FS2=KOPF+`
 out vec4 O;uniform sampler2D G0,G1,G2;
 uniform vec4 uL[3],uF[7],uFb[7],uS[3];uniform int uFn,uSn;uniform vec3 uKey,uRimD;uniform vec4 uLv;// Grundlicht, Schluessel, Rand, Dunkel
-uniform vec4 uRoom;uniform vec4 uSh[6];uniform float uFl,uWhite,uSmk,uVig,uTint;uniform vec2 uMot;
+uniform vec4 uRoom;uniform vec4 uSh[6];uniform float uFl,uWhite,uSmk,uVig,uTint;uniform vec4 uSpot;uniform float uHot,uPal,uAsche;
 float by(vec2 p){ivec2 q=ivec2(p)&3;int k[16]=int[16](0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5);return (float(k[q.y*4+q.x])+.5)/16.;}
 vec3 FR(int i){return i<=0?vec3(.24,.05,.14):i==1?vec3(.50,.08,.13):i==2?vec3(.80,.18,.09):i==3?vec3(.95,.40,.08):i==4?vec3(1.,.64,.14):i==5?vec3(1.,.86,.34):vec3(1.,.97,.76);}
 vec3 LV(float l,vec2 p,float da){float f=clamp(l,0.,.999)*8.+(by(p)-.5)*da;int i=int(clamp(floor(f),0.,7.));return i==0?vec3(.075,.05,.15):i==1?vec3(.14,.10,.26):i==2?vec3(.25,.18,.40):i==3?vec3(.42,.31,.54):i==4?vec3(.68,.49,.60):i==5?vec3(.97,.72,.60):i==6?vec3(1.10,.94,.72):vec3(1.22,1.14,.94);}
@@ -112,7 +112,7 @@ float flame(vec2 p,float hh,float sd){if(p.y>hh*1.5||hh<.05)return 0.;float sc=1
  float w=a*.84+b*.50+c*.22-.19;return clamp(w*1.22+.24-y*1.12,0.,1.3);}
 vec4 fire(vec3 ro,vec3 rd,float mx,vec2 p){for(int i=0;i<uFn;i++){vec4 f=uF[i],g=uFb[i];float t=(f.x-ro.z)/rd.z;if(t<.02||t>mx)continue;vec3 q=ro+rd*t;float x=q.x-g.x;float gp=f.z==0.?1.:f.z>0.?smoothstep(f.z*.55,f.z*1.5,abs(x)):1.-smoothstep(-f.z*.6,-f.z,abs(x));if(gp<=0.)continue;
   if(g.z>0.&&(abs(q.x)>g.z))continue;float hh=f.y*gp*(.82+.36*n2(vec2(q.x*.7+f.w*7.,T*1.2)));float v=flame(vec2(q.x,q.y-g.y),hh,f.w);if(q.y<g.y)continue;v*=g.w;
-  float k=v*6.0+(by(p)-.5)*.5;if(k<.85)continue;return vec4(FR(int(floor(k-.35))),t);}return vec4(0);}
+  float k=v*(6.0+uHot*.9)+(by(p)-.5)*.5;if(k<.85)continue;return vec4(FR(int(floor(k-.35))),t);}return vec4(0);}
 float brick(vec2 u,float t,out float tone){vec2 b=vec2(.52,.21);float r=floor(u.y/b.y);u.x+=mod(r,2.)*b.x*.5;vec2 c=vec2(floor(u.x/b.x),r),f=fract(u/b)*b;tone=h2(c+3.);float px=t/uFoc;return px>.07?0.:(f.x<max(.035,px)||f.y<max(.035,px))?1.:0.;}
 float lit(vec3 P,vec3 N){float s=0.;for(int i=0;i<3;i++){vec3 d=uL[i].xyz-P;float r=dot(d,d);s+=uL[i].w*max(0.,dot(N,normalize(d))*.72+.28)/(1.+r*.16);}return s*uFl;}
 void sky(vec3 rd,vec2 p,out vec3 c){float y=rd.y/max(.08,abs(rd.z)),x=rd.x/max(.08,abs(rd.z));float sd=rd.z<0.?1.:-1.;
@@ -134,7 +134,7 @@ void main(){vec2 p=pix();ivec2 ip=ivec2(gl_FragCoord.xy);vec3 ro=uRo,rd=ray(p);v
    if(street){al=vec3(.36,.36,.46);float n=n2(P.xz*9.);if(px<.05&&n>.74)al*=1.35;if(px<.05&&n<.2)al*=.72;if(P.z<2.6){al=vec3(.56,.53,.58);vec2 f=fract(P.xz/1.3);if(min(f.x,f.y)<max(.03,px*.9))al=vec3(.22,.20,.30);if(P.z>2.45)al=vec3(.70,.66,.68);}
     // Naesse spiegelt das Feuer
     float w=fbm(P.xz*vec2(.8,1.7)+3.);if(P.z>1.2){vec3 rr=normalize(vec3(rd.x+(n2(vec2(P.x*5.,P.z*22.))-.5)*.10,-rd.y,rd.z));vec4 f=fire(P,rr,1e3,p);if(f.w>0.&&w>.36+.25*by(p)){c=f.rgb*vec3(.66,.52,.60);e=1.;}}}
-   else{al=vec3(.44,.37,.42);if(px<.05){float n=n2(P.xz*6.);if(n>.72)al*=1.25;if(n<.24)al*=.7;}vec2 f=fract(P.xz/1.9+.3);if(min(f.x,f.y)<max(.016,px*.6))al=vec3(.18,.13,.20);if(n2(P.xz*2.3+40.)>.70&&n2(P.xz*11.+T*.4)>.62&&px<.05){c=vec3(.95,.42,.10);e=1.;}}
+   else{al=vec3(.44,.37,.42);if(px<.05){float n=n2(P.xz*6.);if(n>.72)al*=1.25;if(n<.24)al*=.7;}vec2 f=fract(P.xz/1.9+.3);if(min(f.x,f.y)<max(.016,px*.6))al=vec3(.18,.13,.20);if(n2(P.xz*5.3+40.)>.66&&n2(P.xz*19.+T*.4)>.60&&px<.02&&t>2.2){c=vec3(.95,.42,.10);e=1.;}}
    for(int i=0;i<6;i++){vec4 h=uSh[i];if(h.w<=0.)continue;vec2 d=P.xz-h.xy;d.y-=clamp(d.y,0.,h.z);float r=length(d)/h.w;s=max(s,(1.-smoothstep(.55,1.,r)));}
    if(e>0.&&s>.3)e=0.;L=uLv.x*.8+lit(P,N)-s*.34;L=max(L,.03);
   }else if(m==6||m==7){N=vec3(0,0,1);float b=brick(P.xy,t,to);al=vec3(.50,.23,.24)*(.80+.42*to);if(m==7)al=mix(al,vec3(.32,.26,.40),.6);if(b>.5)al*=.55;
@@ -150,7 +150,7 @@ void main(){vec2 p=pix();ivec2 ip=ivec2(gl_FragCoord.xy);vec3 ro=uRo,rd=ray(p);v
  bool ch=g2.x>.5&&g1.w<t;float dep=t;
  // Umriss: dunkle Linie um die Figur, Lichtkante auf der Feuerseite
  float oc=0.;bool ol=false;float mn=ch?g1.w:1e3;for(int i=0;i<4;i++){ivec2 o=i==0?ivec2(1,0):i==1?ivec2(-1,0):i==2?ivec2(0,1):ivec2(0,-1);ivec2 s=clamp(ip+o,ivec2(0),ivec2(215,383));vec4 a=texelFetch(G2,s,0),b=texelFetch(G1,s,0);if(a.x>.5&&b.w<t+.0&&(g2.x!=a.x||(a.y!=g2.y&&g1.w-b.w>.05)||g1.w-b.w>.13)&&b.w<mn-.004){ol=true;mn=b.w;oc=g2.x==a.x?1.:0.;}}
- if(ch){dep=g1.w;vec3 Q=ro+rd*dep,n=g1.xyz;float mt=g0.w;float k=uLv.x+uLv.y*max(0.,dot(n,uKey)*.80+.20)+lit(Q,n)*.8;float fr=1.-max(0.,dot(n,-rd));k+=uLv.z*uFl*smoothstep(.42,.80,fr)*max(0.,dot(n,uRimD));
+ if(ch){dep=g1.w;vec3 Q=ro+rd*dep,n=g1.xyz;float mt=g0.w;float k=uLv.x+uLv.y*max(0.,dot(n,uKey)*.80+.20)+lit(Q,n)*.8;float fr=1.-max(0.,dot(n,-rd));k+=uLv.z*uFl*smoothstep(.42,.80,fr)*max(max(0.,dot(n,uRimD)),.62*smoothstep(-.84,-.88,uRimD.z)*step(-.35,n.y));
   if(mt<1.5&&g2.x<9.5)k+=(n2(vec2(dot(Q,vec3(31.,9.,31.)),Q.y*60.))-.5)*.05*min(1.,uFoc/dep/90.);
   c=g0.rgb*LV(k*uLv.w,p,mt==4.?.9:.62);if(mt==2.)c=g0.rgb*mix(.45,1.,uLv.w);if(mt==5.)c=g0.rgb;if(mt==3.)c=g0.rgb*.9;}
  if(ol){dep=min(dep,mn);c=oc>.5&&ch?c*vec3(.45,.38,.52):vec3(.055,.03,.10);}
@@ -159,5 +159,9 @@ void main(){vec2 p=pix();ivec2 ip=ivec2(gl_FragCoord.xy);vec3 ro=uRo,rd=ray(p);v
  for(int i=0;i<uSn;i++){vec4 s=uS[i];float ts=(s.x-ro.z)/rd.z;if(ts<.02||ts>max(dep,0.))continue;vec3 q=ro+rd*ts;vec2 u=q.xy*.55*vec2(1.,.8)+vec2(s.w*7.,-T*.55);u+=.9*vec2(n2(u*1.3+T*.12),n2(u*1.1+9.));float d=fbm(u*1.25);float v=d*1.5-.62+clamp((q.y-s.y)*.30,-.8,.55)*1.0;v*=s.z;if(v>.16+by(p)*.26){float ed=fbm(u*1.25+vec2(.10,.22));float l=.16+.9*(d-ed)+uFl*.34*exp(-max(0.,q.y-s.y)*.42);c=vec3(.62,.50,.62)*LV(l*uLv.w,p,1.);}}
  if(uSmk>0.){vec2 u=vec2(p.x/92.+T*.12,p.y/60.-T*.22);u+=.8*vec2(n2(u*2.),n2(u*2.+7.));float d=fbm(u);float ed=smoothstep(.30,1.05,abs(p.y/H-.42)*1.7+abs(p.x/W-.5)*.7);if(d*uSmk*(.35+1.1*ed)>.44+by(p)*.26)c=vec3(.60,.50,.64)*LV((.20+.7*(d-.5)+.12*uFl)*uLv.w,p,1.);}
  float vg=uVig*smoothstep(.55,1.15,length((p/vec2(W,H)-vec2(.5,.45))*vec2(1.15,1.)*1.5));if(vg>by(p)*1.0+.05)c*=vec3(.52,.46,.66);
+ // Lichtkreis um die Katze: ausserhalb verschluckt Rauch das Licht in Stufen
+ if(uSpot.w>0.){float r=length((p-uSpot.xy)*vec2(1.,.92))/uSpot.z,s=smoothstep(.70,1.75,r)*uSpot.w;s=floor(s*5.+by(p)*.7)/5.;c=mix(c,c*vec3(.20,.13,.30)+vec3(.018,.012,.04),clamp(s,0.,1.));}
+ // Palettenwechsel auf den Schlag: vier Toene
+ if(uPal>.5){float l=dot(c,vec3(.42,.46,.12))*4.4+(by(p)-.5)*.6;int i=int(clamp(floor(l),0.,3.));if(uPal<1.5)c=i==0?vec3(.075,.035,.15):i==1?vec3(.40,.12,.36):i==2?vec3(.95,.46,.16):vec3(1.,.93,.70);else c=i==0?vec3(.045,.05,.17):i==1?vec3(.17,.23,.52):i==2?vec3(.47,.66,.86):vec3(.97,.97,.88);}
  if(uWhite>0.)c=mix(c,vec3(1.,.95,.78),uWhite);
  O=vec4(c,1.);}`;

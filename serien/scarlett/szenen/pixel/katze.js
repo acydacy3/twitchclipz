@@ -44,12 +44,12 @@ function katze(o){const g=o.g||'steh',ph=o.ph||0,L=[],A=[],Bb=[];let hy=.53,sy=.
 // Junges: f Farbe 0 orange 1 grau 2 schwarz 3 weiss-orange 4 gescheckt, art 0 sitzt 1 haengt
 const junges=o=>({p:[...(o.pos),o.s||.30],mo:o.maul||0,c:[o.f||0,o.art||0,o.auf??1,o.ag||1],x:[o.ohr||0,o.pup??.62,o.bz||0,o.by||0],m:lage(o.gier||0,o.nick||0,o.roll||0),h:mm(lage(o.gier||0,o.nick||0,o.roll||0),lage(o.kg||0,o.kn||0,o.kr||0))});
 const getragen=(k,o)=>junges({s:.30,art:1,...o,pos:k.maul,gier:(o.gier||0)});
-function kam(pos,ziel,f,cx=108,cy=150,roll=0){const v=nm(sub(ziel,pos)),r0=nm(kr(v,[0,1,0])),u0=kr(r0,v),c=Math.cos(roll*G2),s=Math.sin(roll*G2),r=V(r0.map(x=>x*c),u0,s),u=V(u0.map(x=>x*c),r0,-s);return{pos,f,cx,cy,M:[...r,...u,...v],pr:p=>{const d=sub(p,pos),z=dot(d,v);return[cx+dot(d,r)/z*f,cy-dot(d,u)/z*f,z]}}}
+function kam(pos,ziel,f,cx=108,cy=150,roll=0){const v=nm(sub(ziel,pos)),r0=nm(kr(v,[0,1,0])),u0=kr(r0,v),c=Math.cos(roll*G2),s=Math.sin(roll*G2),r=V(r0.map(x=>x*c),u0,s),u=V(u0.map(x=>x*c),r0,-s);const K={pos,f,cx,cy,M:[...r,...u,...v]};K.pr=p=>{const d=sub(p,pos),z=dot(d,v);return[K.cx+dot(d,r)/z*K.f,K.cy-dot(d,u)/z*K.f,z]};return K}
 function bild(S){const c=S.kam,J=S.jungen||[],X=S.kisten||[],g=S.katze||{uCat:0},pd=(a,n,z)=>{a=a.slice(0,n);while(a.length<n)a.push(z);return a},T=S.T;
  const G={T,uFoc:c.f,uRo:c.pos,uCam:c.M,uCen:[c.cx,c.cy]},n4=[0,0,0,0],I=[1,0,0,0,1,0,0,0,1];
  const fe=(S.feuer||[]).slice().sort((a,b)=>Math.abs(a.z-c.pos[2])-Math.abs(b.z-c.pos[2]));
  setU(P1,{...G,...g,uKn:J.length,uKo:pd(J.map(k=>k.mo),5,0),uKp:pd(J.map(k=>k.p),5,n4),uKc:pd(J.map(k=>k.c),5,n4),uKx:pd(J.map(k=>k.x),5,n4),uKm:pd(J.map(k=>k.m),5,I),uKh:pd(J.map(k=>k.h),5,I),uXn:X.length,uXp:pd(X.map(k=>[...k.pos,0]),4,n4),uXs:pd(X.map(k=>[...k.s,k.art||0]),4,n4),uXm:pd(X.map(k=>k.m||I),4,I)});
  gl.viewport(0,0,W,H);gl.bindFramebuffer(gl.FRAMEBUFFER,FB);gl.drawArrays(gl.TRIANGLES,0,3);gl.bindFramebuffer(gl.FRAMEBUFFER,null);
  const L=S.licht||{};setU(P2,{...G,G0:0,G1:1,G2:2,uL:pd((L.p||[]),3,n4),uF:pd(fe.map(f=>[f.z,f.h,f.luecke||0,f.s||0]),7,n4),uFb:pd(fe.map(f=>[f.x||0,f.y||0,f.breit||0,f.v||1]),7,n4),uFn:fe.length,uS:pd((S.rauch||[]),3,n4),uSn:(S.rauch||[]).length,
-  uKey:nm(L.key||[0,.5,1]),uRimD:nm(L.rand||[0,.3,-1]),uLv:[L.grund??.2,L.schl??.3,L.kante??.5,L.hell??1],uRoom:S.raum||[3.6,4.8,2.3,9],uSh:pd(S.schatten||[],6,n4),uFl:S.fl??1,uWhite:S.weiss||0,uSmk:S.dunst||0,uVig:S.vig??.8});
+  uKey:nm(L.key||[0,.5,1]),uRimD:nm(L.rand||[0,.3,-1]),uLv:[L.grund??.2,L.schl??.3,L.kante??.5,L.hell??1],uRoom:S.raum||[3.6,4.8,2.3,9],uSh:pd(S.schatten||[],6,n4),uFl:S.fl??1,uWhite:S.weiss||0,uSmk:S.dunst||0,uVig:S.vig??.8,uHot:S.hot||0,uPal:S.pal||0,uSpot:S.kreis||n4});
  gl.drawArrays(gl.TRIANGLES,0,3)}
