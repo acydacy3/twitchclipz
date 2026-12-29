@@ -59,3 +59,14 @@ Offen: Ortszeile klein (31 px), 8,71–9,07 viele kleine Figuren zugleich, unter
 | Feuer wie eine zweistöckige Torte | beide Flammenreihen am selben Boden |
 | Kanten zerfetzt, Lavierung wie Schwamm | Verzerrung und Körnung deutlich gesenkt |
 Offen: Lachen des Gegners bei 7,49–8,10 kaum zu erkennen, Pfeile kreuzen bei 3,9 und 4,5 kurz die Köpfe, Glieder teils eher Scherenschnitt als Pinsel, unteres Drittel im dunklen Teil fast leer. Siegel am Ende (Name des Generals) ist eine Zugabe. Schriften: Protest Revolution und Yuji Boku (OFL).
+
+**3D-Schlacht** (`szenen/schlacht/`, am Bild gesehen, Wirkung nur vermutet)
+| Fehler | Lösung |
+|---|---|
+| Alles überstrahlt, Nacht wie Tag | Belichtung auf etwa ein Drittel |
+| Feuer brannte gelbgrün aus | aufhellend statt addierend mischen, orange tönen |
+| Glutwelt nur orange, Figuren gingen unter | kühles Mondlicht als Randlicht behalten |
+| Gesicht beim Drop wie ein Emoji, Kulleraugen | dunkleres Sackleinen, schräg geschnittene Lider |
+| Unscharfe Lichter verschmolzen zu „Lava“ | in Nahaufnahmen nur ein Fünftel der Lichter |
+| Flucht von oben nicht lesbar | Boden fast schwarz, Kamera höher, Fluchtfront schiebt die Lichter |
+Offen: Figuren wirken wie Spielzeug, eher freundlich als bedrohlich; Fackelwurf bei 11,15–11,76 unklar; Pfeilritt bei 4,43 zu dunkel. Schrift Cinzel (OFL).
