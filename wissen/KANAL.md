@@ -28,7 +28,7 @@ TikTok lädt der Nutzer selbst hoch: im August brachten automatisch geplante Vid
 Täglich drei Shorts, bündig, Standard 12:30, 16:30 und 20:00 Uhr (eigene Zeiten im August und September). Andere Zeiten nur als Test, siehe E8. Langvideo zusätzlich um 14:30 (28.12.2026: 102 deutsche Langvideos der Nische, 14–16 Uhr Median 98.600 bei 12 Videos, 18–20 Uhr 30.700 bei 35; vermutet, kein Beleg). Instagram: vier Reels am Tag ab 26.12.2026.
 
 ## Reichweite und Abos (gemessen 28.12.2026)
-- Seit August 93.816 Aufrufe, 97 neue und 19 verlorene Abos, 21 Kommentare, 89-mal geteilt. Ein Abo je 1.163 Aufrufe, Median von 90 deutschen Kanälen ähnlicher Themen 710. Kein Kanalbanner (70 von 90 haben eins), in keiner neuen Reihe eine Abo-Aufforderung.
+- Seit August 93.816 Aufrufe, 97 neue und 19 verlorene Abos, 21 Kommentare, 89-mal geteilt. Ein Abo je 1.163 Aufrufe, Median von 90 deutschen Kanälen ähnlicher Themen 710. Kein Kanalbanner (70 von 90 haben eins), Abo-Aufruf seit 29.12. in den Beschreibungen.
 - Belegt ist unter 1.000 Abos nichts stark. Am ehesten: Kooperation, TikTok von Hand, Abo-Satz mit Grund. Massenkommentare und Abo-Tausch verbietet YouTube.
 
 ## Geld (Recherche 25.12.2026, 24 Felder; Vorgabe des Nutzers: nur Wege, die am Kanal hängen, alles kostenlos)

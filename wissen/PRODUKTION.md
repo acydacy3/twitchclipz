@@ -2,7 +2,7 @@
 Hier steht nur, was für jede Geschichte taugt. Was ein einzelnes Video betraf, steht im `PLAN.md` der Serie. Einordnung: Skill `/n1`, Schritt 4. Feste Regeln stehen nur in `CLAUDE.md`; der Rest sind Arbeitsannahmen mit Anlass.
 
 ## Aufbau einer Serie: `serien/<name>/`
-`skript/short_XX.txt` (nur gesprochener Text) · `voiceover/short_XX.mp3` · `words/short_XX.json` · `szenen/` (mit `folgeNN/text.txt` und `scene.js`) · `metadata.json` · `upload_log.json`. Fertige Videos in `output/` (nicht in Git): vor dem Upload zusätzlich sichern, der Container ist flüchtig.
+`skript/short_XX.txt` (nur gesprochener Text) · `voiceover/short_XX.mp3` · `words/short_XX.json` · `szenen/` (mit `folgeNN/text.txt`, `scene.js`, `ton.py`) · `metadata.json` · `aufrufe.json` · `upload_log.json`. Fertige Videos in `output/` (nicht in Git): vor dem Upload zusätzlich sichern, der Container ist flüchtig.
 
 ## Befehle
 | Schritt | Befehl |
@@ -24,7 +24,7 @@ Hier steht nur, was für jede Geschichte taugt. Was ein einzelnes Video betraf, 
 - Dramaturgie: bewegte Gefahr 0–2 s · Ort und Zeit bis 5 s · Verschärfung mit räumlichem Schnittbild · Wendung · Auflösung. Etwa alle 1–2 s ändert sich etwas Sichtbares.
 - KI-Bilder nur für Schlüsselszenen, sonst Quellen mit Lizenz (`HERKUNFT.json`).
 - Stimme: Stimme 3 und 4 (`VORGABEN.md`), nur `serie:folge:stimme` angeben. **Die Einstellung sitzt fest in `klonen.py`**, Referenzen in `runde3/`. Falsche Wörter aussortieren, im Zweifel Hörprobe. Piper (`tts.py`) nur als Rückfall.
-- Jahreszahlen: 1971 wird „neunzehnhundert einundsiebzig“ gesprochen, `tts.py` wandelt das selbst um. Aussprache von Zahlen und Namen vor dem Render selbst nachhören, Whisper verdeckt Fehler.
+- Jahreszahlen: 1971 wird „neunzehnhundert einundsiebzig“ gesprochen, im Text ausschreiben, sonst bricht `klonen.py` ab. Aussprache von Zahlen und Namen vor dem Render selbst nachhören, Whisper verdeckt Fehler.
 - Musik: ernst und leise, nie albern (Rückmeldung zum Zeichentrick). Bei Koepcke waren 12 dB unter der Stimme zu laut, danach 17–20 dB (ein Fall).
 - Arme und Hände in normaler Größe: „eine Hand ist nur eine Hand“. Hände, die sich halten, müssen wirklich greifen: Finger um die andere Hand, nie Handrücken an Handrücken.
 - **Kleine grafische Elemente, vom Nutzer gelobt, gern in Vielfalt statt als feste Regel:** Ausrufezeichen kurz vor der Berührung (kein Muss), tippender Textkasten (Pixel), einschlagende Panels mit Lautwort (Comic), Spielanzeige und Balken (PS2).
