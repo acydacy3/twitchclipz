@@ -41,13 +41,15 @@ function s1(){ // letzter Pfeil, und der Radiergummi holt ihn auch noch
 // Seile mit Puppen. Reihen: [x, Länge, Start, Tiefe]
 const SEILE=[];for(let i=0;i<44;i++)for(let k=0;k<5;k++){const x=(i-21.5)*.86+(hash(i+k*50)-.5)*.3;if(M.abs(x)<.6&&k==0)continue;SEILE.push({x,l:2.0+k*2.75+hash(i*3+k)*1.5,t0:3.02+M.abs(x)*.028+(4-k)*.03+hash(i+k*9)*.16,z:-.45-k*.05,i:i*5+k})}
 SEILE.sort((a,b)=>b.z-a.z);
-function puppe(x,y,z,i,o={}){const p=o.p||POSE.puppe(T*(o.v||1),i);return fig(p,{x,y,z,h:-H2+.35*S_(T*1.1+i*2)+(i%2?.5:-.4),typ:'p',sd:i,e:{x:1,a:0},...o})}
+// Tragegurt: Seil gabelt sich ueber dem Kopf und laeuft unter beiden Armen um die Brust, nie an Kopf oder Hals
+const GAB=1.31,gurt=(R,i)=>{const p=R.px,w=M.max(1,p*.016),f=[R.kp[0],R.kp[1]-p*.42],l=[R.sch[0]-p*.17,R.sch[1]+p*.065],q=[R.sch[0]+p*.17,R.sch[1]+p*.065];seil(f,l,w,i);seil(f,q,w,i+1);ln([l,[R.sch[0],R.sch[1]+p*.095],q],w*1.5,WELT?'#e8b820':'#8a6a10',i+2,1)};
+function puppe(x,y,z,i,o={}){const p=o.p||POSE.puppe(T*(o.v||1),i);return fig(p,{x,y,z,h:-H2+.35*S_(T*1.1+i*2)+(i%2?.5:-.4),typ:'p',sd:i,e:{x:1,a:0},...o,nach:R=>{gurt(R,i);o.nach&&o.nach(R)}})}
 function s2(){ // Nacht wird hingekritzelt; erst eine Gestalt, dann Hunderte
  const u=eo(el(T,3.10,.55)),yq=HF-1.15-5.2*(kf(T,[[2.60,0],[2.76,.16,eo],[2.9,.18],[3.05,.42,eo],[3.21,.44],[3.5,1,eo]]));cam([lerp(.9,0,u),lerp(HF-1.2,8.6,u),-lerp(2.5,24.5,u)],[0,lerp(yq+.72,10.6,u),0],1500,lerp(560,600,u),540,lerp(-.03,0,u));grund(0,0,lerp(3,1,u));mauerVorn(24,-3);
  nacht(0,1920,30,.55,el(T,2.56,.45),.42,9);nacht(0,1920,38,-.35,el(T,2.75,.5),.26,7,60);
- for(const s of SEILE){const w=el(T,s.t0,.42);if(w<=0)continue;const y=HF-.2-s.l*back(w)-.72,sw=.10*S_(T*3+s.i),a=P(s.x,HF,-.1),b=P(s.x+sw,y+.80,s.z);if(b[0]<-40||b[0]>1120)continue;seil(a,b,M.max(1.1,a[2]*.018),s.i);puppe(s.x+sw,y-.3,s.z,s.i,{S:1.3})}
+ for(const s of SEILE){const w=el(T,s.t0,.42);if(w<=0)continue;const y=HF-.2-s.l*back(w)-.72,sw=.10*S_(T*3+s.i),a=P(s.x,HF,-.1),b=P(s.x+sw,y+1.40,s.z);if(b[0]<-40||b[0]>1120)continue;seil(a,b,M.max(1.1,a[2]*.018),s.i);puppe(s.x+sw,y-.3,s.z,s.i,{S:1.3})}
  for(let i=-8;i<9;i++){if(!i)continue;const p=POSE.steh();p.aV=[.9,1.1+.2*S_(T*12+i)];p.aH=[.7,1.0];fig(p,{x:i*1.9+.6,y:HF+.02,z:.4,h:-H2,typ:'a',sd:i,e:{a:1,m:'-'}})}
- const q=.06*S_(T*4.2),ho=P(-.0,HF+.42,-.12),pk=P(q,yq+.80,-.5);seil(ho,pk,M.max(1.6,ho[2]*.022),3);
+ const q=.06*S_(T*4.2),ho=P(-.0,HF+.42,-.12),pk=P(q,yq+GAB,-.5);seil(ho,pk,M.max(1.6,ho[2]*.022),3);
  const p=POSE.steh(T);p.r=.2;const J=KOERPER(p).schulter;p.aV=ik(J,[.24,.42+.03*S_(T*12)],1);p.aH=ik(J,[.20,.36-.03*S_(T*12)],1);fig(p,{x:0,y:HF,z:.16,h:-H2+.2,typ:'g',wind:.6,e:{a:1,py:.9,b:.25,m:'s'}});if(ho[2]>120)faust(ho[0],ho[1],ho[2]*.045,H2);
  puppe(q,yq,-.5,1,{h:-H2+.3*S_(T*1.6)})}
 function zugphase(t){const q=(t-3.82)/.6105,p=q-M.floor(q);return p<.28?.6+p/.28*.4:lerp(0,.6,ss((p-.28)/.72))}
@@ -61,9 +63,9 @@ const ZIEL=[...Array(190).keys()].map(i=>{const d=i<34?5.10+hash(i)*.3:i<92?5.62
 function s4(){ // im Pfeilschwarm mitfliegen, Einschlag auf 5,65
  const u=eio(el(T,4.96,.66)),nach=el(T,5.65,.62);cam([lerp(-2.5,.1,u),lerp(5.5,8.7,u),lerp(-15,-4.0,u)+nach*.35],[0,8.8,0],1500,560,540,lerp(.14,0,u)+.02*S_(T*3));grund(0,0,lerp(1,3,u));mauerVorn(15,0);nacht(0,1920,30,.55,1,.40,9);nacht(0,1920,38,-.35,1,.24,7,60);
  const PU=[[-2.7,9.9,-.6],[2.6,10.1,-.6],[-1.0,9.75,-.3],[1.05,9.9,-.3],[-2.1,7.2,-.7],[2.1,7.3,-.7],[-.74,7.75,-.9],[.78,7.95,-.95],[.02,8.55,-1.45]],hit=T-5.65,sw=k=>(hit>0?M.exp(-hit*2.3)*S_(hit*13+k*.8)*.55:.05*S_(T*3+k));
- PU.forEach(([x,y,z],k)=>{const dx=sw(k)*.55,a=P(x,HF,-.1),b=P(x+dx,y+.8,z);seil(a,b,M.max(2,b[2]*.02),k);const p=POSE.puppe(T,k);p.r+=sw(k)*.8;p.k+=sw(k+1)*.9;p.aV=p.aV.map(v=>v+sw(k+2)*1.2);p.aH=p.aH.map(v=>v+sw(k+3)*1.2);p.bV=p.bV.map(v=>v+sw(k)*1.1);p.bH=p.bH.map(v=>v+sw(k+1)*.9);
+ PU.forEach(([x,y,z],k)=>{const dx=sw(k)*.55,a=P(x,HF,-.1),b=P(x+dx,y+GAB,z);seil(a,b,M.max(2,b[2]*.02),k);const p=POSE.puppe(T,k);p.r+=sw(k)*.8;p.k+=sw(k+1)*.9;p.aV=p.aV.map(v=>v+sw(k+2)*1.2);p.aH=p.aH.map(v=>v+sw(k+3)*1.2);p.bV=p.bV.map(v=>v+sw(k)*1.1);p.bH=p.bH.map(v=>v+sw(k+1)*.9);
   puppe(x+dx,y,z,k,{p,h:-H2+.35*(k%2?1:-1)+sw(k)*1.2,nach:R=>{for(const q of ZIEL)if(!q.wand&&q.k==k&&T>=q.t){const c=[R.sch,R.m,R.kp,R.bein.V[1]][q.s%4],xx=c[0]+q.a*R.px*.17,yy=c[1]+(q.b-.25)*R.px*.17,vb=S_((T-q.t)*85)*M.exp(-(T-q.t)*7)*.25,an=(q.a<0?M.PI:0)+(q.b-.35)*(q.a<0?-1.5:1.5)+vb,L=R.px*(.24+.12*q.b);if(q.s%5>2)continue;pfeil([xx+C_(an)*L,yy+S_(an)*L],[xx,yy],M.max(1.8,R.px*.012),1,0)}}});
-  if(k>5)streu(b[0],b[1]+60,5.65+(k-6)*.05,16,430,k*20,34)});
+  if(k>5)streu(b[0],b[1]+190,5.65+(k-6)*.05,16,430,k*20,34)});
  for(const q of ZIEL){const o=T-q.t,pk=PU[q.k],zx=q.wand?q.x:pk[0]+q.a*.2,zy=q.wand?9+q.y:pk[1]+.4+q.b*.4,zz_=q.wand?0:pk[2];if(o<0){const f=-o*24,a=P(zx+f*.02,zy-f*.10+f*f*.0006,zz_-f),b=P(zx+(f-1)*.02,zy-(f-1)*.10,zz_-f+.95);if(a[3]>.5&&b[3]>.5)pfeil(a,b,M.min(20,M.max(1.6,b[2]*.016)))}else if(q.wand){const b=P(zx,zy,0),a=P(zx+.1,zy-.28,-.7);pfeil(a,b,M.max(1.6,b[2]*.013))}}
  if(hit>0){for(const[x,y,r,t0,s]of[[70,1010,105,0,3],[985,190,90,.03,11],[300,1470,150,.02,23],[800,1560,70,.05,37]]){const o=el(hit,t0,.09);if(o>0){klecks(x,y,r*back(o),'#1d2c8c',s,.9);for(let i=0;i<2;i++){const d=eo(el(hit,.12+i*.1,.5))*(90+i*60);ln([[x-20+i*45,y+r*.5],[x-18+i*45,y+r*.7+d]],13,'#1d2c8c',i,.9,1)}}}}}
 function koecher(x,y,h,sd,n=9){const b=h*.2;for(let i=0;i<n;i++){const a=-H2+(f1(sd+i)-.5)*.7,x0=x+(f1(sd+i+.4)-.5)*b*1.3,L=h*(.38+.22*f1(sd+i+.7)),w=h*.018;pfeil([x0+C_(a)*L,y-h+S_(a)*L],[x0,y-h+20],w)}const q=[[x-b,y-h],[x+b,y-h],[x+b*.8,y],[x-b*.8,y]];eck(q,2,sd);voll(C.bg);zz(q,C.pen,h*.012,h*.07,.8,sd,.65);ln([...q,q[0]],h*.024,C.pen,sd);ln([[x-b,y-h*.8],[x+b,y-h*.8]],h*.02,C.pen,sd+3)}
@@ -78,8 +80,8 @@ function s5(){ // Wendung: Stroh. Er zieht auf 6,88 den Pfeil heraus
  streu(ansatz[0],ansatz[1],pop,46,620,3,58);for(let i=0;i<16;i++){const q=(T*.5+f1(i))%1;halme(ansatz[0]-160+f1(i+.4)*260+S_(T*3+i)*20,ansatz[1]+40+q*560,34,1,T*4+i,0,i,4)}}
 // gemeinsame Hängepuppe für Falle und Drop
 const KNAH=k=>cam([0,lerp(8.95,9.05,k),lerp(-2.9,-.60,k)],[0,lerp(8.72,9.03,k),0],1500,lerp(560,600,k));
-function haengt(k,o){for(const[x,y,z,i]of[[-.60,8.20,1.0,4],[.66,8.05,1.1,5],[-1.02,8.75,1.9,6],[1.08,8.70,2.0,7],[-.55,9.05,2.9,8],[.62,9.1,3.1,9],[-1.5,8.1,2.4,10],[1.55,8.0,2.5,11],[-1.75,9.3,3.6,12],[1.75,9.3,3.7,13],[-.1,9.6,4.2,14],[-1.05,9.75,4.6,15],[1.1,9.75,4.6,16]].reverse()){const a=P(x,HF,z);seil(a,P(x,y+.8,z),M.max(1.5,a[2]*.03),i);puppe(x,y,z,i,o.f?o.f(i):{v:.35})}
- seil(P(0,HF,.05),P(0,8.9,.03),M.max(5,14*k+5),2)}
+function haengt(k,o){for(const[x,y,z,i]of[[-.60,8.20,1.0,4],[.66,8.05,1.1,5],[-1.02,8.75,1.9,6],[1.08,8.70,2.0,7],[-.55,9.05,2.9,8],[.62,9.1,3.1,9],[-1.5,8.1,2.4,10],[1.55,8.0,2.5,11],[-1.75,9.3,3.6,12],[1.75,9.3,3.7,13],[-.1,9.6,4.2,14],[-1.05,9.75,4.6,15],[1.1,9.75,4.6,16]].reverse()){const a=P(x,HF,z);seil(a,P(x,y+GAB,z),M.max(1.5,a[2]*.03),i);puppe(x,y,z,i,o.f?o.f(i):{v:.35})}
+ seil(P(0,HF,.05),P(0,8.1+GAB,.03),M.max(5,14*k+5),2)}
 function s6(){ // fast dunkel, still. Einer lacht und winkt ab
  KNAH(.06*el(T,7.49,.61));grund(0,0,1.6);nacht(0,1920,24,.5,1,.55,10);nacht(0,1920,28,-.5,1,.5,9,60);haengt(0,{});const p=POSE.puppe(T*.35,0);puppe(0,8.1,0,0,{p,h:-H2});
  g.save();g.globalCompositeOperation='multiply';flach([[0,0],[1080,0],[1080,1920],[0,1920]],'#39457f',.93);g.restore();flach([[0,0],[1080,0],[1080,1920],[0,1920]],'#04050f',.12+.30*ss(el(T,7.6,.42)));
@@ -97,9 +99,9 @@ function s8(){ // alle lassen los, landen auf 9,07, rennen; der General mittendr
  const u=eio(el(T,8.71,.42));cam([0,lerp(6.2,.95,u),-lerp(9.4,6.3,u)],[0,lerp(5.6,.98,u),0],1500,lerp(560,610,u),540);grund();mauerVorn(12,0);boden(-6,0,14,1.4);
  const L=[...Array(40).keys()].map(i=>({x:((i*.618+.09)%1-.5)*9,z:-.5-((i*.755)%1)*3.6,i})).filter(m=>M.abs(m.x)>.55||m.z>-1.5);L.push({x:0,z:-3.3,i:-1});
  maenner(L.map(m=>[m.x,m.z,m]),([x,z,{i}])=>{const ge=i<0,y0=ge?6.2:2+f1(i+.8)*7,la=ge?9.07:9.0+f1(i+.15)*.12,fd=M.sqrt(y0/30),q=M.max(0,T-(la-fd)),y=M.max(0,y0-30*q*q),nl=T-la,a=P(x,HF,-.1);
-  if(!ge){if(q<=0)seil(a,P(x,y0+.8,z),2.4,i);else{const w=S_(q*15+i)*.35;seil(a,P(x+w,y0+1.2+q*5,z*.5),2,i)}}
+  if(!ge){if(q<=0)seil(a,P(x,y0+GAB,z),2.4,i);else{const w=S_(q*15+i)*.35;seil(a,P(x+w,y0+1.2+q*5,z*.5),2,i)}}
   const l={x,y,z,h:-H2,typ:ge?'g':'m',sd:i+3,wind:ge&&nl<0?.99:.6,e:ge?{a:.9,b:.5,m:nl<0?'l':'g'}:{gl:1,a:1,b:.3}};
-  if(ge){l.frei='V';l.nach=R=>schwert(R,'V',nl<0?-2.1:-.9)}
+  if(!ge&&q<=0)l.nach=R=>gurt(R,i);if(ge){l.frei='V';l.nach=R=>schwert(R,'V',nl<0?-2.1:-.9)}
   if(nl<0)fig(MISCH(POSE.puppe(0,i),{...POSE.schreck(T),k:0},el(q,0,.1)),l);else if(nl<.13||ge){const p=POSE.schleich(.1);p.h[1]-=.07*M.exp(-nl*9);if(ge){p.aV=[-1.1,-1.5];p.r=.5}fig(p,l);const c=P(x,0,z),k=ge?2.4:1;if(nl<.3)for(const s of[-1,1])for(let e=0;e<(ge?4:1);e++)ln([[c[0]+s*(20+nl*500)*k,c[1]-e*14],[c[0]+s*(50+nl*900)*k,c[1]-10-nl*90*k-e*34]],ge?7:3,C.pen,i+s+e,.8*(1-nl/.3))}else{l.z=z-(nl-.13)*7;fig(POSE.lauf(T*2.2+f1(i)),l)}})}
 function s9(){ // die Welle: auf uns zu, an uns vorbei; zweiter Schnitt auf 9,93 tiefer und näher
  const b=T>=9.93,o=T-9.32,v=6.4,cz=-1.7,W=10;cam([b?.14:-.1,b?.40:1.30,cz],[0,b?.95:.74,1.6],b?1050:1180,b?640:600,540);grund(0,0,1+o);boden(-1.4,40,20,1.2,.6);

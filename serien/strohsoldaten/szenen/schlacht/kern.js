@@ -10,7 +10,7 @@ const NB=13,rows=[],JO=[],ANI={};
 const knochen=p=>{const J=KOERPER(p),b=(o,g)=>[o[0],o[1],Math.sin(g),-Math.cos(g)];return[[0,0,0,-1],b(J.huefte,-p.r),b(J.hals,-J.kopfW),b(J.armV[0],p.aV[0]),b(J.armV[1],p.aV[1]),b(J.armH[0],p.aH[0]),b(J.armH[1],p.aH[1]),b(J.beinV[0],p.bV[0]),b(J.beinV[1],p.bV[1]),b(J.beinV[2],p.f[0]),b(J.beinH[0],p.bH[0]),b(J.beinH[1],p.bH[1]),b(J.beinH[2],p.f[1])]};
 const bake=(n,N,fn,loop=1)=>{ANI[n]=[rows.length,N,loop];for(let i=0;i<N;i++){const p=fn(loop?i/N:i/(N-1));rows.push(knochen(p));JO.push(KOERPER(p))}};
 rows.push(Array(NB).fill([0,0,0,-1]));JO.push(null);
-bake('steh',24,u=>POSE.steh(u*Math.PI));bake('lauf',32,u=>POSE.lauf(u));bake('sturm',32,u=>POSE.lauf(u,{arm:[2.5+.15*Math.sin(TAU*u),3.0]}));bake('puppe',48,u=>POSE.puppe(u*3.696));bake('abseil',16,u=>POSE.abseil(u));bake('schiess',40,u=>POSE.schiess(u),0);bake('lache',24,u=>POSE.lache(u*TAU/17));bake('schreck',16,u=>POSE.schreck(u*TAU/23));bake('sturz',24,u=>POSE.sturz(u),0);bake('fall',16,u=>{const p=POSE.abseil(u);p.r=.1;p.aV=[2.3,2.9];p.aH=[-2.2,-2.7];p.bV=[.8,-.3];p.bH=[.1,-.9];return p});
+bake('steh',24,u=>POSE.steh(u*Math.PI));bake('lauf',32,u=>POSE.lauf(u));bake('sturm',32,u=>POSE.lauf(u,{arm:[2.5+.15*Math.sin(TAU*u),3.0]}));bake('puppe',48,u=>{const p=POSE.puppe(u*3.696);p.k=.04;return p});bake('abseil',16,u=>POSE.abseil(u));bake('schiess',40,u=>POSE.schiess(u),0);bake('lache',24,u=>POSE.lache(u*TAU/17));bake('schreck',16,u=>POSE.schreck(u*TAU/23));bake('sturz',24,u=>POSE.sturz(u),0);bake('fall',16,u=>{const p=POSE.abseil(u);p.r=.1;p.aV=[2.3,2.9];p.aH=[-2.2,-2.7];p.bV=[.8,-.3];p.bH=[.1,-.9];return p});
 {const d=new Float32Array(NB*rows.length*4);rows.forEach((r,j)=>r.forEach((b,i)=>d.set(b,(j*NB+i)*4)));const t=new T.DataTexture(d,NB,rows.length,T.RGBAFormat,T.FloatType);t.needsUpdate=true;U.tBone.value=t}
 const zeile=(n,u)=>{const[a,N,l]=ANI[n];return a+(l?Math.floor((u-Math.floor(u))*N)%N:Math.round(clamp(u)*(N-1)))};
 // Weltpunkt eines Gelenks einer Massenfigur
@@ -59,6 +59,10 @@ void main(){float D=distance(uCam,vW),f=1.-exp(-pow(D*uFogD,1.25));f=max(f,uFogH
  for(int i=0;i<5;i++){vec3 d=uLP[i].xyz-vW;float q=dot(d,d);l+=uLC[i]*(uLP[i].w/(uLP[i].w+q))*clamp(dot(n,d)/sqrt(q)*.75+.25,0.,1.);}
  float r=pow(1.-clamp(dot(n,v),0.,1.),3.)*clamp(dot(n,uRimD)*.7+.5,0.,1.);
  if(vG>0.){vec3 rf=reflect(-v,n);float sp=pow(clamp(dot(rf,uMoon),0.,1.),14.);l+=vG*uMoonC*sp*5.;vec3 dl=normalize(uLP[0].xyz-vW);l+=vG*uLC[0]*pow(clamp(dot(rf,dl),0.,1.),14.)*3.*uLP[0].w/(uLP[0].w+dot(uLP[0].xyz-vW,uLP[0].xyz-vW));}
+
+#ifdef STICK
+ r*=.2;
+#endif
  vec3 c=a*l+uRim*r*(.25+a)+a*vE;c=mix(c,uFog,f)*uExp;c=(c*(2.51*c+.03))/(c*(2.43*c+.59)+.14);gl_FragColor=vec4(pow(clamp(c,0.,1.),vec3(.4545)),1.);
 #endif
 }`;
@@ -95,7 +99,7 @@ const K=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;re
 const[b1,x1]=K(270,480),[b2,x2]=K(270,480);
 const korn=(()=>{const[c,x]=K(540,540),d=x.createImageData(540,540);for(let i=0;i<291600;i++){const n=hash(i*1.37+3)*255;d.data[i*4]=d.data[i*4+1]=d.data[i*4+2]=n;d.data[i*4+3]=13}x.putImageData(d,0,0);return c})();
 const vig=(()=>{const[c,x]=K(270,480),g=x.createRadialGradient(135,190,110,135,220,330);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,2,10,.80)');x.fillStyle=g;x.fillRect(0,0,270,480);return c})();
-function fertig(t,{bloom=.7,blitz=0,bf='255,190,120',dunkel=0,vi=1,ton=0}={}){x1.globalCompositeOperation='copy';x1.drawImage(cv,0,0,270,480);x1.globalCompositeOperation='multiply';x1.drawImage(b1,0,0);x1.globalCompositeOperation='source-over';x2.globalCompositeOperation='copy';x2.filter='blur(5px)';x2.drawImage(b1,0,0);x2.filter='blur(16px)';x2.globalCompositeOperation='lighter';x2.drawImage(b1,0,0);x2.filter='none';if(ton){x2.globalCompositeOperation='multiply';x2.fillStyle='#ff8a48';x2.fillRect(0,0,270,480);X.globalCompositeOperation='multiply';X.fillStyle='#ffdccd';X.fillRect(0,0,W,H)}
+function fertig(t,{bloom=.7,blitz=0,bf='255,190,120',dunkel=0,vi=1,ton=0}={}){x1.globalCompositeOperation='copy';x1.drawImage(cv,0,0,270,480);x1.globalCompositeOperation='multiply';x1.drawImage(b1,0,0);x1.globalCompositeOperation='source-over';x2.globalCompositeOperation='copy';x2.filter='blur(5px)';x2.drawImage(b1,0,0);x2.filter='blur(16px)';x2.globalCompositeOperation='lighter';x2.drawImage(b1,0,0);x2.filter='none';if(ton){x2.globalCompositeOperation='destination-over';x2.fillStyle='#000';x2.fillRect(0,0,270,480);x2.globalCompositeOperation='multiply';x2.fillStyle='#ff8a48';x2.fillRect(0,0,270,480);X.globalCompositeOperation='multiply';X.fillStyle='#ffdccd';X.fillRect(0,0,W,H)}
  X.globalCompositeOperation='lighter';X.globalAlpha=bloom;X.drawImage(b2,0,0,W,H);X.globalAlpha=1;X.globalCompositeOperation='source-over';X.globalAlpha=vi;X.drawImage(vig,0,0,W,H);X.globalAlpha=1;if(dunkel){X.fillStyle=`rgba(0,2,8,${dunkel})`;X.fillRect(0,0,W,H)}if(blitz>.01){X.globalCompositeOperation='lighter';X.fillStyle=`rgba(${bf},${blitz})`;X.fillRect(0,0,W,H);X.globalCompositeOperation='source-over'}
  const o=hash(Math.floor(t*24));for(let i=0;i<3;i++)for(let j=0;j<5;j++)X.drawImage(korn,i*540-o*500,j*540-hash(o*9)*500)}
 // ---- Texturen

@@ -25,3 +25,16 @@ Quellen: https://zh.wikisource.org/wiki/資治通鑑/卷218 · https://en.wikipe
 Familienfreundlich: Pfeile treffen nur Stroh, Gegner fliehen oder fallen um, niemand wird sichtbar verletzt. Kein Stroboskop (höchstens drei helle Blitze je Sekunde).
 
 ## Fehler und Lösungen
+**Alle Stile:** Seil am Kopf der Puppen wirkte wie erhängt (belegt, im Schulheft-Bild gesehen) → Tragegurt: Seil gabelt sich über dem Kopf und läuft unter beiden Armen um die Brust, Männer halten es mit den Händen.
+
+**Schulheft** (`szenen/heft/`, alles am Bild gesehen, Wirkung auf Zuschauer nur vermutet)
+| Fehler | Lösung |
+|---|---|
+| Welle, Pfeilhagel und Drop-Gesicht zu klein | Kamera näher, Läufer ziehen am Betrachter vorbei, Kopf füllt den oberen Bildteil |
+| Feuer sah aus wie Zickzack | geschwungene Zungen mit Füllung und rundem Fuß |
+| Pfeilspitzen auf der Puppe wirkten wie eine Wunde | steckende Pfeile ohne Spitze, dafür Strohbüschel |
+| General in der Kreidewelt wie ein Skelett | Gesicht kreideweiß gefüllt, Augen und Mund dunkel |
+| Zweiter Schuss gleiches Bild wie der erste | Schnitt zu einer Ansicht von oben mit gut 100 Schützen |
+| Schütze verschwand mitten im Bild (Auswahl hing an der Kamera) | Auswahl steht für die ganze Einstellung fest |
+| Puppe blinzelte im stärksten Moment | Blinzeln nur als Schlusspointe |
+Offen: Ortszeile klein (31 px), 8,71–9,07 viele kleine Figuren zugleich, unteres Drittel oft leer, harter Sprung vom letzten zum ersten Bild.
