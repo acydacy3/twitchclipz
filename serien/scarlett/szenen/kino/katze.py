@@ -49,8 +49,8 @@ class Katze:
             add('fu'+q,o('fS'+q,.05,-.06*y,.22),j['fE'+q],.27,.165); add('fl'+q,j['fE'+q],j['fW'+q],.155,.112); add('fp'+q,j['fW'+q],o('fT'+q,.02,0,.02),.112,.125)
             add('hu'+q,o('hS'+q,0,-.04*y,.08),j['hK'+q],.40 if not k else .36,.22); add('hl'+q,j['hK'+q],j['hA'+q],.20,.105); add('hm'+q,j['hA'+q],o('hT'+q,-.02,0,.03),.105,.11)
             for b,t in (('fp','fT'),('hp','hT')):
-                add(b+q,o(t+q,.0,0,.0),o(t+q,.12,0,-.01),.125,.12)
-                for dy in (-.095,-.033,.033,.095): add(b+q,o(t+q,.17,dy,-.02),o(t+q,.235-abs(dy)*.35,dy*1.05,-.045),.068,.06)
+                add(b+q,o(t+q,.0,0,.0),o(t+q,.10,0,-.01),.118,.11)
+                for dy in (-.108,-.037,.037,.108): add(b+q,o(t+q,.10,dy*.8,.01),o(t+q,.25-abs(dy)*.45,dy*1.05,-.055),.055,.056)
         for i in range(8): add('t%d'%i,j['t%d'%i],j['t%d'%(i+1)],.135-.006*i,.13-.006*i)
         return P
     @staticmethod
@@ -102,7 +102,7 @@ class Katze:
         c=mix(c,ora,o); c=mix(c,GRAU,g); t=ss(s.J['t0'][0]+.05,s.J['t0'][0]-.1,x)
         k=(s.J['t0'][0]-x)/(8*s.tl); return c*(1-t[:,None])+t[:,None]*np.where((np.sin(k*17+.6)>.15)[:,None],GRAU,ORANGE)
     def bauen(s,haare):
-        print('baue',s.name); P=s.koerperprim(); fn=lambda p:s.smin(s.dist(p,P),17); h=.05
+        print('baue',s.name); P=s.koerperprim(); fn=lambda p:s.smin(s.dist(p,P),17+38*ss(.34,.22,p[:,2])); h=.05
         lo=[s.J['t8'][0]-.2,-.8,-.06]; hi=[s.hc[0]+.5,.8,s.hc[2]+.5]
         v,f,n=s.netz(fn,lo,hi,h)
         def gew(p):
@@ -118,21 +118,21 @@ class Katze:
         def straehnen(r,n,flow,L,steil,wirr):
             m=len(r); fl=N(flow-np.einsum('ij,ij->i',flow,n)[:,None]*n); bus=np.stack([rausch(r,6.5,s.seed+i+30) for i in range(3)],-1); z=rng.normal(0,1,(m,3))
             d1=N(n*steil[:,None]+fl+bus*wirr*1.6+z*wirr*.5); L=(L*rng.uniform(.65,1.15,m))[:,None]; t=np.linspace(0,1,4)[None,:,None]
-            return r[:,None]+L[:,None]*(d1[:,None]*t+(fl*.45-n*.22+bus*.12)[:,None]*t*t)-.012*n[:,None]
+            return r[:,None]+L[:,None]*(d1[:,None]*t+(fl*.45-n*.22+bus*.12)[:,None]*t*t)-.004*n[:,None]
         # Koerperfell
         ff=1.45 if s.kind else 1.; bein=lambda p:ss(1.75*s.lz,1.35*s.lz,p[:,2]); pf=lambda p:ss(.34,.16,p[:,2]); schw=lambda p:ss(s.J['t0'][0]+.05,s.J['t0'][0]-.15,p[:,0])
         r,rn=wurzeln(v,f,n,haare[0],lambda p:1+.5*bein(p)+.6*pf(p)); kopfd=s.kopffn((r-s.hc)/s.hs); ok=(kopfd>-.03)&~((r[:,2]<.03)); r,rn=r[ok],rn[ok]
         b,pw,sw=bein(r)*(1-schw(r)),pf(r),schw(r); hals=ss(s.J['chest'][0]-.1,s.J['neck'][0]+.1,r[:,0]); brust=hals*ss(.3,-.2,(r[:,2]-s.J['chest'][2]))
-        flow=np.stack([-1+.9*b,0*b,-.35-.9*b+.35*sw],-1); L=(.125+.05*brust+.03*hals+.03*sw)*(1-b)+.062*b; L=(L*(1-pw)+.036*pw)*ff
-        S=straehnen(r,rn,flow,L,.42+.1*sw,.17); c=s.farbe(r,False); W=gew(r)
+        flow=np.stack([-1+.9*b,0*b,-.35-.9*b+.35*sw],-1); L=(.125+.05*brust+.03*hals+.03*sw)*(1-b)+.075*b; L=(L*(1-pw)+.050*pw)*ff
+        S=straehnen(r,rn,flow,L,.42+.1*sw+.12*b,.17); c=s.farbe(r,False); W=gew(r)
         # Kopffell
         dicht=lambda p:1+2.2*ss(.25,.5,p[:,0])
         q,qn=wurzeln(kv,kf,kn,haare[1],dicht); ae=np.min([np.linalg.norm(q-s.eL[k],axis=1) for k in 'LR'],0); nase=np.linalg.norm((q-A([.665,0,-.085]))/A([1,1.15,.9]),axis=1)
         ok=(ae>s.eR*1.12)&(nase>.062)&(s.kopffn(q)>-.02)&~((np.abs(q[:,2]+.24)<.012)&(q[:,0]>.45)); q,qn,ae=q[ok],qn[ok],ae[ok]
-        maul=ss(.36,.56,q[:,0]); backe=ss(.2,.45,np.abs(q[:,1]))*ss(.05,-.25,q[:,2])*ss(.4,.1,q[:,0]); L=(.075+.085*backe+.02*ss(.2,-.3,q[:,0]))*(1-maul)+.030*maul; L*=.45+.55*ss(s.eR*1.1,s.eR*1.9,ae)
+        maul=ss(.36,.56,q[:,0]); backe=ss(.2,.45,np.abs(q[:,1]))*ss(.05,-.25,q[:,2])*ss(.4,.1,q[:,0]); L=(.075+.085*backe+.02*ss(.2,-.3,q[:,0]))*(1-maul)+.052*maul; L*=.6+.4*ss(s.eR*1.1,s.eR*1.9,ae)
         fl=q-A([.78,0,-.10]); fl=fl+np.stack([-.4*np.ones(len(q)),0*ae,-.25*backe],-1); aus=np.zeros_like(q)
         for k in 'LR': e=q-s.eL[k]; w=np.exp(-(np.linalg.norm(e,axis=1)/(s.eR*1.5))**2)[:,None]; aus+=N(e)*w*1.2
-        T=straehnen(q,qn,N(fl)+aus,L*(1.25 if s.kind else 1),.34+.1*backe,.13); cT=s.farbe(q,True); rand=ss(s.eR*1.32,s.eR*1.14,ae)[:,None]; cT=cT*(1-.8*rand)
+        T=straehnen(q,qn,N(fl)+aus,L*(1.25 if s.kind else 1),.40+.1*backe+.12*maul,.13); cT=s.farbe(q,True); rand=ss(s.eR*1.32,s.eR*1.14,ae)[:,None]; cT=cT*(1-.8*rand)
         gv=np.random.default_rng(5); toK=lambda x:x*s.hs+s.hc
         kw=np.where(((kv[:,2]<-.245)&(kv[:,0]>.12)),1,0)   # Unterkiefer
         d.update(v=v,f=f,n=n,vc=s.farbe(v,False),W=gew(v),fr=S,fn=rn,fc=c,fW=W,kv=toK(kv),kf=kf,kn=kn,kc=s.farbe(kv,True),kj=kw,hr=toK(T.reshape(-1,3)).reshape(T.shape),hn=qn,hc=cT,hj=((q[:,2]<-.245)&(q[:,0]>.12)).astype(int))
@@ -148,7 +148,7 @@ class Katze:
     # ---------- Ohren, Lider: als Formel je Bild ----------
     def ohr(s,y,falt,u,v,off=0.):
         """Punkt auf dem Ohr im Kopfmass. u -1..1, v 0..1; falt 0 = gespitzt, 1 = angelegt"""
-        k=s.kind; H,Wd=(.40,.23) if k else (.50,.255); w=Wd*(1-v)**.72*(1+.25*v)+.012; am=1.22; a=u*am
+        k=s.kind; H,Wd=(.40,.23) if k else (.45,.275); w=Wd*np.clip(1-v,0,1)**.68*(1+.25*v)+.012; am=1.22; a=u*am
         lat=w*np.sin(a)/np.sin(am); bk=w*.75*(np.cos(a)-np.cos(am))/(1-np.cos(am))+off
         p=np.stack([-bk+.06*v*v,y*lat,v*H-.05*(1-v)*np.abs(u)**2],-1)
         R=rz(y*(.42+.55*falt))@rx(-y*(.30+.55*falt))@ry(.06+.75*falt)
@@ -199,4 +199,4 @@ class Katze:
             y=1 if q=='L' else -1; o['auge'][q]=(kf(s.eL[q][None])[0],s.eR*s.hs*sc)
         o['kf']=kf; o['nack']=We((RR[BI['neck']]@(s.J['neck']+A([.12,0,.42])))+TT[BI['neck']]); o['M']=M; o['We']=We
         return o
-VER=3
+VER=4

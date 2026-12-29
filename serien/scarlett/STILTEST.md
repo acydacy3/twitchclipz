@@ -17,3 +17,23 @@
 **Grenzen:** familienfreundlich. Nur Ruß, Rauch und zugekniffene Augen, keine Wunden, keine Flamme am Fell, kein totes oder leidendes Junges. Getragen wird am Nackenfell, das Maul umschließt es sichtbar.
 **Text:** Blockmitte um 62 bis 68 % der Bildhöhe, zwei Zeilen, sofort lesbar, nie über Augen, Umlaute prüfen. Unten 20 % und rechts 12 % frei lassen (Instagram-Knöpfe). Zähler als Stilelement oben, `n/5`.
 **Belegt:** fünf Junge, einzeln aus brennender Garage in Brooklyn getragen, 1996, sie überlebte. **Nicht behaupten:** wann ihre Augen zuschwollen, dass sie die Jungen zählte.
+
+## Fehler und Lösungen (nur dieses Experiment, keine Regeln fürs Konstrukt)
+Der Nutzer will hier alle Fehler und Lösungen gesammelt haben (29.12.2026).
+
+| Bereich | Fehler | Lösung |
+|---|---|---|
+| Lichtfigur, Blick | Augen außen hängend: wirkte verschlafen. Danach außen stark hoch: wirkte böse | Augen fast waagerecht (Drehung 0,03), Oberlid leicht gewölbt: entschlossen, aber Mutter |
+| Lichtfigur, Junges im Maul | Weiß auf Weiß, nicht erkennbar | Getragene Junge in Orange und Dunkelgrau; Schnauze der Mutter liegt über dem Nackenfell, so greift sie sichtbar |
+| Lichtfigur, Junges beim Packen | wechselte die Farbe (rotes Randlicht nur vor dem Schnitt) | Randlicht vor und nach dem Packen von derselben Seite |
+| Lichtfigur, Balken | fiel optisch auf die Jungen | Balken fällt hinter ihnen und bleibt dort hängen |
+| Lichtfigur, Pfotenbild | Seitenansicht so groß, dass nur ein weißer Block zu sehen war | Vorderansicht nur der Beine mit Zehen, Pfoten heben sich |
+| Lichtfigur, Schweif von hinten | sah aus wie ein winkender Arm | setzt tief an und biegt seitlich weg |
+| Lichtfigur, Feuer | Dachfeuer deckte das Haus zu; unter den Flammen braune Flächen mit harter Kante | Dachfeuer hinter dem Haus zeichnen; Verlauf unten ins Dunkle laufen lassen |
+| Lichtfigur, Ruß | harte graue Scheiben im Gesicht | weiche Verläufe |
+| Text | Beine und Pfoten lagen hinter der Schrift | Figuren höher setzen, Boden bei etwa 1.150 von 1.920 |
+| Render | erster Lauf mit Ton: Datei defekt, nur 5,4 s. Vermutlich schrieben zwei Läufe in dieselben Teilstücke, nicht bewiesen | jeder Lauf in einen eigenen Zielordner; danach Dauer und Kontrollbogen prüfen |
+| Ton | `loudnorm` in einem Durchgang landete bei −13,0 statt −14 LUFS | danach 1 dB leiser: −14,1 LUFS, Spitze −2,2 dBFS |
+| Einschätzung | „Die Lücke auf Deutsch sieht echt aus“ war zu stark | nur in zwei Suchen nichts gefunden, Nachfrage unbekannt |
+
+Noch offen an der Lichtfigur: Die Flecken der Katze überstrahlen teils ins Weiß, sie ist dort kaum als Glückskatze zu erkennen.
