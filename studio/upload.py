@@ -4,7 +4,7 @@
     python3 studio/upload.py serien/<serie> <id>              Probelauf
     python3 studio/upload.py serien/<serie> <id> --wirklich   laedt hoch (NUR nach Freigabe durch den Nutzer)
 
-metadata.json: {"shorts": [{"id","title","description","tags","publish_at","file"}], "longform" (dort auch "thumbnail"): {...}}
+metadata.json: {"shorts": [{"id","title","description","tags","publish_at","file"}], "tags_ohne": [...], "longform" (dort auch "thumbnail"): {...}}
 <id> = Short-Nummer oder "longform". Protokoll: upload_log.json (verhindert Doppel-Uploads).
 """
 import argparse
@@ -15,6 +15,26 @@ import sys
 from metrik import zugang
 
 HIER = os.path.dirname(os.path.abspath(__file__))
+# Standard-Tags des Nutzers (29.12.2026, seine Voreinstellung im Studio). Seine Methode: je Reihe die schlechtesten raus
+# ("tags_ohne" in metadata.json), dafuer starke Tags zum Thema rein ("tags" je Folge).
+STANDARD = ["katastrophen dokumentation", "doku", "dokumentation", "dokumentation deutsch", "doku deutsch", "wahre geschichte", "reportage",
+            "naturkatastrophen", "naturkatastrophen doku", "flugzeugabsturz", "mayday", "tschernobyl", "chernobyl", "katastrophe", "unfall",
+            "notfall", "gefahr", "extremwetter", "extremsport", "vermisst", "bergwacht", "höhlenforscher", "höhlenrettung", "rettungsaktion",
+            "feuerwehr", "fakten", "top 10", "natur", "wissenschaft", "true crime deutsch", "kriminalgeschichten", "wahre verbrechen", "ermittler"]
+
+
+def tags(e, m):
+    """Tags der Folge, dann die Standard-Tags ohne "tags_ohne". YouTube erlaubt 500 Zeichen, ein Leerzeichen kostet zwei mehr."""
+    ohne = {x.lower() for x in m.get("tags_ohne", [])}
+    if not ohne:
+        sys.exit("ABBRUCH: 'tags_ohne' fehlt in metadata.json (unpassende Standard-Tags je Reihe streichen)")
+    if ohne - set(STANDARD):
+        sys.exit(f"ABBRUCH: kein Standard-Tag: {ohne - set(STANDARD)}")
+    aus = list(dict.fromkeys([x.lower() for x in e.get("tags", [])] + [x for x in STANDARD if x not in ohne]))
+    n = sum(len(t) + 1 + 2 * (" " in t) for t in aus)
+    if n > 500:
+        sys.exit(f"ABBRUCH: Tags {n} Zeichen, erlaubt 500")
+    return aus
 
 
 def main():
@@ -37,7 +57,7 @@ def main():
     mp4 = os.path.join(a.serie, e["file"])
     if not os.path.exists(mp4):
         sys.exit(f"Datei fehlt: {mp4}")
-    print(f"{e['title']}\nTermin: {e.get('publish_at', 'privat')}\n{mp4}")
+    print(f"{e['title']}\nTermin: {e.get('publish_at', 'privat')}\n{mp4}\nTags: {', '.join(tags(e, m))}")
     pruefen = []
     if a.id != "longform":
         nr = f"short_{a.id}"
@@ -59,7 +79,7 @@ def main():
     if e.get("publish_at"):
         st["publishAt"] = e["publish_at"]
     r = yt.videos().insert(part="snippet,status", media_body=MediaFileUpload(mp4, resumable=True), body={
-        "snippet": {"title": e["title"], "description": e["description"], "tags": e.get("tags", []),
+        "snippet": {"title": e["title"], "description": e["description"], "tags": tags(e, m),
                     "categoryId": "22", "defaultLanguage": "de", "defaultAudioLanguage": "de"},
         "status": st}).execute()
     log[a.id] = {"video_id": r["id"], "publish_at": e.get("publish_at")}

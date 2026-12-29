@@ -34,3 +34,4 @@ Kein Agent, sondern Arbeitsweise des Orchestrators in **jedem** Chat. Hier steht
 | 26./27.12.2026 | 3 (Umbau 2.0 nicht gekannt, Wunde aus Koepcke 5 für verboten gehalten, Lernen über Chats nicht erklärt) | Datei angelegt |
 | 27.12.2026 abends | 1 (Stimme aus Koepcke ohne die damalige Einstellung gesprochen, er musste zweimal nachhaken) | Übersetzung „schließe es endlich ab“ |
 | 28.12.2026 | 3 (Stimmen 3 und 4 galten im Ablauf noch nicht als fest; Übergabe als Auftrag für den nächsten Container verstanden; Langvideo als einen der drei täglichen Shorts gezählt) | Übersetzung „Übergabe vorbereiten“ |
+| 29.12.2026 | 2 (seine Standard-Tags nicht gekannt, entfernt und ersetzt; „Tests ausdünnen“ zu fachlich erklärt) | keine |

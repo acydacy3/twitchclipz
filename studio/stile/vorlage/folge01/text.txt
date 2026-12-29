@@ -1,0 +1,2 @@
+Hier steht | der erste Satz.* #.5
+Hier steht | der zweite,* | Wort für Wort | wie im Skript. #0

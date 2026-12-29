@@ -30,6 +30,7 @@ SERIEN = [  # neue Serie = neue Zeile (Veroeffentlichungsfenster)
     ("V5 Lengede", "2026-08-28", "2026-08-30"), ("V6 Nutty Putty", "2026-08-31", "2026-09-03"),
     ("V7 Prosperi", "2026-09-04", "2026-09-07"), ("V8 Ralston", "2026-09-08", "2026-09-11"),
 ]
+INHALT = {"SvXnWcMrNZs": "V4 Okene", "5qk-QMcP6TI": "V4 Okene", "UrJzdBXZ9XU": "V5 Lengede"}  # erschienen am letzten Tag der Vorreihe: Inhalt zaehlt, nicht Datum
 NEU = {"Koepcke neu": "koepcke", "Okene neu": "okene", "Ralston neu": "ralston", "Erasto": "erasto", "Concordia": "concordia"}  # laufen parallel: IDs aus upload_log.json, neue Reihe = neuer Eintrag
 
 
@@ -37,6 +38,14 @@ def ids(serie):
     """Shorts einer neuen Reihe laut upload_log.json, ohne Langvideos (nur Schluessel wie 01, 02)."""
     p = f"{ROOT}/serien/{serie}/upload_log.json"
     return {v["video_id"] for k, v in json.load(open(p, encoding="utf-8")).items() if k.isdigit()} if os.path.exists(p) else set()
+
+
+def schreibe(p, d):
+    """Messpunkt mit einer Zeile je Video: gleicher Inhalt, statt 3.700 Zeilen rund 140."""
+    j = lambda x: json.dumps(x, ensure_ascii=False)
+    kopf = [f"{j(k)}: {j(v)}" for k, v in d.items() if k != "videos"]
+    with open(p, "w", encoding="utf-8") as f:
+        f.write("{\n" + ",\n".join(kopf + ['"videos": [\n' + ",\n".join(map(j, d["videos"])) + "\n]"]) + "\n}\n")
 
 
 def tag7(v):
@@ -198,8 +207,8 @@ def main():
                  "monate": ya.reports().query(ids="channel==MINE", startDate="2026-08-01", endDate=heute[:8] + "01",
                                               metrics="views", dimensions="month").execute().get("rows", [])}
         p = f"{ROOT}/daten/snapshots/{heute}.json"
-        json.dump({"snapshot_date": heute, "subscribers": int(k["subscriberCount"]), "total_views": int(k["viewCount"]),
-                   "video_count": len(V), "kanal": kanal, "videos": V}, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        schreibe(p, {"snapshot_date": heute, "subscribers": int(k["subscriberCount"]), "total_views": int(k["viewCount"]),
+                   "video_count": len(V), "kanal": kanal, "videos": V})
         print("gesichert:", os.path.relpath(p, ROOT))
     S = [v for v in V if v["sek"] <= 180 and v.get("geblieben") is not None]
     from concurrent.futures import ThreadPoolExecutor
@@ -207,7 +216,7 @@ def main():
         for v, t in zip(S, ex.map(tag7, S)):
             v["tag7"] = t
     neue = {n: ids(o) for n, o in NEU.items()}
-    gruppen = [(n, [v for v in S if von <= v["published"][:10] <= bis]) for n, von, bis in SERIEN]
+    gruppen = [(n, [v for v in S if INHALT.get(v["id"], n if von <= v["published"][:10] <= bis else "") == n]) for n, von, bis in SERIEN]
     gruppen += [(n, [v for v in S if v["id"] in i]) for n, i in neue.items()]
     print("Vergleichen nur ueber 'bis Tag 7' (gleiches Alter); 'Aufrufe' waechst mit dem Alter")
     print(f"{'Serie':<16}{'n':>3}{'bis Tag 7':>11}{'Aufrufe':>9}{'geblieben%':>12}{'gesehen%':>10}{'Sek':>5}")

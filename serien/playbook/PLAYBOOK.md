@@ -25,12 +25,12 @@ A gut belegt, B wiederholt beobachtet, C plausibel, D Idee, E widerlegt; gilt im
 - Schnelle Schnitte halten: keine belastbare Studie zu Shorts gefunden.
 - Feste Testgruppen oder Schwellen bei YouTube: keine offizielle Quelle.
 
-## Einwände gegen `wissen/HOOKS.md` und `EXPERIMENTE.md`
-1. **„Ausgang offen halten“ ist zu streng.** Erasto-Gewinner verraten ihn im Titel („Then someone answered“). Offen bleiben muss das Wie. Studien zu Spoilern widersprechen sich.
-2. **„Schablonen gebremst“ ist zu weit gefasst.** YouTube nennt Kanäle, die vor allem fremde Clips neu hochladen, Schablonenbearbeitung zählt dort nicht als Eigenleistung. Eigene animierte Reihen sind damit nicht gemeint. Beleg: Presse mit Zitaten, Originalvideo nicht gesehen.
-3. **„Eine Person statt Gruppe“** gilt für Überschriften, nicht als Mitgefühlsregel.
-4. **Teil 2 fällt immer ab: stimmt nicht.** Drei fremde Erasto-Reihen: 2,16 Mio./11.600; 344.000/298.000/105.000; 19.000/**1,39 Mio.**/33.000. Welcher Teil trifft, ist kaum vorhersagbar.
-5. **Unsere Schwellen schlagen oft falschen Alarm** (Simulation mit 84 alten Shorts): 4 gegen 3 bei Haltewert +0,10 in rund 22 % der Fälle ohne jeden Effekt (betrifft E12), 5 gegen 5 bei *geblieben* +10 in 12 %. Vorschlag: zusätzlich volle Trennung der Gruppen verlangen (rund 2 bis 3 %). Preis: echte Effekte werden öfter übersehen.
+## Einwände, entschieden am 29.12.2026
+1. „Ausgang offen halten“ zu streng: **angenommen**, offen bleiben muss das Wie (`HOOKS.md`).
+2. „Schablonen gebremst“ zu weit: **angenommen**, gemeint sind fremde Re-Uploads (`HOOKS.md`).
+3. „Eine Person statt Gruppe“ gilt nur für Überschriften: **angenommen** (`HOOKS.md`).
+4. „Teil 2 fällt immer ab“ stimmt nicht: **angenommen**, stand nie als Regel. Drei fremde Erasto-Reihen: 2,16 Mio./11.600; 344.000/298.000/105.000; 19.000/**1,39 Mio.**/33.000.
+5. Schwellen schlagen oft falschen Alarm (4 gegen 3 bei Haltewert +0,10 in rund 22 % ohne Effekt, 5 gegen 5 bei *geblieben* +10 in 12 %): **abgelehnt**, der Nutzer lässt Tests und Schwellen, wie sie sind (29.12.). Ergebnisse deshalb nur als Hinweis lesen.
 
 ## Teilen, eigene Zahlen
 YouTube: 86 Shares auf 92.845 Aufrufe (0,93 je 1.000). Instagram: 0 auf 8.206, erwartet wären bei gleicher Quote 7 bis 8. Erst in der App prüfen, ob vidIQ Shares überhaupt liefert.

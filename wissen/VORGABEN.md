@@ -25,7 +25,7 @@ Seine Worte, seine Entscheidungen. **Nie erneut fragen, nie neu erklären lassen
 - Trends, Hooks, Titel und Beschreibung laufen automatisch mit, ohne dass er es erwähnt. Jeder YouTube-Upload mit SEO-Expertise bei Titel, Keywords, Beschreibung und Tags, dafür immer kostenlose Recherche (YouTube-API oder vidIQ ohne Credits).
 
 **Veröffentlichen**
-- YouTube: täglich drei **Shorts**, bündig, auch beim Start einer neuen Reihe. Das Langvideo ist immer nur ein Zusatz, zu einer von dir gewählten viralen Zeit. Direkt über die API, kein Buffer. Instagram vier am Tag, chronologisch. Titel nie ändern. Playlists logisch ordnen.
+- YouTube: täglich drei **Shorts**, bündig, auch beim Start einer neuen Reihe. Das Langvideo ist immer nur ein Zusatz, zu einer von dir gewählten viralen Zeit. Direkt über die API, kein Buffer. Tags bei **jedem** Upload (29.12.2026): seine 33 Standard-Tags sind die Basis (in `upload.py`), die schwachen je Reihe nach kostenloser Recherche durch „spezifisch starke“ ersetzen, kein Müll. Tags an seinen Videos nie ohne sein Ja ändern. Instagram vier am Tag, chronologisch. Titel nie ändern. Playlists logisch ordnen.
 - Fertige Shorts eigenständig auf Drive verwalten, Fertiges nicht unnötig neu bauen.
 
 **Konstrukt**

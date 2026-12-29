@@ -10,7 +10,7 @@ Du setzt ein freigegebenes Storyboard um. Lies `wissen/WERKZEUGE.md` und `wissen
 
 - Erst Einzelbilder jeder Szene ansehen, dann 2-Sekunden-Probe, dann voll rendern.
 - Jede Szene ist eine reine Funktion der Zeit: kein Zufall ohne Startwert, kein Zustand zwischen Bildern.
-- Schnitte liegen auf Wortgrenzen aus `studio/worte.py`.
+- Schnitte liegen auf den Zeiten aus `zeiten.js` (`L`, `GR`, `UT`). Neue Reihe: `cp -r studio/stile/vorlage serien/<serie>/szenen`.
 - Fremde Marken, Figuren und Demo-Inhalte der Engines nie übernehmen.
 - Szenencode unter `serien/<serie>/szenen/` ablegen; Renderergebnisse nicht einchecken.
 

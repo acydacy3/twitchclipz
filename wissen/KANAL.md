@@ -18,7 +18,7 @@ Folge für die Gestaltung (Schluss, noch nicht getestet): große ruhige Schrift,
 - Ein ganzer Satz, Kernaussage bis Zeichen 35, höchstens 60 Zeichen. Der Ausgang bleibt offen.
 - Klickraten (Studio, 08/2026): belastbar „Er erstickt an seiner eigenen Atemluft“ 4,5 % bei 4.710 Impressionen. Nur Hinweis: „Ein Damm bricht. Dann passiert das“ 8,4 % bei 262.
 - Suchwörter wie „Doku“ in Beschreibung und Tags. Im Titel strittig, siehe `PERFORMANCE.md`.
-- Tags nur für Vorkommendes. Beschreibung bei Shorts 50–90 Wörter. `.srt` mitliefern (unser YouTube-Schlüssel darf keine Untertitel hochladen).
+- Tags nach `VORGABEN.md`. Beschreibung bei Shorts 50–90 Wörter. `.srt` mitliefern (unser YouTube-Schlüssel darf keine Untertitel hochladen).
 
 ## Grenzen
 Kein fremdes Nachrichten- oder Pressematerial, keine Gewaltdarstellung (Andeutung reicht), Leid nie als Pointe.

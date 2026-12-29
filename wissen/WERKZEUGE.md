@@ -1,4 +1,4 @@
-# WERKZEUGE — geprüft 25.12.2026
+# WERKZEUGE — geprüft 29.12.2026
 
 Nichts davon läuft beim Start. `bash studio/setup.sh <name>` holt es nach `~/studio-engines`, Commits festgenagelt. Alle Engines rendern lokal, ohne Konto und ohne Schlüssel.
 
@@ -16,7 +16,7 @@ Nichts davon läuft beim Start. `bash studio/setup.sh <name>` holt es nach `~/st
 **Lizenzgrenze:** Stil-Dokumente von lemo-opuscar (CC BY-NC) lesen und für eigene Filme nutzen, nicht in dieses Repo kopieren.
 
 ## Gemeinsamer Ablauf
-Storyboard wählt je Szene **eine** Engine → stumme Clips mit gleicher Größe und Bildrate → Schnitt auf Wortgrenzen mit ffmpeg → `ton.py` → `gate.py`.
+**Reihen laufen in den eigenen Stilen über `folgen.sh` (`PRODUKTION.md`).** Nur für Einzelclips fremder Engines: je Szene **eine** Engine → stumme Clips gleicher Größe → ffmpeg → `ton.py` → `gate.py`.
 Faustregel: Mensch und Gefahr `3d` · Ort, Akte, Technik `stile` · Karte, Maß, Zahl `manim` · Schrift und Übergang `hyperframes` oder `lemo`. Höchstens zwei Engines je Short, sonst zerfällt der Look.
 
 ## Rendern im Container

@@ -13,7 +13,9 @@ def auftrag(j):
     return se,nn,st,sw,art=='klang'
 def teile(serie,nn):
     Z=[l.strip() for l in open(f'{G}/serien/{serie}/skript/short_{nn}.txt',encoding='utf-8') if l.strip()]
-    Z=[re.sub(r'\d+',lambda m:AUS[m[0]],z) for z in Z]          # unbekannte Zahl bricht ab: erst ausschreiben
+    neu=sorted({x for z in Z for x in re.findall(r'\d+',z)}-set(AUS))
+    if neu:raise SystemExit(f'Skript {serie} {nn}: Zahlen {neu} ausschreiben (1971 = neunzehnhundert einundsiebzig), sonst liest die Stimme sie falsch')
+    Z=[re.sub(r'\d+',lambda m:AUS[m[0]],z) for z in Z]
     ges=sum(map(len,Z));k=3*max(1,round(ges/1000));Z=[z[0].upper()+z[1:] for z in Z];T=['']*k;n=0      # 3 Teile je Folge, lange Texte 6 oder 9
     for z in Z: T[min(k-1,int((n+len(z)/2)/ges*k))]+=z+' ';n+=len(z)
     return [t.strip() for t in T]

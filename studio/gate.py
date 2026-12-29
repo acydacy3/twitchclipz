@@ -11,6 +11,7 @@ Kontaktabzug: python3 studio/videoblick.py video.mp4 --jede 2
 """
 import argparse
 import json
+import os
 import re
 import subprocess
 import sys
@@ -79,6 +80,9 @@ def main():
         aus.append(ok)
         print(f"  {'ok  ' if ok else 'ROT '} {name:<12} {text}")
 
+    for f in (a.video, a.stimme, a.words, a.skript):
+        if f and not os.path.exists(f):
+            sys.exit(f"FEHLER: Datei fehlt: {f}")
     d, w, h, pix, ton = info(a.video)
     kurz = h > w
     p("Format", (w, h) in ((1080, 1920), (1920, 1080)) and pix == "yuv420p", f"{w}x{h} {pix}")
