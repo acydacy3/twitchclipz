@@ -99,7 +99,11 @@ class Puppe:
     def russ(s,m):
         c=s.cols*(1-m[:,None])+A([.028,.024,.022])*m[:,None]; s.haar.data.attributes['col'].data.foreach_set('color',np.c_[c,np.ones(s.nh)].astype(np.float32).ravel())
     def stelle(s,p,Rw=np.eye(3),tw=(0,0,0),sc=1.):
-        k=s.k; o=k.stellen(p,Rw,np.array(tw,float),sc); kf=o['kf']; setze(s.koerper,o['v']); setze(s.kopf,o['kv']); setze(s.nase,kf(s.nv)); Rk=o['kopf'][0]
+        k=s.k; o=k.stellen(p,Rw,np.array(tw,float),sc); kf=o['kf']
+        if 'zug' in p:                                              # Nackenfalte wird ins Maul gezogen
+            zi,st=p['zug']; d=(zi-o['nack'])*st
+            for q in ('v','fr'): o[q]=o[q]+np.exp(-(np.linalg.norm(o[q]-o['nack'],axis=-1,keepdims=True)/(.34*sc))**2)*d
+        setze(s.koerper,o['v']); setze(s.kopf,o['kv']); setze(s.nase,kf(s.nv)); Rk=o['kopf'][0]
         P=[o['fr'],o['hr']]; F=[o['fn'],o['hn']]; fa=p.get('ohr',(0,0)); bl=p.get('zu',(0,0))
         for (y,ob),(y2,ou,ov,inn,L,z) in zip(s.ohr,s.ohrh):
             f=fa[0] if y>0 else fa[1]; a=k.ohr(y,f,s.ou,s.ov,.022); b=k.ohr(y,f,s.ou,s.ov,-.004); setze(ob,kf(np.r_[a,b])); q=[]

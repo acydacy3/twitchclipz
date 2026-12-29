@@ -40,9 +40,9 @@ function katze(o){const g=o.g||'steh',ph=o.ph||0,L=[],A=[],Bb=[];let hy=.53,sy=.
   Bb[Bb.length-1][3]=.043;L.push(w(P))}
  const sw=o.schwanz||[150,130,110,95,80],R=[.036,.035,.034,.033,.031,.026];let q=loc([hx-.08,hy+.03,0]),zz=0;for(let i=0;i<5;i++){const a=(sw[i]+nick)*G2,b=(o.sz||0)*(i+1)*.35*G2,n=[q[0]+Math.cos(a)*Math.cos(b)*.135,q[1]+Math.sin(a)*.135,q[2]+Math.sin(b)*.135];kp(q,R[i],n,R[i+1]);q=n}
  const HM=mm(M,lage(o.kg||0,o.kn||0,o.kr||0)),HP=w(K),hs=o.hs||.172;
- return{uCat:1,uA:A,uB:Bb,uBF:[N.slice(0,3),N.slice(3,6),N.slice(6,9)],uBC:w(loc([.06,.5,0])),uHM:HM,uHP:HP,uHS:hs,uMo:o.maul||0,uEye:o.auge||[1,.45,0,0],uEx:[o.ohr||0,o.russ||0,o.ag||1,o.spiegel||0],pf:L,maul:V(HP,mv(HM,[.93*hs,-.52*hs,0])),pos:o.pos||[0,0,0]}}
+ return{uCat:1,uA:A,uB:Bb,uBF:[N.slice(0,3),N.slice(3,6),N.slice(6,9)],uBC:w(loc([.06,.5,0])),uHM:HM,uHP:HP,uHS:hs,uMo:o.maul||-1,uEye:o.auge||[1,.45,0,0],uEx:[o.ohr||0,o.russ||0,o.ag||1,o.spiegel||0],pf:L,maul:V(HP,mv(HM,[.93*hs,-.52*hs,0])),pos:o.pos||[0,0,0]}}
 // Junges: f Farbe 0 orange 1 grau 2 schwarz 3 weiss-orange 4 gescheckt, art 0 sitzt 1 haengt
-const junges=o=>({p:[...(o.pos),o.s||.30],mo:o.maul||0,c:[o.f||0,o.art||0,o.auf??1,o.ag||1],x:[o.ohr||0,o.pup??.62,o.bz||0,o.by||0],m:lage(o.gier||0,o.nick||0,o.roll||0),h:mm(lage(o.gier||0,o.nick||0,o.roll||0),lage(o.kg||0,o.kn||0,o.kr||0))});
+const junges=o=>({p:[...(o.pos),o.s||.30],mo:o.maul||-1,c:[o.f||0,o.art||0,o.auf??1,o.ag||1],x:[o.ohr||0,o.pup??.62,o.bz||0,o.by||0],m:lage(o.gier||0,o.nick||0,o.roll||0),h:mm(lage(o.gier||0,o.nick||0,o.roll||0),lage(o.kg||0,o.kn||0,o.kr||0))});
 const getragen=(k,o)=>junges({s:.30,art:1,...o,pos:k.maul,gier:(o.gier||0)});
 function kam(pos,ziel,f,cx=108,cy=150,roll=0){const v=nm(sub(ziel,pos)),r0=nm(kr(v,[0,1,0])),u0=kr(r0,v),c=Math.cos(roll*G2),s=Math.sin(roll*G2),r=V(r0.map(x=>x*c),u0,s),u=V(u0.map(x=>x*c),r0,-s);const K={pos,f,cx,cy,M:[...r,...u,...v]};K.pr=p=>{const d=sub(p,pos),z=dot(d,v);return[K.cx+dot(d,r)/z*K.f,K.cy-dot(d,u)/z*K.f,z]};return K}
 function bild(S){const c=S.kam,J=S.jungen||[],X=S.kisten||[],g=S.katze||{uCat:0},pd=(a,n,z)=>{a=a.slice(0,n);while(a.length<n)a.push(z);return a},T=S.T;

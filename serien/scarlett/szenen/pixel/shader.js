@@ -66,7 +66,7 @@ float face(vec3 q,float kit,vec4 e,float es,float rf,float mo,inout vec3 al){flo
    if(b>u-ln*1.1)al*=.45;
    vec2 g=vec2(az+.085*es,b-.085*es);if(length(g)<.055*es&&e.x>.4)al=vec3(1.,.99,.94);if(length(g-vec2(.15,-.13)*es)<.028*es&&e.x>.4)al=vec3(1.,.92,.75);}}
  if(q.x>.72){float y=q.y+.20;if(abs(q.z)<.125*smoothstep(-.15,-.03,y)+.005&&y<.02&&y>-.13){al=y>-.03?vec3(1.,.70,.66):PK;mt=1.;}
-  float mz=abs(q.z),my=-.49-.055*sin(min(mz/.24,1.)*3.1416)+.03*step(.24,mz);if((mz<.018&&q.y<-.32&&q.y>-.49)||(mz<.30&&abs(q.y-my)<.022)){al=vec3(.28,.16,.22);}
+  float mz=abs(q.z),my=-.49-.055*sin(min(mz/.24,1.)*3.1416)+.03*step(.24,mz);if(mo<0.)my=-.485+.02*smoothstep(.0,.05,mz)-.34*max(0.,mz-.05);if((mz<.018&&q.y<-.32&&q.y>-.49)||(mz<.30&&abs(q.y-my)<.022)){al=vec3(.28,.16,.22);}
   if(mo>0.){float oy=(q.y+.50+.13*mo)/(.17*mo),oz=mz/(.17+.03*mo);if(oz*oz+oy*oy<1.)al=oy<-.15&&oz*oz+(oy+.55)*(oy+.55)<.42?vec3(.95,.50,.50):vec3(.22,.05,.12);}
   if(kit<.5&&es<1.05){for(int i=0;i<3;i++){vec2 o=vec2(.16+.075*float(i),-.36-.04*float(i%2));if(length(vec2(mz,q.y)-o)<.014)al=vec3(.55,.42,.45);}}}
  return mt;}
@@ -131,7 +131,7 @@ void main(){vec2 p=pix();ivec2 ip=ivec2(gl_FragCoord.xy);vec3 ro=uRo,rd=ray(p);v
  if(m==0){sky(rd,p,c);t=900.;}
  else{float to=.5;float e=0.;
   if(m==1){N=vec3(0,1,0);bool street=P.z>0.;float s=0.;
-   if(street){al=vec3(.36,.36,.46);float n=n2(P.xz*9.);if(px<.05&&n>.74)al*=1.35;if(px<.05&&n<.2)al*=.72;if(P.z<2.6){al=vec3(.56,.53,.58);vec2 f=fract(P.xz/1.3);if(min(f.x,f.y)<max(.03,px*.9))al=vec3(.22,.20,.30);if(P.z>2.45)al=vec3(.70,.66,.68);}
+   if(street){al=vec3(.36,.36,.46);float n=n2(P.xz*9.);if(px<.05&&n>.74)al*=1.35;if(px<.05&&n<.2)al*=.72;if(P.z<2.6){al=vec3(.45,.42,.50);vec2 f=fract(P.xz/1.3);if(min(f.x,f.y)<max(.03,px*.9))al=vec3(.22,.20,.30);if(P.z>2.45)al=vec3(.70,.66,.68);}
     // Naesse spiegelt das Feuer
     float w=fbm(P.xz*vec2(.8,1.7)+3.);if(P.z>1.2){vec3 rr=normalize(vec3(rd.x+(n2(vec2(P.x*5.,P.z*22.))-.5)*.10,-rd.y,rd.z));vec4 f=fire(P,rr,1e3,p);if(f.w>0.&&w>.36+.25*by(p)){c=f.rgb*vec3(.66,.52,.60);e=1.;}}}
    else{al=vec3(.44,.37,.42);if(px<.05){float n=n2(P.xz*6.);if(n>.72)al*=1.25;if(n<.24)al*=.7;}vec2 f=fract(P.xz/1.9+.3);if(min(f.x,f.y)<max(.016,px*.6))al=vec3(.18,.13,.20);if(n2(P.xz*5.3+40.)>.66&&n2(P.xz*19.+T*.4)>.60&&px<.02&&t>2.2){c=vec3(.95,.42,.10);e=1.;}}

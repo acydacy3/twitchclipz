@@ -17,7 +17,7 @@ class Welt:
         sc=s.sc=bpy.context.scene; s.cache=cache; z=np.load(cache+'/feuer.npz'); s.T,s.R=z['T'],z['S']; s.nF=len(s.T); H,W=s.T.shape[1:]
         s.img=bpy.data.images.new('feuer',W,H,alpha=True,float_buffer=True); s.img.colorspace_settings.name='Non-Color'; s.img.alpha_mode='CHANNEL_PACKED'
         w=bpy.data.worlds.new('w'); sc.world=w; w.use_nodes=True; nt=w.node_tree; nt.nodes.clear(); n=Nt(nt); o=nt.nodes.new('ShaderNodeOutputWorld'); g=n('SeparateXYZ',{0:n('TexCoord',aus='Generated')},aus=2)
-        s.himmel=n('Background',{'Color':n.rampe(g,[(.0,(.030,.060,.13)),(.10,(.018,.042,.11)),(.5,(.004,.010,.034))]),'Strength':1.},aus=None); nt.links.new(s.himmel.outputs[0],o.inputs[0])
+        s.himmel=n('Background',{'Color':n.rampe(g,[(.0,(.030,.060,.13)),(.10,(.018,.042,.11)),(.5,(.004,.010,.034))]),'Strength':1.},aus=None); nt.links.new(s.himmel.outputs[0],o.inputs[0]); s.hrampe=[k for k in nt.nodes if k.type=='VALTORGB'][0].color_ramp
         s.mats(); s.innen=[]; s.aussen=[]; s.kulisse()
         q=A([[0,-.5,0],[0,.5,0],[0,.5,1],[0,-.5,1]],float); s.pool={'feuer':[], 'rauch':[], 'strahl':[], 'balken':[]}; s.ix={}
         for k,anz in (('feuer',26),('rauch',18),('strahl',3)):
@@ -130,6 +130,15 @@ class Welt:
         k=s.t-t0
         if k<0 or k>leben*1.3: return
         r=np.random.default_rng(seed); d=N(r.normal(0,1,(n,3)))+A(richt); d[:,2]=np.abs(d[:,2])*.9; v0=d*kraft*r.uniform(.25,1.1,(n,1)); lb=leben*r.uniform(.5,1.2,n); dr=2.6; q=(1-np.exp(-dr*k))/dr; x=A(p)+r.normal(0,.4,(n,3))+v0*q; x[:,2]=np.abs(x[:,2]-13*k*k*.5); v=v0*np.exp(-dr*k); v[:,2]-=13*k; s.fl.append((x,v,g*r.lognormal(0,.4,n),np.clip(1-k/lb,0,1)**.7*hell))
+    def ring(s,t0,p,weit=18.,seed=9,n=90,leben=.5):
+        """Druckring am Boden: Funken laufen als Kreis nach aussen"""
+        k=s.t-t0
+        if k<0 or k>leben: return
+        r=np.random.default_rng(seed); a=np.linspace(0,2*np.pi,n,endpoint=False)+r.uniform(0,.05,n); d=np.stack([np.cos(a),np.sin(a),0*a],-1); q=weit*(1-np.exp(-5*k))/5; s.fl.append((A(p)+d*q*r.uniform(.94,1.05,(n,1))+A([0,0,1])*r.uniform(0,.35,(n,1)),d*weit*np.exp(-5*k)+1e-3,np.full(n,.05),np.full(n,20*(1-k/leben))))
+    def glueh(s,an):
+        """Welt-Umschlag: vor dem Drop kalte Nacht, danach gluehender Himmel"""
+        e=s.hrampe.elements; F=[(.16,.050,.016),(.11,.032,.012),(.035,.010,.006)] if an else [(.030,.060,.13),(.018,.042,.11),(.004,.010,.034)]
+        for q,c in zip(e,F): q.color=(*c,1)
     def fertig(s):
         P=np.zeros((s.nf,4,3),np.float32); C=np.zeros((s.nf,4,3),np.float32); i=0; k=A(s.cam.location)
         for p,v,g,h in s.fl:
