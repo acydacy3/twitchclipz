@@ -35,6 +35,8 @@ function kopf(c,K0,H,O,hs,t,o={},teil=0){const f=o.f||MU,bb=f.baby,L=o.lw||8,q3=
  // Punkt auf dem Schaedel aus Winkeln (az zur rechten Seite, el hoch); Rueckseite an den Rand geklemmt
  const S0=pr([0,0,0]),auf_=(az,el,k=1.01)=>{const d=[Math.cos(el*GR_)*Math.cos(az*GR_),-Math.sin(el*GR_),Math.cos(el*GR_)*Math.sin(az*GR_)];const p=pr(d.map((q,i)=>q*sk[i]*k));if(tief(d)<-.02){const u=[p[0]-S0[0],p[1]-S0[1]],l=Math.hypot(...u)||1;return[S0[0]+u[0]/l*130*hs,S0[1]+u[1]/l*130*hs]}return p};
  const ln3=(p,w,col=K)=>ink(c,p.map(pr),w,col),vor=tief([1,0,0]);
+ const ohren=c=>{for(const a of oh){if(a.d>-.1){pol(c,a.inn,0,bb?'#ffc4b4':RS);const[b0,z0,b1]=a.inn;ink(c,bz(b0,mix(b0,z0,.5),z0,6),L*.8);ink(c,bz(z0,mix(b1,z0,.45),b1,6),L*.7);for(const k of[.25,.5,.75]){const p=mix(b0,b1,k);ink(c,[p,mix(p,z0,.28),mix(p,z0,.5)],L*1.2,f.fl==WS?'#fff':f.fl)}}}
+ if(vor>-.2&&!bb)for(const[a,e,b,e2]of[[-3,52,-4,72],[3,50,4,68]])ink(c,bz(auf_(a,e),auf_((a+b)/2,(e+e2)/2),auf_(b,e2),5),L*.5,'#5d6a9c')};
  const augen=c=>{ for(const s of[-1,1]){const n=nrm([.90,-.03,s*.44]);if(tief(n)<.10)continue;const e=bb?[76,6,s*43]:[74,ez,s*43],w=s*(o.schraeg??(bb?-.04:.13)),lat=nrm([-n[2]*s,0,n[0]*s]),dn=[0,1,0],u=nrm(ad(lat.map(q=>q*Math.cos(w*s)),dn,-Math.sin(w*s))),v=nrm(ad(lat.map(q=>q*Math.sin(w*s)),dn,Math.cos(w*s))),a=mv(HV,u),b=mv(HV,v),p=pr(e),k=hs*p[2]*(bb?1.0:.92);
   c.save();c.transform(a[0]*k,a[1]*k,b[0]*k,b[1]*k,p[0],p[1]);const l=L/k,op=auf*(s<0?(o.aufL??1):(o.aufR??1));
   if(op<.16){c.lineCap='round';c.strokeStyle=f.fl==WS?'#fff3df':'rgba(255,255,255,.35)';c.lineWidth=l*2.3;c.beginPath();c.moveTo(-28,8);c.quadraticCurveTo(0,20,31,-4);c.stroke();ink(c,bz([-32,9],[0,22],[36,-9],10),l*2);for(const[x,y,x2,y2]of[[34,-4,48,2],[33,-10,46,-16],[-30,2,-38,-6]])ink(c,bz([x,y],[(x+x2)/2,(y+y2)/2-2],[x2,y2],5),l*.95);ink(c,bz([-20,-14],[2,-14],[24,-24],7),l*.8);ink(c,bz([-14,26],[4,30],[20,20],7),l*.7);c.restore();continue}
@@ -52,9 +54,8 @@ function kopf(c,K0,H,O,hs,t,o={},teil=0){const f=o.f||MU,bb=f.baby,L=o.lw||8,q3=
   if(f.streif)for(const[a,e,b,e2]of[[0,46,0,78],[-14,44,-20,74],[14,44,20,74],[-66,4,-96,14],[66,4,96,14],[-66,-12,-92,-6],[66,-12,92,-6]])if(tief([Math.cos(a*GR_),0,Math.sin(a*GR_)])>.05)ink(l,bz(auf_(a,e),auf_((a+b)/2,(e+e2)/2),auf_(b,e2),6),13*hs,f.streif);
   if(o.russ)for(const[a,e,R0]of[[-46,-24,20],[-62,-12,15],[44,-28,17],[4,40,17],[-12,52,11],[66,10,16],[-40,34,13],[24,-34,12]])if(tief([Math.cos(a*GR_),0,Math.sin(a*GR_)])>.1){const p=auf_(a,e),pu=k=>[...Array(14).keys()].map(i=>{const w=i/14*TAU,R=R0*k*hs*(1+.3*Math.sin(w*3+a)+.2*Math.sin(w*5+e));return[p[0]+Math.cos(w)*R*1.35,p[1]+Math.sin(w)*R*.85]});l.globalAlpha=.28*o.russ;glatt(l,pu(1.25),'#33334d');l.globalAlpha=.42*o.russ;glatt(l,pu(.75),'#22223a');l.globalAlpha=.5*o.russ;for(let i=0;i<4;i++)ink(l,[[p[0]+(i*.5-1.1)*R0*hs,p[1]+R0*.6*hs],[p[0]+(i*.5-.7)*R0*hs,p[1]],[p[0]+(i*.5-.3)*R0*hs,p[1]-R0*.6*hs]],L*.5,'#1b1b2c');l.globalAlpha=1}
   // Schatten unter Kinn und Wange
-  l.globalAlpha=.34;l.fillStyle='#5d74c8';K0.el(l,q3([10,92,0]),[80*hs,36*hs,80*hs],H,0);l.globalAlpha=1;augen(l)});
- for(const a of oh){if(a.d>-.1){pol(c,a.inn,0,bb?'#ffc4b4':RS);const[b0,z0,b1]=a.inn;ink(c,bz(b0,mix(b0,z0,.5),z0,6),L*.8);ink(c,bz(z0,mix(b1,z0,.45),b1,6),L*.7);for(const k of[.25,.5,.75]){const p=mix(b0,b1,k);ink(c,[p,mix(p,z0,.28),mix(p,z0,.5)],L*1.2,f.fl==WS?'#fff':f.fl)}}}
- if(vor>-.2&&!bb)for(const[a,e,b,e2]of[[-3,52,-4,72],[3,50,4,68]])ink(c,bz(auf_(a,e),auf_((a+b)/2,(e+e2)/2),auf_(b,e2),5),L*.5,'#5d6a9c')}
+  l.globalAlpha=.34;l.fillStyle='#5d74c8';K0.el(l,q3([10,92,0]),[80*hs,36*hs,80*hs],H,0);l.globalAlpha=1;ohren(l);augen(l)});
+ }
  // Schnauze
  if(vor>-.35){const yN=bb?26:24,xN=mz[0]+mz[3]-(bb?4:2),mo=o.maul||0,yM=mz[1]+20;
   if(teil){c.save();schn(c,L*.8,K);schn(c,0,f.fl==WS||bb?(f.fl==WS?WS:f.fl):WS);K0.el(c,q3(T[4][0]),T[4][1].map(q=>q*hs),H,0);c.restore()}
