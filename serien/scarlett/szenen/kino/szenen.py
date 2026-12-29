@@ -28,9 +28,9 @@ def galopp(ph,L=2.3,h=.75):
 V_GAL=lambda L,T:L/(.27*T)
 SPRUNG=dict(fL=(2.05,2.35,-.5),fR=(1.75,2.05,-.3),hL=(-1.45,.95,1.5),hR=(-1.75,1.15,1.6),z=.75,pitch=.30,sp=(.02,-.02,-.02),hp=-.10,kopf=(0,.10,0),schulterL=.24,schulterR=.24,schwanz=lambda i:((.10 if i==0 else -.05),.04),ohr=(.35,.35),zu=(.02,.02),pup=.35)
 STEH=dict(fL=(0,0,0),fR=(.10,0,0),hL=(.05,0,0),hR=(-.15,0,0),z=-.06,sp=(0,0,0),hp=0.,kopf=(0,0,0),pitch=0.,schwanz=lambda i:((-.75 if i==0 else .14),.10),ohr=(0,0),zu=(.16,.16),pup=.6,schulterL=0,schulterR=0,maul=0.)
-HAENG=dict(fL=(.22,.42,1.0),fR=(.28,.36,1.1),hL=(.85,.50,.4),hR=(.75,.56,.5),z=0.,pitch=.45,sp=(-.30,-.28,-.10),hp=-.18,kopf=(0,-.42,0),schwanz=lambda i:((1.0 if i==0 else .42),.05),ohr=(.35,.35),zu=(.25,.25),pup=.8)
+HAENG=dict(fL=(.30,.30,1.2),fR=(.38,.22,1.3),hL=(.80,.42,.5),hR=(.68,.50,.6),z=0.,pitch=.40,sp=(-.26,-.24,-.10),hp=-.42,kopf=(0,-1.02,0),schwanz=lambda i:((1.0 if i==0 else .42),.05),ohr=(.35,.35),zu=(.25,.25),pup=.8)
 HOCK=dict(fL=(-.05,0,0),fR=(.05,0,0),hL=(.45,0,0),hR=(.38,0,0),z=-.33,pitch=.35,sp=(-.10,-.06,0),hp=.12,kopf=(0,.12,0),schwanz=lambda i:((.15 if i==0 else .05),.32),ohr=(.35,.35),zu=(.08,.08),pup=.85)
-KS=.44; F1=(1,.38,.10); BL=(.33,.54,1.); AM=(1.,.62,.34)
+KS=.40; F1=(1,.38,.10); BL=(.33,.54,1.); AM=(1.,.62,.34)
 class Film:
     def __init__(s,cache):
         s.w=Welt(cache); g=lambda n,a,k,h,sd:Puppe(Katze(n,a,k,h,cache,sd))
@@ -39,7 +39,7 @@ class Film:
         fl=ss(-.25,.35,rausch(loc,3.2,77)+.35*rausch(loc,8.,78)); m[nb:nb+len(h)]=np.clip(fl*.75+.22,0,.88)*r.uniform(.7,1.1,len(h)); m[:nb]=np.clip(ss(-.1,.5,rausch(f,1.4,79))*.6+.12,0,.8); m[nb+len(h):]=.5; s.rm=np.clip(m,0,.9); s.rs=-1; s.r_={}
     def russ(s,k):
         if k!=s.rs: s.mut.russ(s.rm*k); s.rs=k
-    def trage(s,o,art,yaw,pend=0.,pose=HAENG,kipp=1.0,tief=.13):
+    def trage(s,o,art,yaw,pend=0.,pose=HAENG,kipp=.95,tief=.20):
         """haengt ein Junges mit dem Nackenfell ins Maul"""
         p=s.j[art]; p.zeig(True); m=o['maulp']; R=rz(yaw)@rx(pend)@ry(kipp); k=p.k.stellen(pose,R,np.zeros(3),KS); return p.stelle({**pose,'zug':(m,1.)},R,m-A([0,0,tief])-k['nack'],KS)
     def bild(s,t):
@@ -58,7 +58,7 @@ class Film:
     def s1(s,t):
         w=s.grund(t,True,True,.35); b=beat(t); T=.52; L=1.55; v=V_TRAB(L,T); x=1.2+v*t*.92; auf=sw(1.36,1.46,t)*(1-.35*sw(1.5,2.3,t)); p=trab(t/T,L*.92,hoch=.05); p.update(pup=.55,blick=(0,.02))
         w.kam((19.5-1.6*sw(0,2.6,t),1.5-1.0*sw(0,2.6,t),1.05),(0,.25,2.15+.45*sw(1.2,2.6,t)),27,(x+1.9,0,2.5),.30,ruck=.8*ex(t-1.38,.22)); st=(.9+.25*b+1.2*auf)*flick(t)
-        o=s.mut.stelle(p,np.eye(3),(x,0,0)); s.trage(o,'orange',1.15,.16*np.sin(2*pi*t/T)); s.torfeuer(w,t,st,.85+.4*auf)
+        o=s.mut.stelle(p,np.eye(3),(x,0,0)); s.trage(o,'orange',.75,.16*np.sin(2*pi*t/T)); s.torfeuer(w,t,st,.85+.4*auf)
         if auf>.02: [w.feuer((1.2,-7.5+5*k,14.5-3.5*(1-auf)),7.5,13*auf,1.5*auf,k%3,k%2,min(1,auf*2)) for k in range(4)]
         r=np.random.default_rng(2)
         for k in range(8): w.rauch((-2+1.8*k,r.uniform(-7,7),2+r.uniform(0,9)),13+5*r.random(),(.14+.30*auf,.055+.10*auf,.030),.62*(1-sw(0,2.2,t)*.55)*(1 if k<5 else .5),r.random()*6)
@@ -98,7 +98,7 @@ class Film:
         s.torfeuer(w,t,st,1.1); w.strahl((-1.5,0,8),46,(1.,.36,.09),.2+.3*b); w.lampe((3,(8 if t<S(9) else -7),9),(17,1,1),6000*st,F1,4.5); w.lampe((27,-9,8),(17,1,1),3300,BL,6); w.lampe((26,3,4),(17,0,1.5),420,(.8,.88,1),5)
         for q in range(3): w.rauch((5,-8+8*q,8),15,(.06,.045,.055),.45,q)
         w.glut(90,(-2,-10,0),(20,10,3),5,2.,5,.05); w.fertig()
-    def ablage(s,nr,mp,R,wo,art,jp,Rj,tief=.13):
+    def ablage(s,nr,mp,R,wo,art,jp,Rj,tief=.20):
         """Ort, an dem das Junge genau im Maul liegt (Absetzen und Greifen ohne Sprung)"""
         if nr not in s.r_: o=s.mut.k.stellen(mp,R,A(wo,float)); k=s.j[art].k.stellen(jp,Rj,np.zeros(3),KS); s.r_[nr]=o['maulp']-A([0,0,tief])-k['nack']
         return s.r_[nr]

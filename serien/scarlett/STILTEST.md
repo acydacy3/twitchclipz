@@ -70,3 +70,39 @@ Vergleich: fünf starke Reels im Mittel (Median) 0,20 Blitze je Sekunde, fünf s
 - **Drei Wege, Scarlett spannender zu erzählen (Ideen):** (1) „Sie war schon draußen“: Beginn im Freien, sie dreht um; nur Gang 1 und 5 ausspielen, 2 bis 4 als drei harte Schläge. (2) Das Licht stirbt mit jedem Gang, vor dem fünften ganz schwarz, nur zwei Augen, dann Farbwechsel zum kalten Morgen; als Rauch erzählen, nicht als Blindheit. (3) Rätsel zuerst: Anfang und Ende zeigen dasselbe Bild, erst am Schluss versteht man es.
 - **Deutsch:** animiert, aber vermutlich mit Sprecher: Zufallsgedanke (Median 34.817), Lost History (37.944). Ohne Erzähler nichts gefunden, die Lücke ist damit nicht bewiesen.
 - Technik: YouTube-Suche mit zwei bis drei Wörtern, lange Begriffe liefern fast nichts. Die Shorts-Seite nennt oft den Musiktitel.
+
+## Stiltests 2 bis 4: Fehler und Lösungen (Berichte der Agenten, Kontrollbögen von mir angesehen)
+**Comic** (rund 70 KB Code, bleibt so)
+| Fehler | Lösung |
+|---|---|
+| Handlung zu brav | Gefahr wächst je Panel, Rauch verschluckt sie, Welt wechselt beim Drop von Blau auf Glut (Wirkung vermutet) |
+| Augen geschminkt, Junge wirkten böse | Augen kleiner, ohne Wimpern; Junge mit runden Pupillen |
+| Funken auf weißem Fell sahen wie Wunden aus | Funken mit Kontur, weniger Schein |
+| Hustengesicht wirkte schlafend | Augen fest zugekniffen („> <“) |
+| Druckring wirkte über den Jungen wie ein Heiligenschein | Ring nur am Boden |
+| Lautwörter unlesbar oder über dem Gesicht | farbige Füllung, oben oder am Boden |
+| Schnurrhaare und Mundlinien fehlten | Kurve war nur zweidimensional gerechnet, eigene 3D-Kurve |
+Offen: ganze Seite nur etwa 4 Bilder sichtbar; Rückansicht am schwächsten; Schrift teils über Pfoten.
+
+**Pixel** (rund 59 KB)
+| Fehler | Lösung |
+|---|---|
+| Geteiltes Bild zeigte zweimal dieselbe Szene | erstes Bild vor dem zweiten Zeichnen zwischenspeichern (Ursache vermutet) |
+| Katze lächelte im ernsten Moment | Maulwinkel nach unten |
+| Junges verdeckte Maul der Mutter | tiefer hängen, seitlich drehen, andere Farbe |
+| Ruß wirkte wie Tarnmuster | weniger, hellere Flecken |
+| Zu viele Farbwechsel | nur drei, alle warm: 8,10 / 10,54 / 11,76 |
+| Rauschen im Raster | Rasterstärke halbiert |
+Offen: Textkasten bei 10,54 kurz leer; Deckenstücke wirken wie Kisten; feines Raster könnte bei Instagram matschig werden (nicht getestet).
+
+**PS2** (rund 71 KB, bleibt so)
+| Fehler | Lösung |
+|---|---|
+| Feuer brannte weiß aus | hellsten Wert nehmen statt addieren |
+| Geschlossene Augen wirkten geschwollen | flache Lider in Fellfarbe |
+| Vorderbeine wie Rüstungsplatten, Löcher an Schulter und Hüfte | Beine weiß, Schlauchenden in den Körper legen |
+| Glutpunkte hingen vom vorigen Bild ab | Position je Bild zurücksetzen |
+| Viele kleine Lichtstöße | wenige starke auf 1,38 / 3,82 / 8,10 / 14,81 |
+Offen: Körper von hinten und oben glatt und steif; Gesicht mit dunklen Lidern etwas unheimlich; Feuerwand teils flach gelb; Kopf gerät kurz unter die Anzeige; um 13,8 s kurz fast schwarz.
+
+**Alle:** Bei Comic, Pixel und PS2 sitzt der orange Fleck von vorn rechts im Bild, bei der Lichtfigur links. Vor einer Produktion festlegen. Alle fertigen Dateien: −14,1 LUFS, Spitze −2,2 dBFS, 15,4 s.

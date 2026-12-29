@@ -16,6 +16,8 @@ class Welt:
     def __init__(s,cache):
         sc=s.sc=bpy.context.scene; s.cache=cache; z=np.load(cache+'/feuer.npz'); s.T,s.R=z['T'],z['S']; s.nF=len(s.T); H,W=s.T.shape[1:]
         s.img=bpy.data.images.new('feuer',W,H,alpha=True,float_buffer=True); s.img.colorspace_settings.name='Non-Color'; s.img.alpha_mode='CHANNEL_PACKED'
+        G=256; q=np.random.default_rng(6).normal(size=(G,G)); fx,fy=np.meshgrid(np.fft.fftfreq(G)*G,np.fft.fftfreq(G)*G); f=np.hypot(fx,fy); f[0,0]=1; q=np.fft.ifft2(np.fft.fft2(q)*f**-1.75*(f>1.2)).real; q=np.clip(.5+q/q.std()*.19,0,1)     # kachelbare Wolken
+        s.wolke=bpy.data.images.new('wolke',G,G,float_buffer=True); s.wolke.colorspace_settings.name='Non-Color'; s.wolke.pixels.foreach_set(np.repeat(q[...,None],4,2).astype(np.float32).ravel()); s.wolke.update()
         w=bpy.data.worlds.new('w'); sc.world=w; w.use_nodes=True; nt=w.node_tree; nt.nodes.clear(); n=Nt(nt); o=nt.nodes.new('ShaderNodeOutputWorld'); g=n('SeparateXYZ',{0:n('TexCoord',aus='Generated')},aus=2)
         s.himmel=n('Background',{'Color':n.rampe(g,[(.0,(.030,.060,.13)),(.10,(.018,.042,.11)),(.5,(.004,.010,.034))]),'Strength':1.},aus=None); nt.links.new(s.himmel.outputs[0],o.inputs[0]); s.hrampe=[k for k in nt.nodes if k.type=='VALTORGB'][0].color_ramp
         s.mats(); s.innen=[]; s.aussen=[]; s.kulisse()
@@ -35,12 +37,14 @@ class Welt:
         def feuer(n):
             uv=n('SeparateXYZ',{0:n('TexCoord',aus='UV')},aus=None); u,v=uv.outputs[0],uv.outputs[1]; tx=n('TexImage',aus=None,interpolation='Cubic',extension='CLIP'); tx.image=s.img; rgb=n('SeparateColor',{0:tx.outputs[0]},aus=None); oi=n('ObjectInfo',aus=None); oc=n('SeparateColor',{0:oi.outputs['Color']},aus=None); k=oc.outputs[1]
             T=n.mix(n.m('GREATER_THAN',k,.66),n.mix(n.m('GREATER_THAN',k,.33),rgb.outputs[0],rgb.outputs[1]),rgb.outputs[2]); T=n('RGBToBW',{0:T}); T=n.m('MULTIPLY',T,n('MapRange',{0:v,1:.62,2:.98,3:1.,4:0.},interpolation_type='SMOOTHSTEP')); T=n.m('MULTIPLY',T,n('MapRange',{0:v,1:.0,2:.05,3:.0,4:1.}))
-            c=n.rampe(T,[(.05,(.05,.004,.0)),(.22,(.55,.05,.003)),(.45,(1.,.22,.012)),(.72,(1.,.50,.07)),(1.,(1.,.80,.34))]); a=n('MapRange',{0:T,1:.03,2:.42,3:0.,4:.96},interpolation_type='SMOOTHSTEP'); st=n.m('MULTIPLY',oc.outputs[0],n.m('MULTIPLY_ADD',T,7.,1.4))
+            c=n.rampe(T,[(.05,(.10,.006,.0)),(.25,(.60,.045,.002)),(.50,(1.,.17,.008)),(.78,(1.,.40,.035)),(1.,(1.,.66,.16))]); a=n('MapRange',{0:T,1:.04,2:.55,3:0.,4:.94},interpolation_type='SMOOTHSTEP'); st=n.m('MULTIPLY',oc.outputs[0],n.m('MULTIPLY_ADD',T,1.5,.35))
             return n('MixShader',{0:n.m('MULTIPLY',a,oi.outputs['Alpha']),1:n('BsdfTransparent'),2:n('Emission',{'Color':c,'Strength':st})})
         def rauch(n):
             uv=n('TexCoord',aus='UV'); oi=n('ObjectInfo',aus=None); q=n('SeparateXYZ',{0:uv},aus=None); x=n.m('SUBTRACT',q.outputs[0],.5); y=n.m('SUBTRACT',q.outputs[1],.5); r=n.m('SQRT',n.m('ADD',n.m('MULTIPLY',x,x),n.m('MULTIPLY',y,y)))
-            z=n.wert('zeit',0.); vec=n('CombineXYZ',{0:n.m('MULTIPLY_ADD',oi.outputs['Random'],37.,n.m('MULTIPLY',x,2.2)),1:n.m('SUBTRACT',n.m('MULTIPLY',y,2.2),n.m('MULTIPLY',z,.75))}); no=n('TexNoise',{'Vector':vec,'W':n.m('MULTIPLY',z,.35),'Scale':1.35,'Detail':3.5,'Roughness':.55,'Distortion':.7},noise_dimensions='4D')
-            m=n('MapRange',{0:r,1:.5,2:.08,3:0.,4:1.},interpolation_type='SMOOTHSTEP'); d=n('MapRange',{0:no,1:.34,2:.70,3:0.,4:1.},interpolation_type='SMOOTHSTEP'); h=n.m('MULTIPLY_ADD',no,1.7,.15)
+            z=n.wert('zeit',0.); v2=lambda s_,a_,vx,vy:n('CombineXYZ',{0:n.m('MULTIPLY_ADD',x,s_,n.m('MULTIPLY_ADD',oi.outputs['Random'],a_,n.m('MULTIPLY',z,vx))),1:n.m('MULTIPLY_ADD',y,s_,n.m('MULTIPLY_ADD',z,vy,n.m('MULTIPLY',oi.outputs['Random'],a_*1.7)))})
+            def tx(v): k=n('TexImage',{0:v},aus=None,interpolation='Linear'); k.image=s.wolke; return n('RGBToBW',{0:k.outputs[0]})
+            no=n.m('MULTIPLY_ADD',tx(v2(.42,7.3,.02,-.16)),.62,n.m('MULTIPLY',tx(v2(.95,3.1,-.05,-.34)),.38))
+            m=n('MapRange',{0:r,1:.5,2:.08,3:0.,4:1.},interpolation_type='SMOOTHSTEP'); d=n('MapRange',{0:no,1:.32,2:.72,3:0.,4:1.},interpolation_type='SMOOTHSTEP'); h=n.m('MULTIPLY_ADD',no,1.7,.15)
             return n('MixShader',{0:n.m('MULTIPLY',n.m('MULTIPLY',m,d),oi.outputs['Alpha']),1:n('BsdfTransparent'),2:n('Emission',{'Color':oi.outputs['Color'],'Strength':h})})
         def strahl(n):
             uv=n('TexCoord',aus='UV'); oi=n('ObjectInfo',aus=None); q=n('SeparateXYZ',{0:uv},aus=None); x=n.m('SUBTRACT',q.outputs[0],.5); y=n.m('SUBTRACT',q.outputs[1],.5); r=n.m('SQRT',n.m('ADD',n.m('MULTIPLY',x,x),n.m('MULTIPLY',y,y))); w=n.m('ARCTAN2',y,x); z=n.wert('zeit',0.)
@@ -67,7 +71,7 @@ class Welt:
         s.zeitk=[s.m[k].node_tree.nodes['zeit'] for k in('rauch','strahl')]
     def kulisse(s):
         m=s.m; r=np.random.default_rng(21); q=quader; a,i=s.aussen,s.innen
-        a.append(q('strasse',(100,0,-.5),(200,300,1),m['asphalt'])); a.append(q('bord',(16,0,-.12),(.8,300,.5),m['beton']))
+        a.append(q('strasse',(100,0,-.5),(200,300,1),m['asphalt'])); a.append(q('bord',(62,0,-.12),(.8,300,.5),m['beton']))
         for y in(-1,1): a.append(q('fassade',(-1,y*24,16),(2,30,32),m['ziegelY'])); a.append(q('pfeiler',(.4,y*9.7,9.4),(1.4,1.4,18.8),m['ziegelY']))
         a.append(q('sturz',(-1,0,27),(2,18.2,18-8),m['ziegelY'])); a.append(q('traeger',(.35,0,20),(1.5,21.5,2.),m['blech'])); a.append(q('sims',(.2,0,32.5),(3.4,80,1.2),m['dunkel']))
         for y,h,b in((-52,58,26),(-80,44,28),(50,70,22),(78,52,30)):
@@ -123,18 +127,18 @@ class Welt:
         c=s.cam.data; c.lens=mm; c.dof.use_dof=blende>0; c.dof.focus_distance=np.linalg.norm(A(scharf if scharf is not None else z)-p); c.dof.aperture_fstop=max(blende,.001); bpy.context.view_layer.update()
     # Funken: geschlossene Formeln, kein Zustand
     def glut(s,n,lo,hi,auf=9.,leben=1.6,seed=1,g=.045,hell=14.,wind=(0,0)):
-        r=np.random.default_rng(seed); lo,hi=A(lo,float),A(hi,float); p0=lo+(hi-lo)*r.random((n,3)); ph=r.random(n); lb=leben*r.uniform(.6,1.4,n); sp=auf*r.uniform(.5,1.4,n); w=r.uniform(3,8,(n,2)); a=r.uniform(.15,.8,(n,2)); gr=g*r.lognormal(0,.45,n)
+        r=np.random.default_rng(seed); lo,hi=A(lo,float),A(hi,float); p0=lo+(hi-lo)*r.random((n,3)); ph=r.random(n); lb=leben*r.uniform(.6,1.4,n); sp=auf*r.uniform(.5,1.4,n); w=r.uniform(3,8,(n,2)); a=r.uniform(.15,.8,(n,2)); gr=g*.62*r.lognormal(0,.45,n)
         def ort(t): k=((t/lb+ph)%1)*lb; return p0+np.stack([a[:,0]*np.sin(w[:,0]*t+ph*9)+wind[0]*k,a[:,1]*np.sin(w[:,1]*t+ph*17)+wind[1]*k,sp*k],-1),k/lb
         p,k=ort(s.t); v=np.stack([a[:,0]*w[:,0]*np.cos(w[:,0]*s.t+ph*9)+wind[0],a[:,1]*w[:,1]*np.cos(w[:,1]*s.t+ph*17)+wind[1],sp],-1); f=np.sin(np.pi*k)**.6*(.6+.4*np.sin(s.t*31+ph*50)); s.fl.append((p,v,gr,f*hell))
     def stoss(s,t0,p,n=120,kraft=16.,seed=5,g=.05,hell=20.,richt=(0,0,.7),leben=.9):
         k=s.t-t0
         if k<0 or k>leben*1.3: return
-        r=np.random.default_rng(seed); d=N(r.normal(0,1,(n,3)))+A(richt); d[:,2]=np.abs(d[:,2])*.9; v0=d*kraft*r.uniform(.25,1.1,(n,1)); lb=leben*r.uniform(.5,1.2,n); dr=2.6; q=(1-np.exp(-dr*k))/dr; x=A(p)+r.normal(0,.4,(n,3))+v0*q; x[:,2]=np.abs(x[:,2]-13*k*k*.5); v=v0*np.exp(-dr*k); v[:,2]-=13*k; s.fl.append((x,v,g*r.lognormal(0,.4,n),np.clip(1-k/lb,0,1)**.7*hell))
+        r=np.random.default_rng(seed); d=N(r.normal(0,1,(n,3)))+A(richt); d[:,2]=np.abs(d[:,2])*.9; v0=d*kraft*r.uniform(.25,1.1,(n,1)); lb=leben*r.uniform(.5,1.2,n); dr=2.6; q=(1-np.exp(-dr*k))/dr; x=A(p)+r.normal(0,.4,(n,3))+v0*q; x[:,2]=np.abs(x[:,2]-13*k*k*.5); v=v0*np.exp(-dr*k); v[:,2]-=13*k; s.fl.append((x,v,g*.7*r.lognormal(0,.4,n),np.clip(1-k/lb,0,1)**.7*hell))
     def ring(s,t0,p,weit=18.,seed=9,n=90,leben=.5):
         """Druckring am Boden: Funken laufen als Kreis nach aussen"""
         k=s.t-t0
         if k<0 or k>leben: return
-        r=np.random.default_rng(seed); a=np.linspace(0,2*np.pi,n,endpoint=False)+r.uniform(0,.05,n); d=np.stack([np.cos(a),np.sin(a),0*a],-1); q=weit*(1-np.exp(-5*k))/5; s.fl.append((A(p)+d*q*r.uniform(.94,1.05,(n,1))+A([0,0,1])*r.uniform(0,.35,(n,1)),d*weit*np.exp(-5*k)+1e-3,np.full(n,.05),np.full(n,20*(1-k/leben))))
+        r=np.random.default_rng(seed); a=np.linspace(0,2*np.pi,n,endpoint=False)+r.uniform(0,.05,n); d=np.stack([np.cos(a),np.sin(a),0*a],-1); q=weit*(1-np.exp(-5*k))/5; s.fl.append((A(p)+d*q*r.uniform(.94,1.05,(n,1))+A([0,0,1])*r.uniform(0,.35,(n,1)),d*weit*np.exp(-5*k)+1e-3,np.full(n,.035),np.full(n,20*(1-k/leben))))
     def glueh(s,an):
         """Welt-Umschlag: vor dem Drop kalte Nacht, danach gluehender Himmel"""
         e=s.hrampe.elements; F=[(.16,.050,.016),(.11,.032,.012),(.035,.010,.006)] if an else [(.030,.060,.13),(.018,.042,.11),(.004,.010,.034)]

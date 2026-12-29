@@ -11,9 +11,9 @@ def sim(ziel,W=144,H=256,N=240,blende=36,seed=4,vor=70):
         q=sum(np.clip(.55+.75*np.sin(n*fr[i]+ph[i]),0,1.2)*np.exp(-((X[0]-po[i]-5*np.sin(n*fr[i]*.6+i))/br[i])**2) for i in range(14)); q*=np.clip(np.minimum(X[0]-6,W-7-X[0])/14,0,1)
         T=np.maximum(T,np.clip(q[None],0,1.15)*np.exp(-((Y-4)/5)**2)); S=np.maximum(S,T)
         for _ in range(3):
-            dt=1.; bx,by=X-dt*u,Y-dt*(v+2.4*np.clip(Y/14,.25,1)); u,v,T,S=ad(u,bx,by),ad(v,bx,by),ad(T,bx,by,'constant'),ad(S,bx,by,'constant')
-            v+=.085*T*dt; w=np.gradient(v,axis=1)-np.gradient(u,axis=0); gy,gx=np.gradient(gaussian_filter(np.abs(w),1)); m=np.hypot(gx,gy)+1e-5; e=.10; u+=e*(gy/m)*w; v-=e*(gx/m)*w
-            u+=(.065*np.sin(Y*.045-n*.55+X*.03)+.065*np.sin(Y*.10-n*1.0-X*.06+2)+.05*np.sin(X*.16+n*.5+Y*.05))*T; u*=.985; v*=.965; v[:2]=np.maximum(v[:2],0)
+            dt=1.; bx,by=X-dt*u,Y-dt*(v+3.0*np.clip(Y/14,.25,1)); u,v,T,S=ad(u,bx,by),ad(v,bx,by),ad(T,bx,by,'constant'),ad(S,bx,by,'constant')
+            v+=.085*T*dt; w=np.gradient(v,axis=1)-np.gradient(u,axis=0); gy,gx=np.gradient(gaussian_filter(np.abs(w),1)); m=np.hypot(gx,gy)+1e-5; e=.13; u+=e*(gy/m)*w; v-=e*(gx/m)*w
+            u+=(.032*np.sin(Y*.045-n*.55+X*.03)+.032*np.sin(Y*.10-n*1.0-X*.06+2)+.03*np.sin(X*.16+n*.5+Y*.05))*T; u*=.985; v*=.965; v[:2]=np.maximum(v[:2],0)
             d=np.zeros_like(u); d[:,1:-1]=(u[:,2:]-u[:,:-2])/2; d[1:-1]+=(v[2:]-v[:-2])/2; p=idctn(dctn(d,type=2)/lam,type=2); gy,gx=np.gradient(p); u-=gx; v-=gy
             T=T*(1-.013*(1.35-T))-.0048; T=np.clip(T,0,2); S*=.994
         if n>=vor: aus.append((T.copy(),S.copy()))
