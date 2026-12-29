@@ -37,3 +37,9 @@ Der Nutzer will hier alle Fehler und Lösungen gesammelt haben (29.12.2026).
 | Einschätzung | „Die Lücke auf Deutsch sieht echt aus“ war zu stark | nur in zwei Suchen nichts gefunden, Nachfrage unbekannt |
 
 Noch offen an der Lichtfigur: Die Flecken der Katze überstrahlen teils ins Weiß, sie ist dort kaum als Glückskatze zu erkennen.
+
+## Rückmeldung des Nutzers (29.12.2026, gilt für dieses Experiment)
+- Lichtfigur: „es is gut geworden“.
+- Die Stile sollen sich „wirklich austoben“: auf den Beat, Aufflackern, Licht, nicht nur andere Zeichnung. An die vier laufenden Stile weitergegeben; Grenze: höchstens drei helle Blitze je Sekunde (Fotosensibilität).
+- **Geschichte:** „sieht im ersten clip ganz schön langweilig aus, eine katze die ihre jungen rettet?“, eventuell machen es die anderen Stile spannender. Offen, bis er alle fünf gesehen hat.
+- Vermutung, warum: Der Ausgang ist ab Bild 1 zu ahnen, jede Runde sieht gleich aus, und die Gefahr wächst nicht. Gegenentwurf aus `daten/trend_2026-12-29.json`: Taylor 1935, klettert im Flug sechsmal auf die Strebe hinaus.
