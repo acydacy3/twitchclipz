@@ -1,5 +1,5 @@
 # Stiltest Scarlett: fünf Stile, gleiche Handlung, gleicher Sound
-**Nur eine Idee zum Austüfteln (Nutzer, 29.12.2026), keine Reihe, keine Regel.** 15,42 s, 1080×1920, 24 B/s, ohne Stimme. Zeiten nur aus `szenen/zeiten.js`. Der Sound liegt absichtlich nicht im Repo (öffentlich).
+**Nur eine Idee zum Austüfteln (Nutzer, 29.12.2026), keine Reihe, keine Regel.** 15,42 s, 1080×1920, 24 B/s, ohne Stimme. Zeiten nur aus `szenen/zeiten.js`. Der Sound liegt absichtlich nicht im Repo (öffentlich). Fundort und Bauweg: `../reels_ohne_stimme/REZEPT.md`.
 
 | Zeit | Bild | Zweck |
 |---|---|---|

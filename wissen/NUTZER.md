@@ -19,6 +19,7 @@ Kein Agent, sondern Arbeitsweise des Orchestrators in **jedem** Chat. Hier steht
 | „schließe es endlich ab“ | fertig einplanen und danach nicht mehr anfassen, auch nicht für kleine Verbesserungen | B |
 | „Übergabe vorbereiten“ | der echte Stand sauber durchs N+1-Konstrukt, ohne Auftrag oder Thema für den nächsten Container | B |
 | nennt Beispiele („krieger, generäle, könige“) | die Richtung, keine Liste zum Abarbeiten: selbst breit suchen und wählen, nicht extrem wörtlich nehmen | B |
+| „als gimmick für mich“ | klein und schön, einmal bauen, fertig. Keine Zusatzwege, nichts zum Einrichten oder Pflegen für ihn („du überkochst das ganze“) | B |
 | kurzes „ja“ mit Zusatz | Freigabe nur für den gezeigten Entwurf, der Zusatz ändert ihn. Veröffentlichen, Löschen und Kosten brauchen ein eigenes Ja | V |
 
 **Was die Zusammenarbeit bremst:** Bekanntes neu erklären müssen (B) · eine Grenze enger auslegen, als er sie gesetzt hat, ohne in der Reihe nachzusehen (B) · eine Lösung zeigen, ohne zu sagen, wie sie über Chats hinweg weiterlernt (V).
@@ -36,3 +37,4 @@ Kein Agent, sondern Arbeitsweise des Orchestrators in **jedem** Chat. Hier steht
 | 27.12.2026 abends | 1 (Stimme aus Koepcke ohne die damalige Einstellung gesprochen, er musste zweimal nachhaken) | Übersetzung „schließe es endlich ab“ |
 | 28.12.2026 | 3 (Stimmen 3 und 4 galten im Ablauf noch nicht als fest; Übergabe als Auftrag für den nächsten Container verstanden; Langvideo als einen der drei täglichen Shorts gezählt) | Übersetzung „Übergabe vorbereiten“ |
 | 29.12.2026 | 4 (seine Standard-Tags nicht gekannt, entfernt und ersetzt; „Tests ausdünnen“ zu fachlich erklärt; Beispiele zu wörtlich genommen; Gore-Grenze zu eng ausgelegt) | keine |
+| 30.12.2026 | 2 (Einstieg der Tusche vorschnell als schlecht beurteilt, obwohl dasselbe Video auf YouTube gut lief; Übersicht überkocht) | Übersetzung „als gimmick“ |
