@@ -27,3 +27,15 @@ Quellen: [ZDF](https://www.zdfheute.de/politik/deutschland/ddr-flucht-berliner-m
 4. Zu viel Schrift im Einstieg → Ortszeile erst ab 3,21 s, Zeile 2 schon auf Schlag 1, genau dann überqueren sie die Mauer von warm nach kalt. WEST/OST nur als Grafik.
 5. Zeile 2 verriet den Schuss → erst mit dem Schuss (11,15 s).
 **Für die lange Fassung:** nach 18,6 s Sterntrick → Landung → Stille „14 JAHRE NICHT GESEHEN.“ (gilt für den ersten Bruder) → Schlag 58 Abheben → Reichstag. Sterne: „sie hofften, dass niemand schießt“, nicht „die Sterne retteten sie“. Vermutlich wird es wegen des Wiedersehens weitergeschickt, ohne Aufforderung.
+
+## Manga: Fehler und Lösungen (Clip fertig, 30.12.)
+| Fehler | Lösung |
+|---|---|
+| Letzte Einstellung: beide ballten die Fäuste ins Leere (Agent hatte es nicht gemeldet) | Schultergurte, jede Faust zieht einen fest (`gurte` in `szenen.js`) |
+| Oberarme wie Röhren | Ärmel mit Beulen, Falten, Bündchen |
+| Raster zu fein, flimmert am Handy | 24–30 px, feststehend; schmale Schatten einfarbig |
+| Seil lief hinter dem Kopf entlang | steiler, endet hinter der Hand |
+| Pfeil zielte auf den Wachturm | Turm versetzt |
+| Lautwort lag über den Händen | „WRUMM“ gestrichen |
+
+**Noch schwach, für die lange Fassung merken:** Helme sitzen fast sofort (16,0–16,6 s) · Einsatz startet klein, voll ab 13,5 s · unteres Drittel bei Fluss und Dach leer · Pfeil kommt nicht sichtbar drüben an · 4,5–4,8 s Flügelschatten über dem Gesicht.
