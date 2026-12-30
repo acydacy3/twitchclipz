@@ -1,0 +1,21 @@
+# Stiltest „Die drei Brüder“ (30.12.2026)
+Auftrag des Nutzers: „zeig mir das mit den brüdern in 2 test stilen, eventuell machen wir daraus ein virales und eine reihe“. Zwei Stile, **PS2** und **Manga**, je 18,6 s, stumm mit Musik. Der Test ist zugleich der Anfang der langen Fassung (bis kurz nach dem ersten Musikeinsatz), damit nichts doppelt gebaut wird. Clips nur an den Nutzer, nie ins Repo. Zeiten und Texte nur in `szenen/zeiten.js`.
+**Lehre aus dem letzten Test:** Er konnte der Geschichte nicht folgen („es passieren einfach dinge“). Deshalb 6 Einstellungen zu rund 3 s statt 16 kurzer, jede mit einem Satz.
+
+## Belegte Einzelheiten (nur diese zeigen)
+Quellen: [ZDF](https://www.zdfheute.de/politik/deutschland/ddr-flucht-berliner-mauer-bethke-brueder-100.html), [Reader's Digest](https://www.readersdigest.ca/?p=24439) (30.12. gelesen).
+- **26.05.1989, gegen 4 Uhr, noch dunkel bis Dämmerung:** zwei winzige Ultraleichtflugzeuge, wie Liegestühle an Rohren und Stoffflügeln, zwei Sitze nebeneinander, kleine Räder, rund 10 m Spannweite, Tarnfarben, große rote Sowjetsterne auf den Flügeln, Piloten in Armeemänteln, rote Sterne auf den Helmen, Funkgerät. Sie folgen dem hell beleuchteten Todesstreifen. Der dritte Bruder wartet im Gebüsch im Treptower Park. Ingo landet, Holger kreist. Er springt hinein, bekommt einen Helm, die Maschine kommt knapp über die Bäume (nur Reader's Digest). Landung vor dem Reichstag, danach ein Bier.
+- **Mai 1975, Elbe:** zu zweit mit einem Freund, Zaun durchtrennt, bäuchlings zum Ufer, dann nachts auf Luftmatratzen hinüber (ZDF: eine, 200 m, 30 min; RD: Matratzen, 150 m). Boote der Grenzer mit Scheinwerfern bemerken sie nicht.
+- **März 1983, Berlin-Treptow:** mit einem Freund auf einem Dachboden. Pfeil an Angelsehne über die Mauer, erst der dritte trifft. Ingo steht drüben, zieht das Stahlseil hinüber und spannt es mit dem Auto (RD). Rolle mit zwei Griffen, hoch über die Grenze zum Haus gegenüber; kurz vorher bleibt er stehen und hangelt den Rest.
+- **Widersprüche, weglassen:** Holgers Alter, Folgen für die Eltern, Flugdauer, Flughöhe.
+- **Lebende Personen:** keine Nachnamen, keine Porträtähnlichkeit, kein Originalfilm nachgebaut.
+
+## Einstellungen
+| Zeit | Bild | Zweck |
+|---|---|---|
+| 0–3,21 | Zwei winzige Leichtflugzeuge knapp über dem hell beleuchteten Todesstreifen, von schräg vorn, fliegen auf uns zu; roter Stern wird groß. Bewegung ab Bild 1. Wegweiser im Bild: hinter ihnen WEST (warm), vor ihnen OST (kalt) | Umkehr: Wer fliegt freiwillig hinein? |
+| 3,21–6,27 | Gebüsch im dunklen Park, der dritte Bruder hockt mit Funkgerät, blickt hoch; Schatten eines Flügels gleitet über ihn, Augen werden groß | Warum sie es tun |
+| 6,27–9,32 | Jahr 1975. Schwarzer Fluss, zwei Männer flach auf der Luftmatratze; der Lichtkegel eines Bootes wandert auf sie zu und streift haarscharf vorbei (auf Schlag 13, 8,10 s) | Gefahr 1 |
+| 9,32–12,98 | Jahr 1983. Dachluke, er spannt den Bogen (bis 11,15 s halten), Schuss genau auf 11,15 s; Kamera folgt dem Pfeil mit Faden über Mauer und Todesstreifen | Gefahr 2, Anlauf zum Einsatz |
+| **12,98**–16,03 | **EINSATZ:** Er stürzt sich an der Rolle hinaus, rast am Stahlseil hoch über dem Todesstreifen auf uns zu, beide Hände greifen wirklich um die Griffe | großer Moment |
+| 16,03–18,6 | Zwei Brüder nebeneinander im warmen Licht, blicken zur Mauer; dahinter, kalt und grau, der dritte allein. Drei kleine Bruder-Zeichen, zwei leuchten auf, eines bleibt grau | offene Frage |
