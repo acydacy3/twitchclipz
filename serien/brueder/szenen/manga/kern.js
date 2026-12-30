@@ -2,7 +2,7 @@
 const{sin,cos,max,min,abs,floor,ceil,pow,hypot,atan2,exp,sqrt,sign}=Math;
 const cv=document.getElementById('c'),X=cv.getContext('2d'),W=1080,HO=1920,PI=Math.PI;
 const SW='#0b0a0d',WS='#f8f6f0',RT='#e20f1b',GR='#a9a8a6';
-let N=0; // 0 = Tag (Schwarz auf Weiss), 1 = Nacht (umgekehrt), 2 = Schlagbild
+const mit=Object.assign;let N=0; // 0 = Tag (Schwarz auf Weiss), 1 = Nacht (umgekehrt), 2 = Schlagbild
 const hin=()=>N?SW:WS,lin=()=>N?WS:SW,PAT={};
 const ton=(d,col,n=24)=>{const k=col+d+n;if(PAT[k])return PAT[k];const q=document.createElement('canvas');q.width=q.height=n;const c=q.getContext('2d');c.fillStyle=col;for(const[x,y]of[[0,0],[n,0],[0,n],[n,n],[n/2,n/2]]){c.beginPath();c.arc(x,y,d*n/2,0,7);c.fill()}return PAT[k]=X.createPattern(q,'repeat')};
 const bez=(q,p,zu)=>{const n=p.length,g=i=>zu?p[(i+n)%n]:p[clamp(i,0,n-1)];q.moveTo(p[0][0],p[0][1]);for(let i=0;i<(zu?n:n-1);i++){const a=g(i-1),b=g(i),c=g(i+1),d=g(i+2);q.bezierCurveTo(b[0]+(c[0]-a[0])/6,b[1]+(c[1]-a[1])/6,c[0]-(d[0]-b[0])/6,c[1]-(d[1]-b[1])/6,c[0],c[1])}if(zu)q.closePath();return q};
