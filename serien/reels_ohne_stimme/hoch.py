@@ -1,6 +1,8 @@
 # hoch.py serien/<name> [--wirklich]: Einzelvideo OHNE Stimme (upload.py verlangt eine Stimme). Pruefung und Tags wie upload.py
 import json,os,subprocess,sys
-R=os.path.abspath(os.path.dirname(os.path.abspath(__file__))+'/../..'); os.chdir(R); sys.path.insert(0,R+'/studio')
+R=os.path.abspath(os.path.dirname(os.path.abspath(__file__))+'/../..')
+if os.path.realpath(os.getcwd())!=os.path.realpath(R): sys.exit('nur aus dem Hauptordner starten, sonst greift der Freigabeschutz nicht')
+sys.path.insert(0,R+'/studio')
 from upload import tags; from metrik import zugang
 s=sys.argv[1]; m=json.load(open(s+'/metadata.json')); e=m['shorts'][0]; f=os.path.normpath(s+'/'+e['file']); lp=s+'/upload_log.json'
 if os.path.exists(lp): sys.exit('schon hochgeladen')
