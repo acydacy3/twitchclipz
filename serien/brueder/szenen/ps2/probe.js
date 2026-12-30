@@ -1,0 +1,6 @@
+import{T3,v3,male,kam,Lampen,Himmel,setze,mat,add,box,cyl,bas}from'./technik.js';import{Mensch,Kopf}from'./figur.js';
+const S=new T3.Scene();Himmel(S,{mond:[.3,.5,1]});const l=Lampen(S,'#8fb0ff','#30281f',1.2);setze(S,new T3.PlaneGeometry(20,20),mat('#445'),[0,0,0],[-Math.PI/2,0,0],1,0);
+const L=['A','B','C','freund'].map((k,i)=>{const m=Mensch(k);m.position.set((i-1.5)*.75,0,0);S.add(m);return m});const P=Mensch('A',{helm:1,mantel:1,schal:1});S.add(P);P.position.set(0,1.75,-1.2);
+const bar=add(S,cyl(.017,.017,.5,8),mat('#ccc'),[0,0,0],[0,0,Math.PI/2]);
+window.render=t=>{L.forEach((m,i)=>{m.rotation.y=t>=2?Math.PI+.5:.25;m.pose({g:[{},{mund:'z',mo:.7,braue:[0,1],blick:[.6,.3]},{offen:1.25,mund:'o',mo:.7,braue:[1,-.6],blick:[0,.7]},{}][i],h:i==1?[{p:[.16,1.98,.10],s:[1,0,0],z:[0,0,1]},{p:[-.16,1.98,.10],s:[1,0,0],z:[0,0,1]}]:undefined},t)});L[1].updateMatrixWorld(true);bar.position.copy(L[1].welt([0,1.98,.10]));bar.rotation.set(0,L[1].rotation.y,Math.PI/2);P.pose({f:[[.12,.3,.5],[-.12,.3,.5]],P:[0,.5,0],C:[0,.95,0],h:[{p:[.1,.7,.35],s:[0,1,.2]},{p:[-.1,.7,.35],s:[0,1,.2]}]},t);
+if(t>=1&&t<2)kam(0,[-.38,1.75,1.5],[-.38,1.66,0],33);else if(t>=3)kam(0,[.4,1.75,1.2],[.4,1.6,0],33);else kam(0,[0,1.7,5.2],[0,1.35,0],36);l.setz({d:[.5,.8,1],s:2.2,c:'#ffe6cc',h:1.1,rr:[-.5,.5,-.4],r:2,w:3});male(S,t)};window.READY=true;
