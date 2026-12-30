@@ -132,4 +132,4 @@ if(t<ORT[1]){O.font='47px Pinsel';O.textAlign='center';O.lineWidth=12;O.strokeSt
 function szene(ctx,i,t){G=ctx;G.setTransform(1,0,0,1,0,0);G.globalAlpha=1;G.clearRect(0,0,W,H);G.save();S[i](t);G.restore();return DK}
 window.render=t=>{let k=0;while(k<CUT.length-1&&t>=CUT[k+1][0]-.004)k++;const[a,i,ty,x,y,du]=CUT[k];let u=ty<0?1:cl((t-a+.03)/(du+.03)),dB=0;u=u<1?1-pow(1-u,1.7):1;if(u<1){dB=szene(gB,CUT[k-1][1],a-.004);lade(1,cB)}const dA=szene(gA,i,t);lade(0,cA);
 const bl=i==12?.6*nach(t,11.455,16):i==7?.35*nach(t,8.1,25):i==10?.22*nach(t,9.93,16):i==11?.25*nach(t,10.54,18):0,dun=i==6?.12+.25*seg(t,7.6,8.1):0;O.setTransform(1,0,0,1,0,0);O.drawImage(malen([max(0,ty),u,x||0,y||0],[dA,dB,floor(t*8)%16,0],[.85+.45*puls(t,7),bl,dun,0]),0,0);if(i==8&&u<1){G=O;O.save();cam(540,700,1);ruck(t,[8.4],10);augen(t);O.restore()}schrift(t)};
-Promise.all([document.fonts.load('40px Pinsel'),document.fonts.load('40px Siegel','張')]).then(()=>window.READY=true);
+Promise.all([document.fonts.load('40px Klar'),document.fonts.load('40px Pinsel'),document.fonts.load('40px Siegel','張')]).then(()=>window.READY=true);
