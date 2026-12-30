@@ -40,7 +40,7 @@ Quellen: [ZDF](https://www.zdfheute.de/politik/deutschland/ddr-flucht-berliner-m
 
 **Noch schwach, für die lange Fassung merken:** Helme sitzen fast sofort (16,0–16,6 s) · Einsatz startet klein, voll ab 13,5 s · unteres Drittel bei Fluss und Dach leer · Pfeil kommt nicht sichtbar drüben an · 4,5–4,8 s Flügelschatten über dem Gesicht.
 
-## PS2: Fehler und Lösungen (Clip fertig, 30.12., noch ohne Urteil des Nutzers)
+## PS2: Fehler und Lösungen (Clip fertig, 30.12.; Nutzer: „ps2 ist auch extrem gut geworden“)
 | Fehler | Lösung |
 |---|---|
 | Faden lief über Brust zum Hals | an der Pfeilspitze befestigt, Spule seitlich |

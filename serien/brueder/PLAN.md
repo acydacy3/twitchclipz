@@ -1,5 +1,5 @@
 # Die drei Brüder: Reel und mögliche Reihe
-Idee des Nutzers (30.12.2026): „eventuell machen wir daraus ein virales und eine reihe“. Manga für das Reel fand er „extrem gut“; für die Reihe ist PS2 vorgeschlagen. Fakten und Quellen: `STILTEST.md`; Titel und Einstieg des Reels: `../reels_ohne_stimme/IDEEN.md`.
+Idee des Nutzers (30.12.2026): „eventuell machen wir daraus ein virales und eine reihe“. **Reel als Manga, Reihe als PS2:** beide Tests fand er „extrem gut“, der Aufteilung hat er bisher nicht widersprochen. Fakten und Quellen: `STILTEST.md`; Titel und Einstieg des Reels: `../reels_ohne_stimme/IDEEN.md`.
 
 **Trägt es eine Reihe?** Laut Recherche ja, sechs Folgen, sieben wären gestreckt. Noch nicht durch `contrary`.
 1. 1975: Zaun auf, auf dem Bauch durchs Minenfeld tasten, dann liegt der Fluss vor ihnen.
