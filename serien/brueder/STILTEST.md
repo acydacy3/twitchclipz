@@ -28,7 +28,7 @@ Quellen: [ZDF](https://www.zdfheute.de/politik/deutschland/ddr-flucht-berliner-m
 5. Zeile 2 verriet den Schuss → erst mit dem Schuss (11,15 s).
 **Für die lange Fassung:** nach 18,6 s Sterntrick → Landung → Stille „14 JAHRE NICHT GESEHEN.“ (gilt für den ersten Bruder) → Schlag 58 Abheben → Reichstag. Sterne: „sie hofften, dass niemand schießt“, nicht „die Sterne retteten sie“. Vermutlich wird es wegen des Wiedersehens weitergeschickt, ohne Aufforderung.
 
-## Manga: Fehler und Lösungen (Clip fertig, 30.12.)
+## Manga: Fehler und Lösungen (Clip fertig, 30.12.; Nutzer: „der clip ist extrem gut geworden“)
 | Fehler | Lösung |
 |---|---|
 | Letzte Einstellung: beide ballten die Fäuste ins Leere (Agent hatte es nicht gemeldet) | Schultergurte, jede Faust zieht einen fest (`gurte` in `szenen.js`) |

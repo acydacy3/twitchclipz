@@ -12,7 +12,7 @@ Seine Worte, seine Entscheidungen. **Nie erneut fragen, nie neu erklären lassen
 
 **Inhalt und Bild**
 - Immer familienfreundlich, „niemals gore“. Erlaubt: offene Cartoon-Wunde wie in Koepcke Folge 5 (Benzin). Ein roter Tropfen bei einem Strichmännchen ist kein Gore (29.12.2026). Nie im Bild: Abschneiden, Verstümmeln. Dafür eine Lösung finden.
-- Stil passend zur Geschichte. Am meisten gelobt: PS2-Stiltest, Comic mit Panels, Pixel mit Textkasten, **Manga** („extrem gut“, 29.12.2026, für künftige Tests merken). Kleine grafische Elemente in Vielfalt, keines ist Pflicht.
+- Stil passend zur Geschichte. Am meisten gelobt: PS2-Stiltest, Comic mit Panels, Pixel mit Textkasten, **Manga** („extrem gut“, 29.12. bei den Strohsoldaten und 30.12.2026 bei den Brüdern). Kleine grafische Elemente in Vielfalt, keines ist Pflicht.
 - Hände in normaler Größe; wer greift, greift wirklich.
 
 **Stimme**
@@ -21,6 +21,7 @@ Seine Worte, seine Entscheidungen. **Nie erneut fragen, nie neu erklären lassen
 **Ablauf je Reihe**
 - Erst kurze Stiltests, er wählt, dann ein finaler Testclip (Logik, Stimme, Musik, Optik), dann Produktion.
 - Anmerkungen zu Tests vermerken und in der Produktion beachten, Tests nicht neu rendern.
+- Vor **jeder** Produktion, Reel wie Reihe, die acht Punkte „Vor dem Bau“ in `serien/reels_ohne_stimme/REZEPT.md` durchgehen: „am besten merken was beachtet wurde vor produktion“ (30.12.2026, zum Manga-Clip der Brüder).
 - Mehr als 2–3 Folgen, nicht zwingend zehn, logische Mindestlänge. Dazu ein Langvideo mit 2–4 Minuten.
 - Trends, Hooks, Titel und Beschreibung laufen automatisch mit, ohne dass er es erwähnt, bei Einzelvideos genauso wie bei Reihen (29.12.2026). SEO umfasst dabei immer „alles erdenkliche“: Konkurrenz, Trend, Evergreen „etc pp“ (30.12.2026). Jeder YouTube-Upload mit SEO-Expertise bei Titel, Keywords, Beschreibung und Tags, dafür immer kostenlose Recherche (YouTube-API oder vidIQ ohne Credits).
 

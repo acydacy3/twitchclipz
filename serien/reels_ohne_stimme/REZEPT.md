@@ -10,6 +10,17 @@
 - Lob: Tusche und 3D-Schlacht „großartig“, Manga „extrem gut, merken“, Lichtfigur „gut geworden“, Schattentheater „eher für ein anderes Thema“. Schulheft: Look überzeugte nicht.
 - Kritik: „es passieren einfach dinge“ (Schnitt zu schnell für die Geschichte), „bisschen schlecht lesbar“ (Pinselschrift), Katze im ersten Test „langweilig“.
 
+## Vor dem Bau: so entstand der Clip, den er „extrem gut“ fand (Brüder, Manga, 30.12.)
+Er: „am besten merken was beachtet wurde vor produktion“. Gilt als Vorbereitung für Reels **und** Reihen; Stil, Farben und Bilder sind Sache der jeweiligen Geschichte. Sein Urteil, noch keine Zuschauerzahlen.
+1. **Geschichte mit Beleg wählen:** Gewinner und Flops der Konkurrenz ansehen. Dann nur belegte Einzelheiten auflisten, Widersprüchliches weglassen, bei Lebenden keine Nachnamen und keine Porträtähnlichkeit.
+2. **Letzte Kritik zuerst einarbeiten:** Aus „es passieren einfach dinge“ wurden 6 Einstellungen zu rund 3 s, jede mit einem Satz und einem Zweck.
+3. **Zeiten vor Bildern:** Schnitte auf den Taktschlägen, die größte Tat genau auf dem Musikeinsatz, alles in einer Datei (`zeiten.js`) für jeden Stil.
+4. **`playbook` prüft das Drehbuch vor dem ersten Bild,** und seine Punkte werden eingearbeitet. Hier fünf: Einstieg mit Widerspruch („in die falsche Richtung“) · Zeitsprung ausgesprochen · jeder Satz folgt aus dem vorigen („Dem Pfeil folgt ein Seil. Dem Seil folgt er.“) · Text verrät die Tat nicht vorher · Schluss öffnet die nächste Frage und führt zum Anfang zurück.
+5. **Wer ist wer, ohne Erklärung:** je Person ein festes Merkmal ab Bild 1, Nebenfiguren nur als Schatten, dazu ein Zeichen, das den Fortschritt zeigt (drei Gesichter, zwei leuchten).
+6. **Eine Akzentfarbe** nur für das Wichtigste (hier Rot für Stern, Seil, Schlüsselzeile).
+7. **Liste alter Bildfehler vor dem Rendern** an den Bau-Agenten (`qualitaet.md` Punkt 5).
+8. **Selbst in voller Größe nachsehen, zuerst die Hände:** Die leeren Fäuste am Schluss hatte der Agent nicht gemeldet.
+
 ## Aufbau, mit dem wir weiterarbeiten (Wirkung nur vermutet)
 1. **Eine Figur, die etwas tun muss,** und eine offene Frage bis zum Schluss. Jede Szene ist die Folge der vorigen, ein Satz je Szene, etwa 3 bis 4 s, 15 Szenen.
 2. **Bild 1 zeigt schon die Gefahr,** in Bewegung, Text ab Sekunde 0 lesbar (bei Tusche erst in der neuen Fassung).
