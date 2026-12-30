@@ -25,7 +25,7 @@ Kein fremdes Nachrichten- oder Pressematerial, keine Gewaltdarstellung (Andeutun
 TikTok lädt der Nutzer selbst hoch: im August brachten automatisch geplante Videos etwa 1 Aufruf, von Hand hochgeladene Tausende. Einen direkten TikTok-Zugang gibt es nicht. Wir liefern Datei und Text.
 
 ## Rhythmus (Vorgabe des Nutzers, 25.12.2026)
-Täglich drei Shorts, bündig, Standard 12:30, 16:30 und 20:00 Uhr (eigene Zeiten im August und September). Andere Zeiten nur als Test, siehe E8. Langvideo zusätzlich um 14:30 (28.12.2026: 102 deutsche Langvideos der Nische, 14–16 Uhr Median 98.600 bei 12 Videos, 18–20 Uhr 30.700 bei 35; vermutet, kein Beleg). Instagram: vier Reels am Tag ab 26.12.2026.
+Takt nach `VORGABEN.md`: drei aus Reihen, Standard 12:30, 16:30 und 20:00 Uhr (eigene Zeiten im August und September). Andere Zeiten nur als Test, siehe E8. Langvideo zusätzlich um 14:30 (28.12.2026: 102 deutsche Langvideos der Nische, 14–16 Uhr Median 98.600 bei 12 Videos, 18–20 Uhr 30.700 bei 35; vermutet, kein Beleg).
 
 ## Reichweite und Abos (gemessen 28.12.2026)
 - Seit August 93.816 Aufrufe, 97 neue und 19 verlorene Abos, 21 Kommentare, 89-mal geteilt. Ein Abo je 1.163 Aufrufe, Median von 90 deutschen Kanälen ähnlicher Themen 710. Kein Kanalbanner (70 von 90 haben eins), Abo-Aufruf seit 29.12. in den Beschreibungen.
