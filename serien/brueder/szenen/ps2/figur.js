@@ -32,10 +32,10 @@ const strick=(c,s)=>stoff(c,s,(x,n)=>{x.fillStyle='rgba(0,0,0,.22)';for(let i=0;
 // Fliegerhelm: Olivschale, roter Stern, Ohrenklappen, Kinnriemen
 export function Helm(g){
   const hm=mat(stoff('#5d6a44',4),1),q=add(g,new T3.SphereGeometry(.110,22,12,0,TAU,0,PI*.56),hm,[0,.026,-.008],[-.16,0,0],[.95,1.10,1.10]);q.castShadow=true;add(g,new T3.TorusGeometry(.103,.007,6,24),mat('#3c4630'),[0,.010,-.012],[PI/2-.16,0,0],[.98,1.12,1]);for(const s of[-1,1]){add(g,new T3.SphereGeometry(.034,10,8),mat('#4b3a28'),[s*.083,-.012,-.004],[0,0,0],[.45,1.25,1]);add(g,box(.008,.085,.02),mat('#3a2c1e'),[s*.070,-.068,.030],[-.3,0,s*.36])}add(g,box(.085,.010,.022),mat('#3a2c1e'),[0,-.112,.062]);
-  const st=stern(.031);add(g,st,bas(hdr('#ff2a1c',1.25)),[0,.080,.098],[-.40,0,0])
+  const st=stern(.040);add(g,st,bas(hdr('#ff2a1c',1.25)),[0,.080,.098],[-.40,0,0])
  return g}
 export function Kopf(typ,o={}){const T={...TYP[typ],...o},g=new T3.Group(),SK=mat(T.haut,.7),b=haut(T),c=document.createElement('canvas');c.width=c.height=N_;const cx=c.getContext('2d'),ft=new T3.CanvasTexture(c);ft.colorSpace=T3.SRGBColorSpace;g.haut=SK;
- const k=new T3.Mesh(kopfG(T),mat(ft,.7));k.castShadow=k.receiveShadow=true;g.add(k);let alt='';g.gesicht=m=>{const s=JSON.stringify(m);if(s==alt)return;alt=s;malGesicht(cx,b,T,m);ft.needsUpdate=true};g.gesicht({});
+ const k=new T3.Mesh(kopfG(T),mat(ft,.7,T.kapuze?{color:'#2c3244'}:{}));k.castShadow=k.receiveShadow=true;g.add(k);let alt='';g.gesicht=m=>{const s=JSON.stringify(m);if(s==alt)return;alt=s;malGesicht(cx,b,T,m);ft.needsUpdate=true};g.gesicht({});
  for(const s of[-1,1]){const e=add(g,new T3.SphereGeometry(.022,8,7),SK,[s*.082,.000,-.006],[0,s*.35,s*.12],[.42,1.35,.9]);e.castShadow=true}
  const HM=mat(stoff(T.haar,7,(x,n)=>{for(let i=0;i<60;i++){x.fillStyle=i%2?'rgba(0,0,0,.25)':'rgba(255,240,200,.18)';x.fillRect(hash(i)*n,0,2,n)}}),.9);g.weg=[];
  const kf_=g,HU=g.hut=new T3.Group(),HE=g.helm=new T3.Group();kf_.add(HU,HE);HE.visible=!!T.helm;HU.visible=!T.helm;if(T.helm||T.wechsel){Helm(HE);for(let i=0;i<7;i++){const a=(i-3)*.33;add(HE,new T3.ConeGeometry(.016,.040,5),HM,[sin(a)*.082,.052-.006*abs(i-3),cos(a)*.094-.006],[PI-.25,0,vn(i*2.7)*.6])}}

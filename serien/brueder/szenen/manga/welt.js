@@ -3,7 +3,7 @@ const quad=(x0,y0,x1,y1,z)=>[[x0,y0,z],[x1,y0,z],[x1,y1,z],[x0,y1,z]],bodenF=(x0
 // Quader: nur die der Kamera zugewandten Seiten
 const quader=(x0,x1,y0,y1,z0,z1,vf,sf,of,w=5,l)=>{const O=K.o,L=l||lin();if(O[1]>y1)fr(bodenF(x0,z0,x1,z1,y1),of||vf,w,L,hin());if(O[0]<x0)fr([[x0,y0,z0],[x0,y0,z1],[x0,y1,z1],[x0,y1,z0]],sf,w,L,hin());if(O[0]>x1)fr([[x1,y0,z0],[x1,y0,z1],[x1,y1,z1],[x1,y1,z0]],sf,w,L,hin());if(O[2]<z0)fr(quad(x0,y0,x1,y1,z0),vf,w,L,hin());if(O[2]>z1)fr(quad(x0,y0,x1,y1,z1),vf,w,L,hin())};
 const haus=(x0,x1,h,z0,z1,sd,o={})=>{quader(x0,x1,0,h,z0,z1,o.f||SW,o.s||SW,SW,4,o.l||(N?GR:WS));const zz=K.o[2]<z0?z0-.02:z1+.02;for(let y=1.6;y<h-1.6;y+=3)for(let x=x0+1;x<x1-1.4;x+=2.4){const q=hash(x*3.1+y*7.7+sd);if(q<(o.an??.3))fr(quad(x,y,x+1.2,y+1.6,zz),o.fe||WS,0)}
- if(o.dach!==0){const m=(z0+z1)/2;for(const[a,b]of K.o[2]<m?[[z1,m],[z0,m]]:[[z0,m],[z1,m]])fr([[x0-.3,h,a],[x1+.3,h,a],[x1+.3,h+3,b],[x0-.3,h+3,b]],SW,4,o.l||(N?GR:WS))}};
+ if(o.dach!==0){const m=(z0+z1)/2;for(const[a,b]of K.o[2]<m?[[z1,m],[z0,m]]:[[z0,m],[z1,m]]){fr([[x0-.3,h,a],[x1+.3,h,a],[x1+.3,h+3,b],[x0-.3,h+3,b]],SW,4,o.l||(N?GR:WS));if(o.ziegel)for(let i=1;i<7;i++)lin3([x0-.3,h+3*i/7,lerp(a,b,i/7)],[x1+.3,h+3*i/7,lerp(a,b,i/7)],.05,GR)}}};
 const baum=(x,z,h,sd,c)=>{const p=pr([x,0,z]);if(p[2]<1)return;const s=p[3]*h,P=[];for(let i=0;i<13;i++){const a=i/13*TAU,r=.38+.13*hash(i*3+sd)*(i%2?1:-.4);P.push([p[0]+cos(a)*s*r*.85,p[1]-s*.62+sin(a)*s*r])}fuell(ek([[p[0]-s*.03,p[1]],[p[0]+s*.03,p[1]],[p[0]+s*.02,p[1]-s*.5],[p[0]-s*.02,p[1]-s*.5]]),c);const q=kv(P);X.strokeStyle=N?GR:WS;X.lineWidth=3;X.stroke(q);fuell(q,c)};
 const mauer=(z,h,rohr,x0=-90,x1=90)=>{if(rohr==1){fr(quad(x0,0,x1,h,z),WS,7,SW);const c=K.o[0];for(let x=floor((c-40)/1.2)*1.2;x<c+40;x+=1.2)if(x>x0&&x<x1)lin3([x,0,z],[x,h-.2,z],.05,SW);for(let i=floor((c-24)/2.6);i<(c+24)/2.6;i++){const x=i*2.6+hash(i*3)*2,y=h*.2+hash(i)*h*.5;lin3([x,y,z],[x+.5+hash(i*7),y,z],.035,SW)}fr([[x0,h-.28,z],[x1,h-.28,z],[x1,h+.14,z],[x0,h+.14,z]],WS,8,SW);lin3([x0,h-.17,z],[x1,h-.17,z],.13,SW)}else{fr(quad(x0,0,x1,h,z),GR,7,SW);const c=K.o[0];for(let x=floor((c-40)/2.4)*2.4;x<c+40;x+=2.4)lin3([x,0,z],[x,h,z],.06,SW);lin3([x0,h,z],[x1,h,z],.16,SW)}};
 const lampe=(x,z,t)=>{const h=6.2,c=N?WS:SW;const a=pr([x,h,z]);if(a[2]<.6)return;lin3([x,0,z],[x,h,z],.2,SW);lin3([x,0,z],[x,h,z],.1,N?WS:SW);lin3([x,h,z],[x+1.4,h+.35,z],.13,c);const b=pr([x+1.6,h+.3,z]),r=b[3]*.36;if(N){X.fillStyle='rgba(248,246,240,.16)';X.beginPath();X.arc(b[0],b[1],r*4,0,7);X.fill()}X.lineWidth=max(2,r*.3);X.strokeStyle=SW;X.beginPath();X.ellipse(b[0],b[1],r*1.5,r*.8,0,0,7);X.stroke();X.fillStyle=WS;X.fill()};
@@ -20,7 +20,7 @@ const grenze=(t,o={})=>{const cx=K.o[0],cz=K.o[2],Q=[],zu=(z,f)=>Q.push([z,f]),d
  for(let i=-6;i<7;i++)zu(LZ,()=>lampe(i*13+(o.lx||0),LZ,t));
  if(o.turm!=null)zu(-14,()=>turm(o.turm,-14));
  if(o.zaun!==0)zu(-26,()=>{for(let x=floor((cx-30)/3)*3;x<cx+30;x+=3)lin3([x,0,-26],[x,2.1,-26],.08,SW);for(const y of[.7,1.4,2])lin3([-70,y,-26],[70,y,-26],.035,SW)});
- for(let i=0;i<8;i++)if(!o.ohneOst)zu(-40-hash(i)*3,()=>haus(-58+i*15,-58+i*15+(i==4?0:12),7+6*hash(i*5+2),-52,-40-hash(i)*3,i*7+2,{an:.1}));
+ for(let i=0;i<8;i++)if(!o.ohneOst)zu(-40-hash(i)*3,()=>haus(-58+i*15,-58+i*15+(i==4?0:12),7+6*hash(i*5+2),-52,-40-hash(i)*3,i*7+2,{an:.42,ziegel:1}));
  if(o.dazu)o.dazu(zu);
  Q.sort((a,b)=>abs(b[0]-cz)-abs(a[0]-cz));for(const[z,f]of Q)f()};
 // Himmel: Horizontglut als Punktverlauf

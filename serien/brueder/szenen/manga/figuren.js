@@ -53,7 +53,7 @@ function kopf(c,s,E,a,m={},t=0,wind=1,helm=0){
  // Augen
  for(const k of[-1,1]){if(vorn<.72&&k*E.r[2]<-.42)continue;const o=m.o??.8,z=m.z??.4,cl=o<.12,al=(x,y)=>[x*k,y+(x-.2)*-.28*z];
   const ob=[al(.07,.045),al(.13,-.016-.05*o),al(.21,-.036-.062*o),al(.29,-.025-.035*o),al(.345,.02)],un=[al(.31,.05+.014*o),al(.22,.056+.044*o),al(.13,.062+.014*o)];
-  if(!cl){const w=kv(A(ob.concat(un)));fuell(w,WS);X.save();X.clip(w);const[ix0,iy]=al(.205,.012+(m.by||0)*.04),p=q(ix0+(m.bx||0)*.05,iy),r=s*(m.iris||.062);if(m.stern){fuell(kreis(p[0],p[1],r*1.18),SW);const S=[];for(let i=0;i<10;i++){const w=i/10*TAU-PI/2,R=r*(i%2?.36:.92)*m.stern;S.push([p[0]+R*cos(w),p[1]+R*sin(w)])}fuell(ek(S),RT);fuell(kreis(p[0]-r*.62,p[1]-r*.66,r*.2),WS)}else{fuell(kreis(p[0],p[1],r),SW);if(r>4)fuell(kreis(p[0]-r*.35,p[1]-r*.4,r*.32),WS)}X.restore()}
+  if(!cl){const w=kv(A(ob.concat(un)));fuell(w,WS);X.save();X.clip(w);const[ix0,iy]=al(.205,.012+(m.by||0)*.04),p=q(ix0+(m.bx||0)*.05,iy),r=s*(m.iris||.062);if(m.stern){fuell(kreis(p[0],p[1],r*1.18),SW);const v=m.stern,L=(a,b,c,d,w)=>ink([[p[0]+a*r*v,p[1]+b*r*v],[p[0]+c*r*v,p[1]+d*r*v]],r*w*v,WS,2);L(-.95,-.1,.95,-.3,.26);L(0,-.2,0,.42,.13);L(-.45,-.14,0,.4,.07);L(.45,-.24,0,.4,.07);fuell(kreis(p[0],p[1]+r*.2*v,r*.2*v),WS);for(const o of[-.3,.3])fuell(kreis(p[0]+o*r*v,p[1]+r*.52*v,r*.12*v),WS);fuell(kreis(p[0]-r*.62,p[1]-r*.66,r*.2),WS)}else{fuell(kreis(p[0],p[1],r),SW);if(r>4)fuell(kreis(p[0]-r*.35,p[1]-r*.4,r*.32),WS)}X.restore()}
   ink(A(ob),s*(.055+.012*z),fm.l,2);ink(A(un),s*.018,fm.l);
   if(de){ink(A(ob.slice(1).map(p=>[p[0],p[1]-.045])),s*.014,fm.l);ink(A([[.12*k,.125],[.2*k,.145],[.28*k,.12]]),s*.014,fm.l)}
   const b=[[.045,-.075+.05*z],[.15,-.15+.01*z],[.27,-.2-.03*z],[.38,-.15-.09*z]].map(p=>[p[0]*k,p[1]-(m.h||0)*.08]);ink(A(b),s*F.braue,SW,2)}
@@ -92,7 +92,7 @@ function mann(o){const p=o.p,h=o.h||1,g=o.g??PI/2,a=o.a||'eins',FA=FIG[a],t=o.t|
   for(const q of C)R.push([...Array(14)].map((_,i)=>[q[0]+q[2]*.97*cos(i*.4488),q[1]+q[2]*.97*sin(i*.4488)]));
   const u=uni(sg,R);form(u,m,lw,de?C[0][2]*.5:0);if(!de){if(FA.streif)ink([C[0],C[2],C[4]],C[0][2]*.5,WS,2);return}
   X.save();X.clip(u);if(FA.streif){const o=C.map((q,i)=>{const a=C[max(0,i-1)],b=C[min(4,i+1)],l=hypot(b[0]-a[0],b[1]-a[1])||1;return[q[0]+(b[1]-a[1])/l*q[2]*.3,q[1]-(b[0]-a[0])/l*q[2]*.3]});ink(o,C[1][2]*.52,WS,2)}
-  falten(C[0],C[2],m,2,1);falten(C[2],C[4],m,2,4);const E1=C[2],a1=[C[1][0]+C[3][0]-2*E1[0],C[1][1]+C[3][1]-2*E1[1]],l1=hypot(...a1);if(l1>E1[2]*.3){const b=[a1[0]/l1,a1[1]/l1],n=[-b[1],b[0]];for(const k of[-1,0,1])ink([[E1[0]+b[0]*E1[2]*1.05,E1[1]+b[1]*E1[2]*1.05],[E1[0]+b[0]*E1[2]*.3+n[0]*k*E1[2]*.45,E1[1]+b[1]*E1[2]*.3+n[1]*k*E1[2]*.45],[E1[0]-b[0]*E1[2]*.1+n[0]*k*E1[2]*.8,E1[1]-b[1]*E1[2]*.1+n[1]*k*E1[2]*.8]],E1[2]*.1,m.l,1)}
+  falten(C[0],C[2],m,2,1);falten(C[2],C[4],m,1,4);const E1=C[2],a1=[C[1][0]+C[3][0]-2*E1[0],C[1][1]+C[3][1]-2*E1[1]],l1=hypot(...a1);if(l1>E1[2]*.3){const b=[a1[0]/l1,a1[1]/l1],n=[-b[1],b[0]];for(const k of[-.9,.9])ink([[E1[0]+b[0]*E1[2]*1.05,E1[1]+b[1]*E1[2]*1.05],[E1[0]+b[0]*E1[2]*.3+n[0]*k*E1[2]*.45,E1[1]+b[1]*E1[2]*.3+n[1]*k*E1[2]*.45],[E1[0]-b[0]*E1[2]*.1+n[0]*k*E1[2]*.8,E1[1]-b[1]*E1[2]*.1+n[1]*k*E1[2]*.8]],E1[2]*.1,m.l,1)}
   X.restore()})};
  // Beine
  if(!o.oben)for(const k of['V','H']){const[b0,kn,fu,ze,fe]=J['b'+k];glied([[ze,.024],[fe,.029],[fu,.032]],{f:N?WS:SW,l:N?SW:WS},.004);if(de)glied([[pl(ze,vr(0,-.016,0),h),.013],[pl(fe,vr(0,-.02,0),h),.013]],{f:N?SW:WS,l:SW},-.002);
@@ -116,7 +116,7 @@ function mann(o){const p=o.p,h=o.h||1,g=o.g??PI/2,a=o.a||'eins',FA=FIG[a],t=o.t|
  // Hals und Kopf
  const E={r:kd(...vr(0,0,-1)),d:kd(...vr(-sin(kr),-cos(kr),0)),f:kd(...vr(cos(kr),-sin(kr),0))};if(o.kd){const A=o.kd,cy=cos(A[0]),sy=sin(A[0]),r=E.r.map((x,i)=>x*cy-E.f[i]*sy),f=E.f.map((x,i)=>x*cy+E.r[i]*sy),cp=cos(A[1]||0),sp=sin(A[1]||0);E.r=r;E.f=f.map((x,i)=>x*cp+E.d[i]*sp);E.d=E.d.map((x,i)=>x*cp-f[i]*sp)}for(const k of['r','d','f'])E[k]=[E[k][0],-E[k][1],-E[k][2]];
  const kc=c(ko,.094);glied([[mi(Su,ha,.1),.047],[ha,.041]],a=='freund'?M.sw:mit({},M.haut,{s:0}),.05);
- zu(kc[3]-(E.f[2]>0?.05:-.02)*h,()=>{if(kc[3]<.1)return;if(kc[2]>7)kopf(kc,kc[2],E,a,o.m,t,o.wind??1,o.helm);else form(kreis(kc[0],kc[1],kc[2]*.9),a=='zwei'?M.hell:a=='drei'?M.grau:M.sw,lw)});
+ zu(kc[3]-(E.f[2]>0?(o.kopfv??.05):-.02)*h,()=>{if(kc[3]<.1)return;if(kc[2]>7)kopf(kc,kc[2],E,a,o.m,t,o.wind??1,o.helm);else form(kreis(kc[0],kc[1],kc[2]*.9),a=='zwei'?M.hell:a=='drei'?M.grau:M.sw,lw)});
  // Arme, Haende
  for(const[k,q]of[['V',1],['H',-1]]){const[s0,e,w]=J['a'+k],D=nr(pl(w,e,-1)),hd=pl(w,D,.045*h);aermel(s0,e,w,jk,-.012);
   const of=(o.offen||'').includes(k),wa=o.w&&o.w[k],G=wa?nr(vr(...wa.r)):vr(0,1,0),S2=wa&&wa.s?vr(...wa.s):vr(.35,0,-q*.9);J['g'+k]=pl(pl(w,D,.052*h),nr(S2),.024*h);
