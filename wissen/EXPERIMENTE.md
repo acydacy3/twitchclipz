@@ -13,7 +13,7 @@
 | ID | Hypothese | Messgröße und Schwelle | Status |
 |---|---|---|---|
 | E1 | Einstieg mitten in der Gefahr schlägt Einstieg mit einer Frage | *geblieben*, Median 5 gegen 5, ab +10 Punkten | geplant, noch keiner Reihe zugeordnet |
-| E2 | Eine neue Wendung bei 25–30 % Laufzeit bremst den Abfall | Haltewert bei 30 %, ab +0,10 | geplant, nach E1 |
+| E2 | Eine neue Wendung bei 25–30 % Laufzeit bremst den Abfall | Haltewert bei 30 %, ab +0,10 | Reihe Brüder: mit 1, 4, 5, ohne 2, 3, 6 |
 | E3 | Welche Bildsprache passt zum Publikum 55+? | je Stil 1 ganzes Short, *geblieben* und Aufrufe an Tag 7 | Vortest fertig (Okene 6, Koepcke 5 Stile). Geschmacksurteil |
 | E4 | „Lebend gefunden, wo niemand mehr sucht“ ist das stärkste Thema (V4 und V5 führen) | nächste zwei Themen aus dieser Richtung, Serienmedian an Tag 7 mindestens 1.400 | These aus Audit 25.12.2026 |
 | E5 | Titel mit Gattungswort („Schiffsunglück Doku“) bringen mehr Aufrufe aus der Suche. Ereignisnamen wurden seit Oktober kaum gesucht | Suchanteil 5 gegen 5 in einer Serie, ab +10 Punkten | These aus Audit 25.12.2026, nach E1, nur neue Titel |
@@ -35,4 +35,4 @@
 - E7, mehr Betonung und Pausen (alle sechs Koepcke-Shorts): von E6 nicht zu trennen, kein Ergebnis.
 
 ## Verworfen, nie gestartet
-E15, vier stumme Reels nur auf Instagram (durch seinen Wunsch vom 30.12. ersetzt) · Abweichender Hook-Banner · Manim-Querschnitt als Einzelelement · Remotion-Einzelelement · lange TikTok-Schnitte.
+E15, vier stumme Reels nur auf Instagram (durch seinen Wunsch vom 30.12. ersetzt) · Abweichender Hook-Banner · Manim- und Remotion-Einzelelement · lange TikTok-Schnitte.
