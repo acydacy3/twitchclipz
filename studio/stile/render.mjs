@@ -1,7 +1,7 @@
 // AB=<s> rendert nur ein Stueck ab dieser Sekunde (Dauer = Laenge des Stuecks)
 // node render.mjs seite.html still 1,2,3 ordner | video out.mp4 dauer fps [worker] [alpha]
 import {createRequire} from 'module'; const require=createRequire(import.meta.url); const {chromium}=require('playwright'); import {spawn} from 'child_process'; import fs from 'fs'; import path from 'path';
-const [,,page,mode,a,b,c,d,e]=process.argv; const ab=+(process.env.AB||0); const url='file://'+path.resolve(page);
+const [,,page,mode,a,b,c,d,e]=process.argv; if(mode=='video') (await import('./wirkung.mjs')).pruefe(page); const ab=+(process.env.AB||0); const url='file://'+path.resolve(page);
 const open=async()=>{const br=await chromium.launch({args:['--allow-file-access-from-files','--disable-web-security','--enable-unsafe-swiftshader','--use-angle=swiftshader']});const p=await br.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',x=>console.log('ERR',x.message));p.on('console',m=>m.type()=='error'&&console.log(m.text()));await p.goto(url);await p.waitForFunction('window.READY===true');await p.setViewportSize(await p.evaluate(()=>{const c=document.querySelector('canvas');return c?{width:c.width,height:c.height}:{width:1080,height:1920}}));return [br,p]};
 if(mode=='still'){fs.mkdirSync(b,{recursive:true});const [br,p]=await open();for(const t of a.split(',')){await p.evaluate(t=>window.render(+t),t);await p.screenshot({path:`${b}/${String(Math.round(t*100)).padStart(5,'0')}.jpg`,type:'jpeg',quality:88})}await br.close()}
 else{const out=a,dur=+b,fps=+c,W=+(d||3),alpha=e=='alpha',N=Math.round(dur*fps),dir=out+'.parts';fs.mkdirSync(dir,{recursive:true});const per=Math.ceil(N/W);

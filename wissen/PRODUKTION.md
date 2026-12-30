@@ -38,7 +38,7 @@ Hier steht nur, was für jede Geschichte taugt. Was ein einzelnes Video betraf, 
 2. **Themenfremde Bilder** bestanden alle automatischen Prüfungen. Kontaktabzug immer selbst ansehen.
 3. **Musik bei −25 dB** war unhörbar. Mischung messen und anhören.
 4. **Werkzeug liefert still nichts** und gilt als erfolgreich. Leeres Ergebnis muss ein Fehler sein. YouTube zeigt Änderungen bis zu einer Minute verspätet: erst dann zurücklesen.
-5. **Regel stand geschrieben, der Riegel lief nie:** Jede Sperre einmal absichtlich auslösen.
+5. **Regel stand geschrieben, der Riegel lief nie:** Jede Sperre einmal absichtlich auslösen. Einstieg, Spannung und Viralität sichert seit 30.12.2026 `wirkung.mjs`, Blender und fremde Engines nicht: dort selbst daran denken.
 6. **Riegel mit Fehlalarm** wird abgeschaltet. Lieber wenige, die treffen.
 7. **Mehrteiliges abgebrochen**, Rest vergessen: Element für Element protokollieren.
 8. YouTube begrenzt Uploads pro Tag; Thumbnails brachen nach etwa 9 Stück mit Fehler 429 ab.

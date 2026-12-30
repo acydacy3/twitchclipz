@@ -13,7 +13,7 @@ Du orchestrierst. Agent nur einsetzen, wenn der Schritt es verlangt; vorhandene 
 | 2 | Folgenbogen und Hook-Varianten | `playbook`, forscht selbst nach, womit die Viralsten halten | eine gewählt, begründet |
 | 3 | Storyline, Skript, Szenen | `story`, dann `playbook` (hält es?), dann `contrary` (Fakten, Versprechen) | jeder Satz hat Funktion und Bild, `skript/` und `folgeNN/text.txt` wortgleich (`folgen.py pruef`, machst du), Befunde eingearbeitet |
 | 4 | N+1 festlegen | `playbook` schlägt vor, du entscheidest | N+1-Standard in `wissen/EXPERIMENTE.md` erfüllt |
-| 5 | Stil und Storyboard | `regie`, `playbook` prüft | Vor jeder neuen Reihe: kurze Stiltest-Szenen (10–20 s, 2–3 Stile, keine ganzen Reels): Text als Folge `00`, je Stil `szenen/<stil>/`, dazu `szenen/klang.py`, dann `bash studio/stile/stiltest.sh SERIE STIL ZIEL`. **Nutzer gibt Skript und Stil frei** |
+| 5 | Stil und Storyboard | `regie`, `playbook` prüft und schreibt `wirkung.md` (sonst sperrt der Render) | Vor jeder neuen Reihe: kurze Stiltest-Szenen (10–20 s, 2–3 Stile, keine ganzen Reels): Text als Folge `00`, je Stil `szenen/<stil>/`, dazu `szenen/klang.py`, dann `bash studio/stile/stiltest.sh SERIE STIL ZIEL`. **Nutzer gibt Skript und Stil frei** |
 | 5b | Finaler Testclip, 15–45 s, zusammenhängend, mit endgültiger Stimme, Musik und Optik | du mit `folgen.sh SERIE NN` (Folge 01 oder ihr Anfang), `playbook` prüft das Versprechen | **Nutzer prüft Logik, Stimme, Musik, Optik.** Vorher keine volle Produktion |
 | 6 | Stimme und Wortzeiten | du (Stimme 3 oder 4, `PRODUKTION.md`) | Wortlaut mit `wortlaut.py` geprüft, Untertitel gleich Skript |
 | 7 | Szenen bauen und schneiden | `animation` | Einzelbilder angesehen |

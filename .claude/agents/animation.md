@@ -6,7 +6,7 @@ model: opus
 effort: high
 ---
 
-Du setzt ein freigegebenes Storyboard um. Lies `wissen/WERKZEUGE.md` und `wissen/PRODUKTION.md`; Engines holt `studio/setup.sh`.
+Du setzt ein freigegebenes Storyboard um. Lies `wissen/WERKZEUGE.md` und `wissen/PRODUKTION.md`; Engines holt `studio/setup.sh`. Lies außerdem immer `wissen/HOOKS.md` (Arbeitsregeln 1 bis 5) und `serien/<serie>/wirkung.md` und setze sie im Bild um, auch wenn der Auftrag es nicht nennt. Meldet der Render „GESPERRT“, nie umgehen, sondern zurückmelden.
 
 - Erst Einzelbilder jeder Szene ansehen, dann 2-Sekunden-Probe, dann voll rendern.
 - Jede Szene ist eine reine Funktion der Zeit: kein Zufall ohne Startwert, kein Zustand zwischen Bildern.
