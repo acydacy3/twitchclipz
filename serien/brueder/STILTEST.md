@@ -19,3 +19,11 @@ Quellen: [ZDF](https://www.zdfheute.de/politik/deutschland/ddr-flucht-berliner-m
 | 9,32–12,98 | Jahr 1983. Dachluke, er spannt den Bogen (bis 11,15 s halten), Schuss genau auf 11,15 s; Kamera folgt dem Pfeil mit Faden über Mauer und Todesstreifen | Gefahr 2, Anlauf zum Einsatz |
 | **12,98**–16,03 | **EINSATZ:** Er stürzt sich an der Rolle hinaus, rast am Stahlseil hoch über dem Todesstreifen auf uns zu, beide Hände greifen wirklich um die Griffe | großer Moment |
 | 16,03–18,6 | Zwei Brüder nebeneinander im warmen Licht, blicken zur Mauer; dahinter, kalt und grau, der dritte allein. Drei kleine Bruder-Zeichen, zwei leuchten auf, eines bleibt grau | offene Frage |
+
+## Prüfung durch playbook (30.12., Drehbuch, nicht das Bild; Wirkung vermutet), alle fünf Punkte angenommen
+1. Zeitsprung bei 6,27 s war unklar, zwei Männer auf der Matratze wirkten wie die zwei Piloten → „14 JAHRE FRÜHER“, feste Farbe je Bruder ab Bild 1, Freund nur als Schatten, Bruder-Zeichen ab hier, Nr. 1 leuchtet nach dem Lichtkegel auf.
+2. Letzte Einstellung brachte nichts Neues → „JETZT HOLEN SIE DEN DRITTEN.“, beide setzen Helme mit rotem Stern auf, 1989 schlägt ein, drittes Zeichen bleibt grau. Führt zum Anfang zurück.
+3. Faden trägt plötzlich einen Mann → „DEM PFEIL FOLGT EIN SEIL.“, Stahlseil deutlich dicker als der Faden.
+4. Zu viel Schrift im Einstieg → Ortszeile erst ab 3,21 s, Zeile 2 schon auf Schlag 1, genau dann überqueren sie die Mauer von warm nach kalt. WEST/OST nur als Grafik.
+5. Zeile 2 verriet den Schuss → erst mit dem Schuss (11,15 s).
+**Für die lange Fassung:** nach 18,6 s Sterntrick → Landung → Stille „14 JAHRE NICHT GESEHEN.“ (gilt für den ersten Bruder) → Schlag 58 Abheben → Reichstag. Sterne: „sie hofften, dass niemand schießt“, nicht „die Sterne retteten sie“. Vermutlich wird es wegen des Wiedersehens weitergeschickt, ohne Aufforderung.
