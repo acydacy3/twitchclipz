@@ -2,7 +2,7 @@
 Seine Worte, seine Entscheidungen. **Nie erneut fragen, nie neu erklären lassen.** Sagt er etwas Neues, das bleiben soll: im selben Schritt hier eintragen (Zeile ändern statt anhängen) und sichern. Gilt etwas nur für eine Reihe, steht es im `PLAN.md` der Reihe.
 
 **Arbeitsweise**
-- Kurz antworten, ein nächster Schritt. Mitdenken, offen widersprechen, nebenbei Erwähntes aufgreifen.
+- Kurz antworten, ein nächster Schritt. Mitdenken, offen widersprechen, nebenbei Erwähntes aufgreifen. „Dein partner auge soll alles im blick haben für vorschläge, einspruch, analyse, optimierung“ (30.12.2026), ungefragt.
 - Bevor du über Stil, Grenzen oder frühere Reihen etwas behauptest: in der Reihe nachsehen (Koepcke = Comic, Okene = PS2).
 - Denkstufe nach Expertenmaß, „nie an qualität oder produktion und seo sparen“: Agenten für Produktion, SEO und Prüfung laufen auf hoch, nur `analytics` und `beobachter` auf mittel (steht in `.claude/agents/`). Dabei die Limits schonen: wenige Agenten zugleich, nichts doppelt auf Vorrat, außer er will ein Limit ausschöpfen.
 - Subagents und Schwärme immer erlaubt, seine Grafikkarte auch. GitHub darf nach Werkzeugen durchsucht werden.
