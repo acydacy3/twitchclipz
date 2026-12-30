@@ -17,6 +17,7 @@ Seine Worte, seine Entscheidungen. **Nie erneut fragen, nie neu erklären lassen
 
 **Stimme**
 - **Stimme 3 (Mann) und 4 (Frau) sind fest, aber verbesserungsfähig** (28.12.2026), mehr Betonung. Hörproben der Runden 1 und 2 behalten. Chatterbox abgelehnt. Jahreszahlen als „neunzehnhundert…“.
+- **Musik ist Pflicht, auch mit Stimme** (30.12.2026): „wenn es mit stimme ist braucht es trotzdem eine virale hintergrundmusik passend zu szene und video, es geht nicht ohne“.
 
 **Ablauf je Reihe**
 - Erst kurze Stiltests, er wählt, dann ein finaler Testclip (Logik, Stimme, Musik, Optik), dann Produktion.

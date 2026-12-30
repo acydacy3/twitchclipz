@@ -25,7 +25,7 @@ Hier steht nur, was für jede Geschichte taugt. Was ein einzelnes Video betraf, 
 - KI-Bilder nur für Schlüsselszenen, sonst Quellen mit Lizenz (`HERKUNFT.json`).
 - Stimme: Stimme 3 und 4 (`VORGABEN.md`), nur `serie:folge:stimme` angeben. **Die Einstellung sitzt fest in `klonen.py`**, Referenzen in `runde3/`. Falsche Wörter aussortieren, im Zweifel Hörprobe. Piper (`tts.py`) nur als Rückfall.
 - Jahreszahlen: 1971 wird „neunzehnhundert einundsiebzig“ gesprochen, im Text ausschreiben, sonst bricht `klonen.py` ab. Aussprache von Zahlen und Namen vor dem Render selbst nachhören, Whisper verdeckt Fehler.
-- Musik: ernst und leise, nie albern (Rückmeldung zum Zeichentrick). Bei Koepcke waren 12 dB unter der Stimme zu laut, danach 17–20 dB (ein Fall).
+- Musik: tragend, passend zur Szene, nie albern, Pflicht auch mit Stimme (`VORGABEN.md`). Unter Sätzen weicht sie aus (Koepcke: 12 dB darunter zu laut, 17–20 gut, ein Fall), in Pausen und beim größten Moment kommt sie nach vorn.
 - Arme und Hände in normaler Größe: „eine Hand ist nur eine Hand“. Hände, die sich halten, müssen wirklich greifen: Finger um die andere Hand, nie Handrücken an Handrücken.
 - **Kleine grafische Elemente, vom Nutzer gelobt, gern in Vielfalt statt als feste Regel:** Ausrufezeichen kurz vor der Berührung (kein Muss), tippender Textkasten (Pixel), einschlagende Panels mit Lautwort (Comic), Spielanzeige und Balken (PS2).
 - Schilder und Zähler nie über Augen; bei Nahaufnahmen ausblenden. Untertitel am Schnitt leeren.
