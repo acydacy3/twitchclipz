@@ -18,7 +18,7 @@ Quellen: [ZDF](https://www.zdfheute.de/politik/deutschland/ddr-flucht-berliner-m
 | 6,27–9,32 | Jahr 1975. Schwarzer Fluss, zwei Männer flach auf der Luftmatratze; der Lichtkegel eines Bootes wandert auf sie zu und streift haarscharf vorbei (auf Schlag 13, 8,10 s) | Gefahr 1 |
 | 9,32–12,98 | Jahr 1983. Dachluke, er spannt den Bogen (bis 11,15 s halten), Schuss genau auf 11,15 s; Kamera folgt dem Pfeil mit Faden über Mauer und Todesstreifen | Gefahr 2, Anlauf zum Einsatz |
 | **12,98**–16,03 | **EINSATZ:** Er stürzt sich an der Rolle hinaus, rast am Stahlseil hoch über dem Todesstreifen auf uns zu, beide Hände greifen wirklich um die Griffe | großer Moment |
-| 16,03–18,6 | Zwei Brüder nebeneinander im warmen Licht, blicken zur Mauer; dahinter, kalt und grau, der dritte allein. Drei kleine Bruder-Zeichen, zwei leuchten auf, eines bleibt grau | offene Frage |
+| 16,03–18,6 | Jahr 1989 schlägt ein. Zwei Brüder im warmen Licht setzen die Helme mit rotem Stern auf, hinter der Mauer, kalt und grau, der dritte. Drei Bruder-Zeichen, zwei leuchten, eines bleibt grau | zurück zum Anfang: Schaffen sie es? |
 
 ## Prüfung durch playbook (30.12., Drehbuch, nicht das Bild; Wirkung vermutet), alle fünf Punkte angenommen
 1. Zeitsprung bei 6,27 s war unklar, zwei Männer auf der Matratze wirkten wie die zwei Piloten → „14 JAHRE FRÜHER“, feste Farbe je Bruder ab Bild 1, Freund nur als Schatten, Bruder-Zeichen ab hier, Nr. 1 leuchtet nach dem Lichtkegel auf.

@@ -1,0 +1,12 @@
+# Wirkung „Die drei Brüder“ (playbook, 30.12.2026)
+Geprüft: Drehbuch des Stiltests, 18,6 s, noch kein fertiges Bild. Alles zur Wirkung ist vermutet (C/D), bei uns nichts davon gemessen. Die lange Fassung braucht eine neue Prüfung.
+
+**Einstieg:** Umkehr mit sofortigem Beleg: „SIE FLIEGEN ÜBER DIE MAUER. IN DIE FALSCHE RICHTUNG.“, dazu zwei winzige Flugzeuge, die genau auf Zeile 2 (0,77 s) von Warm nach Kalt über die Mauer kommen. Es stimmt: Sie flogen 1989 von West nach Ost. Ist der Wechsel von West nach Ost im Bild nicht sofort zu sehen, fällt der Einstieg aus.
+**Offene Frage:** Warum fliegt jemand freiwillig in den Osten? Das wird bei 3,2 s beantwortet (der Bruder), zugleich öffnet sich die nächste Frage: Bekommen sie ihn heraus? Sie bleibt bis zum Ende des Tests offen, die lange Fassung muss sie auflösen.
+**Spannung:** Drei Fluchtwege, jeder kühner als der vorige: Matratze unter dem Suchlicht (8,1 s), Pfeil (Schuss 11,15 s), Mann am Seil auf dem Musikeinsatz (12,98 s). Danach treibt „JETZT HOLEN SIE DEN DRITTEN.“ weiter, statt Bekanntes zu wiederholen.
+**Psychologie:** Neugierlücke mit konkretem Halt, Ursache und Folge in einem Bild („DEM PFEIL FOLGT EIN SEIL. DEM SEIL FOLGT ER.“) und eine unvollständige Dreierreihe: Zwei Bruder-Zeichen leuchten, eines bleibt grau. Bindung entsteht über Geschwister, nicht über Politik. Keine Täuschung: Fehlschüsse und das Hängenbleiben fehlen, es wird aber nichts Falsches behauptet.
+**Weiterschicken:** Der Grund ist persönlich: Man denkt an die eigenen Geschwister und an den Satz „In die falsche Richtung“. Der stärkste Auslöser, das Wiedersehen nach 14 Jahren, kommt erst in der langen Fassung; der Test allein trägt das Teilen noch nicht. Keine Aufforderung einblenden.
+**Trend und Konkurrenz:** Deutsch 129.224 Aufrufe, 5,4x (`pN7AQbQNeRo`), dagegen 7.604, 0,6x (`p0ZsXZ4RML4`); Flop 318, 0,3x (`5f6wbc3MPhY`); englisch, alle drei Fluchten, 279.888, 39x (`gEjsLX9SCRA`). „x“ ist das Vielfache des Kanalmedians. Das zeigt, dass die Geschichte laufen kann, nicht dass sie es tut: vier Videos, verschiedene Kanäle, Sprachen und Längen. Weder unser Stil noch das Format ohne Stimme ist damit belegt. Evergreen vermutet, ein aktueller Trend ist nicht belegt.
+**Urteil:** Hält für den Stiltest, der Bau kann beginnen. Schwächste Stelle ist der Zeitsprung bei 6,27 s: Ohne feste Farbe je Bruder und klar erkennbaren Schatten-Freund hält man die Männer auf der Matratze für die zwei Piloten. Im fertigen Bild zuerst 0 bis 1 s und 6 bis 9 s ansehen, am besten ohne Vorwissen.
+
+Stand: 221e073d59
