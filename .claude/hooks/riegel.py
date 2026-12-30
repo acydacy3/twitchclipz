@@ -98,26 +98,6 @@ def befehl(c, ordner="", tiefe=0):
     return False
 
 
-def ausnahme(d):
-    """Nutzer am 29.12.2026: „Abfrage heute aus“, nur Strohsoldaten und Katze Scarlett. Endet von selbst um 22 Uhr (21:00 UTC), danach loeschen."""
-    from datetime import datetime, timezone
-    if datetime.now(timezone.utc) >= datetime(2026, 12, 29, 21, tzinfo=timezone.utc):
-        return False
-    n, e, w = d.get("tool_name", ""), d.get("tool_input") or {}, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
-    namen = ("strohsoldaten", "scarlett")
-    if n == "Bash":
-        return e.get("command", "") in [f"python3 /tmp/claude-0/s/226089342806/scratchpad/hoch.py serien/{x} --wirklich" for x in namen]
-    if n == "mcp__vidiq__vidiq_video_upload":
-        return set(e) <= {"localFile", "title"} and (e.get("localFile") or {}).get("path") in [f"/home/user/twitchclipz/output/trend/{x}_lang.mp4" for x in namen] or set(e) == {"uploadId"}
-    if n == "mcp__vidiq__vidiq_social_post_draft_create":
-        z = e.get("destinations") or []
-        texte = [json.load(open(f"{w}/serien/{x}/instagram_texte.json", encoding="utf-8"))["01"] for x in namen]
-        return len(z) == 1 and z[0].get("platform") == "INSTAGRAM" and z[0].get("platformAccountId") == "28960297693648692" and (z[0].get("text") or e.get("text")) in texte
-    if n == "mcp__vidiq__vidiq_social_post_publish":
-        return any(os.path.exists(f"{w}/serien/{x}/instagram_log.json") and e.get("postId") and e["postId"] in open(f"{w}/serien/{x}/instagram_log.json").read() for x in namen)
-    return False
-
-
 def pruefe(d):
     n, e = d.get("tool_name", ""), d.get("tool_input") or {}
     if n == "Bash":
@@ -188,8 +168,7 @@ def test():
 if __name__ == "__main__":
     if "--test" in sys.argv:
         sys.exit(test())
-    d = json.load(sys.stdin)
-    r = None if ausnahme(d) else pruefe(d)
+    r = pruefe(json.load(sys.stdin))
     if r:
         print(json.dumps({"hookSpecificOutput": {"hookEventName": "PreToolUse", "permissionDecision": r[0],
                                                  "permissionDecisionReason": r[1]}}))
