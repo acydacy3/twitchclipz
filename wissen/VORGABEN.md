@@ -22,7 +22,7 @@ Seine Worte, seine Entscheidungen. **Nie erneut fragen, nie neu erklären lassen
 - Erst kurze Stiltests, er wählt, dann ein finaler Testclip (Logik, Stimme, Musik, Optik), dann Produktion.
 - Anmerkungen zu Tests vermerken und in der Produktion beachten, Tests nicht neu rendern.
 - Mehr als 2–3 Folgen, nicht zwingend zehn, logische Mindestlänge. Dazu ein Langvideo mit 2–4 Minuten.
-- Trends, Hooks, Titel und Beschreibung laufen automatisch mit, ohne dass er es erwähnt, bei Einzelvideos genauso wie bei Reihen (29.12.2026). Jeder YouTube-Upload mit SEO-Expertise bei Titel, Keywords, Beschreibung und Tags, dafür immer kostenlose Recherche (YouTube-API oder vidIQ ohne Credits).
+- Trends, Hooks, Titel und Beschreibung laufen automatisch mit, ohne dass er es erwähnt, bei Einzelvideos genauso wie bei Reihen (29.12.2026). SEO umfasst dabei immer „alles erdenkliche“: Konkurrenz, Trend, Evergreen „etc pp“ (30.12.2026). Jeder YouTube-Upload mit SEO-Expertise bei Titel, Keywords, Beschreibung und Tags, dafür immer kostenlose Recherche (YouTube-API oder vidIQ ohne Credits).
 
 **Veröffentlichen**
 - YouTube: täglich drei **Shorts**, bündig, auch beim Start einer neuen Reihe. Das Langvideo ist immer nur ein Zusatz, zu einer von dir gewählten viralen Zeit. Direkt über die API, kein Buffer. Tags bei **jedem** Upload (29.12.2026): seine 33 Standard-Tags sind die Basis (in `upload.py`), die schwachen je Reihe nach kostenloser Recherche durch „spezifisch starke“ ersetzen, kein Müll. Tags brauchen keine Freigabe mehr („meine 33 core tags sind stabil genug“). Instagram vier am Tag, chronologisch. Titel nie ändern. Playlists logisch ordnen.
