@@ -35,7 +35,7 @@ Taktraster `K(k)=0,16+0,6105·k`, erster Einsatz Schlag 21, großer Einsatz Schl
 | | YouTube | Instagram | TikTok |
 |---|---|---|---|
 | Katze, Comic | 1.750 Aufrufe, 3,5 Likes je 100 | 315, 5,1 | 128, 5,5 |
-| Tusche, Pinselschrift | 1.312, 2,6 | 137, 0,7; 59,5 % in 3 s weg | nicht bekannt |
+| Tusche, Pinselschrift | 1.312, 2,6 | 137, 0,7; 59,5 % in 3 s weg | rund 250 kurz nach dem Start, laut Nutzer „die meisten likes jemals“ (bisher höchstens 12), genaue Zahl ab 31.12. früh über Buffer |
 Übliche neue Shorts auf YouTube: Median 1,7 Likes je 100. Tusche lief auf YouTube gut und auf Instagram schlecht, mit demselben Einstieg: Ursache offen. Neue Fassung mit Kästen seit 30.12. 11:44 Uhr auf Instagram.
 
 ## Belegt, vermutet, widerlegt
