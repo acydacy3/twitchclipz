@@ -108,3 +108,5 @@ Offen: Oberarme wirken in Nahaufnahmen wie glatte Röhren; feine Rasterpunkte k�
 | Lachen wirkte wie Schreien | Augen zu, Zähne, Lachfalte |
 
 Noch schwach: Gähnen kaum zu erkennen; beim Sprung sind oben kurz Figuren vom Bildrand angeschnitten.
+
+**Nach dem ersten Tag (30.12., eigene Instagram-Zahlen, 137 Aufrufe):** 59,5 % in den ersten 3 s weg (andere Reels 24 bis 48,5 %, Katze 46,5 %), im Schnitt 8,1 s gesehen. Dasselbe Video hatte auf YouTube 1.312 Aufrufe in 14 h, die Ursache ist also offen. Nutzer: „bisschen schlecht lesbar oder sonstiger grund“. Neue Fassung für Instagram: klare Textkästen (Protest Strike, OFL) statt Pinselschrift, Nacht und Lichtermeer des Feindes ab Bild 1. Wortlaut unverändert.
