@@ -1,0 +1,15 @@
+# Die drei Brüder: Reel und mögliche Reihe
+Idee des Nutzers (30.12.2026): „eventuell machen wir daraus ein virales und eine reihe“. Noch keine Entscheidung. Fakten und Quellen: `STILTEST.md`; Titel und Einstieg des Reels: `../reels_ohne_stimme/IDEEN.md`.
+
+**Trägt es eine Reihe?** Laut Recherche ja, sechs Folgen, sieben wären gestreckt. Noch nicht durch `contrary`.
+1. 1975: Zaun auf, auf dem Bauch durchs Minenfeld tasten, dann liegt der Fluss vor ihnen.
+2. Elbe: rund 30 Minuten auf der Luftmatratze, Boote mit Scheinwerfern.
+3. 1983: über 13 Stunden auf dem Dachboden (nur Sky History), zwei Pfeile gehen fehl, der dritte trifft.
+4. Das Seil: Er bleibt 3 bis 4 Meter vor dem Westen hängen und hangelt sich hinüber.
+5. 1989: Flugzeuge in den Westen Berlins geschmuggelt, ein Versuch am 11. Mai scheitert (nur Sky History; dünnste Folge).
+6. 26. Mai: Er landet im Osten, der andere kreist, der dritte springt hinein, Landung am Reichstag.
+Erstes Bild der Reihe: ein Mann am Seil über dem Todesstreifen, er rollt nicht weiter.
+
+**Weitere Quelle:** [Sky History](https://www.history.co.uk/article/the-brilliant-bethke-brothers-and-their-daring-escapes-across-the-berlin-wall). **Weitere Widersprüche:** 1975 22. oder 26. Mai, Elbe 150 oder 200 m; Bouchéstraße oder Schmollerstraße; Startplatz 1989. Eine Primärquelle fehlt, der Spiegel-Artikel war nicht lesbar.
+**Zahlen:** deutsch 129.224, 5,4x (`pN7AQbQNeRo`), 7.604, 0,6x (`p0ZsXZ4RML4`), Flop 318, 0,3x (`5f6wbc3MPhY`); englisch, alle drei Fluchten in 2:54 min, 279.888, 39x (`gEjsLX9SCRA`).
+**Risiko:** Reel und Reihe nehmen sich die Pointe. Vorschlag: Das Reel zeigt den ganzen Bogen, verschweigt aber das Hängenbleiben am Seil, die zwei Fehlschüsse und den gescheiterten Versuch; genau davon lebt die Reihe. Gegenvorschlag des Agenten: Reel nur 1989.
