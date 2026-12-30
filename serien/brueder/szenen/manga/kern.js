@@ -16,7 +16,7 @@ const ink=(p,w,col,pr=0)=>{const S=[],n=p.length,g=i=>p[clamp(i,0,n-1)],m=n<3?2:
 // Form: Kontur (rechts unten schwerer), Flaeche, harter Schatten und Raster als Sichel
 const form=(q,m,lw,d=0,lx=-.7,ly=-.7)=>{if(lw){X.lineJoin='round';X.strokeStyle=m.l;X.lineWidth=lw*2;X.stroke(q);if(lw>1.8&&!m.duenn){X.save();X.translate(lw*.45,lw*.6);X.stroke(q);X.restore()}}
  fuell(q,m.f);if(!d||!(m.s||m.t)){if(m.g)fuell(q,m.g);return}X.save();X.clip(q);const sh=(k,...f)=>{X.save();X.translate(lx*d*k,ly*d*k);f.forEach(c=>c&&fuell(q,c));X.restore()};
- if(m.s){fuell(q,m.s);if(m.t)sh(m.sk||.45,m.f,m.t),sh(1,m.f,m.g);else sh(m.sk||.45,m.f,m.g)}else{fuell(q,m.t);sh(1,m.f,m.g)}X.restore()};
+ const eng=d<52;if(m.s){if(eng&&m.duenn){X.restore();return}fuell(q,m.s);if(m.t&&!eng)sh(m.sk||.45,m.f,m.t),sh(1,m.f,m.g);else sh(m.sk||.45,m.f,m.g)}else{fuell(q,eng?GR:m.t);sh(1,m.f,m.g)}X.restore()};
 // Stoffe je Welt: 0 = West (Papierweiss), 1 = Ost (Nacht). Rot nur fuer Stern, Seil und Schluesselwort.
 const MAT=()=>N==1?{sw:{f:SW,l:WS,s:ton(.42,WS),sk:.34,duenn:1},hell:{f:WS,l:SW,s:SW,t:ton(.4,SW),sk:.5},grau:{f:GR,l:SW,s:SW,t:ton(.5,SW),sk:.5},haut:{f:WS,l:SW,s:SW,t:ton(.36,SW),sk:.4},rot:{f:RT,l:SW}}
  :{sw:{f:SW,l:WS,s:ton(.42,WS),sk:.34,duenn:1},hell:{f:WS,l:SW,s:SW,t:ton(.38,SW),sk:.5},grau:{f:GR,l:SW,s:SW,t:ton(.5,SW),sk:.5},haut:{f:WS,l:SW,s:SW,t:ton(.34,SW),sk:.4},rot:{f:RT,l:SW}};
@@ -43,7 +43,7 @@ const bebe=(t,s,k=20)=>{const u=t-s;return u<0||u>.35?[0,0]:[k*exp(-u*11)*sin(u*
 // Schrift: schraege Tafel, springt ein
 
 // Schraege Tafel, springt ein; schrumpft gleichmaessig, wenn der Satz zu breit ist
-const tafel=(s,x,y,g,f,bg,u,o={})=>{if(u<0)return;const e=1+.4*pow(1-clamp(u/.13),2),a=o.r??-.03;X.save();X.font=`${g}px Manga`;X.textBaseline='alphabetic';X.textAlign='left';const w=X.measureText(s).width,k=min(1,(o.max||850)/w);X.translate(x,y);X.rotate(a);X.scale(e*k,e*k);const p=g*.24,q=ek([[-p*1.2,g*.17],[-p*.4,-g*.93],[w+p*1.5,-g*.96],[w+p*.7,g*.2]]);X.strokeStyle=o.rand||WS;X.lineWidth=14/k;X.lineJoin='miter';X.stroke(q);fuell(q,bg);X.fillStyle=f;X.fillText(s,0,0);X.restore();return k};
+const tafel=(s,x,y,g,f,bg,u,o={})=>{if(u<0)return;const e=1+.09*pow(1-clamp(u/.12),2),a=o.r??-.03;X.save();X.font=`${g}px Manga`;X.textBaseline='alphabetic';X.textAlign='left';const w=X.measureText(s).width,k=min(1,(o.max||850)/w);X.translate(x,y);X.rotate(a);X.scale(e*k,e*k);const p=g*.24,q=ek([[-p*1.2,g*.17],[-p*.4,-g*.93],[w+p*1.5,-g*.96],[w+p*.7,g*.2]]);X.strokeStyle=o.rand||WS;X.lineWidth=14/k;X.lineJoin='miter';X.stroke(q);fuell(q,bg);X.fillStyle=f;X.fillText(s,0,0);X.restore();return k};
 const laut=(s,x,y,g,rot,u,f=WS,rand=SW,d=.5)=>{if(u<0||u>d)return;const e=u<.1?1.35-3.5*u:1+.12*u;X.save();X.translate(x,y);X.rotate(rot);X.scale(e,e);X.transform(1,0,-.22,1,0,0);X.font=`${g}px Manga`;X.textAlign='center';X.lineJoin='miter';X.miterLimit=3;X.strokeStyle=f==WS?SW:WS;X.lineWidth=g*.26;X.strokeText(s,0,0);X.strokeStyle=rand;X.lineWidth=g*.13;X.strokeText(s,0,0);X.fillStyle=f;X.fillText(s,0,0);X.restore()};
 // Raumflaeche mit Kontur; m = Farbe oder Raster, unter = Grundfarbe darunter
 const fr=(P,m,w=0,l,unter)=>{const q=fl3(P);if(!q)return null;const e=ek(q);if(w){X.lineJoin='round';X.strokeStyle=l||lin();X.lineWidth=w;X.stroke(e)}if(unter)fuell(e,unter);if(m)fuell(e,m);return e};
