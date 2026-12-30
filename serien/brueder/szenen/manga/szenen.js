@@ -2,7 +2,7 @@
 const B=SEK,grund=c=>{fuell(ek([[-140,-140],[1220,-140],[1220,2060],[-140,2060]]),c||hin())},welt=n=>{N=n;M=MAT()};
 const riesig=(s,x,y,g,f,l,w=14)=>{X.save();X.font=`${g}px Manga`;X.textAlign='left';X.textBaseline='alphabetic';X.lineJoin='miter';X.miterLimit=3;if(l){X.strokeStyle=l;X.lineWidth=w;X.strokeText(s,x,y)}if(f){X.fillStyle=f;X.fillText(s,x,y)}X.restore()};
 const pfeilZ=(x,y,g,f)=>fuell(ek([[x-g*.22,y-g],[x+g*.22,y-g],[x+g*.22,y-g*.45],[x+g*.55,y-g*.45],[x,y+g*.12],[x-g*.55,y-g*.45],[x-g*.22,y-g*.45]]),f);
-const gurte=zug=>(J,zu,q)=>{const S0=J.aV[0],S1=J.aH[0],vor=nr(pl(K.o,mi(S0,S1,.5),-1));for(const[s,g,o]of[[S0,J.gV,S1],[S1,J.gH,S0]]){const a=pl(mi(s,o,.2),vor,.03),e=pl(pl(mi(s,o,.36),q.vr(0,1,0),-.27),vor,.05),m=mi(mi(a,e,.55),g,zug);zu(pr(g)[2]+.004,()=>{for(const[w,c]of[[.034,SW],[.021,GR]]){lin3(a,m,w,c);lin3(m,e,w,c)}})}};
+const gurte=zug=>(J,zu,q)=>{const S0=J.aV[0],S1=J.aH[0],vor=nr(pl(KA.o,mi(S0,S1,.5),-1));for(const[s,g,o]of[[S0,J.gV,S1],[S1,J.gH,S0]]){const a=pl(mi(s,o,.2),vor,.03),e=pl(pl(mi(s,o,.36),q.vr(0,1,0),-.27),vor,.05),m=mi(mi(a,e,.55),g,zug);zu(pr(g)[2]+.004,()=>{for(const[w,c]of[[.034,SW],[.021,GR]]){lin3(a,m,w,c);lin3(m,e,w,c)}})}};
 const SZ=[
 // 0 Zwei Flieger ueber der Mauer; auf Schlag 1 kippt die Welt von West (hell) nach Ost (dunkel)
 t=>{const k=B(1),ost=t>=k,[bx,by]=bebe(t,k,22);welt(ost?1:0);X.translate(bx,by);const z=-5.2-3.55*t;kam([1.0,4.0,z],[-.5,4.45,z+10],.05,1020,540,800);grund();himmel(800);

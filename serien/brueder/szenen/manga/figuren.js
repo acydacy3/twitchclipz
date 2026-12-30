@@ -22,7 +22,7 @@ function kopf(c,s,E,a,m={},t=0,wind=1,helm=0){
   const v=vorn>-.35;
   if(H=='muetze'){const B=R3([[-.545,-.16,.02],[-.56,-.5,-.02],[-.4,-.8,-.04],[-.12,-.94,-.06],[.14,-.94,-.06],[.4,-.8,-.04],[.56,-.5,-.02],[.545,-.16,.02],[.3,-.28,.4],[0,-.32,.49],[-.3,-.28,.4]]);form(kv(B),M.grau,lw,s*.2);
    if(de)for(let i=-3;i<4;i++)ink(R3([[i*.15,-.46,.42-abs(i)*.07],[i*.13,-.7,.26],[i*.05,-.9,.02]]),s*.02,SW,1);
-   if(v){const K=R3([[-.56,-.12,.04],[-.34,-.17,.4],[0,-.2,.54],[.34,-.17,.4],[.56,-.12,.04],[.57,-.36,.03],[.35,-.43,.4],[0,-.47,.53],[-.35,-.43,.4],[-.57,-.36,.03]]);form(kv(K),M.grau,lw);if(de)for(let i=-6;i<7;i++){const x=i*.085,z=.54-1.3*x*x;ink(R3([[x,-.21+.006*abs(i),z],[x,-.45+.006*abs(i),z]]),s*.026,SW,2)}}
+   if(v){const KA=R3([[-.56,-.12,.04],[-.34,-.17,.4],[0,-.2,.54],[.34,-.17,.4],[.56,-.12,.04],[.57,-.36,.03],[.35,-.43,.4],[0,-.47,.53],[-.35,-.43,.4],[-.57,-.36,.03]]);form(kv(KA),M.grau,lw);if(de)for(let i=-6;i<7;i++){const x=i*.085,z=.54-1.3*x*x;ink(R3([[x,-.21+.006*abs(i),z],[x,-.45+.006*abs(i),z]]),s*.026,SW,2)}}
    else ink(R3([[-.55,-.2,-.1],[-.3,-.24,-.5],[0,-.25,-.6],[.3,-.24,-.5],[.55,-.2,-.1]]),s*.2,SW,2);return}
   const n=11,S=[];
   if(H=='dunkel'){for(let i=0;i<n;i++){const u=i/(n-1)*2-1,x=u*.5,z=.44-.95*x*x,h=hash(i*7+3);S.push([R3([[x*.35,-.86,-.08],[x*.9,-.72,z*.7],[x*1.08-.03*w,-.5,z+.06],[x*1.08-.07*w+.02*flat*h,-.27+.1*h-.09*(abs(u)<.3),z+.03]]),1])}
@@ -98,7 +98,7 @@ function mann(o){const p=o.p,h=o.h||1,g=o.g??PI/2,a=o.a||'eins',FA=FIG[a],t=o.t|
  if(!o.oben)for(const k of['V','H']){const[b0,kn,fu,ze,fe]=J['b'+k];glied([[ze,.024],[fe,.029],[fu,.032]],{f:N?WS:SW,l:N?SW:WS},.004);if(de)glied([[pl(ze,vr(0,-.016,0),h),.013],[pl(fe,vr(0,-.02,0),h),.013]],{f:N?SW:WS,l:SW},-.002);
   glied([[b0,.075],[mi(b0,kn,.55),.072],[kn,.058]],ho,0,1);glied([[kn,.057],[mi(kn,fu,.45),.054],[fu,.044]],ho,.001,1)}
  // Rumpf
- const cr=cos(p.r),sr=sin(p.r),tp=(s,f,k=1)=>{const x=(.09+.03*s)*k,z=(.076+.024*sin(s*2.4))*k,w=tw*s*.9,d=cos(f)*z+sin(f)*w*.1;return lok([lerp(hu[0],su[0],s)+cr*d,lerp(hu[1],su[1],s)-sr*d,sin(f)*x])},auge=nr([K.o[0]-Su[0],K.o[1]-Su[1],K.o[2]-Su[2]]),vf=vr(cr,-sr,0),vl=vr(0,0,1),si=f=>sk(auge,[0,1,2].map(i=>vf[i]*cos(f)+vl[i]*sin(f)))>.08;
+ const cr=cos(p.r),sr=sin(p.r),tp=(s,f,k=1)=>{const x=(.09+.03*s)*k,z=(.076+.024*sin(s*2.4))*k,w=tw*s*.9,d=cos(f)*z+sin(f)*w*.1;return lok([lerp(hu[0],su[0],s)+cr*d,lerp(hu[1],su[1],s)-sr*d,sin(f)*x])},auge=nr([KA.o[0]-Su[0],KA.o[1]-Su[1],KA.o[2]-Su[2]]),vf=vr(cr,-sr,0),vl=vr(0,0,1),si=f=>sk(auge,[0,1,2].map(i=>vf[i]*cos(f)+vl[i]*sin(f)))>.08;
  const sV=mi(J.aV[0],Su,.12),sH=mi(J.aH[0],Su,.12),U=[[tp(.72,0,.0),.104],[tp(.35,0,0),.092],[Hu,.092]].map(q=>c(...q)),sc=[c(sV,.054),c(sH,.054)];
  zu(pr(mi(Hu,Su,.55))[2],()=>{if(sc.concat(U).some(q=>q[3]<.08))return;const u=uni([],[huell([sc[0],sc[1],U[0]]),huell([c(mi(Su,ha,.75),.05),sc[0],sc[1]].map((q,i)=>i?[q[0],q[1]+q[2]*.35,q[2]*.65]:q)),huell([U[0],U[1]]),huell([U[1],U[2]])]);form(u,jk,lw,de?U[0][2]*.4:0);X.save();X.clip(u);
   const vo=si(0)?0:PI,bog=(s,w,col)=>{let l=[];for(let i=0;i<=12;i++){const f=lerp(-1.5,1.5,i/12)+vo;if(si(f))l.push(pr(tp(s,f)))}if(l.length>1)ink(l,w,col,2)};

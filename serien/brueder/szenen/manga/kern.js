@@ -22,12 +22,12 @@ const MAT=()=>N==1?{sw:{f:SW,l:WS,s:ton(.42,WS),sk:.34,duenn:1},hell:{f:WS,l:SW,
  :{sw:{f:SW,l:WS,s:ton(.42,WS),sk:.34,duenn:1},hell:{f:WS,l:SW,s:SW,t:ton(.38,SW),sk:.5},grau:{f:GR,l:SW,s:SW,t:ton(.5,SW),sk:.5},haut:{f:WS,l:SW,s:SW,t:ton(.34,SW),sk:.4},rot:{f:RT,l:SW}};
 let M;
 // Kamera: Ort, Zielpunkt, Rollwinkel, Brennweite in Pixeln, Bildmitte
-let K;const kam=(o,z,roll=0,f=1100,cx=540,cy=620)=>{const d=[z[0]-o[0],z[1]-o[1],z[2]-o[2]],g=atan2(d[0],d[2]),n=atan2(d[1],hypot(d[0],d[2]));K={o,f,cx,cy,cg:cos(g),sg:sin(g),cn:cos(n),sn:sin(n),cr:cos(roll),sr:sin(roll)}};
-const kd=(x,y,z)=>{const a=x*K.cg-z*K.sg,c=x*K.sg+z*K.cg,b=y*K.cn-c*K.sn;return[a*K.cr-b*K.sr,a*K.sr+b*K.cr,y*K.sn+c*K.cn]};
-const pr=p=>{const[a,b,c]=kd(p[0]-K.o[0],p[1]-K.o[1],p[2]-K.o[2]),e=max(c,.06),s=K.f/e;return[K.cx+a*s,K.cy-b*s,c,s]};
+let KA;const kam=(o,z,roll=0,f=1100,cx=540,cy=620)=>{const d=[z[0]-o[0],z[1]-o[1],z[2]-o[2]],g=atan2(d[0],d[2]),n=atan2(d[1],hypot(d[0],d[2]));KA={o,f,cx,cy,cg:cos(g),sg:sin(g),cn:cos(n),sn:sin(n),cr:cos(roll),sr:sin(roll)}};
+const kd=(x,y,z)=>{const a=x*KA.cg-z*KA.sg,c=x*KA.sg+z*KA.cg,b=y*KA.cn-c*KA.sn;return[a*KA.cr-b*KA.sr,a*KA.sr+b*KA.cr,y*KA.sn+c*KA.cn]};
+const pr=p=>{const[a,b,c]=kd(p[0]-KA.o[0],p[1]-KA.o[1],p[2]-KA.o[2]),e=max(c,.06),s=KA.f/e;return[KA.cx+a*s,KA.cy-b*s,c,s]};
 // Flaeche im Raum, an der Kamera-Nahebene abgeschnitten
-const fl3=P=>{const Q=P.map(p=>kd(p[0]-K.o[0],p[1]-K.o[1],p[2]-K.o[2])),R=[];for(let i=0;i<Q.length;i++){const a=Q[i],b=Q[(i+1)%Q.length],e=.1;if(a[2]>e)R.push(a);if((a[2]>e)!=(b[2]>e)){const u=(e-a[2])/(b[2]-a[2]);R.push([lerp(a[0],b[0],u),lerp(a[1],b[1],u),e])}}return R.length>2?R.map(q=>[K.cx+q[0]*K.f/q[2],K.cy-q[1]*K.f/q[2]]):null};
-const lin3=(a,b,w,col)=>{const A=kd(a[0]-K.o[0],a[1]-K.o[1],a[2]-K.o[2]),B=kd(b[0]-K.o[0],b[1]-K.o[1],b[2]-K.o[2]),e=.12;if(A[2]<e&&B[2]<e)return;const cl=(p,q)=>{if(p[2]>=e)return p;const u=(e-p[2])/(q[2]-p[2]);return[lerp(p[0],q[0],u),lerp(p[1],q[1],u),e]},s=p=>[K.cx+p[0]*K.f/p[2],K.cy-p[1]*K.f/p[2],K.f/p[2]],p=s(cl(A,B)),q=s(cl(B,A)),l=hypot(q[0]-p[0],q[1]-p[1])||1,nx=-(q[1]-p[1])/l*w/2,ny=(q[0]-p[0])/l*w/2,m=x=>max(x,1/w);fuell(ek([[p[0]+nx*m(p[2]),p[1]+ny*m(p[2])],[q[0]+nx*m(q[2]),q[1]+ny*m(q[2])],[q[0]-nx*m(q[2]),q[1]-ny*m(q[2])],[p[0]-nx*m(p[2]),p[1]-ny*m(p[2])]]),col)};
+const fl3=P=>{const Q=P.map(p=>kd(p[0]-KA.o[0],p[1]-KA.o[1],p[2]-KA.o[2])),R=[];for(let i=0;i<Q.length;i++){const a=Q[i],b=Q[(i+1)%Q.length],e=.1;if(a[2]>e)R.push(a);if((a[2]>e)!=(b[2]>e)){const u=(e-a[2])/(b[2]-a[2]);R.push([lerp(a[0],b[0],u),lerp(a[1],b[1],u),e])}}return R.length>2?R.map(q=>[KA.cx+q[0]*KA.f/q[2],KA.cy-q[1]*KA.f/q[2]]):null};
+const lin3=(a,b,w,col)=>{const A=kd(a[0]-KA.o[0],a[1]-KA.o[1],a[2]-KA.o[2]),B=kd(b[0]-KA.o[0],b[1]-KA.o[1],b[2]-KA.o[2]),e=.12;if(A[2]<e&&B[2]<e)return;const cl=(p,q)=>{if(p[2]>=e)return p;const u=(e-p[2])/(q[2]-p[2]);return[lerp(p[0],q[0],u),lerp(p[1],q[1],u),e]},s=p=>[KA.cx+p[0]*KA.f/p[2],KA.cy-p[1]*KA.f/p[2],KA.f/p[2]],p=s(cl(A,B)),q=s(cl(B,A)),l=hypot(q[0]-p[0],q[1]-p[1])||1,nx=-(q[1]-p[1])/l*w/2,ny=(q[0]-p[0])/l*w/2,m=x=>max(x,1/w);fuell(ek([[p[0]+nx*m(p[2]),p[1]+ny*m(p[2])],[q[0]+nx*m(q[2]),q[1]+ny*m(q[2])],[q[0]-nx*m(q[2]),q[1]-ny*m(q[2])],[p[0]-nx*m(p[2]),p[1]-ny*m(p[2])]]),col)};
 // Huelle um Kreise = verkuerzte Glieder in jeder Ansicht
 const huell=C=>{const p=[];for(const[x,y,r]of C)for(let i=0;i<20;i++)p.push([x+r*cos(i*.31416),y+r*sin(i*.31416)]);p.sort((a,b)=>a[0]-b[0]||a[1]-b[1]);const cr=(o,a,b)=>(a[0]-o[0])*(b[1]-o[1])-(a[1]-o[1])*(b[0]-o[0]),h=q=>{const s=[];for(const a of q){while(s.length>1&&cr(s[s.length-2],s[s.length-1],a)<=0)s.pop();s.push(a)}s.pop();return s};return h(p).concat(h(p.slice().reverse()))};
 const kreis=(x,y,r)=>{const q=new Path2D;q.arc(x,y,max(r,.1),0,7);return q};
@@ -47,6 +47,6 @@ const tafel=(s,x,y,g,f,bg,u,o={})=>{if(u<0)return;const e=1+.09*pow(1-clamp(u/.1
 const laut=(s,x,y,g,rot,u,f=WS,rand=SW,d=.5)=>{if(u<0||u>d)return;const e=u<.1?1.35-3.5*u:1+.12*u;X.save();X.translate(x,y);X.rotate(rot);X.scale(e,e);X.transform(1,0,-.22,1,0,0);X.font=`${g}px Manga`;X.textAlign='center';X.lineJoin='miter';X.miterLimit=3;X.strokeStyle=f==WS?SW:WS;X.lineWidth=g*.26;X.strokeText(s,0,0);X.strokeStyle=rand;X.lineWidth=g*.13;X.strokeText(s,0,0);X.fillStyle=f;X.fillText(s,0,0);X.restore()};
 // Raumflaeche mit Kontur; m = Farbe oder Raster, unter = Grundfarbe darunter
 const fr=(P,m,w=0,l,unter)=>{const q=fl3(P);if(!q)return null;const e=ek(q);if(w){X.lineJoin='round';X.strokeStyle=l||lin();X.lineWidth=w;X.stroke(e)}if(unter)fuell(e,unter);if(m)fuell(e,m);return e};
-const tief=p=>kd(p[0]-K.o[0],p[1]-K.o[1],p[2]-K.o[2])[2];
+const tief=p=>kd(p[0]-KA.o[0],p[1]-KA.o[1],p[2]-KA.o[2])[2];
 // fuenfzackiger Stern im Raum: Mitte c, Achsen a und b (Laenge = Radius)
 const rstern=(c,a,b,k=1)=>{const P=[];for(let i=0;i<10;i++){const w=i/10*TAU+PI/2,r=(i%2?.4:1)*k;P.push([0,1,2].map(j=>c[j]+a[j]*cos(w)*r+b[j]*sin(w)*r))}return P};
