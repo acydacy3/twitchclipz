@@ -60,7 +60,7 @@ def befehl(c, ordner="", tiefe=0):
         lx.whitespace, lx.commenters, lx.whitespace_split = " \t\r", "", True
         worte = list(lx)
     except ValueError:                            # nicht lesbar: im Zweifel fragen
-        return bool(API.search(c) or re.search(r"upload\.py\b.*\s[\"']?--w", c, re.S))
+        return bool(API.search(c) or re.search(r"(?:upload|hoch)\.py\b.*\s[\"']?--w", c, re.S))
     teile = [[]]
     for w in worte:
         if w and not set(w) - set("();|&\n"):
@@ -88,12 +88,12 @@ def befehl(c, ordner="", tiefe=0):
                 return True
         if not re.match(r"python|py$|uv$|bash$|sh$|\S+\.py$", kopf):
             continue
-        if any(re.search(r"(?:^|/)upload\.py$", w) for w in t) and any(w.startswith("--w") for w in t):
+        if any(re.search(r"(?:^|/)(?:upload|hoch)\.py$", w) for w in t) and any(w.startswith("--w") for w in t):
             return True
         if "-c" in t and API.search(" ".join(t)):
             return True
         for w in t:                               # eigenes Skript: hineinsehen
-            if w.endswith(".py") and not w.endswith("upload.py") and API.search(inhalt(w, ordner, neu)):
+            if w.endswith(".py") and not w.endswith(("upload.py", "/hoch.py")) and API.search(inhalt(w, ordner, neu)):
                 return True
     return False
 
@@ -137,8 +137,9 @@ def test():
          ("ask", M("Buffer__delete_post")), (None, M("Buffer__list_posts"))]
     f += [("ask", B(c)) for c in (f"cd x && python3 {u} --wirklich", f"python3 -u {u} --wirklich", f"python3 {u} --wirk",
                                   f"python3 {u} \\\n  --wirklich", f"./{u} --wirklich", f"FOO=1 python3 {u} --wirklich",
-                                  "npx hyperframes cloud render x")]
-    f += [(None, B(c)) for c in (f"python3 {u}", "grep -n 'upload.py --wirklich' wissen/*.md", "npx hyperframes render x",
+                                  "npx hyperframes cloud render x",
+                                  "cd /x && python3 serien/reels_ohne_stimme/hoch.py serien/a --wirklich", "python3 hoch.py serien/a --wirklich")]
+    f += [(None, B(c)) for c in (f"python3 {u}", "python3 serien/reels_ohne_stimme/hoch.py serien/a", "grep -n 'upload.py --wirklich' wissen/*.md", "npx hyperframes render x",
                                  f"cat > a.md <<'E'\npython3 {u} --wirklich\nE\nls", "git commit -m 'upload.py x --wirklich'")]
     y = "yt.videos().delete(id='x').execute()"
     f += [("ask", B(c)) for c in (f"for i in 1 2; do python3 {u} --wirklich; done", f"timeout 90 python3 {u} --wirklich", f"time python3 {u} --wirklich",

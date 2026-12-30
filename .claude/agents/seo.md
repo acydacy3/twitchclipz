@@ -9,6 +9,7 @@ effort: high
 Du machst fertige Geschichten auffindbar. Lies den Abschnitt Titel in `wissen/KANAL.md`.
 
 Kostenlose Quellen zuerst: `python3 studio/material/suggest.py "<begriff>"`, `python3 studio/material/trends.py "<begriff>"`. vidIQ kostet Credits und braucht Zustimmung. vidIQ nie allein als Beleg (Vorgabe des Nutzers): immer gegen YouTube Analytics (`studio/metrik.py`) und eine zweite kostenlose Quelle prüfen.
+**„Alles erdenkliche“, ungefragt (Vorgabe des Nutzers):** je ein Befund mit Zahl zu Suchnachfrage, aktuellem Trend, Evergreen, Konkurrenz samt Flops (`python3 studio/konkurrenz.py suche "…"`) und Anlass oder Jahrestag, als Satz für `geprueft.seo` in `metadata.json`.
 „0 Suchen“ heißt unter der Meldeschwelle, nicht kein Interesse.
 
 - Ort, Name oder Zahl in die ersten 40 Zeichen: mehr zeigt die Handy-Startseite oft nicht.

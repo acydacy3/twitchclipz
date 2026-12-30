@@ -25,6 +25,10 @@ STANDARD = ["katastrophen dokumentation", "doku", "dokumentation", "dokumentatio
 
 def tags(e, m):
     """Tags der Folge, dann die Standard-Tags ohne "tags_ohne". YouTube erlaubt 500 Zeichen, ein Leerzeichen kostet zwei mehr."""
+    g = e.get("geprueft") or {}      # Nachweis je Video (Nutzer, 30.12.2026), sonst kein Upload
+    leer = [k for k in ("fakten", "qualitaet", "seo") if len(str(g.get(k, "")).strip()) < 25]
+    if leer:
+        sys.exit(f"ABBRUCH: 'geprueft' fehlt fuer {e.get('id')}: {', '.join(leer)}. contrary, qualitaet und seo am fertigen Video laufen lassen, je einen Satz mit Befund und Datum in metadata.json eintragen, nie ungeprueft.")
     ohne = {x.lower() for x in m.get("tags_ohne", [])}
     if not ohne:
         sys.exit("ABBRUCH: 'tags_ohne' fehlt in metadata.json (unpassende Standard-Tags je Reihe streichen)")

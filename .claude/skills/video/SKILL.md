@@ -5,6 +5,8 @@ description: Kompletter Ablauf für ein Katastrophenprotokoll-Video, vom Thema b
 
 **Alle Schritte laufen ohne Erinnerung des Nutzers.** Er wird nur gefragt bei Skript und Stil (5), finalem Testclip (5b), fertigem Video (11), Kosten oder Credits, Löschen. Zwischenergebnisse in den Scratch-Ordner; im Repo je Serie nur, was `wissen/PRODUKTION.md` auflistet.
 
+**Reel ohne Stimme** (täglich 1–2, ganze Geschichte): Bauweg in `serien/reels_ohne_stimme/REZEPT.md`, Ideen in `IDEEN.md` dort. Es gelten dieselben Prüfungen.
+
 Du orchestrierst. Agent nur einsetzen, wenn der Schritt es verlangt; vorhandene Ergebnisse nicht neu erzeugen.
 
 | # | Schritt | Wer | Weiter, wenn |
@@ -19,7 +21,7 @@ Du orchestrierst. Agent nur einsetzen, wenn der Schritt es verlangt; vorhandene 
 | 7 | Szenen bauen und schneiden | `animation` | Einzelbilder angesehen |
 | 8 | Ton | `sound` | gemessen |
 | 9 | Kontrolle | `qualitaet` | freigabereif |
-| 10 | Titel, Bildtext, Beschreibung, Tags | `seo` mit `wissen/HOOKS.md`, eigenen besten Titeln (`daten/snapshots/`), Gewinnern aus Schritt 1, Skill `youtube`; `playbook` prüft Titel gegen Video und schreibt die Aufrufe (`HOOKS.md` Regel 6) | `titel.py` gelaufen, `metadata.json` und `aufrufe.json` vollständig, Aufrufzeile steht in der Beschreibung, je Folge eine **Vorhersage** im `PLAN.md` (über oder unter dem Median der letzten zehn Shorts an Tag 7, mit Prozent) |
+| 10 | Titel, Bildtext, Beschreibung, Tags | `seo` mit `wissen/HOOKS.md`, eigenen besten Titeln (`daten/snapshots/`), Gewinnern aus Schritt 1, Skill `youtube`; `playbook` prüft Titel gegen Video und schreibt die Aufrufe (`HOOKS.md` Regel 6) | `titel.py` gelaufen, `metadata.json` und `aufrufe.json` vollständig, Aufrufzeile steht in der Beschreibung, je Video `geprueft` mit `fakten` (`contrary`), `qualitaet`, `seo`: ohne diese drei Sätze lädt `upload.py` nicht hoch |
 | 11 | Vorlage an den Nutzer | du | **Nutzer gibt frei**, dann `upload.py … --wirklich` |
 | 12 | Auswertung an Tag 7 | Skill `/n1`, Ergebnis über `contrary` an `playbook` (Feld `auswertung`) | |
 

@@ -14,3 +14,4 @@ Erstes Bild der Reihe: ein Mann am Seil über dem Todesstreifen, er rollt nicht 
 **Zahlen:** deutsch 129.224, 5,4x (`pN7AQbQNeRo`), 7.604, 0,6x (`p0ZsXZ4RML4`), Flop 318, 0,3x (`5f6wbc3MPhY`); englisch, alle drei Fluchten in 2:54 min, 279.888, 39x (`gEjsLX9SCRA`).
 **Risiko:** Reel und Reihe nehmen sich die Pointe. Vorschlag: Das Reel zeigt den ganzen Bogen, verschweigt aber das Hängenbleiben am Seil, die zwei Fehlschüsse und den gescheiterten Versuch; genau davon lebt die Reihe. Gegenvorschlag des Agenten: Reel nur 1989.
 **playbook dazu (30.12.):** Reel mit dem ganzen Bogen, denn die Steigerung ist seine Stärke; Reel zuerst, dann die Reihe mit dem Mann, der am Seil stehen bleibt. Folge 5 in Folge 6 aufnehmen, also **fünf Folgen**, weil der gescheiterte Versuch nur bei Sky History steht. Angepinnte Frage: „Hättest du dich an dieses Seil gehängt?“, nur wenn wir antworten.
+Dieser Ordner gehört dem **Reel**. Kommt die Reihe, bekommt sie `serien/brueder_reihe/`.
