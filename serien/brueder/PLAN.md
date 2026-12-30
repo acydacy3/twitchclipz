@@ -1,5 +1,5 @@
 # Die drei Brüder: Reel und mögliche Reihe
-Idee des Nutzers (30.12.2026): „eventuell machen wir daraus ein virales und eine reihe“. Noch keine Entscheidung. Fakten und Quellen: `STILTEST.md`; Titel und Einstieg des Reels: `../reels_ohne_stimme/IDEEN.md`.
+Idee des Nutzers (30.12.2026): „eventuell machen wir daraus ein virales und eine reihe“. Manga für das Reel fand er „extrem gut“; für die Reihe ist PS2 vorgeschlagen. Fakten und Quellen: `STILTEST.md`; Titel und Einstieg des Reels: `../reels_ohne_stimme/IDEEN.md`.
 
 **Trägt es eine Reihe?** Laut Recherche ja, sechs Folgen, sieben wären gestreckt. Noch nicht durch `contrary`.
 1. 1975: Zaun auf, auf dem Bauch durchs Minenfeld tasten, dann liegt der Fluss vor ihnen.
@@ -14,4 +14,6 @@ Erstes Bild der Reihe: ein Mann am Seil über dem Todesstreifen, er rollt nicht 
 **Zahlen:** deutsch 129.224, 5,4x (`pN7AQbQNeRo`), 7.604, 0,6x (`p0ZsXZ4RML4`), Flop 318, 0,3x (`5f6wbc3MPhY`); englisch, alle drei Fluchten in 2:54 min, 279.888, 39x (`gEjsLX9SCRA`).
 **Risiko:** Reel und Reihe nehmen sich die Pointe. Vorschlag: Das Reel zeigt den ganzen Bogen, verschweigt aber das Hängenbleiben am Seil, die zwei Fehlschüsse und den gescheiterten Versuch; genau davon lebt die Reihe. Gegenvorschlag des Agenten: Reel nur 1989.
 **playbook dazu (30.12.):** Reel mit dem ganzen Bogen, denn die Steigerung ist seine Stärke; Reel zuerst, dann die Reihe mit dem Mann, der am Seil stehen bleibt. Folge 5 in Folge 6 aufnehmen, also **fünf Folgen**, weil der gescheiterte Versuch nur bei Sky History steht. Angepinnte Frage: „Hättest du dich an dieses Seil gehängt?“, nur wenn wir antworten.
+**Entscheidung des Nutzers (30.12.), geht vor:** „ob es nur auf einer quelle beruht oder nicht ist nicht so wichtig wenn es dafür ein qualitatives reel ergibt“. Der gescheiterte Versuch vom 11. Mai bleibt also eine eigene Folge, **sechs Folgen**, mit der Quelle im Plan. Gilt für diese Reihe.
+**Stimme der Reihe:** seine Frage, ob sie die erste ohne Stimme wird. Vorgeschlagen: Reihe **mit** Stimme 3, Reel ohne; offen bis zu seiner Antwort.
 Dieser Ordner gehört dem **Reel**. Kommt die Reihe, bekommt sie `serien/brueder_reihe/`.
