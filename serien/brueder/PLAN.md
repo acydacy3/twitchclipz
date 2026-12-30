@@ -1,12 +1,12 @@
 # Die drei Brüder: Reel und mögliche Reihe
 Idee des Nutzers (30.12.2026): „eventuell machen wir daraus ein virales und eine reihe“. **Reel als Manga, Reihe als PS2:** beide Tests fand er „extrem gut“, der Aufteilung hat er bisher nicht widersprochen. Fakten und Quellen: `STILTEST.md`; Titel und Einstieg des Reels: `../reels_ohne_stimme/IDEEN.md`.
 
-**Trägt es eine Reihe?** Laut Recherche ja, sechs Folgen, sieben wären gestreckt. Noch nicht durch `contrary`.
+**Trägt es eine Reihe?** Laut Recherche ja, sechs Folgen, sieben wären gestreckt. Durch `contrary` geprüft (30.12.): `FAKTEN.md` geht vor.
 1. 1975: Zaun auf, auf dem Bauch durchs Minenfeld tasten, dann liegt der Fluss vor ihnen.
 2. Elbe: rund 30 Minuten auf der Luftmatratze, Boote mit Scheinwerfern.
-3. 1983: über 13 Stunden auf dem Dachboden (nur Sky History), zwei Pfeile gehen fehl, der dritte trifft.
+3. 1983: über 13 Stunden auf dem Dachboden (Al Jazeera), zwei Pfeile gehen fehl, der dritte trifft.
 4. Das Seil: Er bleibt 3 bis 4 Meter vor dem Westen hängen und hangelt sich hinüber.
-5. 1989: Flugzeuge in den Westen Berlins geschmuggelt, ein Versuch am 11. Mai scheitert (nur Sky History; dünnste Folge).
+5. 1989: Flugzeuge in den Westen Berlins geschmuggelt, ein Versuch am 11. Mai scheitert (Al Jazeera, Volksstimme).
 6. 26. Mai: Er landet im Osten, der andere kreist, der dritte springt hinein, Landung am Reichstag.
 Erstes Bild der Reihe: ein Mann am Seil über dem Todesstreifen, er rollt nicht weiter.
 
