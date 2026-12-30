@@ -39,3 +39,16 @@ Quellen: [ZDF](https://www.zdfheute.de/politik/deutschland/ddr-flucht-berliner-m
 | Lautwort lag über den Händen | „WRUMM“ gestrichen |
 
 **Noch schwach, für die lange Fassung merken:** Helme sitzen fast sofort (16,0–16,6 s) · Einsatz startet klein, voll ab 13,5 s · unteres Drittel bei Fluss und Dach leer · Pfeil kommt nicht sichtbar drüben an · 4,5–4,8 s Flügelschatten über dem Gesicht.
+
+## PS2: Fehler und Lösungen (Clip fertig, 30.12., noch ohne Urteil des Nutzers)
+| Fehler | Lösung |
+|---|---|
+| Faden lief über Brust zum Hals | an der Pfeilspitze befestigt, Spule seitlich |
+| Rote Pfeilfeder am Mund wirkte wie Blut | Feder weiß und türkis |
+| Jahreszahl lag auf dem Gesicht | kleiner und höher |
+| Scheinwerfer überstrahlte Bruder 1 | Licht und Kante gesenkt |
+| Hände schwebten vor den Mänteln | Arme hängen seitlich |
+| Faden wirkte wie ein Rohr | Seil erst nach der Kamera berechnen |
+
+**Noch schwach, für die lange Fassung merken:** Bogenschütze: Sehne kreuzt das Gesicht, Zughand verdeckt den Mund, von der anderen Seite zeigen · Schluss steif, Mantelsäume zackig · 11,3 s Schwenk zeigt kurz keinen Pfeil · Freund auf der Matratze kaum als Mensch zu erkennen · Flugzeuge in Bild 1 klein.
+**Gut:** Anzeige „ENTDECKT“, Zähler 0/3 bis 2/3, Farbe je Bruder, Aufsetzen der Helme klar zu sehen (besser als im Manga).
