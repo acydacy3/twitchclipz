@@ -1,9 +1,9 @@
 # ton.py scarlett|stroh -> output/reels/ton_<name>.wav (52,05 s, -14 LUFS). Musik aus Bloecken auf dem Schlag verlaengert, Effekte nach Bild.
-# Neue Geschichte: eigenen Zweig mit W (Schlag, Lautstaerke der Wischer) anlegen; Musikbau und Raster bleiben. Sound holen: REZEPT.md
+# Neue Geschichte: eigenen Zweig mit W (Schlag, Lautstaerke der Wischer) anlegen; Musikbau und Raster bleiben, gelten aber NUR fuer diesen Sound. Sound holen: REZEPT.md
 import os,subprocess,sys; os.environ['DAUER']='52.05'; H=os.path.dirname(os.path.abspath(__file__))+'/../../'; sys.path.insert(0,H+'studio/stile')
 from tonlib import *
 from scipy.signal import butter,sosfiltfilt
-K=H+'output/reels/'; w=sys.argv[1]; assert w in('scarlett','stroh'),'Zweig fuer diese Geschichte fehlt'
+K=H+'output/reels/'; w=sys.argv[1]; assert w in('scarlett','stroh'),'Name hier UND eigener Zweig mit W weiter unten fehlen'
 sr,m=wavfile.read(K+'sound_voll.wav'); assert sr==SR,(sr,SR); m=m.astype(float)/32768
 z=lambda k:.16+.6105*k; X=int(.012*SR); o=np.zeros((N+SR,2))
 def block(a,b,ziel,g=1,lp=None):
@@ -31,8 +31,9 @@ if w=='scarlett':
     kn=norm(flt(kn,'high',900)); P=[(0,.6),(5,1),(10,.35),(15,.3),(20,.08),(21,1),(26,.7),(31,1),(38,.9),(45,.3),(49,.6),(54,.25),(57.6,.05),(58,1),(64,.25),(71,.12),(77,0),(86,0)]
     lv=np.interp(t,[z(a) for a,_ in P],[b for _,b in P]); fx.add(bed[:N]*lv*.13+kn*lv*.17,0,1)
     W=[(21,.45),(26,.2),(31,.24),(38,.26),(58,.5),(64,.16),(77,.16)]
-else:
+elif w=='stroh':
     W=[(5,.2),(15,.2),(21,.45),(29,.4),(30,.3),(33,.22),(58,.5),(64,.25),(66,.22),(68,.22),(71,.3),(77,.18)]
+else: sys.exit('Zweig mit W fuer %s fehlt'%w)
 for k,g in W: fx.add(whoosh(.45,250,4000),z(k)-.12,g)
 for k,g in((21,.3),(58,.42)): fx.add(boom(1.6,38,3.4),z(k),g)
 o=np.stack([o[:,0]*.9+fx.l[:N],o[:,1]*.9+fx.r[:N]],1); o*=np.clip((D-t)/1.0,0,1)[:,None]
