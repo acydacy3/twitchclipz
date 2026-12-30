@@ -15,7 +15,7 @@ const ziel=(p,t)=>{const[a,b]=auf(p);if(b>1110)return;const x=clamp(a,120,W-190)
 const ausruf=(x,y,g)=>{X.save();X.translate(x,y);X.scale(g,g);X.rotate(.08);X.lineJoin='round';for(const[c,w]of[['#0a1030',30],['#fff',14]]){X.strokeStyle=c;X.lineWidth=w;X.beginPath();X.moveTo(-17,-92);X.lineTo(17,-92);X.lineTo(9,6);X.lineTo(-9,6);X.closePath();X.stroke();X.beginPath();X.arc(0,38,15,0,PI*2);X.stroke()}X.fillStyle='#ff3b2a';X.beginPath();X.moveTo(-17,-92);X.lineTo(17,-92);X.lineTo(9,6);X.lineTo(-9,6);X.closePath();X.fill();X.beginPath();X.arc(0,38,15,0,PI*2);X.fill();X.restore()};
 export function anzeige(t,N){X.globalAlpha=1;if(window.OHNE)return;
  // Einstieg: Kopfzeichen in der Farbe des Bruders ueber jedem Flugzeug
- if(t<C[1]&&N.fl)N.fl.forEach((p,i)=>{const q=auf(p);if(q[1]>-60)marke(p,'AB'[i],t+i*.4,1,.92)});
+ if(t<2&&N.fl){X.globalAlpha=1-seg(t,1.65,2);N.fl.forEach((p,i)=>{const q=auf(p);if(q[1]>-60)marke(p,'AB'[i],t+i*.4,1,.92)});X.globalAlpha=1}
  if(t>=ORT[0]&&t<ORT[1]){const e=eo(seg(t,ORT[0],ORT[0]+.22)),a=ei(seg(t,ORT[1]-.16,ORT[1])),x=60-(1-e)*900-a*900,z=pass(ORT[2],50,790);kasten(x,196,890,92);wort(ORT[2],x+445,196+46+z*.36,z,'#fff')}
  // Ausrufezeichen kurz vor dem Schatten
  if(t>=SEK(6)-.14&&t<SEK(6)+.52){const g=back(seg(t,SEK(6)-.14,SEK(6)))*(1-seg(t,SEK(6)+.42,SEK(6)+.52));ausruf(800,560,1.35*g*(1+.05*sin(t*26)))}
