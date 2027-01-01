@@ -1,0 +1,8 @@
+<!doctype html><meta charset=utf8><style>@font-face{font-family:Klar;src:url(schrift.woff2)}body{margin:0;background:#000}</style><canvas id=c width=1080 height=1920></canvas>
+<script src=../../../../studio/stile/lib.js></script><script src=kern.js></script><script src=koepfe.js></script><script src=koerper.js></script><script>
+window.render=t=>{X.setTransform(1,0,0,1,0,0);welt(t<1?'tag':'nacht');recht(0,0,W,HO,t<1?'#9fc4e8':'#16205a');
+const E=(y,n=0,r=0)=>ACHS(y,n,r),L=['smalls','smalls','smalls','steuer','mann2','mann3','frau','kind','frau2','offz','mann4','junge'];
+L.forEach((a,i)=>{const x=190+(i%4)*240,y=190+floor(i/4)*290;kopf([x,y],125,E([0,.6,-.9,0,.5,0,0,.3,-.6,2.6,-.4,.4][i],[0,0,.1,0][i%4]),a,{o:.75,l:i==2||i==7?.8:0},0,i<1||i==2?{}:0)});
+kam([0,.55,-3],[0,.5,0],0,1900,540,1370);
+['smalls','frau','mann2','kind'].forEach((a,i)=>mann({x:-.62+i*.4,y:0,z:0,g:PI/2+[0,.5,-.6,2.9][i],a,h:i==3?.62:1,kf:i==3?1.35:1,t,p:PO(),hut:i==0?{}:0}));};
+document.fonts.load('40px Klar').then(()=>{window.READY=true});</script>
