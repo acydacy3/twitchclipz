@@ -1,25 +1,31 @@
 # Drehbuch Reel „Juliane, 1971“, 52 s, Comic, ohne Stimme
-Entwurf 01.01.2027, `playbook` prüft. Auftrag des Nutzers: „nicht einfach lang erzählt sondern genau so spannend wie unseren viralen videos“. Also neu gebaut wie die Tusche, keine Kurzfassung der Folgen. Fakten und Quellen: `../koepcke/PLAN.md`. Kein Nachname, keine Porträtähnlichkeit, keine erfundenen Gedanken.
-**Idee in einem Satz:** Der Wald, in den sie stürzt, tötet sie nicht. Ein Satz ihres Vaters führt sie hinaus.
-**Stil:** Comic, Figur und Wald aus `../koepcke/szenen/` nehmen (gelbe Haare, Kleid, ein Schuh), Bilder neu fürs Hochformat. **Akzentfarbe Hellblau** nur für das Wasser und Zeile 2: Es wird von Bild zu Bild breiter und ist das Fortschrittszeichen (Tropfen, Rinnsal, Bach, Fluss). Die Mutter trägt ein festes Merkmal (rotes Tuch), es liegt ab Schlag 26 auf dem leeren Platz.
+Von `playbook` überarbeitet, 01.01.2027; `contrary` prüft vor dem Bau. Texte und Zeiten stehen nur in `szenen/lang.js`. Auftrag des Nutzers: „nicht einfach lang erzählt sondern genau so spannend wie unseren viralen videos“. Fakten und Quellen: `../koepcke/PLAN.md`. Kein Nachname, keine Porträtähnlichkeit, keine erfundenen Gedanken.
+**Idee in einem Satz:** Der Wald, in den sie stürzt, bringt sie am Wasser entlang nach Hause.
+**Stil:** Comic, Figur und Wald aus `../koepcke/szenen/` (gelbe Haare, Kleid, ein Schuh, ab 5 ein Auge zugeschwollen, keine Brille), Bilder neu fürs Hochformat. **Akzentfarbe Hellblau** nur für Wasser und Zeile 2: Faden, Tropfen, Bach, Fluss, ganze Seite.
+**Roter Faden statt rotem Tuch: die Hand.** In 2 hält sie die Hand der Mutter, in 6 greift sie ins Leere, in 12 packt sie das Boot, in 13 die Hand eines Mannes, in 14 die des Vaters. Das Tuch war erfunden und entfällt. Vater ab 8 an Feldhemd und Fernglas erkennbar (Bildschmuck).
 
 | # | Schlag | Kasten | Bild | Bewegung |
 |---|---|---|---|---|
-| 1 | 0 | SIE FÄLLT DREI KILOMETER. / ANGESCHNALLT IN IHREM SITZ. | Von schräg oben, groß: Mädchen in der Sitzbank, darunter der Wald, hell lesbar | Ab Bild 1 dreht sich die Bank, Trümmer fliegen an der Kamera vorbei, der Wald wächst |
-| 2 | 5 | EBEN SASS SIE NOCH / NEBEN IHRER MUTTER. | Kabine, beide halten sich an der Hand, warmes Licht. Klein: HEILIGABEND 1971, PERU | Lampe flackert, Finger schließen sich wirklich |
-| 3 | 10 | EIN BLITZ TRIFFT DEN FLÜGEL. / DAS FLUGZEUG ZERBRICHT. | Drei Panels, das letzte reißt auf | Blitz auf 11, Panelrahmen brechen auf 13 |
-| 4 | 15 | DER WALD KOMMT NÄHER. / DANN WIRD ES SCHWARZ. | Blick nach unten, Kronen füllen das Bild | Je Schlag ein Sprung näher, auf 20 schwarz |
-| 5 | **21** | AM NÄCHSTEN MORGEN / ÖFFNET SIE DIE AUGEN. | **Erster Einsatz:** Auge ganz groß, darin Grün | Auge öffnet sich genau auf 21, Zoom heraus: Sie lebt |
-| 6 | 26 | DER PLATZ NEBEN IHR / IST LEER. | Sitzbank im Schlamm, daneben leerer Sitz, rotes Tuch | Ihre Hand greift zum leeren Platz, Regen |
-| 7 | 31 | FLUGZEUGE SUCHEN SIE. / KEINES KANN SIE SEHEN. | Geteilt: oben nur Blätterdach vom Flugzeug aus, unten sie, winkend | Flugzeugschatten gleitet über die Kronen und weg |
-| 8 | 36 | DA FÄLLT IHR EIN SATZ EIN: / FOLGE DEM WASSER. | Nah ihr Gesicht, ein Auge zu, dann ein Tropfen auf einem Blatt | Tropfen fällt auf 38, wird zum Rinnsal. Kleines Panel: Vater und Kind am Bach |
-| 9 | 41 | SIE GEHT LOS. VERLETZT. / MIT NUR EINEM SCHUH. | Füße im Bach, einer nackt | Schritt je Schlag, der Bach wird breiter |
-| 10 | 46 | KEIN ESSEN. KEIN MENSCH. / NUR KAIMANE. | Großer Fluss, sie treibt klein darin, Augen im Wasser | Augenpaare gehen nacheinander auf |
-| 11 | 50 | AM ZEHNTEN TAG / KANN SIE KAUM NOCH STEHEN. | **Ruhe:** Ufer, Abend, sie liegt, fast farblos | Lider sinken. Ab 56 kein Kasten, nur Wasser |
-| 12 | **58** | DANN SIEHT SIE / EIN BOOT. | **Großer Einsatz:** Das Hellblau flutet die ganze Seite, mitten darin das Boot | Farbe läuft vom Wasser aus durchs ganze Bild, ihre Hand fasst den Bootsrand und greift |
-| 13 | 64 | AM NÄCHSTEN TAG / HÖRT SIE STIMMEN. | Hütte, Männer erstarren im Gegenlicht, sie tritt vor | Einer streckt ihr die Hand hin, sie greift zu |
-| 14 | 69 | 92 MENSCHEN WAREN AN BORD. / NUR SIE HAT ÜBERLEBT. | Vater und Tochter halten sich | Umarmung schließt sich auf 71, das rote Tuch in ihrer Hand |
-| 15 | 76 | HEUTE SCHÜTZT SIE / GENAU DIESEN WALD. | Ausschnitt von Bild 1, jetzt ruhig: dieselben Kronen, sie als Frau davor | Kamera steigt, wo sie fiel, Schleife zu Bild 1 |
+| 1 | 0 | IHR FLUGZEUG IST WEG. / SIE SITZT NOCH ANGESCHNALLT. | Von schräg oben, groß: Mädchen in einer Dreierbank, die Plätze neben ihr leer, kein Flugzeug mehr; tief unten heller Wald, darin dünn ein hellblauer Faden | Ab Bild 1 dreht sich die Bank wie ein Ahornsamen, leere Gurte flattern, kleine Trümmer ziehen vorbei |
+| 2 | 5 | EBEN SASS SIE NOCH / NEBEN IHRER MUTTER. | Kabine, warmes Licht, zwei Hände halten sich groß im Vordergrund. Klein: HEILIGABEND 1971, PERU | Lampe flackert, auf 8 drücken die Finger fester |
+| 3 | 10 | EIN BLITZ. EIN STURM. / DAS FLUGZEUG ZERBRICHT. | Drei Panels: Blitz am Flügel, Kabine kippt, Riss | Blitz auf 10, auf 12 brechen die Panelrahmen, auf 13 gleiten die Hände auseinander. Keine Menschen, die fallen |
+| 4 | 15 | SIE FÄLLT DREI KILOMETER. / DANN WIRD ALLES SCHWARZ. | Blick nach unten an ihren Füßen vorbei, Kronen füllen das Bild | Je Schlag ein Sprung näher, ab 20 schwarz und still |
+| 5 | **21** | AM NÄCHSTEN MORGEN / LEBT SIE NOCH. | **Erster Einsatz:** ein Auge ganz groß, darin Grün; das andere bleibt zu | Das Auge öffnet sich genau auf 21, auf 23 Zoom heraus: Schlamm, Regen, sie unter der Bank |
+| 6 | 26 | DER PLATZ NEBEN IHR / IST LEER. | Ihre Hand auf dem leeren Sitz, offener Gurt | Hand tastet, schließt sich um nichts. Regen |
+| 7 | 31 | FLUGZEUGE SUCHEN SIE. / KEINES KANN SIE SEHEN. | Geteilt: oben nur Blätterdach, unten sie, winkend | Flugzeugschatten gleitet über die Kronen und weg, ihr Arm sinkt |
+| 8 | 36 | WASSER FÜHRT ZU MENSCHEN, / HAT IHR VATER GESAGT. | Tropfen auf einem Blatt, darin kopfüber ihr Gesicht; kleines Panel: Vater und Kind am Bach | Tropfen fällt auf 36, auf 38 läuft er als hellblaues Rinnsal los |
+| 9 | 41 | ALSO FOLGT SIE DEM BACH. / MIT NUR EINEM SCHUH. | Nah: Füße im Bach, der Schuh voran, der andere Fuß nackt | Ein Schritt je Schlag, der Bach wird breiter |
+| 10 | 46 | DOCH DA IST KEIN MENSCH. / NUR KAIMANE. | Großer Fluss, sie treibt klein darin | Auf 47, 48, 49 je ein Augenpaar. Sie weichen ihr aus, kein Angriff |
+| 11 | 50 | AM ZEHNTEN TAG / KANN SIE KAUM NOCH STEHEN. | **Ruhe:** Ufer, Abend, fast farblos, Gesicht nah | Lid sinkt. Ab 56 kein Kasten: Eine dunkle Form schiebt sich unscharf ins Bild, man erkennt sie nicht |
+| 12 | **58** | EIN BOOT. / UND ES IST ECHT. | **Großer Einsatz:** Das Hellblau flutet die ganze Seite, mitten darin das Boot | Genau auf 58 packt ihre Hand den Bootsrand, Farbe läuft von der Hand aus durchs Bild |
+| 13 | 64 | AM NÄCHSTEN TAG / KOMMEN MENSCHEN. | Hütte, Männer erstarren im Gegenlicht, sie tritt vor | Einer streckt ihr auf 66 die Hand hin, sie greift zu |
+| 14 | 69 | VON 92 MENSCHEN AN BORD / KEHRT NUR SIE ZURÜCK. | Vater und Tochter halten sich, daneben bleibt Platz für eine Dritte frei | Umarmung schließt sich auf 71, ruhig, kein Jubel |
+| 15 | 76 | DER WALD HAT SIE GERETTET. / HEUTE SCHÜTZT SIE IHN. | Ausschnitt wie Bild 1, jetzt ruhig: dieselben Kronen, der hellblaue Fluss; sie als Frau davor | Sie streicht über ein Blatt, Kamera steigt auf die Höhe von Bild 1, Schleife |
 
-**Weggelassen:** Maden, Tote im Wald, Bonbons, Legende. Nehmen Tempo und lenken vom Wasser ab.
-**Offen für die Prüfung:** „schützt heute“ belegt? Rotes Tuch ist Bildsymbol, keine Tatsache: vertretbar oder anders lösen?
+**Geklärt:** „Schützt ihn heute“ ist belegt: Laut [panguana.de](https://panguana.de/) leitet sie die Stiftung mit Station und Schutzgebiet (abgerufen 01.01.2027), Schutzgebiet seit 2011 ([New York Times](https://panguana.de/wp-content/uploads/2023/09/Panguana-and-Juliane-Diller-in-NYT.pdf)). „Genau diesen Wald“ war falsch: Die Station liegt nach unserer Folge 02 rund 50 km von der Absturzstelle, es ist derselbe Regenwald. „Der Wald hat sie gerettet“ ist ihr eigenes Bild („Der Dschungel hat mich aufgefangen“, Folge 06).
+**Für `contrary`:** „am zehnten Tag kaum noch stehen“ (BBC, heute gesperrt, in Folge 04 steht es ohne Tag). Ersatz, falls nicht gedeckt: AM ZEHNTEN TAG / BLEIBT SIE AM UFER LIEGEN.
+**Weggelassen:** Maden, Tote im Wald, Bonbons, Legende.
+**Andere Einstiege:** Unmöglichkeit „SIE FÄLLT DREI KILOMETER. / UND SIE ÜBERLEBT.“ (verrät zu viel, Wortlaut vieler Kanäle) · Lücke „AN BORD SIND 92 MENSCHEN. / AM ABEND FEHLEN SIE ALLE.“ · Fundstück „EIN TROPFEN WASSER / BRINGT SIE NACH HAUSE.“ (Tropfen fällt). Gewählt ist der Widerspruch, den das erste Bild sofort belegt.
+**Zuerst bauen:** 0, 1, 13, 17, 35,6 und 45 s, dann alle Hände in voller Größe.
+**Musik:** derselbe Sound. 0–10 nur Wind, Puls tief · 20–21 nichts · 21 voll · 26–36 gedämpft, Regen, Motor zieht weg · ab 36 je Schlag ein Tropfen, der dichter wird · 50–58 Atem und Wasser, ab 56 nichts · 58 voller als 21 · 76 ruhig, Wind wie am Anfang.
+**Titel, Vorschlag für `seo`:** Ein Satz ihres Vaters rettet sie aus dem Regenwald

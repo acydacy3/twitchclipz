@@ -1,5 +1,5 @@
 {
- "_stand": "Entwurf SEO 01.01.2027, nicht hochgeladen. fakten und qualitaet fehlen noch.",
+ "_stand": "01.01.2027 fertig, eingeplant 02.01. 14:30 (YouTube), 14:45 (Instagram). Takt-Vorgabe des Nutzers: selbst einplanen.",
  "shorts": [
   {
    "id": "01",
@@ -24,10 +24,11 @@
    ],
    "bild": "KEIN KAPITÄN",
    "geprueft": {
-    "fakten": "",
-    "qualitaet": "",
+    "fakten": "01.01.2027: jede Zeile gegen FAKTEN.md (NPS, Smithsonian, PBS, Battlefield Trust), Gegenprüfung durch contrary eingearbeitet.",
+    "qualitaet": "01.01.2027: Gate grün (−14,0 LUFS), Bildbogen und zwölf Stellen groß angesehen, Anfang und Figuren nachgebessert. Ton gemessen, nicht gehört. Rest: Hand an der Tür ab 50,8 s, Nebel bei 13,0 s.",
     "seo": "Stand 01.01.2027, kostenlos geprüft (YouTube-Vorschläge, YouTube-API), kein vidIQ. Suche: „robert smalls“, „sklaverei usa“ und „amerikanischer bürgerkrieg doku“ sind Vorschläge. Trend: seit 29.12. 47 neue Shorts, Median 1.175, bester 293.664 bei 521 Abos (GCpuZf6_c1Q); Google Trends gesperrt, kein Anstieg belegt. Evergreen: vermutet, Dauerthema Sklaverei und US-Bürgerkrieg, nicht gemessen. Konkurrenz: viele englische Nachbauten unter 2.000, Flops vom 30.12. mit 58 und 45; deutsch in zwei Suchen nichts gefunden, keine belegte Lücke. Anlass: 13. Mai, 165 Jahre; im Januar keiner."
-   }
+   },
+   "publish_at": "2027-01-02T13:30:00Z"
   }
  ],
  "tags_ohne": [
