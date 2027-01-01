@@ -1,5 +1,5 @@
 {
- "_stand": "Endfassung fertig, Nutzer 01.01.2027: „manga ist sehr toll geworden“. Upload wartet auf sein Ja.",
+ "_stand": "Endfassung fertig, Nutzer 01.01.2027: „manga ist sehr toll geworden“. Nutzer zu YouTube: „ne gern so 19 uhr“ (01.01.2027).",
  "shorts": [
   {
    "id": "01",
@@ -20,6 +20,7 @@
     "mauerfall 1989"
    ],
    "file": "../../output/reels/brueder.mp4",
+   "publish_at": "2027-01-01T18:00:00Z",
    "alternativen": [
     "Zwei Brüder fliegen zurück in die DDR"
    ],

@@ -28,7 +28,7 @@ export function Dachboden(o={}){const g=new T3.Group(),br=mat(holzT('#a97a4e','#
  // Luke: Scharnier an der Oberkante
  const d=g.deckel=new T3.Group();d.position.copy(bu(0,3.78,.20));g.add(d);setze(d,box(1.46,.06,1.72),mat('#76849a',1.2),[0,0,-.86]);setze(d,box(1.30,.05,1.56),br,[0,-.05,-.86]);setze(d,cyl(.016,.016,.30,7),mat('#c6ced8',1.5),[0,-.10,-1.55],[0,0,PI/2]);d.oe=k=>{d.rotation.x=lerp(-NE,1.95,k)};d.oe(1);
  g.fleck=Kegel(g,'#cfe0ff',.16);g.fleck.visible=false;
- const p=[];for(let i=0;i<110;i++)p.push((hash(i)-.5)*5,.2+2.6*hash(i+3),(hash(i+7)-.3)*4.5);const sg=new T3.BufferGeometry();sg.setAttribute('position',new T3.Float32BufferAttribute(p,3));g.staub=add(g,sg,new T3.PointsMaterial({color:'#ffe9c4',size:.018,transparent:true,opacity:.55,depthWrite:false}));g.staub.__p=1;g.add(g.staub);
+ const p=[];for(let i=0;i<110;i++)p.push((hash(i)-.5)*5,.2+2.6*hash(i+3),(hash(i+7)-.3)*4.5);const sg=new T3.BufferGeometry();sg.setAttribute('position',new T3.Float32BufferAttribute(p,3));g.staub=new T3.Points(sg,new T3.PointsMaterial({color:'#ffe9c4',size:.018,transparent:true,opacity:.55,depthWrite:false}));g.add(g.staub);
  return g}
 export const OB=Dachboden();OB.position.set(...DB);MA.dach.add(OB);
 // ---- Kabelbund: Ringe in der x-y-Ebene, Ursprung = Mitte

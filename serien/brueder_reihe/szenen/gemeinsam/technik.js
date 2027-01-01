@@ -1,11 +1,13 @@
 // Technik der Reihe: dieselbe Instanz wie im gelobten PS2-Test (darum weitergereicht, nicht kopiert: welt.js dort teilt Licht und Kamera). Dazu kleine Helfer fuer alle Folgen.
 export*from'../../../brueder/szenen/ps2/technik.js';
-import{T3,V,W,H,X,v3,hdr,bild,NORM,Schein}from'../../../brueder/szenen/ps2/technik.js';
+import{T3,V,W,H,X,cam,v3,hdr,bild,NORM,Schein,kam}from'../../../brueder/szenen/ps2/technik.js';
 export const mix=(a,b,u)=>Array.isArray(a)?a.map((x,i)=>mix(x,b[i],u)):a+(b-a)*u;
 export const farbe=(o={})=>Object.assign(bild,NORM,o);                      // Farbstimmung je Einstellung, immer zuerst aufrufen
 export const himmel=(S,o,m,u,w,wk)=>{const U=S.him.U;U.o.value.set(o);U.m.value.set(m);U.u.value.set(u);U.w.value.set(w).multiplyScalar(wk)};
 export const SCHLAG=.6105;                                                 // Takt von Musik A in Sekunden
 export const takt=(t,anker,n=1)=>anker+Math.round((t-anker)/SCHLAG*n)/n*SCHLAG;   // naechster Schlag (n=2: auch halbe) im Raster, das am Musikeinsatz "anker" haengt
+// Kamera wie kam(...), dazu hub: schiebt das fertige Bild um diesen Anteil der Hoehe nach oben, damit Haende und Gesicht ueber dem Untertitelkasten (ab 68 % der Hoehe) liegen
+export const kamera=(t,p,l,f=45,q=0,roll=0,hub=.12)=>{kam(t,p,l,f,q,roll);cam.aspect=W/H;cam.setViewOffset(W,H,0,hub*H,W,H)};
 // Buehne: alle angemeldeten Figuren aus, nur die genannten an. buehne(S,[fig,eltern],...)
 const ALLE=new Set();export const melde=(...f)=>{f.forEach(q=>ALLE.add(q));return f[0]};
 export const buehne=(...L)=>{ALLE.forEach(q=>q.visible=false);L.forEach(([q,p])=>{p.add(q);q.visible=true;q.rotation.set(0,0,0);q.position.set(0,0,0)})};
