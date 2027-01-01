@@ -36,6 +36,22 @@ Rat dieses Agenten: Balduin und die Insel zuerst. Verworfen: Weiber von Weinsber
 
 Rat dieses Agenten: Karapetjan zuerst, Seppala bis 31.01. Paar für E16: Seppala oder Tubman mit Liebe, Karapetjan oder Goryō ohne. Verworfen: Dashrath Manjhi (deutsch oft erzählt, schwach), Desmond Doss (fast nur Filmausschnitte, viel Blut; der andere Agent hatte ihn auf Platz 5).
 
+## Heroische Geschichten (01.01.2027, Wunsch des Nutzers: „ein heroischer typ …, eine schlacht, ein kampf, nicht immer gegen eine übermacht“)
+Rang vom Playbook-Agenten, Wirkung vermutet; Nachfrage prüft `seo`, Fakten vor dem Bau `contrary`. Folgenzahl nur, was der Stoff trägt.
+| Geschichte | Erstes Bild, erster Satz | Großer Moment (Schlag 58) und Schluss | Quelle, Vorsicht |
+|---|---|---|---|
+| **Zwei Gladiatoren, Rom 80** | Schwerter prallen aufeinander: ZWEI KÄMPFER. KEINER IST STÄRKER. | Kaiser schickt beiden das Holzschwert; BEIDE SIEGEN. BEIDE SIND FREI. | [Martial](https://www.csun.edu/~hcfll004/Martial-Colosseum.html); nur Reel |
+| **Spartacus, 73 v. Chr.** | Männer am Abgrund: ES GIBT NUR EINEN WEG. DORT STEHT ROM. | Sie stehen plötzlich hinter dem Lager, Rom flieht | [Plutarch 9](https://lexundria.com/plut_crass/9/prr), Leitern aus Reben; Zahl der Geflohenen strittig; Reihe möglich (Küchengeräte, Reben, Piraten, Schneesturm, letzte Schlacht) |
+| **Napoleon, 1815** | Mann geht allein auf Gewehre zu | Mantel auf, Stille, Soldaten laufen über | [Wikipedia](https://en.wikipedia.org/wiki/Hundred_Days); Wortlaut schwankt; Vorwissen nötig; Reihe möglich |
+| **Robert the Bruce, 1314** | Ritter mit Lanze: DER KÖNIG HAT NUR EINE AXT. | ausweichen, ein Schlag, Stiel bricht; er bedauert nur die Axt | [Wikipedia](https://en.wikipedia.org/wiki/Henry_de_Bohun); Treffer nur als Lichtblitz; Reihe möglich (Edinburgh, Rinder, Heuwagen, Axt, Bannockburn; drei nur Suchauszug) |
+| **Jeanne d’Arc, 1429** | Sturz von der Leiter: DER PFEIL TRIFFT SIE. SIE KOMMT ZURÜCK. | Banner steht wieder am Graben, Festung fällt | [Zeugen](https://joan-of-arc.org/joanofarc_life_summary_orleans2.html); Weg des Banners strittig; Reihe möglich |
+| **Cochrane, 1801** | winziges vor riesigem Schiff: 54 MANN. GEGEN 319. | feindliche Flagge fällt | [Wikipedia](https://en.wikipedia.org/wiki/Action_of_6_May_1801); Reihe möglich |
+| **Jan Žižka, 1421** | ER IST BLIND. ER FÜHRT DAS HEER. | nachts brechen Kanonen den Ring auf | [Wikipedia](https://en.wikipedia.org/wiki/Battle_of_Kutn%C3%A1_Hora); keine Heereszahlen; Vorwissen nötig |
+| **Felsen in Sogdien, 327 v. Chr.** | NUR MÄNNER MIT FLÜGELN KOMMEN HIER HOCH. | morgens wehen Tücher über der Festung | [Arrian](https://en.wikipedia.org/wiki/Siege_of_the_Sogdian_Rock); rund 30 Kletterer starben; nur Reel |
+
+Nicht als Tatsache erzählen: Franz Stigler 1943 (Gnade und Geleit angezweifelt). Aufbau der Strohsoldaten, wiederholbar: ein Mensch mit einem Problem ab Bild 1, jede Szene folgt aus der vorigen, Einsatz Schlag 21, vier Schläge Stille vor Schlag 58, dort kippt die Lage in einem Bild.
+Neue Reihenfolge des alten Vorrats (Playbook, 01.01.): Meixner, Smalls, Nithsdale, Seppala (31.01.), Kate Shelley (21.01.), Ada Blackjack (beste Reihe), Insel, Yi. Nein: Winton, Tubman, Balduin, Leiden, Doss, Goryō, Carlsen.
+
 ## Auswahl des Playbook-Agenten (Vorschlag vom 30.12., Nutzer hat noch nicht gewählt)
 Rang und Einstiege sind Vermutung. Korrekturen aus der Gegenprüfung stehen darunter und gehen vor.
 1. **Brüder Bethke, Berlin 1989** (neu, PS2): zwei Brüder fliegen in Leichtflugzeugen über die Mauer nach Osten und holen den dritten. Einstieg „SIE FLIEGEN ÜBER DIE MAUER. IN DIE FALSCHE RICHTUNG.“, sonst „DIESER SOWJETSTERN IST NICHT ECHT.“ Verlauf: Flug → 1975 Luftmatratze → 1983 Pfeil und Stahlseil (Schlag 21) → Landung Treptower Park → Stille „14 JAHRE.“ Drei Bruder-Symbole, eins bleibt grau. Großer Einsatz: Abheben knapp über die Bäume. Schluss: Reichstag, „KEINE SECHS MONATE SPÄTER FÄLLT DIE MAUER.“ Titel: „Zwei Brüder fliegen über die Mauer. In die falsche Richtung.“ Nachfrage: deutsch 129.227 bei 734 Abos (`pN7AQbQNeRo`), englisch 279.888 (`gEjsLX9SCRA`), schwach 7.639 (`p0ZsXZ4RML4`), 318 (`5f6wbc3MPhY`). Quellen: [ZDF](https://www.zdfheute.de/politik/deutschland/ddr-flucht-berliner-mauer-bethke-brueder-100.html), [Reader's Digest](https://www.readersdigest.ca/?p=24439). Leben vermutlich noch; Alter, Tagesdaten und Folgen für die Eltern weglassen.
