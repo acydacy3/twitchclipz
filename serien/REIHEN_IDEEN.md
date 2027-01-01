@@ -1,6 +1,14 @@
 # Vorrat: Themen für Reihen (Folgenzahl je nach Stoff, nie vorab festlegen)
 Recherche vom 30.12.2026, kostenlos, von einem Agenten; Zahlen und Fakten noch ohne `contrary`. „x“ = Vielfaches des Kanalmedians. Wahl trifft der Nutzer. Der Bogen der drei Brüder steht in `brueder/PLAN.md`.
 
+**Tragfähige Folgen, vom Playbook-Agenten streng gezählt (01.01.2027, Urteil, ohne `contrary`; Reels dazu in `reels_ohne_stimme/IDEEN.md`)**, in Rangfolge:
+- **Nome 1925, 4** (Anlass 27.01. bis 02.02.): Shannon fährt trotz Warnung · Evans zieht den Schlitten selbst · Seppala übers brechende Eis · Kaasen gräbt das Serum aus dem Schnee.
+- **Spartacus, 3:** Ausbruch mit Küchengeräten · Leitern aus Reben · im Schneesturm über den Graben. · **Ada Blackjack, 3:** drei Männer verschwinden · sie pflegt und lernt schießen · allein bis zur Rettung.
+- **Robert the Bruce, 4:** Burgfelsen Edinburgh · als Rinder getarnt · Bewaffnete im Heuwagen · Axtduell (Burgen nur Suchauszug). · **Fluchten in den Westen, 4, kann wachsen:** Sportwagen · Stahlseil · Ballon sinkt · Ballon gelingt (Seil und Ballon nur Suchauszug; Abstand zu den Brüdern).
+- **Smalls, 3** · **Cochrane, 3** · **Napoleon 1815, 3** · **Yi, 3**. Keine Reihe: Žižka, Jeanne d’Arc (ungeprüft), Gladiatoren, Sogdien, Nithsdale, Shelley, Insel.
+- Bei drei Folgen nimmt das Reel schon eine Tat weg: dort anderer Blickwinkel, sonst bleiben zwei neue Folgen.
+
+
 **Schneekatastrophe 1978/79** (Rang 1 des Agenten, nach Nachfrage)
 - **Geprüft 01.01.2027, gilt vor dem Bogen unten: `serien/schnee/FAKTEN.md`.** Gestrichen: die 17-Jährige, Lassan, „48 Stunden“. Neuer Faden: Der Strom geht aus, eine Schicht hält ihn.
 - Bogen: Zug steckt fest, zwei Hilfsloks auch · Lassan: zehn Feuerwehrleute schaufeln rund 12 Stunden · 17-Jährige verirrt sich, Offizier sucht sie zu Fuß · Kohle zu Eis gefroren, Düsentriebwerke sollen auftauen · Kernkraftwerk Lubmin eingeschneit, über 50 Stunden Schicht · Kind kommt im Panzer zur Welt.
