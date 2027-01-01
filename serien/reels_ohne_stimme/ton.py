@@ -68,7 +68,7 @@ elif w=='brueder':
     f(holz(),17.25,.42,-.3); f(holz(165),17.28,.36,.3)                                                                            # Helme
     for i in range(9): q=T(.25); f(NB(.25,1500,6000)*np.sin(np.pi*q/.25)**.7,19.12+i*.27,.10,(-.3,.1)[i%2])                       # Pinsel
     f(holz(95),z(35),.4); f(heart(),z(39),.6); f(holz(80),z(46)+.02,.6); q=T(.9); f(NB(.9,200,2600)*np.exp(-q*4),z(46)+.05,.28)   # Stern fertig, Blick hoch, Aufsetzen mit Staub
-    for i in range(12): q=T(.15); f(NB(.15,700,5200)*np.exp(-q*26)+.5*np.sin(2*np.pi*88*q)*np.exp(-q*40),28.42+i*.19,.20+.012*i,(.45-.05*i)) # Schritte im Laub
+    for i in range(8): q=T(.15); f(NB(.15,700,5200)*np.exp(-q*26)+.5*np.sin(2*np.pi*88*q)*np.exp(-q*40),28.24+i*.3055,.30+.02*i,(.45-.08*i)) # Schritte im Laub
     for i in range(21): k=46+i*.5; q=T(.09); h=(1,.82)[i%2]; f(norm(sum(np.sin(2*np.pi*a*h*q+j)*np.exp(-q*(70+25*j)) for j,a in enumerate((1180,2470,3920)))+.7*NB(.09,2200,7000)*np.exp(-q*200)),z(k),.34 if k<50 else .15,(.25,-.25)[i%2]) # Uhr, schweigt ab Schlag 56,5
     for k in(50,51): f(boom(.9,44,6),z(k),.34)
     q=T(.5); f(norm(.8*np.sin(2*np.pi*135*q)*np.exp(-q*20)+.35*np.sin(2*np.pi*560*q)*np.exp(-q*35)+.8*NB(.5,500,3800)*(np.exp(-q*40)+.5*np.exp(-((q-.13)/.05)**2))),34.87,.42) # Griff an den Helm
