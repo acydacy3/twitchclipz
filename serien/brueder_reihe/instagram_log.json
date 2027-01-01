@@ -18,6 +18,15 @@
    "publish_at": "2027-01-02T11:30:00Z",
    "status": "eingeplant",
    "stimme": "3"
+  },
+  "03": {
+   "vidiq_upload_id": "52185ac2-32fc-42d4-a182-d107f9d3411f",
+   "post_id": "74a3bd44-a982-43c2-96a5-75b97355ba6c",
+   "revision": "d31c80d1",
+   "publication_id": "0c778423-f2d2-460c-b08e-4b4a4b849948",
+   "publish_at": "2027-01-02T16:00:00Z",
+   "status": "eingeplant",
+   "stimme": "3"
   }
  }
 }
