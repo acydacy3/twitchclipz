@@ -24,7 +24,7 @@ Die Buchstaben sind Stoffblöcke, die Folge steht dahinter.
 
 ## Nachgelesen von `playbook`, 01.01.2027 (Volltext EN, ML, BZ)
 - **Zug:** „erst eine, dann eine zweite Lok“, beide fahren sich fest (OZ 03.01. in EN). Erster Zug aus Saßnitz am 03.01. um 22:30 Uhr in Bergen (OZ 05.01. in EN). Die Sprengung hat die Wand nur „etwas aufgelockert“, geräumt hat eine Schneefräse: nie „die Wand war weg“.
-- **Insel:** am 29.12. von der Außenwelt abgeschnitten, rund 3.000 Urlauber notuntergebracht (ML).
+- **Insel:** am 29.12. von der Außenwelt abgeschnitten, rund 3.000 Gäste isoliert in der Nacht zum 30.12. (WP), notuntergebracht laut ML erst unter dem 31.12. („sollen“).
 - **Tür in Lubmin:** Draußen Sturm und dichte Flocken, „als würde er auf eine Wand blicken“ (BZ). Ein Vergleich, **keine** Schneewehe vor der Tür.
 - **Landung:** Masten umgelegt, drei Traktorscheinwerfer aufgestellt, „dann erst können die Hubschrauber landen“ (BZ).
 
