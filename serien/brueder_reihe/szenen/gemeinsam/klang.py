@@ -5,10 +5,11 @@
 #   tp(hz) hoch(hz) funk      Filter: dumpf, duenn, wie aus dem Funkgeraet
 #   schlag(zeit,g)            tiefer Schlag unter einem Einsatz;  anlauf(d) Aufziehen;  ticken(a,c,g) Uhr im Takt;  herzen(a,c,g) Herzschlag im Takt
 #   PEGEL=[(a,c,dB),...]      Lautheit je Abschnitt: 0 = grosser Einsatz, -7 ruhig, -12 duenn.  RUHE=[(a,c),...] Stille fuer Musik UND Hall
+#   NAH={L[18]:6}             nur fuer den Satz, der dort beginnt: Musik naeher an die Stimme (Einschlag auf einem Wort)
 #   ABSTAND=13                dB, so weit liegt die Stimme in jedem Satz ueber der Musik;  Quelle output/reels/sound_voll.wav (nie einchecken; holen: serien/reels_ohne_stimme/REZEPT.md)
 from scipy.signal import sosfiltfilt
 _K=H+'/../../../output/reels/sound_voll.wav'; assert os.path.exists(_K),'sound_voll.wav fehlt: serien/reels_ohne_stimme/REZEPT.md'
-_m=wavfile.read(_K)[1].astype(float)/32768; b=.6105; _z=lambda k:.16+b*k; _X=int(.012*SR); _M=N+SR*6; MUS=np.zeros((_M,2)); PEGEL=[]; RUHE=[]; ABSTAND=13
+_m=wavfile.read(_K)[1].astype(float)/32768; b=.6105; _z=lambda k:.16+b*k; _X=int(.012*SR); _M=N+SR*6; MUS=np.zeros((_M,2)); PEGEL=[]; RUHE=[]; ABSTAND=13; NAH={}
 _db=lambda x:10**(np.asarray(x)/20); _f=lambda x,k,g,n=2:sosfiltfilt(butter(n,g,k,fs=SR,output='sos'),x,axis=0); _sat=lambda x,d:np.tanh(x*d)/np.tanh(d)
 tp=lambda g:lambda s:_f(s,'low',g); hoch=lambda g:lambda s:_f(s,'high',g); funk=lambda s:_sat(_f(s.mean(1),'band',[480,2600],3)*3,1.6)[:,None]*np.ones((1,2))
 def lege(x,t,g=1):
@@ -36,7 +37,7 @@ def mische(MU,FX,stimme,bild,ziel,MV=0):                                   # ers
     for a,c in RUHE: ruhe*=1-np.clip((t-a)/.10,0,1)*(t<c-.003)*.997
     mu*=ruhe[:,None]; lei=mu-.45*_f(mu,'band',[1000,4000]); tief=_f(mu,'low',140); D_=np.zeros(_M)
     for a,c in S:
-        i,j=int(a*SR),int(c*SR); soll=_pg(vo[i:j])-ABSTAND; u,o=-40.,0.
+        i,j=int(a*SR),int(c*SR); soll=_pg(vo[i:j])-next((d for q,d in NAH.items() if abs(q-a)<.1),ABSTAND); u,o=-40.,0.
         for _ in range(12): q=(u+o)/2; u,o=(u,q) if _pg((lei-tief)[i:j]*_db(q)+tief[i:j]*_db(q/2))>soll else (q,o)
         D_=np.minimum(D_,u*np.interp(t,[a-.14,a-.01,c-.02,c+.28],[0,1,1,0]))
     an=np.clip(-D_/6,0,1)[:,None]; m2=(mu*(1-an)+lei*an-tief)*_db(D_)[:,None]+tief*_db(D_/2)[:,None]; f2=fx*_db(np.clip(D_,-5,0))[:,None]
