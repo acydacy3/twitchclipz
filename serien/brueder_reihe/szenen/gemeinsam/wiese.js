@@ -16,7 +16,7 @@ const bodenM=mat(erdT,.15),fernM=mat(fernT,.15);
 // Boden in zwei Haelften (links x<-.45 verschwindet im Schnitt), dahinter Wiese
 const pl=(a,c,z0,z1,m,T=2)=>{const g=new T3.PlaneGeometry(c-a,z1-z0),u=g.attributes.uv,p=g.attributes.position;for(let i=0;i<p.count;i++)u.setXY(i,(p.getX(i)+(a+c)/2)/52,(p.getY(i)-(z0+z1)/2)/52);return setze(S,g,m,[(a+c)/2,0,(z0+z1)/2],[-PI/2,0,0],1,0)};
 S.vorn=pl(-26,-.45,-26,26,bodenM);S.hinten=pl(-.45,44,-26,26,bodenM);S.fern=setze(S,new T3.PlaneGeometry(260,260),fernM,[0,-.03,0],[-PI/2,0,0],1,0);
-const nahF=(n,f,k,lin)=>inst(S,halmG,HM[f],n,(o,i)=>{const q=i*1.7+f*900+(lin?3000:0);let x=lin?-.55-hash(q)**1.5*6.5:-.38+hash(q)**1.3*7.5;const z=-7+30*hash(q+77),a=abs(x);if(a<.50)x=.50+.3*hash(q+5);const h=(.10+.30*hash(q+11)**2)*(a<1?.62:1)*(1+min(1.3,a*.16));o.position.set(x,-.01,z);o.rotation.y=hash(q+3)*6;o.scale.set(.20+.22*hash(q+9),h,.20+.22*hash(q+9))},0);
+const nahF=(n,f,k,lin)=>inst(S,halmG,HM[f],n,(o,i)=>{const q=i*1.7+f*900+(lin?3000:0);let x=lin?-.55-hash(q)**1.5*6.5:-.38+hash(q)**1.3*7.5;const z=-7+30*hash(q+77),a=abs(x);if(a<.50)x=.50+.3*hash(q+5);const h=(.10+.30*hash(q+11)**2)*(a<1?.62:1)*(1+min(1.3,a*.16))*(x<-.3&&x>-1.8&&z>17.9&&z<19.8?.28:1);o.position.set(x,-.01,z);o.rotation.y=hash(q+3)*6;o.scale.set(.20+.22*hash(q+9),h,.20+.22*hash(q+9))},0);
 S.gr=[nahF(900,0,1,0),nahF(420,1,1,0)];S.gl=[nahF(850,0,1,1),nahF(400,1,1,1)];
 S.stein=inst(S,new T3.IcosahedronGeometry(1,0),mat('#8f8470',1,{flatShading:true}),170,(o,i)=>{const s=.008+.022*hash(i+4)**2;o.position.set((hash(i)-.38)*3,s*.3,-3+22*hash(i+9));if(o.position.x<-.40)o.position.x*=-1;o.rotation.set(i,i*2,0);o.scale.set(s*1.3,s*.8,s)},1);
 // Waldrand ringsum
@@ -78,10 +78,10 @@ export function Fernglas(){const g=new T3.Group(),d=mat('#20262a',1.8);for(const
 export const klopf=(t,T,ruhe=.075,halt=.20)=>{let h=ruhe,i=-1;T.forEach((k,j)=>{const d=t-k;if(d>=0)i=j;if(d>-.30&&d<=-.10)h=lerp(ruhe,ruhe+.085,ss(seg(d,-.30,-.10)));else if(d>-.10&&d<0)h=(ruhe+.085)*(1-ei(seg(d,-.10,0)));else if(d>=0&&d<halt)h=0;else if(d>=halt&&d<halt+.22)h=ruhe*ss(seg(d,halt,halt+.22))});return{h,i,s:i<0?99:t-T[i]}};
 // Kriechen: SCH=[[von,bis],...] je Zug hub Meter; gibt Weg w und Lage der linken Hand lz vor der Figur
 export const zuege=(t,SCH,hub=.24)=>{let w=0,lz=.30,lh=0,p=0;for(const[a,c]of SCH){const m=a+(c-a)*.42;if(t>=c){w+=hub;lz=.30}else if(t>=a){const q=ss(seg(t,a,m)),r=ss(seg(t,m,c));w+=hub*r;lz=.30+hub*q-hub*r;lh=.10*sin(PI*q);p=sin(PI*seg(t,a,c))}}return{w,lz,lh,p}};
-// Baeuchlings. o: duck 0..1, k Griffmitte des Klotzes im Figurenraum [x,y,z] oder null, li linke Hand [x,y,z], lzu, kopf Zusatzdrehung [x,y,z], g Gesicht, p Kriechphase, nr Seite des angezogenen Beins
-export const bauch=(o={})=>{const d=o.duck||0,p=o.p||0,t=o.t||0,cy=lerp(.285,.185,d)+.015*p,br=lerp(1.25,1.46,d),s=o.nr?-1:1,ko=o.kopf||[0,0,0],li=o.li||[.25,0,.34];
+// Baeuchlings. o: hinten 1 = Kamera von hinten (Ellbogen ans Becken, Haende aussen sichtbar, sonst sehen Arme wie Stuempfe aus), duck 0..1, k Griffmitte des Klotzes im Figurenraum [x,y,z] oder null, li linke Hand [x,y,z], lzu, kopf Zusatzdrehung [x,y,z], g Gesicht, p Kriechphase, nr Seite des angezogenen Beins
+export const bauch=(o={})=>{const d=o.duck||0,p=o.p||0,t=o.t||0,cy=lerp(.285,.185,d)+.015*p,br=lerp(1.25,1.46,d),s=o.nr?-1:1,ko=o.kopf||[0,0,0],hi=o.hinten,li=hi?[(o.li||[.25])[0]+.20,(o.li||[0,0])[1],(o.li||[0,0,.34])[2]+.02]:o.li||[.25,0,.34];if(hi)o={...o,re:o.re?[o.re[0]-.20,o.re[1],o.re[2]+.02]:[-.45,0,.36]};
  const bein=(k,a)=>({f:[k*(.13+.05*a),.075+.03*a,-1.30+.26*a],kp:[k*(.25+1.3*a),-.9+.7*a,.25*a]}),A=bein(1,s>0?p:0),B=bein(-1,s<0?p:0);
  return{P:[.03*s*p,lerp(.155,.135,d),-.46],C:[-.02*s*p,cy,.0],br:[br,.05*s*p,.05*s*p],pr:[1.50,0,.06*s*p],atem:.5*sin(t*3),saum:.10,falt:.06,hr:[lerp(-1.02,-1.12,d)+ko[0],ko[1],ko[2]],g:o.g||{},
   f:[A.f,B.f],kp:[A.kp,B.kp],fz:[[.15,-.45,-1],[-.15,-.45,-1]],
-  h:[{p:[li[0],.012+li[1],li[2]],z:[0,-1,.05],y:[.35,.28,-1],zu:o.lzu??.10,e:[1,.35,-.5]},
-   o.k?{p:[o.k[0]-.012,o.k[1],o.k[2]],s:[0,1,0],z:[1,0,.05],y:[-.30,.12,-1],zu:.80,e:[-1,.10,-.35]}:{p:o.re?[o.re[0],.012+o.re[1],o.re[2]]:[-.25,.012,.34],z:[0,-1,.05],y:[-.35,.28,-1],zu:.10,e:[-1,.35,-.5]}]}};
+  h:[{p:[li[0],.012+li[1],li[2]],z:[0,-1,.05],y:[.35,.28,-1],zu:o.lzu??.10,e:hi?[.35,.25,-1]:[1,.35,-.5]},
+   o.k?{p:[o.k[0]-.012,o.k[1],o.k[2]],s:[0,1,0],z:[1,0,.05],y:[-.30,.12,-1],zu:.80,e:hi?[-.5,.2,-1]:[-1,.10,-.35]}:{p:o.re?[o.re[0],.012+o.re[1],o.re[2]]:[-.25,.012,.34],z:[0,-1,.05],y:[-.35,.28,-1],zu:.10,e:hi?[-.35,.25,-1]:[-1,.35,-.5]}]}};

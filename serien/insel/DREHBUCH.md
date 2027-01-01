@@ -1,29 +1,31 @@
 # Drehbuch Reel „Die Insel, 1942“, 52 s, Pixel mit Textkasten, ohne Stimme
-Entwurf playbook, 01.01.2027. Texte und Zeiten stehen nur in `szenen/lang.js`, Belege in `FAKTEN.md`. Muster: `../brueder/DREHBUCH.md`.
+Playbook, 01.01.2027, Gegenprüfung durch `contrary` eingearbeitet, Bau freigegeben. Texte und Zeiten stehen nur in `szenen/lang.js`, Belege in `FAKTEN.md`. Muster: `../brueder/DREHBUCH.md`.
 **Idee in einem Satz:** Ein Suchbild wie in einem alten Videospiel. Die Lösung ist eine wahre Flucht.
 **Aussehen:** Pixel, Kasten unten wie im Rollenspiel (über den unteren 20 %, rechts 12 % frei), Zeilen stehen sofort ganz da, kein Tippen. Nacht blau, Tag türkis, Feind nur als graue Silhouette am Horizont. **Akzentfarbe Gelb** nur für Auswahlpfeil, Zeile 2 und das Licht im Steuerhaus.
 **Wer ist wer:** Kommandant mit weißer Mütze, ab Einstellung 3 immer damit. Die Insel hat ab Bild 1 eine schiefe Palme, daran erkennt man sie überall.
-**Anzeige oben:** kleine Sonne oder kleiner Mond, sonst nichts. Keine Zahl der Nächte.
+**Anzeige oben, ab Einstellung 6 bis 14:** kleine Sonne oder kleiner Mond und daneben eine gepunktete Linie von Java nach Australien, auf der eine winzige Insel vorrückt (ab 13 ein Schiff). Keine Tage, keine Kilometer.
+**Gegen den Durchhänger 16 bis 25 s, nur mit Belegtem:** ein Mann im Ausguck mit Fernglas, in 6, 7 und 8 immer in derselben Ecke. Er sucht den Horizont ab, und wir suchen mit. Gezeigt wird nie ein Feind, denn es kam keiner. Dazu läuft in 7 die Morgendämmerung gegen die Insel.
 
 | # | Schlag | Kasten | Bild | Bewegung, Hände |
 |---|---|---|---|---|
-| 1 | 0 | EINE DIESER INSELN / IST EIN KRIEGSSCHIFF. | Drei grüne Inseln in einer Bucht, groß, sofort hell | Ab Bild 1 springt der gelbe Pfeil je Schlag zur nächsten Insel und findet keine. Rechts hängt unter den Blättern eine Ankerkette, nur wer sucht, sieht sie |
+| 1 | 0 | EINE DIESER INSELN / IST EIN KRIEGSSCHIFF. | Drei grüne Inseln in einer Bucht, groß, sofort hell, kein Aufblenden | Der gelbe Pfeil blinkt links und springt auf 2, 3 und 4 weiter. Rechts hängt eine Ankerkette ins Wasser, und nur diese Insel schaukelt. Ablauf siehe unten |
 | 2 | 5 | TAGE VORHER: DAS SCHIFF / SITZT IN DER FALLE. | Graues Schiff klein im Hafen, dahinter Rauch, am Horizont eine Reihe Schiffssilhouetten | Die Reihe wächst von beiden Seiten zu. Ort „JAVA, 1942“ klein oben |
 | 3 | 10 | BEFEHL: NACH AUSTRALIEN / ODER SELBST VERSENKEN. | Kommandant nah, Seekarte: kleiner Punkt, großes Meer, unten Australien | Beide Hände halten die Karte an den Rändern, sein Blick geht hoch zum Wald am Ufer |
 | 4 | 15 | DER KOMMANDANT LÄSST / BÄUME AN BORD BRINGEN. | Seeleute tragen Stämme und Äste über den Steg, das Deck ist noch grau | Zwei Mann je Stamm, Hände von unten darum; Takt der Schritte auf den Schlägen |
 | 5 | **21** | AUS DEM SCHIFF / WIRD EINE INSEL. | **ERSTER EINSATZ:** Auf jedem Schlag wächst ein Stück zu: Bug, Geschütz, Brücke, Mast, zuletzt die schiefe Palme | Auf Schlag 24 fährt das Bild zurück in die Bucht aus 1, der Pfeil rastet ein. Rätsel gelöst |
-| 6 | 26 | TAGSÜBER LIEGT SIE STILL. / ALLE MASCHINEN AUS. | Schnitt durch die Insel: unter dem Laub sitzen Männer und warten | Nur Blätter und Wasser bewegen sich, auf Schlag 28 steht das letzte Zahnrad still. Kein Flugzeug |
-| 7 | 31 | NACHTS FÄHRT / DIE INSEL WEITER. | Mond, die Insel zieht mit Bugwelle an echten Inseln vorbei | Am Horizont wird der Streifen Morgenlicht breiter: Bis dahin muss sie liegen |
-| 8 | 36 | DOCH BLÄTTER WELKEN. / ALSO HOLEN SIE NEUE. | Tag, Laub ist braun und fällt, das graue Metall schaut durch; Beiboot bringt Grün | Hände reichen Äste von Boot zu Deck, beide greifen; auf 38 wird Braun zu Grün |
-| 9 | 41 | ZWEI SCHWESTERSCHIFFE / FLIEHEN OHNE TARNUNG. | Dunkles Meer, zwei nackte graue Schiffe, je ein gelbes Licht | Sie fahren aus dem Bild nach hinten, werden kleiner |
+| 6 | 26 | TAGSÜBER LIEGT SIE STILL. / ALLE MASCHINEN AUS. | Schnitt durch die Insel: unten steht die Maschine, oben hocken Männer unter dem Laub, in der Ecke der Ausguck mit Fernglas | Auf 28 bleibt das letzte Zahnrad stehen, danach bewegt sich nur noch das Fernglas, langsam von links nach rechts. Beide Hände halten es. Der Horizont ist leer |
+| 7 | 31 | NACHTS FÄHRT / DIE INSEL WEITER. | Mond, die Insel zieht mit kleiner Bugwelle an echten, stillen Inseln vorbei | Am Horizont wird der helle Streifen je Schlag breiter: Bis dahin muss sie wieder liegen. Der Ausguck dreht sich zum Licht. Auf 35,5 fällt der Anker |
+| 8 | 36 | DAS GRÜN MUSS FRISCH SEIN. / ALSO HOLEN SIE NEUES. | Heller Tag, eine Lücke im Laub, dahinter graues Metall; ein Beiboot voller Zweige legt an | Hände reichen Äste von Boot zu Deck, beide greifen. Je Schlag schließt sich ein Stück der Lücke, auf 40 das letzte. Der Ausguck schaut keinen Moment weg. Kein welkes Laub |
+| 9 | 41 | ZWEI SCHWESTERSCHIFFE / WOLLEN AUCH ENTKOMMEN. | Nacht, dunkles Meer, zwei Umrisse gleicher Bauart, je ein gelbes Licht | Sie fahren nach hinten und werden kleiner. Fehlende Tarnung nicht betonen |
 | 10 | 46 | KEINES / KOMMT AN. | Dasselbe Meer, leer | Auf 46 geht ein Licht aus, auf 47 das zweite. Keine Explosion, kein Treffer |
-| 11 | 50 | DANN DAS OFFENE MEER. / HIER GIBT ES KEINE INSELN. | **Ruhe:** winzige Insel in der Mitte, ringsum nur Wasser, kein Ufer | Ab 56 kein Kasten. Nur die Insel schaukelt. Komisch und schutzlos zugleich |
+| 11 | 50 | DIE INSEL AUF HOHER SEE. / HIER GIBT ES KEINE INSELN. | **Ruhe:** winzige Insel in der Mitte, ringsum nur Wasser, kein Ufer | Ab 56 kein Kasten. Nur die Insel schaukelt, das Fernglas dreht sich einmal ganz herum. Komisch und schutzlos zugleich |
 | 12 | **58** | JETZT WERFEN SIE / DIE INSEL ÜBER BORD. | **GROSSER EINSATZ:** Auf den Schlag kippt die schiefe Palme ins Wasser, danach fliegen Äste zu beiden Seiten, Laub füllt das Bild | Männer greifen Stämme und werfen zu zweit. Nacht bricht in Türkis und Sonne auf. Anders als bei den Brüdern: nichts hebt ab, das Bild wird **leer geräumt** |
-| 13 | 64 | UND AUS DER INSEL / WIRD WIEDER EIN SCHIFF. | Umkehrung von 5: graues Schiff, sauber, hinter ihm eine Spur treibender Blätter | Bug hebt sich, Gischt, volle Fahrt nach rechts |
+| 13 | 64 | UND AUS DER INSEL / WIRD WIEDER EIN SCHIFF. | Umkehrung von 5: graues Schiff, sauber, hinter ihm eine Spur treibender Blätter | Je Schlag wird ein Bauteil frei: Mast, Brücke, Geschütz, Bug. Ruhige Bugwelle, gleichmäßige Fahrt (rund 10 Knoten), keine Raserei |
 | 14 | 69 | AUSTRALIEN IN SICHT. / SIE SIND ENTKOMMEN. | Roter Küstenstreif, Männer an der Reling | Mützen werden geschwenkt (in der Hand, nicht geworfen), Kommandant lacht auf 72 zum ersten Mal |
 | 15 | 76 | EINE INSEL FEHLT. / SIE LIEGT HEUTE IM MUSEUM. | Exakt Bild 1, aber nur zwei Inseln; der Pfeil springt und sucht auf der leeren Stelle | Auf 79 klappt das Bild um: graues Schiff am Kai. Auf 84 wieder die Bucht, der Pfeil springt weiter, Schleife |
 
-**Großer Einsatz und Schluss müssen ohne Text verständlich sein.** Zuerst die Einzelbilder 0, 14, 33, 36, 48 s bauen.
+**Großer Einsatz und Schluss müssen ohne Text verständlich sein.** Zuerst die Einzelbilder 0, 1, 2,5, 14, 20, 33, 36, 48 s bauen.
+**Die ersten 3 Sekunden:** Nur eines bewegt sich je Moment. Bis Schlag 2 wird gelesen: Der Pfeil blinkt auf der linken Insel, das Wasser läuft. Auf 2 springt er zur mittleren, auf 3 zurück, auf 4 zur rechten, dann Schnitt, ohne Bestätigung. **Der Hinweis:** Die rechte Insel hebt und senkt sich mit den Wellen, die anderen nicht. Die Inseln stehen in der oberen Bildhälfte, der Kasten verdeckt keine.
 **Musik:** derselbe Sound, eigener Zweig `insel` in `ton.py`. 0–5 leicht, neugierig, je Pfeilsprung ein kurzes Klicken · 15–21 Schritte und Holz, 20,7 fast Stille · 21 voll, je Bauteil ein Rascheln · 26–31 dumpf, nur Wasser · 31 Maschine pocht im Takt · 46 und 47 je ein tiefer Ton, dann leer · 50–58 nur Wind, ab 56,4 nichts · 58 voller als 21, Platschen · 76 wie 0, Ende läuft in den Anfang.
 **Andere Einstiege:** Umkehr „DIESE INSEL IST GESTERN NOCH GEFAHREN.“ (Insel zieht los) · Gefahr „DAS SCHIFF DARF NICHT GESEHEN WERDEN.“ (Horizont füllt sich) · Fundstück „DIESE PALME WÄCHST AUS EINER KANONE.“ (Laub rutscht ab). Gewählt ist die Unmöglichkeit als Suchbild: Man muss sofort etwas tun.
 **Titel, Vorschlag für `seo`:** Eine dieser Inseln ist ein Kriegsschiff
