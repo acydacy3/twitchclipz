@@ -48,7 +48,7 @@ SZ.push(t=>{const b=DROP2,v=t-b,[sx,sy]=bebe(t,b,46);X.save();X.translate(sx,sy)
  laken(P,t,{lw:11,d:lerp(90,34,e),f:[.12,.27,.43,.58,.74,.88].map((q,i)=>[mi2(.02,.97,q,1),lerp(60,20,e)*(i%2?1:.7)])});
  // zwei Maenner ziehen Hand ueber Hand am waagerechten Seil
  if(v>.1){welt('morgen');const ys=985,ph=t/.6105*PI,zug=sin(ph);kb(780,0,0);const M1=(x,y,z,o,h1,h2)=>{let q=mit({x:x/780,y:-y/780+.885*(1-(o.h||1)),z,t},o);q=greif(q,'V',wp(h1,ys,-.14),[-.3,-1,.5]);q=greif(q,'H',wp(h2,ys+2,-.12),[-.3,-1,.5]);q.w={V:{r:[1,0,0],s:[0,1,.1]},H:{r:[1,0,0],s:[0,1,.1]}};q.hv=.13;return q};
- const A=M1(214+16*zug,672,-.05,{g:.30,a:'mann3',p:KP({r:-.16-.06*zug,bV:[.45,.15],bH:[-.15,-.35]}),m:{o:.8,z:.5,l:.5,auf:.25,by:-.3}},322+26*zug,392-26*zug),C=M1(500+16*zug,648,-.2,{g:.34,a:'smalls',hut:HU({kr:.12}),p:KP({r:-.16-.06*zug,bV:[.45,.15],bH:[-.15,-.35]}),m:{o:.85,z:.4,schatten:.25,l:.45,by:-.5}},625-34*zug,708+28*zug);
+ const A=M1(226+18*zug,676,-.05,{g:.30,a:'mann3',p:KP({r:-.16-.06*zug,bV:[.45,.15],bH:[-.15,-.35]}),m:{o:.8,z:.5,l:.5,auf:.25,by:-.3}},326+22*zug,384-20*zug),C=M1(500+16*zug,648,-.2,{g:.34,a:'smalls',hut:HU({kr:.12}),p:KP({r:-.16-.06*zug,bV:[.45,.15],bH:[-.15,-.35]}),m:{o:.85,z:.4,schatten:.25,l:.45,by:-.5}},625-34*zug,708+28*zug);
  lage(()=>{mann(mit({},A,{}))},{saum:[-7,5,'#fff0c2',.95]});const sl=[[-60,ys+70],[100,ys+20],[300,ys],[500,ys],[mx-60,ys-4]];
  lage(()=>{mann(C)},{saum:[-7,5,'#fff0c2',.95]});
  X.save();for(const[w1,c]of[[17,SW],[9,'#e8cf9a']])ink(sl,w1,c,2);X.restore();welt('morgen');for(const q of[A,C]){const g=lokv(q).J;for(const k of['V','H']){const[s0,e_,w_]=g['a'+k],D=nr(pl(w_,e_,-1)),hm=M[FIG[q.a].haut];hand(w_,D,lokv(q).vr(1,0,0),lokv(q).vr(0,1,.1),.8,hm,2.6,0)}}}
