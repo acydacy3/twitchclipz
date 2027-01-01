@@ -62,7 +62,7 @@ Bogen, Hooks und Wirkung sind Vorschlag von `playbook` (C/D, für deutsche Short
 
 ## N+1 (Vorschlag: E2 endlich fahren, keine neue Nummer)
 - **Hypothese:** Eine neue Wendung bei 25–30 % der Laufzeit, getragen vom ersten Musikeinsatz, bremst den Abfall.
-- **Mit:** 01 („Er hat diese Grenze selbst bewacht.“), 04 („Unter ihm sitzt ein Posten.“), 05 („Die Flugzeuge sollen nicht heraus aus dem Osten. Sie sollen hinein.“). **Ohne:** 02, 03, 06, dort erster starker Einsatz und erste große Wendung nicht vor 45 %.
+- **Mit:** 01 („Er hat diese Grenze selbst bewacht.“), 04 („Unter ihm sitzt ein Posten.“), 05 („Und jetzt wollen sie zurück. Über die Mauer, in den Osten.“). **Ohne:** 02, 03, 06, dort erster starker Einsatz und erste große Wendung nicht vor 45 %.
 - **Messgröße und Schwelle, wie in E2 festgelegt:** Haltewert bei 30 %, Median mit gegen ohne, ab +0,10, Tag 7.
 - **Bestätigt nichts:** unter +0,10 „kein Ergebnis“; ab −0,10 spricht es dagegen. 3 gegen 3 ist höchstens ein Hinweis, die Folgen unterscheiden sich auch im Stoff. In `wissen/EXPERIMENTE.md` vor dem Bau eintragen (macht der Orchestrator). E2 stand dort „nach E1“, das wäre vorgezogen.
 
