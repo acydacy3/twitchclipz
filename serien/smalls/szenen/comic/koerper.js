@@ -42,7 +42,7 @@ function mann(o){const p=o.p,h=o.h||1,g=o.g??PI/2,a=o.a||'eins',FA=FIG[a],t=o.t|
   X.restore()});
  // Kragen: Revers bei der Kapitaensjacke, sonst schmaler Hemdkragen; Halstuch liegt darueber
  zu(pr(Su)[2]-.115*h,()=>{if(!de||!si(0)||o.kragen===0)return;const R=FA.revers;for(const k of[1,-1]){const v=(R?[tp(1.17,.8*k,.72),tp(1.06,.55*k,1.0),tp(.84,.30*k,1.10),tp(.60,.05*k,1.12),tp(.86,.02*k,1.1),tp(1.1,.3*k,.82)]:[tp(1.19,.9*k,.66),tp(1.08,.52*k,.92),tp(.98,.16*k,1.04),tp(1.12,.05*k,.8)]).map(pr);if(!v.some(q=>q[2]<.1))form(ek(v),R?jk:M[FA.kragen||FA.jacke],lw*.9,de>1?v[0][3]*h*.008:0)}
-  if(FA.halstuch){const u=.012*sin(t*5),T1=[tp(1.15,1.2,.50),tp(1.05,.7,.76),tp(.98,.1,.98),tp(.98,-.1,.98),tp(1.05,-.7,.76),tp(1.15,-1.2,.50),tp(1.09,0,.78)].map(pr),T2=[tp(1.0,.06,1.02),tp(.84,.22+u,1.16),tp(.79,.08,1.18),tp(.92,.0,1.1),tp(.81,-.14+u,1.18),tp(.87,-.26,1.14),tp(1.0,-.06,1.02)].map(pr);if([...T1,...T2].some(q=>q[2]<.1))return;form(ek(T2),M.rot,lw*.9,T2[0][3]*h*.01);form(kv(T1),M.rot,lw,T1[0][3]*h*.014);const kn=c(tp(1.0,0,1.06),.015);form(kreis(kn[0],kn[1],kn[2]),M.rot,lw*.8,kn[2]*.4)}});
+  if(FA.halstuch){const u=.012*sin(t*5),T1=[tp(1.17,1.2,.46),tp(1.08,.7,.70),tp(1.01,.1,.95),tp(1.01,-.1,.95),tp(1.08,-.7,.70),tp(1.17,-1.2,.46),tp(1.10,0,.80)].map(pr),T2=[tp(1.0,.06,1.02),tp(.84,.22+u,1.16),tp(.79,.08,1.18),tp(.92,.0,1.1),tp(.81,-.14+u,1.18),tp(.87,-.26,1.14),tp(1.0,-.06,1.02)].map(pr);if([...T1,...T2].some(q=>q[2]<.1))return;form(ek(T2),M.rot,lw*.9,T2[0][3]*h*.01);form(kv(T1),M.rot,lw,T1[0][3]*h*.014);const kn=c(tp(1.0,0,1.06),.015);form(kreis(kn[0],kn[1],kn[2]),M.rot,lw*.8,kn[2]*.4)}});
  // Knoepfe in zwei Reihen
  if(FA.knopf)zu(pr(Su)[2]-.11*h,()=>{if(!de||!si(0))return;for(const k of[.34,-.34])for(const s0 of[.16,.36,.56])if(si(k)){const e=c(tp(s0,k,1.04),.0085);form(kreis(e[0],e[1],e[2]),M.messing,lw*.55,e[2]*.5)}});
  // Schoss, Rock
@@ -54,8 +54,8 @@ function mann(o){const p=o.p,h=o.h||1,g=o.g??PI/2,a=o.a||'eins',FA=FIG[a],t=o.t|
  zu(kc[3]-(E.f[2]>0?(o.kopfv??.05):-.02)*h,()=>{if(kc[3]<.1)return;if(kc[2]>7)kopf(kc,kc[2],E,a,o.m,t,o.hut);else form(kreis(kc[0],kc[1],kc[2]*.9),hm,lw)});
  // Arme, Haende
  for(const[k,q]of[['V',1],['H',-1]]){const[s0,e,w]=J['a'+k],D=nr(pl(w,e,-1)),hd=pl(w,D,.045*h);aermel(s0,e,w,jk,-.012);
-  const of=(o.offen||'').includes(k),hs=h*(of?.74:.8),wa=o.w&&o.w[k],G=wa?nr(vr(...wa.r)):vr(0,1,0),S2=wa&&wa.s?vr(...wa.s):vr(.35,0,-q*.9);J['g'+k]=pl(pl(w,D,.052*hs),nr(S2),.024*hs);
-  if(px>120)zu(pr(hd)[2]-(o.hv??.06)*h,()=>hand(w,D,G,S2,hs,hm,lw*.75,of?1:0));else glied([[w,.024],[hd,.03]],hm,-.02)}
+  const of=(o.offen||'').includes(k),hs=h*(of?.69:.78),wa=o.w&&o.w[k],G=wa?nr(vr(...wa.r)):vr(0,1,0),S2=wa&&wa.s?vr(...wa.s):vr(.35,0,-q*.9);J['g'+k]=pl(pl(w,D,.052*hs),nr(S2),.024*hs);
+  if(px>120)zu(pr(hd)[2]-((typeof o.hv=='object'?o.hv[k]:o.hv)??.06)*h,()=>hand(w,D,G,S2,hs,hm,lw*.75,of?1:0));else glied([[w,.024],[hd,.03]],hm,-.02)}
  if(o.extra)o.extra(J,zu,{h,hx:su[0],hy:su[1]-.2,lok,px,lw,vr,tp,c,pr,Su,Hu,ko});
  if(o.nur)return{J,vr,lok};T.sort((a,b)=>b.d-a.d);for(const q of T)q.f();return{J,px,lw,ko:kc,lok,Hu,Su,vr}}
 const PO=(x={})=>mit({h:[0,.48],r:.03,k:.02,aV:[.12,.28],aH:[-.1,.1],bV:[.07,-.02],bH:[-.1,-.14],f:[0,0]},x);
