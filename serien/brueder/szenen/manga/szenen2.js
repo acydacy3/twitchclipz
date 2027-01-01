@@ -53,12 +53,12 @@ t=>{const a=SCHNITT[8],u=t-a,b=schlag(t);welt(1);grund(SW);kam([-1+.5*u,42-2.2*u
  const P=[];for(let i=0;i<26;i++){const w=i/26*TAU;P.push([10.5*cos(w)*(1+.08*sin(w*3)),0,4+12.5*sin(w)*(1+.06*cos(w*4))])}fr(P,ton(.5,WS),6,GR,'#55545a');bahn(q=>[lerp(-34,-9,q)+3*sin(q*4),0,lerp(-14,-3,q)],0,1,40,.9,'#55545a');bahn(q=>[lerp(9,34,q),0,lerp(8,20,q)+2*sin(q*5)],0,1,40,.9,'#55545a');
  // Funkwellen aus dem Gebuesch am Rand: dort wartet er
  const FU=[8.6,0,-4.5],B0=[];for(let i=0;i<270;i++){const x=(hash(i*3.3)-.5)*70,z=-31+hash(i*5.9)*62;if(hypot(x/12.6,(z-4)/14.6)>1)B0.push([x,z,3+3*hash(i),1.9+1.5*hash(i*7),i])}
- const eq=clamp(u/2.95),eo2=q=>{const e=q;return[lerp(-5.2,.6,e)+1.2*sin(e*PI),lerp(21,1.6,pow(e,.9)),lerp(-9.5,2.4,e)]},E=eo2(eq),sh=q=>pr([q[0]+1.5,0,q[2]+1.5]);
+ const eq=clamp(u/2.95),eo2=q=>{const e=q;return[lerp(-6.2,-3.0,e),lerp(20,1.6,pow(e,.9)),lerp(-9.0,1.2,e)]},E=eo2(eq),sh=q=>pr([q[0]+1.5,0,q[2]+1.5]);
  {const s=sh(E),r=s[3];fuell(ek([[-3.8,.2],[3.8,.2],[3.8,-1.3],[.3,-1.3],[.2,-4.6],[1.1,-5.2],[-1.1,-5.2],[-.2,-4.6],[-.3,-1.3],[-3.8,-1.3]].map(([x,y])=>{const w=.75;return[s[0]+r*(x*cos(w)+y*sin(w)),s[1]-r*.8*(y*cos(w)-x*sin(w))]})),SW)}
  B0.sort((p,q)=>q[1]-p[1]);for(const[x,z,h,r,i]of B0)krone(x,z,h,r,i,hash(i*2)>.55);
  for(let i=0;i<3;i++){const q=((t-.16)/1.221+i/3)%1,p=pr([FU[0],1,FU[2]]),r=20+150*q;X.strokeStyle=WS;X.lineWidth=11*(1-q);X.beginPath();X.ellipse(p[0],p[1],r,r*.72,0,0,7);X.stroke()}
  {const p=pr([FU[0],1,FU[2]]);X.save();X.translate(p[0],p[1]);const k=1+.08*b;X.scale(k,k);form(kreis(0,0,40),{f:WS,l:SW},8);X.clip(kreis(0,0,40));const N0=N,M1=M;N=0;M=MAT();form(kv([[-40,46],[-26,24],[0,17],[26,24],[40,46]]),M.grau,3);kopf([0,3],27,{r:[1,0,0],d:[0,1,0],f:[0,0,1]},'drei',{o:1.1,z:0,by:-.9},0,.2);N=N0;M=M1;X.restore()}
- const KR=w=>[.4+7.4*cos(w),15,-3.9+4.9*sin(w)],w0=.1+1.05*u,zp=KR(w0);bahn(KR,w0-2.6*clamp(.35+u/1.2),w0-.42,24,.3,WS);if(u>B(42)-a-.05)bahn(eo2,eq,min(1,eq+.75*clamp((t-B(42))/.4)),18,.26,WS);
+ const KR=w=>[2.6+5.4*cos(w),15,-3.1+2.7*sin(w)],w0=.08+.62*u,zp=KR(w0);bahn(KR,w0-2.6*clamp(.35+u/1.2),w0-.42,24,.3,WS);if(u>B(42)-a-.05)bahn(eo2,eq,min(1,eq+.75*clamp((t-B(42))/.4)),18,.26,WS);
  const Fl=()=>flieger({p:E,g:-.75+.35*sin(eq*3),roll:-.28,nick:-.22*(1-eq),a:'eins',t,sitz:1}),Zw=()=>flieger({p:zp,g:-(w0+PI/2),roll:.42,nick:0,a:'zwei',t,sitz:-1});if(E[1]<zp[1]){Fl();Zw()}else{Zw();Fl()}},
 // 10 Der Dritte rennt gross auf uns zu (Schritt auf jedem halben Schlag), neben ihm setzt die Maschine auf; die Uhr laeuft
 t=>{const a=SCHNITT[9],u=t-a,k=t-AUF,[bx,by]=bebe(t,AUF,34),ph=(t-.16)/.30525*PI+PI/2;welt(1);X.translate(bx,by+5*abs(cos(ph)));grund(SW);const cz=-4.6*u,dist=lerp(2.95,2.3,ss(clamp(u/2.4)));kam([.1,1.02,cz],[.1,1.02,cz+5],-.05+.012*sin(ph),1180,540,790);himmel(720,1);
@@ -72,9 +72,9 @@ t=>{const a=SCHNITT[9],u=t-a,k=t-AUF,[bx,by]=bebe(t,AUF,34),ph=(t-.16)/.30525*PI
  flieger({p:[-2.0,py,pz],g:PI/2+.12,roll:.05*exp(-u*2)*sin(u*14),nick:.04,a:'eins',t,sitz:1,m:{o:1.1,z:-.2,h:.5,bx:.9,mund:'schrei',auf:.3,li:1}});
  for(const[x,d]of[[-1.15,0],[-2.85,0],[-2.0,.05]]){const p=pr([x,0,pz+(d?-1.2:.4)]);staub(p[0],p[1],k-d,13,x*7,p[3]*.42)}
  // der Laeufer
- const s1=sin(ph),c1=cos(ph),bein=(s,c)=>{const o=.42+1.02*s;return[o,o-.35-1.35*max(0,c)-.25*max(0,s)]},arm=s=>[-.1-.85*s,-.1-.85*s+.8+.35*s],lz=cz+dist,lx=lerp(.62,.30,ss(clamp(u/2.4)));
+ const s1=sin(ph),c1=cos(ph),bein=(s,c)=>{const o=.42+1.02*s;return[o,o-.35-1.35*max(0,c)-.25*max(0,s)]},arm=s=>[-.12-.72*s,-.12-.72*s+1.22],lz=cz+dist,lx=lerp(.62,.30,ss(clamp(u/2.4)));
  for(let i=0;i<8;i++){const ts=.16+(floor((t-.16)/.30525+.001)-i)*.30525,v=t-ts;if(ts<a-.01||v<0)continue;const c2=-4.6*(ts-a),p=pr([lx+(i%2?.12:-.12),0,c2+lerp(2.95,2.3,ss(clamp((ts-a)/2.4)))]);if(p[2]>.4)staub(p[0],p[1],v*1.3,8,i*9+3,min(150,p[3]*.17))}
- mann({x:lx,y:.07*abs(s1),z:lz,h:2.15,g:PI/2+.62,a:'drei',p:{h:[0,.48],r:.36,k:-.36,bV:bein(s1,c1),bH:bein(-s1,-c1),aV:arm(s1),aH:arm(-s1),f:[.25+.5*max(0,s1),.25+.5*max(0,-s1)]},s:{aV:[.34,-.1],aH:[.34,-.1]},t,wind:.8,offen:'VH',m:{o:1.25,z:-.45,h:.7,mund:'schrei',auf:.4,bx:-.5,li:-1}});
+ mann({x:lx,y:.07*abs(s1),z:lz,h:2.15,g:PI/2+.62,a:'drei',p:{h:[0,.48],r:.36,k:-.36,bV:bein(s1,c1),bH:bein(-s1,-c1),aV:arm(s1),aH:arm(-s1),f:[.25+.5*max(0,s1),.25+.5*max(0,-s1)]},s:{aV:[.42,.1],aH:[.42,.1]},t,wind:.8,w:GRIFF,m:{o:1.25,z:-.45,h:.7,mund:'schrei',auf:.4,bx:-.5,li:-1}});
  // Blaetter fliegen an uns vorbei
  for(let i=0;i<34;i++){const v=(u*1.5+hash(i*3))%1,ab=hash(i*7)*TAU,rr=160+1150*v*v,x=600+cos(ab)*rr,y=720+sin(ab)*rr*1.1,g=14+70*v*v,w=i+u*8*(hash(i)-.5);if(abs(x-560)<230&&y>250&&y<1150)continue;form(kv([[x-g*cos(w),y-g*sin(w)],[x-g*.34*sin(w),y+g*.34*cos(w)],[x+g*cos(w),y+g*sin(w)],[x+g*.34*sin(w),y-g*.34*cos(w)]]),i%3?M.grau:M.hell,3)}
  laub(540,1900,1400,330,46,91,t*2,135);uhr(t)},
@@ -88,11 +88,11 @@ t=>{const a=SCHNITT[10],u=t-a;welt(1);grund(SW);
   const H=[lerp(-.018,.022,gib),.665+.012*sin(PI*gib),-.17],rx=.062,hy=-.012;
   let e={x:-.172,y:0,z:0,g:.92,a:'eins',helm:1,t,wind:.2,kragen:0,p:PO({r:.05,k:.12}),w:{V:{r:[.2,1,0]},H:{r:[.2,1,0]}},hv:.03,m:{o:1.0,z:-.9,h:.6,bx:.8,by:-.0,mund:'zu',l:1,li:-1}};
   let d={x:.172,y:0,z:0,g:PI-.92,a:'drei',offen:re<.55?'VH':'',t,wind:.2,kragen:0,p:PO({r:.05,k:.12}),w:{V:{r:[.2,1,0]},H:{r:[.2,1,0]}},hv:.03,m:{o:1.15,z:-1.1,h:.7,bx:-.8,by:.1,mund:'schrei',auf:.12,l:1,li:1}};
-  e=greif(e,'H',pl(H,[-rx,hy,-.02]),[-.2,-1,.35]);e=greif(e,'V',pl(H,[-.02,-.052,.05]),[-.2,-1,.35]);
-  const w0=[.17,.60,-.17];d=greif(d,'V',mi(w0,pl(H,[rx,hy,-.02]),re),[-.2,-1,.35]);d=greif(d,'H',mi(pl(w0,[0,0,.1]),pl(H,[.02,-.052,.05]),re),[-.2,-1,.35]);
-  const arm=[];const teil=o=>mann(o);teil(e);teil(d);const p=pr(H);helmding([p[0],p[1]],p[3]*.092,0,M.sw,.04*sin(v*3));
+  e=greif(e,'H',pl(H,[-rx,.0,-.03]),[-.2,-1,.35]);e=greif(e,'V',pl(H,[-.030,-.060,-.045]),[-.2,-1,.2]);
+  d=greif(d,'V',mi([.150,.700,-.20],pl(H,[rx,.0,-.03]),re),[-.2,-1,.35]);d=greif(d,'H',mi([.105,.575,-.20],pl(H,[.030,-.060,-.045]),re),[-.2,-1,.2]);
+  const arm=[];const teil=o=>mann(o);teil(e);teil(d);const p=pr(H);helmding([p[0],p[1]],p[3]*.098,0,M.sw,.04*sin(v*3));
   // die beiden vorderen Haende liegen sichtbar auf dem Helm
-  for(const[o,k]of[[e,'H'],[d,'V']]){const r=mann(mit({},o,{nur:1})),J=r.J['a'+k],D=nr(pl(J[2],J[1],-1)),q=k=='V'?1:-1;hand(J[2],D,nr(r.vr(.2,1,0)),r.vr(.35,0,-q*.9),1,M.haut,5.5,(o.offen||'').includes(k)?1:0)}}
+  for(const[o,k]of[[e,'V'],[d,'H'],[e,'H'],[d,'V']]){const r=mann(mit({},o,{nur:1})),J=r.J['a'+k],D=nr(pl(J[2],J[1],-1)),q=k=='V'?1:-1;hand(J[2],D,nr(r.vr(.2,1,0)),r.vr(.35,0,-q*.9),(o.offen||'').includes(k)?.74:.8,M.haut,5,(o.offen||'').includes(k)?1:0)}}
  if(t>=B(56)){verlauf(-30,1330,1110,1960,(x,y)=>clamp((y-1330)/420)*1.5,SW)}
  uhr(t)},
 // 12 EINSATZ: weisse Welt, die Maschine reisst hoch; ab Schlag 60 das Spiegelbild von Einstellung 1, von Ost nach West
@@ -156,7 +156,7 @@ t=>{const a=SCHNITT[14],u=t-a,tk=B(78),TF=1.221,v=t-tk,hell=t>=B(83);welt(hell?0
  if(hell){const e=t-B(83);fokus(gl[0],gl[1],380+260*e,110,floor(t*8)+2,SW,15);fuell(ek([[-60,pr([-4,h,0])[1]],[1140,pr([5,h,0])[1]],[1140,2000],[-60,2000]]),WS);mauer(0,h,1);fr(bodenF(-60,-1.6,60,0),'#55545a');fr(bodenF(-60,-6,60,-1.6),WS,5,SW)}else{grenze(t,{turm:-15,nacht:1,lz:-7,lx:5,ohneOst:1,zaun:0});fr(quad(-30,0,30,h-.28,-.02),ton(lerp(.62,.5,li),SW),0)}
  if(v>0){X.save();const g0=pr([-2.6,0,-1.7]),g1=pr([3.4,0,-1.7]);const P=[[x0-.2-1.6*li,0,-3.2],[x1+.2+1.6*li,0,-3.2],[x1,0,0],[x0,0,0]];fr(P,WS,0);X.restore();
   // Luecke: blankes Licht, mit dunkler Bruchkante
-  fr([[x0,0,-.03],[x1,0,-.03],[x1,h+.16,-.03],[x0,h+.16,-.03]],WS,hell?7:12,SW)}
+  fr([[x0,0,-.03],[x1,0,-.03],[x1,h+.17,-.03],[x0,h+.17,-.03]],WS,0);for(const x of[x0,x1])lin3([x,0,-.04],[x,h+(hell?.0:.14),-.04],.05,SW);if(!hell){const g=pr([(x0+x1)/2,h+.1,0]);verlauf(g[0]-430,g[1]-400,g[0]+430,g[1]-8,(x,y)=>clamp(1.15-hypot((x-g[0])*.95,y-g[1])/400)*1.25*li,WS)}}
  const M0=M;if(hell){M=mit({},M,{hell:M.sw,grau:M.sw,haut:{f:SW,l:WS}})}
  // Menschen auf der Krone, links und rechts der Luecke
  [[-2.05,0],[-1.42,1],[-.82,2],[1.5,3],[2.1,4],[2.72,5],[3.35,6]].forEach(([x,i])=>{const ju=.17*abs(sin((t-.16)/.6105*PI*(i%2?1:.5)+i)),w1=2.45+.25*sin(t*5+i*2),eins=i%3==1;mann({x,y:h+.14+ju,z:.1*(i%2),h:1.95+.2*hash(i),g:PI/2+(x<.4?-1:1)*.35,a:['eins2','zwei2','drei2'][i%3],t:t+i,wind:.6,offen:'VH',p:PO({r:.05*sin(t*4+i),k:-.02,aV:[.3,.2],aH:[.3,.2],bV:[.1+.5*ju,-.9*ju],bH:[-.06,-.1-2*ju]}),s:{aV:[eins?.5:w1,eins?.6:2.7],aH:[2.5-.2*sin(t*5+i),2.8]},m:{freude:1,mund:i%2?'schrei':'grins',auf:.4,l:1,li:x<.4?-1:1}})});

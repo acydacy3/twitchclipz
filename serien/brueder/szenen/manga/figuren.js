@@ -123,8 +123,8 @@ function mann(o){const p=o.p,h=o.h||1,g=o.g??PI/2,a=o.a||'eins',FA=FIG[a],t=o.t|
  zu(kc[3]-(E.f[2]>0?(o.kopfv??.05):-.02)*h,()=>{if(kc[3]<.1)return;if(kc[2]>7)kopf(kc,kc[2],E,a,o.m,t,o.wind??1,o.helm);else form(kreis(kc[0],kc[1],kc[2]*.9),a=='zwei'?M.hell:a=='drei'?M.grau:M.sw,lw)});
  // Arme, Haende
  for(const[k,q]of[['V',1],['H',-1]]){const[s0,e,w]=J['a'+k],D=nr(pl(w,e,-1)),hd=pl(w,D,.045*h);aermel(s0,e,w,jk,-.012);
-  const of=(o.offen||'').includes(k),wa=o.w&&o.w[k],G=wa?nr(vr(...wa.r)):vr(0,1,0),S2=wa&&wa.s?vr(...wa.s):vr(.35,0,-q*.9);J['g'+k]=pl(pl(w,D,.052*h),nr(S2),.024*h);
-  if(px>120)zu(pr(hd)[2]-(o.hv??.06)*h,()=>hand(w,D,G,S2,h,M.haut,lw*.75,of?1:0));else glied([[w,.024],[hd,.03]],M.haut,-.02)}
+  const of=(o.offen||'').includes(k),hs=h*(of?.74:.8),wa=o.w&&o.w[k],G=wa?nr(vr(...wa.r)):vr(0,1,0),S2=wa&&wa.s?vr(...wa.s):vr(.35,0,-q*.9);J['g'+k]=pl(pl(w,D,.052*hs),nr(S2),.024*hs);
+  if(px>120)zu(pr(hd)[2]-(o.hv??.06)*h,()=>hand(w,D,G,S2,hs,M.haut,lw*.75,of?1:0));else glied([[w,.024],[hd,.03]],M.haut,-.02)}
  if(o.extra)o.extra(J,zu,{h,hx:su[0],hy:su[1]-.2,lok,px,lw,vr,tp,c,pr,Su,Hu,ko});
  if(o.nur)return{J,vr};T.sort((a,b)=>b.d-a.d);for(const q of T)q.f();return{J,px,lw,ko:kc,lok,Hu,Su,vr}}
 // Pfeil: Spitze an b, Federn an a (keine roten Federn: Rot gehoert dem Faden)
