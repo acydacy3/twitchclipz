@@ -47,3 +47,4 @@
 - Aufrufe nur bei gleichem Videoalter vergleichen. Unter etwa 1.000 Impressionen sagt eine Klickrate nichts.
 - Klickrate und Impressionen lieferte die API bisher nicht; Quelle ist ein Studio-Screenshot des Nutzers.
 - Serien unterscheiden sich in Thema, Zeit und Stil zugleich. Ein Serienvergleich beweist keine Ursache.
+- **Instagram, 27 Reels (01.01.2027, 60.289 Aufrufe):** Wer in den ersten 3 s weniger verliert, läuft besser: die zwei niedrigsten Quoten (18,2 und 20,6 %) gehören den zwei größten Reels (13.315 und 6.633), über 23 Reels ab einem Tag Alter Rangzusammenhang −0,77, keine Ursache. Erasto ganz (2:27 min) 6.633 in 21 h, seine vier Folgen 260 bis 1.667.

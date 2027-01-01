@@ -47,7 +47,9 @@ Taktraster `K(k)=0,16+0,6105·k`, erster Einsatz Schlag 21, großer Einsatz Schl
 |---|---|---|---|
 | Katze, Comic | 1.750 Aufrufe, 3,5 Likes je 100 | 315, 5,1 | 128, 5,5 |
 | Tusche, Pinselschrift | 1.312, 2,6 | 137, 0,7; 59,5 % in 3 s weg | rund 250 kurz nach dem Start, laut Nutzer „die meisten likes jemals“ (bisher höchstens 12), genaue Zahl ab 31.12. früh über Buffer |
-Übliche neue Shorts auf YouTube: Median 1,7 Likes je 100. Tusche lief auf YouTube gut und auf Instagram schlecht, mit demselben Einstieg: Ursache offen. Neue Fassung mit Kästen seit 30.12. 11:44 Uhr auf Instagram.
+Übliche neue Shorts auf YouTube: Median 1,7 Likes je 100.
+**Tusche, neue Fassung auf Instagram (gemessen 01.01. nach 2 Tagen): 13.315 Aufrufe, 165 Likes, 46 gespeichert, 16 geteilt, nur 18,2 % in 3 s weg** (alte Fassung 137 Aufrufe, 59,5 %). Bestwert aller 27 Reels. Geändert waren zwei Dinge: klare Textkästen mit Blockschrift statt Pinselschrift, und das erste Bild (Nacht und Lichtermeer des Feindes sofort sichtbar); dazu Uhrzeit und Tag. Belegt ist der Unterschied, vermutet die Ursache: In den ersten 3 s ist sofort lesbar und sichtbar, worum es geht. Die Katze blieb bei 515 Aufrufen und 51,9 %.
+Vorsicht: ein Video, kein Gegentest. Die Katze mit denselben klaren Kästen wäre der Gegentest (nur nach seinem Ja).
 
 ## Belegt, vermutet, widerlegt
 - **Gemessen (`daten/trend_2026-12-29.json`):** 14 fremde Reels mit diesem Sound liegen bei 1.700 bis 5,8 Mio. Aufrufen, der Sound allein erklärt es also nicht. An zehn Reels gemessen: Starke blitzen selten (0,2 je Sekunde), schwache oft (1,2); die schwachen stammen alle von einem Account.
