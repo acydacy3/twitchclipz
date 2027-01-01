@@ -94,7 +94,7 @@ t=>{const a=SCHNITT[5],u=t-a,ab=1-ss(clamp((t-a-.2)/(B(28)-a-.2))),[bx,by]=bebe(
 ];
 const texte=t=>{TXT.forEach(([a,b,z1,z2,t2,g],i)=>{if(t<a||t>=b)return;const n=N==1,G=g?116:104,y=1180,hell=n&&i>0||i==14;tafel(z1,84,y,G,hell?SW:WS,hell?WS:SW,i==0?1:t-a,{rand:hell?SW:WS,max:840});tafel(z2,84,y+(g?142:130),G,WS,RT,t-t2,{rand:hell?SW:WS,max:862})});
  if(t>=ORT[0]&&t<ORT[1])tafel(ORT[2],84,1392,44,WS,SW,t-ORT[0],{rand:WS,max:700});
- for(const[a,b,j]of JAHR)if(t>=a&&t<b&&t<B(84)){const u=t-a,k=ss(clamp((u-(a>16?.45:.7))/.22)),g=lerp(a>16?176:240,112,k);tafel(j,lerp(108,84,k),lerp(a>16?300:372,232,k),g,N?SW:WS,N?WS:SW,u,{rand:N?SW:WS,r:-.05})}};
+ for(const[a,b,j]of JAHR)if(t>=a&&t<b&&(t<B(36)||t>=B(76)&&t<B(84))){const u=t>=B(76)?t-B(76):t-a,k=ss(clamp((u-(a>16?.45:.7))/.22)),g=lerp(a>16?176:240,112,k);tafel(j,lerp(108,84,k),lerp(a>16?300:372,232,k),g,N?SW:WS,N?WS:SW,u,{rand:N?SW:WS,r:-.05})}};
 const hud=t=>{if(t<SCHNITT[2]||t>=B(84))return;const e=t-SCHNITT[2],gr=ss(clamp((t-B(27)-.1)/.4))*(1-ss(clamp((t-B(31)+.3)/.3)))+ss(clamp((t-B(71)+.25)/.25))*(1-ss(clamp((t-B(76)+.05)/.3))),an=[clamp((t-8.5)/.3),clamp((t-B(24))/.3),clamp((t-B(71))/.3)],q=(t-B(28))%.6105,pu=t<B(28)-.01||t>B(31)&&t<B(71)||t>B(76)?0:exp(-max(0,q)*6);X.save();const r=lerp(40,78,gr);zeichen(lerp(735,500,gr),lerp(192,212,gr),r*elastic(e*3+.01,1,1.2,5),an,t,{puls:pu*1.6,helm:t>B(28)&&t<B(71)});X.restore()};
 window.render=t=>{t=min(t,ENDE-.001);let i=SCHNITT.length-1;while(t<SCHNITT[i])i--;i=min(i,SZ.length-1);welt(0);X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;X.textAlign='left';X.save();SZ[i](t);X.restore();X.setTransform(1,0,0,1,0,0);hud(t);texte(t)};
 document.fonts.load('80px Manga','AÄ').then(()=>window.READY=true);
