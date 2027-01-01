@@ -1,4 +1,6 @@
 # Reihe „Die drei Brüder“, PS2, sechs Folgen und Langvideo
+**Stand 01.01.2027:** Skripte fertig und durch `contrary` berichtigt. `skript/` und `SZENEN.md` gehen den Hooks unten vor (Hooks 02, 05, 06 geändert).
+**Musik (Nutzer, 01.01.2027):** „musik a unter die videos“ = Reel-Sound, Fassung A aus `musiktest.py`.
 **Auftrag (Nutzer, 30.12.2026):** „nach dem test produzier viral und reihe“. PS2-Test: „auch extrem gut geworden“. Stimme 3, dazu „eine virale hintergrundmusik passend zu szene und video, es geht nicht ohne“ (Wahl nach Hörprobe). Hochladen erst nach seiner Freigabe.
 **Fakten:** `../brueder/FAKTEN.md` geht vor. **Bild:** Fehlerliste PS2 in `../brueder/STILTEST.md`, Zähler 0/3 bis 3/3 und feste Farbe je Bruder bleiben. **Reel:** `../brueder/DREHBUCH.md`, erscheint vor Folge 1.
 Bogen, Hooks und Wirkung sind Vorschlag von `playbook` (C/D, für deutsche Shorts nichts belegt). Hooks sind Entwürfe, `contrary` prüft das fertige Skript.

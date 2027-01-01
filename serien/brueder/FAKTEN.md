@@ -12,3 +12,4 @@ Eine Quelle genügt (Entscheidung des Nutzers), sie steht dann dabei. **SP** [Sp
 
 **Übergreifend:** 14 Jahre gelten nur für den Ersten und den Dritten; der landende Pilot ist der Mann von 1975. Eltern: verloren nach der zweiten Flucht ihre Posten (SP). Nie „jüngster“ Bruder. Nichts aus dem späteren Privatleben. Offen: ZDFinfo-Doku „DDR unglaublich“ nicht gesehen.
 **Stärkste Einzelheit:** 1 Klopfen, und wenn nichts explodiert, geht es weiter · 2 dreißig Minuten zwischen Scheinwerfern · 3 der dritte Pfeil · 4 er hängt vor dem Ziel, der Posten schläft · 5 Polizei stoppt sie kurz vorher · 6 Wiedersehen nach 14 Jahren, kaum eine Minute Zeit.
+**Skripte geprüft (01.01.2027):** Posten war „in der Nähe“, nie „unter ihm“ · kein Boot fährt auf sie zu · Signal wörtlich „Ulrike ist gesund“ (SP) · Umzugswagen fuhr eine Spedition, Flugzeuge darin zerlegt (SP) · Die Witze der Grenzer hörte er nicht im Minenfeld.

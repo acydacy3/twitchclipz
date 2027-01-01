@@ -24,7 +24,7 @@ Satznummern = Zeilen in `skript/short_XX.txt`. **EINSCHLAG** = größter Musikei
 | 4 | 7 | Umschnitt: derselbe Mann in Uniform aufrecht am selben Zaun, dann wieder im Gras | in Uniform beide am Fernglas | F | **erster Einsatz (E2)** |
 | 5 | 8 | Uniform verblasst, Lichtkegel streicht über das Gras, er drückt sich flach | beide flach am Boden | S | |
 | 6 | 9 | Der Freund schiebt sich aus dem Dunkel nach | Freund stützt sich auf die Unterarme | I | |
-| 7 | 10 | Zwei Silhouetten, Schultern wippen beim Lachen; im Vordergrund bewegt sich Gras | Grenzer: Arme hängen seitlich | S | Musik dünn, Stimmengemurmel |
+| 7 | 10 | Anderswo an der Grenze: zwei Silhouetten, Schultern wippen beim Lachen | Grenzer: Arme hängen seitlich | S | Musik dünn, Stimmengemurmel |
 | 8 | 11–12 | Klotz stoppt kurz über der Erde, senkt sich ganz langsam. „ENTDECKT“-Balken zittert | R hält den Klotz, L dämpft darunter | S | nur Puls |
 | 9 | 13 | Blick zurück: Loch im Zaun, Drahtenden schwingen | keine | S | |
 | 10 | 14–17 | Drei schnelle Wiederholungen aus drei Winkeln, jedes Mal näher | R Klotz, L zieht | S, F | Klopfen liegt auf dem Takt |
@@ -36,7 +36,7 @@ Satznummern = Zeilen in `skript/short_XX.txt`. **EINSCHLAG** = größter Musikei
 ## 02 Elbe (Wendung Satz 12)
 | Bild | Sätze | Was sich bewegt | Hände | Fkt. | Musik |
 |---|---|---|---|---|---|
-| 1 | 1–2 | Lichtkegel wandert über schwarzes Wasser auf uns zu, die Matratze schiebt sich ins Bild | er umfasst mit beiden Händen die Vorderkante | S | tiefer Ton, Motor |
+| 1 | 1–2 | Lichtkegel wandert über schwarzes Wasser, die Matratze liegt knapp daneben im Dunkeln (Boot fährt nie direkt auf sie zu) | er umfasst mit beiden Händen die Vorderkante | S | tiefer Ton, Motor |
 | 2 | 3 | Von schräg oben: winzige Matratze, Schild „ELBE, MAI 1975“, Zähler 0/3 | wie Bild 1 | I | |
 | 3 | 4 | Boot von vorn, zwei Grenzer, Scheinwerfer schwenkt | ein Grenzer: beide Hände am Bügel des Scheinwerfers | I, S | |
 | 4 | 5–6 | Zwei Köpfe nebeneinander, Wasser zieht seitlich, Matratze dreht sich leicht | je eine Hand an der Kante, die andere im Wasser | S | Puls beginnt |
@@ -80,13 +80,13 @@ Bild 5: Belegt ist nur „zwei Wochen Üben im Park für einen Zirkus“; was ge
 | 1 | 1 | Rolle wird langsamer, ruckt, steht; er schwingt nach, darunter der helle Todesstreifen | beide fest um die zwei Griffe | S | Seilsurren reißt ab |
 | 2 | 2 | Totale: Seil von Haus zu Haus, winzige Figur, Schild „MÄRZ 1983“, Zähler 1/3 | wie Bild 1 | I | Puls |
 | 3 | 3–5 | Blick aus seiner Sicht: warmes Fenster vor ihm, die Rolle zuckt nur noch | wie Bild 1, Finger rutschen nach | I, S | |
-| 4 | 6 | Kamera kippt an den Schuhen vorbei nach unten auf den Turm mit dem Posten | wie Bild 1 | F | **erster Einsatz (E2)** |
-| 5 | 7 | Schatten der Schuhe schaukelt über dem Turmdach, „ENTDECKT“-Balken zittert | wie Bild 1 | S | Musik dünn |
+| 4 | 6 | Kamera schwenkt an ihm vorbei zum Turm seitlich in der Nähe, darin der Posten | wie Bild 1 | F | **erster Einsatz (E2)** |
+| 5 | 7 | Seine Schuhe schaukeln im Vordergrund, der Turm dahinter, „ENTDECKT“-Balken zittert | wie Bild 1 | S | Musik dünn |
 | 6 | 8–9 | Rücksprung in den Dachboden, Seil hängt durch | R hält die Rolle | F | |
 | 7 | 10 | Räder drehen, Stoßstange zieht, die Welle läuft durchs Seil bis zur Luke | der Erste: beide am Lenkrad | F | baut auf |
 | 8 | 11 | Er stößt sich ab, Mauer und Streifen rasen unten durch | beide greifen die zwei Griffe | G | voller Lauf |
-| 9 | 12–13 | Im Flug: dunkler Turm wird groß, zieht vorbei, bleibt dunkel | wie Bild 8 | S | Spitze, dann weg |
-| 10 | 14 | Wieder Stillstand wie Bild 1, unten sitzt der Posten unbewegt | wie Bild 1 | S | nur Wind |
+| 9 | 12–13 | Wieder Stillstand wie Bild 1, er zieht den Kopf ein, Blick über die Schulter | wie Bild 1 | S | Spitze, dann weg |
+| 10 | 14 | Der Turm seitlich in der Nähe (**nie genau unter ihm**), der Posten unbewegt | wie Bild 1 | S | nur Wind |
 | 11 | 15 | Nah durchs Turmfenster: Kinn auf der Brust, Mütze rutscht, Schultern heben sich langsam | Posten: Hände im Schoß | F | **Stille** |
 | 12 | 16–18 | Er greift um, das Seil federt bei jedem Griff, das Fenster kommt näher | erst R von der Rolle ans Seil, dann L, immer eine Hand fest | G, S | **EINSCHLAG beim ersten Griff**, jeder Griff auf dem Takt |
 | 13 | 19–20 | Hand erreicht den Fensterrahmen, er zieht sich hinein, Licht wird warm | R um den Rahmen, L noch am Seil | G | weit und hell |
@@ -97,7 +97,7 @@ Immer nur eine Person am Seil.
 ## 05 Versuch (Wendung Satz 6)
 | Bild | Sätze | Was sich bewegt | Hände | Fkt. | Musik |
 |---|---|---|---|---|---|
-| 1 | 1 | Ladetür schwingt auf, Licht fällt auf einen Flügel | R am Türgriff, L drückt gegen das Türblatt | S | Riegel als Schlag |
+| 1 | 1 | Ladetür schwingt auf, Licht fällt auf zerlegte Flugzeugteile: Flügel, Propeller | R am Türgriff, L drückt gegen das Türblatt | S | Riegel als Schlag |
 | 2 | 2–3 | Kamera fährt in den Laderaum: zwei winzige Flugzeuge ohne Stern. Schild „WEST-BERLIN 1989“, Zähler 2/3 | der Zweite: beide ziehen eine Plane weg | I | Puls |
 | 3 | 4 | Kneipe: Stuhl kommt auf den Tisch, Licht geht aus | der Erste stellt den Stuhl mit beiden Händen hoch | G | |
 | 4 | 5 | Zwei kleine Rückblicke: Matratze im Nebel, Mann am Seil; dann beide im warmen Licht | wie in 02 und 04 | I | ruhig |

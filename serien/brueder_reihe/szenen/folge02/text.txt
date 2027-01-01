@@ -1,4 +1,4 @@
-Das Licht | kommt näher.* #.4
+Er darf nicht | ins Licht.* #.4
 Er liegt | auf einer Luftmatratze.* #.45
 Mai | neunzehnhundert fünfundsiebzig:* | Auf der Elbe flieht | der Erste | von drei Brüdern* | aus der DDR. #.35
 Das Licht gehört | zu einem Boot, | und in dem Boot | sitzen Grenzer.* #.4
@@ -6,7 +6,7 @@ Neben ihm | liegt sein Freund. #.3
 Unter ihnen | zieht die Strömung,* | und sie ist stark. #.35
 Die Matratze | ist oben blau | und unten rot,* | wie gemacht | für den Badesee. #.35
 Hier soll sie | zwei Männer | über die Grenze tragen.* #.45
-Der Scheinwerfer | wandert | über das Wasser, | direkt auf sie zu.* #.35
+Der Scheinwerfer | wandert | über das Wasser.* #.35
 Hier draußen gibt es | kein Versteck.* #.35
 Kein Baum, | keine Mauer, | nur Wasser.* #1.2
 Aber über der Elbe | liegt Nebel.* #.6
