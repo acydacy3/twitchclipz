@@ -2,6 +2,7 @@
 Recherche vom 30.12.2026, kostenlos, von einem Agenten; Zahlen und Fakten noch ohne `contrary`. „x“ = Vielfaches des Kanalmedians. Wahl trifft der Nutzer. Der Bogen der drei Brüder steht in `brueder/PLAN.md`.
 
 **Schneekatastrophe 1978/79** (Rang 1 des Agenten, nach Nachfrage)
+- **Geprüft 01.01.2027, gilt vor dem Bogen unten: `serien/schnee/FAKTEN.md`.** Gestrichen: die 17-Jährige, Lassan, „48 Stunden“. Neuer Faden: Der Strom geht aus, eine Schicht hält ihn.
 - Bogen: Zug steckt fest, zwei Hilfsloks auch · Lassan: zehn Feuerwehrleute schaufeln rund 12 Stunden · 17-Jährige verirrt sich, Offizier sucht sie zu Fuß · Kohle zu Eis gefroren, Düsentriebwerke sollen auftauen · Kernkraftwerk Lubmin eingeschneit, über 50 Stunden Schicht · Kind kommt im Panzer zur Welt.
 - Zahlen: 330.108, 128x (`YIo3tyM1dEw`) · 193.201, 139x bei 164 Abos (`m9ye6t1JUzU`) · 51.582, 20x (`yPPULKt4XA0`) · 22.063, 16x (`C79A17mdgew`) · Flop 1.780. Alle aus November und Dezember 2026; Suche seit Mitte Dezember fast 0, zweiter Anlass Mitte Februar.
 - Quellen: [Bundeswehr](https://www.bundeswehr.de/de/meldungen/65-jahre-bundeswehr/geburt-panzer-schneebaby-anica-4356700), [Ostdeutsche Allgemeine](https://ostdeutscheallgemeine.com/article/warum-die-ddr-auf-ruegen-schnee-sprengte-damit-die-reichsbahn-wieder-fuhr-10738840), [Nordkurier](https://www.nordkurier.de/regional/mecklenburg-vorpommern/als-schnee-und-eis-die-ddr-lahmlegten-in-diesem-winter-herrschte-ausnahmezustand-4263353), [MDR-Inhaltsangabe](https://www.fernsehserien.de/lebensretter/episodenguide/9/24613).
