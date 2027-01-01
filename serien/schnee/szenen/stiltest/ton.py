@@ -18,8 +18,8 @@ st(13,16.2,DROP,1.15); leg(MU,np.tanh(boom(2.4,40,2.1)*2.2),DROP,.16); leg(MU,f_
 stumm=np.where(t_<ST-.03,1,np.where(t_<DROP-.002,0,1.)); stumm=np.where((t_>=ST-.03)&(t_<ST+.02),np.clip((ST+.02-t_)/.05,0,1),stumm)
 MU+= .5*f_(np.tanh(f_(MU,'low',130)*7.5),'band',[150,420])*.35; MU*=stumm[:,None]
 # Rotor: fuenf Blaetter, innen dumpf, aussen offen, naeher beim Sinken
-ph=(t_*11.3)%1; nzx=rng.standard_normal(M_); rot=norm(flt(nzx,'band',[60,900])*np.exp(-ph*7)+.8*np.sin(2*np.pi*46*t_)*np.exp(-ph*4)+.2*flt(nzx,'band',[1200,3800])*np.exp(-ph*9)); du=f_(rot,'low',260)
-g=np.interp(t_,[0,1.95,2.05,3.6,5.15,5.25,6.9,7.05,7.2,8.1,8.19,8.21,9.0,10],[.34,.30,.03,.035,.07,.16,.34,.0,.0,.0,0,.30,.22,.16]); d=np.interp(t_,[0,.05,1.95,2.05,6.95,7.05,8.15,8.2],[.0,.28,.28,0,0,.42,.36,0]); leg(FX,rot*g*.62+du*d*1.15,0,.9)
+ph=(t_*11.3)%1; nzx=rng.standard_normal(M_); rot=norm(flt(nzx,'band',[60,900])*np.exp(-ph*7)+.8*np.sin(2*np.pi*46*t_)*np.exp(-ph*4)+.2*flt(nzx,'band',[1200,3800])*np.exp(-ph*9)); du=f_(rot,'low',430)
+g=np.interp(t_,[0,1.95,2.05,3.6,5.15,5.25,6.9,7.05,7.2,8.1,8.19,8.21,9.0,10],[.34,.30,.03,.035,.07,.16,.34,.0,.0,.0,0,.30,.22,.16]); d=np.interp(t_,[0,.05,1.95,2.05,6.95,7.05,8.15,8.2],[.0,.12,.12,0,0,.42,.36,0]); leg(FX,rot*g*.62+du*d*2.6,0,.9)
 w=flt(rng.standard_normal(M_),'band',[260,1900]); w=norm(w*(1+.45*np.sin(2*np.pi*.55*t_)+.25*np.sin(2*np.pi*1.7*t_))); leg(FX,w*np.interp(t_,[0,2,2.1,5.2,6.9,7.0,8.19,8.25,9,10],[.05,.05,.12,.10,.24,.012,.012,.26,.14,.08]),0,1,.2)
 def zuend(k=1): t=T(.7); return norm(flt(nz(.7),'band',[250,3600])*np.minimum(1,t*30)*np.exp(-t*7)+.6*flt(nz(.7),'low',300)*np.minimum(1,t*25)*np.exp(-t*9))
 leg(FX,zuend(),AN,.34,.3); [leg(FX,zuend(),a,.16,p) for a,p in zip(FACK[1:],(-.4,.5,-.2,.3,-.5,.4,0))]

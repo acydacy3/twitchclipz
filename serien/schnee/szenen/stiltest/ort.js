@@ -59,7 +59,7 @@ const schlitten=(p,t,o={})=>{const e=pr(p),s=e[3],m=(x,y)=>[e[0]+x*s,e[1]-y*s],q
  const hd=m(-1.78,1.55);form(uni([],[huell([[...m(-2.28,1.82),.1*s],[...m(-1.98,1.5),.08*s]]),huell([[...m(-1.98,1.5),.08*s],[hd[0],hd[1],.065*s]])]),C.mantel,lw*.8);ink([hd,m(-.6,1.62),m(.75,1.9+nick),m(1.3,1.86+nick)],lw*1.1,C.hl,2);form(kreis(hd[0],hd[1],.075*s),C.haut,lw*.6);
  ink(q([[-1.85,.55],[-.6,.95],[.6,1.1]]),lw*2.2,C.hl,2);ink(q([[-1.85,.55],[-.6,.95],[.6,1.1]]),lw,C.holz.f,2);
  // Pferd
- bein([[.5,1.1,.16],[.66,.62,.075],[.55,.3+st,.055],[.6,.12+st,.07]],C.pf2);bein([[-.6,1.1,.2],[-.5,.66,.1],[-.72,.5,.07],[-.64,.08,.075]],C.pf2);
+ bein([[.5,1.1,.16],[.40,.64,.08],[.24,.36+st,.055],[.3,.16+st,.07]],C.pf2);bein([[-.6,1.1,.2],[-.5,.66,.1],[-.72,.5,.07],[-.64,.08,.075]],C.pf2);
  ink(q([[-.98,1.4],[-1.25-.1*w,1.15],[-1.3-.3*w,.75]]),.2*s+lw*2,C.hl,1);ink(q([[-.98,1.4],[-1.25-.1*w,1.15],[-1.3-.3*w,.75]]),.2*s,C.maehne,1);
  const n=nick;form(kv(q([[-1.0,1.1],[-.98,1.46],[-.6,1.64],[0,1.53],[.45,1.66],[.72,1.96+n],[.93,2.26+n],[.98,2.46+n],[1.1,2.3+n],[1.3,2.08+n],[1.56,1.76+n],[1.55,1.62+n],[1.4,1.6+n],[1.18,1.84+n],[1.06,1.74+n],[.9,1.36],[.82,1.08],[.5,.86],[0,.78],[-.5,.88]])),C.pf,lw,.14*s);
  bein([[.66,1.1,.17],[.68,.58,.085],[.66,.12,.078]],C.pf);bein([[-.78,1.16,.23],[-.64,.68,.11],[-.88,.52,.075],[-.82,.08,.08]],C.pf);
@@ -68,7 +68,7 @@ const schlitten=(p,t,o={})=>{const e=pr(p),s=e[3],m=(x,y)=>[e[0]+x*s,e[1]-y*s],q
  {const a=m(1.2,2.02+n);fuell(kreis(a[0],a[1],max(2,.032*s)),C.auge)}ink(q([[1.28,1.95+n],[1.22,1.84+n],[1.3,1.72+n]]),lw,C.hl,2);
  X.restore()};
 // Helfer mit Fackel: steht auf dem Ring, haelt den Stiel wirklich fest
-const HELF={};const helfer=(x,z,t,an,sd,o={})=>{const g=o.g??atan2(z,-x)+.0,h=1.75,F=[cos(g),0,-sin(g)],R=[-sin(g),0,-cos(g)],zi=pl(pl([x,1.3,z],F,.42),R,.13),d=[.12*F[0],1,.12*F[2]];let b=HELF[x+'_'+z+'_'+g];if(!b)b=HELF[x+'_'+z+'_'+g]=greif({x,y:0,z,g,h,a:'helfer',p:PO({r:.05,k:-.18}),s:{},w:{V:{r:d}}},'V',zi,[-.3,-1,.3]);
+const HELF={};const helfer=(x,z,t,an,sd,o={})=>{const g=o.g??atan2(z,-x)+.0,h=1.75,F=[cos(g),0,-sin(g)],R=[-sin(g),0,-cos(g)],zi=pl(pl([x,1.3,z],F,.42),R,.13),d=[.12*F[0],1,.12*F[2]];let b=HELF[x+'_'+z+'_'+g];if(!b){const K0=KA;kam([x,1.5,z-6],[x,1,z]);b=HELF[x+'_'+z+'_'+g]=greif({x,y:0,z,g,h,a:'helfer',p:PO({r:.05,k:-.18}),s:{},w:{V:{r:d}}},'V',zi,[-.3,-1,.3]);KA=K0}
  const J=pr([x,1,z]);if(J[2]<.6)return;if(J[3]*h<70){const q=mann(mit({},b,{t,w:{V:{r:d}},m:{o:.5}}));fackel(pl(zi,d,-.18),d,an,t,{sd,wind:o.wind,g:o.fg||.5,b:1.6,ms:o.ms});return}mann(mit({},b,{t,wind:o.wi??.6,w:{V:{r:d}},hv:.06,m:{o:.5,z:.3,by:-.4},extra:(J,zu)=>zu(pr(J.gV)[2]+.02,()=>fackel(pl(J.gV,d,-.2),d,an,t,{sd,wind:o.wind,g:o.fg||.5}))}))};
 // Sportplatz bei Nacht: Haeuser ohne Licht, tote Flutlichtmasten, Tor
 const platz=(t,an,o={})=>{const Q=[],zu=(p,f,b=0)=>Q.push([kd(p[0]-KA.o[0],p[1]-KA.o[1],p[2]-KA.o[2])[2]+b,f]);C.himmel(pr([KA.o[0]+1e3*sin(0),KA.o[1],KA.o[2]+1e3])[1]);fr(ebene(-220,-60,220,260),C.boden);C.bodenton();

@@ -11,7 +11,7 @@ stueck(13,13+(L[19]-E)/b,E); schlag(E,.16); schlag(P(E,4),.05); schlag(P(E,8),.0
 stueck(34,34+(L[21]-L[19])/b,L[19]); schlag(RA,.07); schlag(L[20],.06)
 schlag(L[21],.14); stueck(0,(D-L[21])/b,L[21],1.1); schlag(L[22],.05); herzen(G(22,1),D-.5,.20)
 PEGEL=[(0,RU,0),(RU,L[1],-9),(L[1],L[3],-7),(L[3],P(L[5],-5),-8),(P(L[5],-5),L[5],-4),(L[5],L[6],0),(L[6],L[7],-10),(L[7],L[9],-7),(L[9],P(LOS,-5),-5.5),(P(LOS,-5),LOS,-3),(LOS,L[11],1),(L[11],L[12],-9),(L[12],L[13],-12),(E,L[19],1),(L[19],L[21],.5),(L[21],D,-7)]
-NAH={L[5]:12,L[19]:12}; RUHE=[(RU-.02,RU+.04),(L[13],E),(L[21]-.10,L[21])]
+NAH={L[5]:12,E:12,L[19]:12}; RUHE=[(RU-.02,RU+.04),(L[13],E),(L[21]-.10,L[21])]
 # ---------- Raum
 def grenz(a,c,g=1): f(wind(c-a+.3,250,1700),a,.11*g); d=c-a+.2; f(norm(np.sin(2*np.pi*100*T(d))+.4*np.sin(2*np.pi*200*T(d)))*hu(d,.15,.15),a,.018*g)
 def turm(a,c,g=1): zimmer(a,c); d=c-a+.2; f(norm(np.sin(2*np.pi*50*T(d))+.5*np.sin(2*np.pi*150*T(d)))*hu(d,.15,.15),a,.014*g); f(wind(d,160,900),a,.05*g)
