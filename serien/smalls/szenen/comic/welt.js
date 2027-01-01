@@ -4,7 +4,7 @@ const B=SEK,T0=t=>(t-.16)/.6105,puls=(t,k=8)=>exp(-(((t-.16)%.6105+.6105)%.6105)
 let KB;const kb=(sc,cx,cy,h0=.885,D=8,hoch=0)=>{KB={sc,cx,cy,h0};kam([0,h0+hoch,-D],[0,h0,0],0,sc*D,cx,cy)},wp=(x,y,z=0)=>[(x-KB.cx)/KB.sc,KB.h0-(y-KB.cy)/KB.sc,z];
 const lokv=o=>mann(mit({},o,{nur:1,extra:0}));
 // Arme verschraenkt: die eine Hand liegt auf dem anderen Oberarm, die zweite steckt darunter
-const kreuz=(o,x={})=>{const L=lokv(o).lok,e=x.e||0,m=x.um?-1:1,V=x.um?'H':'V',H=x.um?'V':'H';let q=greif(o,H,L([.085,.650,.075*m]),[.25,-1,.75]);q=greif(q,V,L([.128+e,.672,-.108*m]),[.25,-1,.75]);q.w=mit({},q.w,{[V]:{r:[0,1,.15*m],s:[-1,0,-.25*m]},[H]:{r:[0,1,0],s:[-1,0,.2*m]}});q.offen=x.faust?'':V;q.hv=x.um?.05:{[V]:.05,[H]:-.16};return q};
+const kreuz=(o,x={})=>{const L=lokv(o).lok,e=x.e||0,m=x.um?-1:1,V=x.um?'H':'V',H=x.um?'V':'H';let q=greif(o,H,L([.085,.650,.075*m]),[.25,-1,.75]);q=greif(q,V,L([.128+e,.672,-.108*m]),[.25,-1,.75]);q.w=mit({},q.w,{[V]:{r:[0,1,.15*m],s:[-1,0,-.25*m]},[H]:{r:[0,1,0],s:[-1,0,.2*m]}});q.offen=x.faust?'':V;if(x.um)q.fing=H;q.hv=x.um?.05:{[V]:.05,[H]:-.16};return q};
 const oertl=(g,v)=>[v[0]*cos(g)-v[2]*sin(g),v[1],-v[0]*sin(g)-v[2]*cos(g)];
 // Hand in Hand: nach beiden Figuren liegt die Hand des Erwachsenen um die des Kindes
 const umfasst=(f,kf_,c,kc_)=>{const g=lokv(f).J,j=lokv(c).J,[,e,w]=g['a'+kf_],[,e2,w2]=j['a'+kc_],D=nr(pl(w,e,-1)),G=nr(pl(w2,e2,-1)),h=f.h||1;hand(w,D,G,[0,-.25,1],.80*h,M[FIG[f.a].haut],clamp(pow(pr(w)[3]*h,.6)*.062,.8,8)*.75,0)};

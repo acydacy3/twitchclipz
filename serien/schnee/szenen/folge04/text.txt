@@ -1,21 +1,22 @@
-Dieser Mann | öffnet die Tür | und sieht nur | eine Wand aus Schnee.* #.45
-Er ahnt: | Am Morgen kommt er | nicht nach Hause.* #.5
-Am dreizehnten Februar | neunzehnhundert neunundsiebzig* | hat um zweiundzwanzig Uhr | seine Nachtschicht begonnen, | im Kernkraftwerk Lubmin. #.35
-Um sechs Uhr dreiundzwanzig | soll der Frühzug kommen. #.5
+Dieser Mann | öffnet die Tür. #.35
+Draußen ist | nur Schnee, | dicht wie eine Wand.* #.5
+Es ist Februar | neunzehnhundert neunundsiebzig,* | im Kernkraftwerk Lubmin. #.4
+Er ahnt: | Nach dieser Nachtschicht | kommt er nicht nach Hause.* #.5
+Am Morgen | soll der Frühzug kommen. #.5
 Er kommt nicht.* #.6
 Hunderte sitzen | im Werk fest,* | und die Reaktoren | müssen weiterlaufen. #.45
 Eine Schneefräse | bleibt stecken,* | eine Dampflok auch. #.35
-Ein Konvoi | aus Bussen | muss umkehren.* #.5
-An Silvester | ist hier ein Motor | durchgebrannt,* | ein Reaktor | musste gedrosselt werden. #.4
+Ein Buskonvoi | muss umkehren.* #.5
+Schon an Silvester | ist hier ein Motor | durchgebrannt.* #.4
 Jetzt hofft er, | dass bloß | nichts passiert.* #.5
-Das Essen | wird knapp.* #.35
+Dann wird | das Essen knapp.* #.35
 Einige fahren | auf Skiern los* | und brechen | in einen Laden ein.* #.5
 Fast zwei Tage | vergehen.* #.5
-Am fünfzehnten Februar, | um halb vier nachmittags, | kommen die | ersten Hubschrauber.* #.45
+Dann kommen endlich | die ersten Hubschrauber.* #.45
 Doch Lichtmasten | stehen im Weg.* #.4
-Also legen sie | zwei um. #.45
+Also legen Männer | zwei davon um. #.45
 Abgebaute Traktorscheinwerfer* | leuchten | ins Schneetreiben. #1.2
-Dann landet | die Ablösung.* #.6
+Erst dann | kann die Ablösung | landen.* #.6
 Nach dreiundfünfzig Stunden* | ist die Schicht | zu Ende. #.5
 Im letzten Flug | sitzt auch er.* #.5
 Und das Kraftwerk | lief die ganze Zeit | weiter.* #0

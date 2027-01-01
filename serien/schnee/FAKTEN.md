@@ -22,6 +22,12 @@ Die Buchstaben sind Stoffblöcke, die Folge steht dahinter.
 
 **Langvideo:** 29.12. bis 03.01. durchgehend (Folgen 01 bis 03), Februar (Folge 04) als Schluss.
 
+## Nachgelesen von `playbook`, 01.01.2027 (Volltext EN, ML, BZ)
+- **Zug:** „erst eine, dann eine zweite Lok“, beide fahren sich fest (OZ 03.01. in EN). Erster Zug aus Saßnitz am 03.01. um 22:30 Uhr in Bergen (OZ 05.01. in EN). Die Sprengung hat die Wand nur „etwas aufgelockert“, geräumt hat eine Schneefräse: nie „die Wand war weg“.
+- **Insel:** am 29.12. von der Außenwelt abgeschnitten, rund 3.000 Urlauber notuntergebracht (ML).
+- **Tür in Lubmin:** Draußen Sturm und dichte Flocken, „als würde er auf eine Wand blicken“ (BZ). Ein Vergleich, **keine** Schneewehe vor der Tür.
+- **Landung:** Masten umgelegt, drei Traktorscheinwerfer aufgestellt, „dann erst können die Hubschrauber landen“ (BZ).
+
 ## Fallen gelassen
 - **Die 17-Jährige und der Offizier:** nur MDR, und dort widersprüchlich. 2022: 29.12., 6 km, zum Freund, Kapitänleutnant sucht sie zu Fuß. [Anderer MDR-Bericht](https://insel-ruegen.jimdo.com/home/katastrophenwinter-1978-79/bericht-mdr) (Auszug, Seite gesperrt): 28.12., 8 km nach Nipmerow, zu den künftigen Schwiegereltern. Abgewiesen an einer NVA-Kaserne steht in beiden. Erst nach Ansehen der Sendung verwendbar.
 - **Lassan:** nur MDR. 17 oder 20 km nach Anklam, zehn Feuerwehrleute (2021), zwölf Stunden (2022). Wo und wie das Kind zur Welt kam, steht nirgends. Ohne Ausgang keine Folge.

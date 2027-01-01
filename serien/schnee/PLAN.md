@@ -1,5 +1,5 @@
 # Reihe „Schneekatastrophe 1978/79“, vier Folgen und Langvideo
-**Stand 01.01.2027:** Von sechs auf vier Folgen umgeschrieben: „immer so viele wie sie qualitativ hergibt“ (Nutzer). `skript/short_01` bis `04` und `szenen/folge01` bis `04` gelten, Befunde von `contrary` eingearbeitet, `playbook` steht aus. Stimme 3, Musik ist Pflicht (noch nicht gewählt). Stil offen, Vorschlag aus `../REIHEN_IDEEN.md`: Manga.
+**Stand 01.01.2027:** Von sechs auf vier Folgen umgeschrieben: „immer so viele wie sie qualitativ hergibt“ (Nutzer). `skript/short_01` bis `04` und `szenen/folge01` bis `04` gelten, Befunde von `contrary` eingearbeitet, `playbook` hat am 01.01. 01, 02 und 04 überarbeitet (`wirkung.md`), 03 unverändert. Stiltests: `STILTEST.md`. Stimme 3, Musik ist Pflicht (noch nicht gewählt). Stil offen, Vorschlag aus `../REIHEN_IDEEN.md`: Manga.
 **Fakten:** nur `FAKTEN.md`, Quellen mit Link dort. Die Geburt im Panzer wird ein Einzelreel.
 **Faden:** Der Schnee sperrt die Menschen ein, und der Strom darf nicht ausgehen. Im Vordergrund steht das Überleben im Schnee, nicht die DDR; das Wort fällt in keiner Folge.
 
@@ -8,18 +8,18 @@
 - Eigene Frage, eigene Antwort. Was weitergeht, steht nur im letzten Satz. 04 schließt die Reihe und hat keinen.
 - Datum und Uhrzeit im Bild. **Kein Stundenzähler der Schicht** (`FAKTEN.md`).
 - Keine Namen, keine Porträtähnlichkeit, keine Toten im Bild.
-- Länge geschätzt nach den Brüdern 01 bis 03 (gemessen 0,31 bis 0,34 s je Wort mit Pausen). Nach der Stimme nachmessen.
+- Länge geschätzt nach den Brüdern 01 bis 03 (Zeichenzahl mal 0,0545 s plus Pausen, genauer als Wörter, weil die Jahreszahlen lang sind). Nach der Stimme nachmessen.
 
 ## Bogen
 | Folge | Wörter, Länge | Frage | Antwort | Letzter Satz öffnet | Neue Wendung |
 |---|---|---|---|---|---|
-| 01 Der Zug, 29.12. bis 03.01. | 164, 54 s | Kommen die Reisenden heraus, und kommt je wieder ein Zug durch? | ja, mit Bussen in der Nacht; Strecke nach fünf Tagen | Die Kohle für den Strom friert fest | beide Loks stecken fest, 23 % |
-| 02 Der Schalter, 01.01. | 165, 54 s | Was passiert, wenn er abschaltet? | 2,5 Millionen ohne Strom, das Netz hält | Eine Frau in den Wehen | Düsentriebwerke gegen Eis, 17 %, Kraftwerk fällt aus, 25 % |
-| 03 Die Geburt, Nacht zum 02.01. | 164, 54 s | Kommt sie ins Krankenhaus? | ja, Mädchen gesund | Der Schnee kommt zurück, eine Schicht sitzt fest | Arzt auf Skiern, 26 % |
-| 04 Die Schicht, 13. bis 16.02. | 160, 53 s | Kommt er nach Hause, hält das Kraftwerk? | ja, im letzten Flug; es lief durch | nichts, Reihe zu Ende | Frühzug kommt nicht, 27 % |
+| 01 Der Zug, 29.12. bis 03.01. | 152, 55 s | Kommen die Reisenden heraus, und kommt je wieder ein Zug durch? | ja, mit Bussen (39 %); erster Zug nach fünf Tagen (83 %) | Ein Mann soll Millionen den Strom abstellen | beide Loks stecken fest, 11 bis 16 %; ganze Insel abgeschnitten, 45 % |
+| 02 Der Schalter, 01.01. | 159, 55 s | Was passiert, wenn er abschaltet? | 2,5 Millionen ohne Strom, das Netz hält | Eine Frau in den Wehen | Düsentriebwerke gegen Eis, 24 %, Kraftwerk fällt aus, 34 % |
+| 03 Die Geburt, Nacht zum 02.01. | 164, 55 s | Kommt sie ins Krankenhaus? | ja, Mädchen gesund | Der Schnee kommt zurück, eine Schicht sitzt fest | Arzt auf Skiern, 26 % |
+| 04 Die Schicht, 13. bis 16.02. | 146, 54 s | Kommt er nach Hause, hält das Kraftwerk? | ja, im letzten Flug; es lief durch | nichts, Reihe zu Ende | Frühzug kommt nicht, rund 25 % |
 
 **Faden im Bild:** Vorschlag: am Ende jeder Folge dasselbe beleuchtete Fenster im Schnee, in 04 geht jemand hinaus.
-**E2:** Alle vier Folgen haben eine Wendung bei 23 bis 27 %. Für einen Vergleich mit und ohne taugt die Reihe nicht. N+1 legen `playbook` und Orchestrator fest.
+**N+1, Vorschlag `playbook`:** Jahr und Ort erst ab rund Sekunde 9 bis 10 (01, 02) gegen Sekunde 4 bis 5 (03, 04), Einzelheiten in `wirkung.md`. E2 taugt hier nicht, die Wendungen liegen zu ähnlich.
 
 ## Hook je Folge
 | Folge | Gewählt | Warum | Reserve |
@@ -27,7 +27,7 @@
 | 01 | „Der Lokführer steckt im Schnee fest. Hinter ihm sitzen rund achtzig Menschen.“ | Lage und Einsatz in 4 s | „Rund achtzig Menschen sitzen im Zug. Er fährt nicht mehr.“ |
 | 02 | „Dieser Mann soll Millionen Menschen den Strom abstellen.“ | eine Person gegen Millionen | „Eine Mutter sitzt im elften Stock. Ohne Strom.“ |
 | 03 | „Bei dieser Frau haben die Wehen begonnen. Doch der Weg ins Krankenhaus ist zugeschneit.“ | klarste Gefahr der Reihe | „Auf den letzten zehn Metern sieht der Pilot nichts mehr.“ |
-| 04 | „Dieser Mann öffnet die Tür und sieht nur eine Wand aus Schnee.“ | jeder kennt die Tür, das Bild erklärt alles | „Der Zug nach Hause kommt nicht.“ |
+| 04 | „Dieser Mann öffnet die Tür. Draußen ist nur Schnee, dicht wie eine Wand.“ | jeder kennt die Tür, das Bild erklärt alles | „Der Zug nach Hause kommt nicht.“ |
 
 ## Satz, Funktion, Bild
 Nummer = Zeile in `skript/short_XX.txt`. I informieren, G Gefühl, S Spannung, F Fortgang. **Stille** = Pause 1,2 s, danach größter Musikeinsatz.
@@ -36,36 +36,35 @@ Nummer = Zeile in `skript/short_XX.txt`. I informieren, G Gefühl, S Spannung, F
 | Satz | Fkt. | Was man sieht |
 |---|---|---|
 | 1–2 | S | Führerstand, Schnee drückt an die Scheibe; Schwenk auf erleuchtete Abteilfenster voller Menschen |
-| 3–4 | I | Totale: kleiner Zug mit sieben Wagen in der weißen Nacht, Schild „RÜGEN, 29.12.1978, ABEND“ |
-| 5–6 | S, F | Erste Lok schiebt sich heran und steht, dann die zweite. Lok-Typ neutral halten |
-| 7 | S | Von oben: Gleise verschwinden unter Schnee |
-| 8–9 | S | Abteilfenster, Eisblumen wachsen; Uhr springt auf 0:00 |
-| 10–11 | G, F | Uhr 2:15, Busscheinwerfer, Menschen steigen um; Decken in einer Schule |
-| 12–13 | F, S | „30.12.“, Männer mit Schaufeln am leeren Zug; der erste Wagen ruckt aus der Schiene, niemand darin |
-| 14 | F | „02.01.“, freies Gleis, Kamera fährt darauf entlang |
-| 15–16 | I, S | Kamera stoppt vor der Schneewand, ein Mensch davor als Maßstab, Schaufel prallt ab |
-| 17 | S | Soldaten tragen Kisten, gehen in Deckung. **Stille** |
-| 18 | G | Schneefontäne füllt das Bild |
-| 19 | G | „03.01., SPÄT ABENDS“, Scheinwerfer kommen durch die Schneise |
-| 20 | G | Geteiltes Bild: Schlafende in Decken, Zug in der Schneise |
-| 21 | S | Waggon mit Kohle, Eis kriecht darüber |
+| 3–6 | S, F | Scheinwerfer der ersten Lok kommen näher und bleiben stehen; die zweite ebenso. Lok-Typ neutral halten |
+| 7–8 | I, S | Totale: kleiner Zug mit sieben Wagen in der weißen Nacht, „RÜGEN, 29.12.1978, ABEND“; Gleise verschwinden |
+| 9–10 | S | Abteilfenster, Eisblumen wachsen; Uhr springt auf 0:00 |
+| 11 | G, F | Uhr 2:15, Busscheinwerfer, Menschen steigen um |
+| 12 | S | Kamera steigt auf: die ganze Insel weiß, kein Weg führt hinaus; „3.000 URLAUBER“ |
+| 13–14 | F, S | „30.12.“, Männer mit Schaufeln am leeren Zug; der erste Wagen ruckt aus der Schiene, niemand darin |
+| 15 | I, S | Kamera fährt am Gleis entlang und stoppt vor der Schneewand, ein Mensch als Maßstab, „300 M LANG“, Schaufel prallt ab |
+| 16 | S | Soldaten tragen Kisten, gehen in Deckung. **Stille** |
+| 17 | G | Schneefontäne füllt das Bild. Die Sprengung lockert die Wand nur auf, kein freies Loch zeigen; danach Räumen |
+| 18 | G | „03.01.“, Scheinwerfer kommen durch die Schneise; der Lokführer aus Bild 1 nicht in diesem Zug |
+| 19 | S | Schnitt zurück, „01.01.“: Lichter einer Stadt, eine Hand über einem Telefon |
 
 **02 Der Schalter** (auf dem Ordner im Bild „STUFE X“, nie gesprochen, weil die Aussprache nicht geklärt ist)
 | Satz | Fkt. | Was man sieht |
 |---|---|---|
-| 1–2 | S, I | Mann am Pult, Telefonhörer am Ohr, hinter ihm die Karte voller Lichter; „01.01.1979, 15:00“ |
+| 1 | S | Mann am Pult, Telefonhörer am Ohr, hinter ihm die Karte voller Lichter |
+| 2 | S | Netz als leuchtende Linien, die zittern |
 | 3 | I | Waggon kippt, nichts fällt heraus |
-| 4 | S | Bohrhämmer, Eissplitter; dann Triebwerk auf einem Lastwagen, Strahl trifft den Waggon, Umriss des Kampfjets. Kein Feuer an der Kohle |
-| 5 | F | Kraftwerk, Fenster für Fenster dunkel, „31.12.“ |
-| 6 | S | Netz als leuchtende Linien, die zittern |
+| 4 | I | Zurück am Pult, „01.01.1979, 15:00“ |
+| 5 | S | Bohrhämmer, Eissplitter; dann Triebwerk auf einem Lastwagen, Strahl trifft den Waggon, Umriss des Kampfjets. Kein Feuer an der Kohle |
+| 6 | F | Kraftwerk, Fenster für Fenster dunkel, „31.12.“ |
 | 7–8 | F, I | Tresor auf, Ordner mit Stempel; Karte, drei Flächen markiert |
 | 9 | S | Finger dreht die Wählscheibe, drei Leitungen leuchten nacheinander auf. **Stille** |
 | 10–11 | F, G | Drei Hände an drei Schaltern; Stadt geht Block für Block aus |
 | 12–13 | G | Sein Telefon klingelt. Hochhaus außen, elfter Stock, Frau mit Hörer und Kind im Arm, ruhig |
 | 14 | S | Krankenhausflur, Taschenlampe; Uhr läuft, dann Licht. Keine Patienten in Not |
-| 15–16 | F, G | Beleuchtetes Kraftwerk im Schnee; Netzlinien werden ruhig |
-| 17–18 | G | Dunkles Dorf, Tage wechseln am Himmel; Karte leuchtet um die drei dunklen Flächen |
-| 19 | S | Ein Haus auf der Insel, Schnee bis zum Fenster |
+| 15 | G | Dunkles Dorf, Tage wechseln am Himmel |
+| 16–17 | F, G | Netzlinien werden ruhig; Karte leuchtet um die drei dunklen Flächen |
+| 18 | S | Ein Haus auf der Insel, Schnee bis zum Fenster |
 
 **03 Die Geburt**
 | Satz | Fkt. | Was man sieht |
@@ -86,33 +85,34 @@ Nummer = Zeile in `skript/short_XX.txt`. I informieren, G Gefühl, S Spannung, F
 **04 Die Schicht**
 | Satz | Fkt. | Was man sieht |
 |---|---|---|
-| 1–2 | S | Tür geht nach innen auf, Schneewand mit dem Abdruck der Tür; sein Gesicht im Halbschatten |
-| 3 | I | Werk im Sturm, „13.02.1979, 22:00“ |
-| 4–5 | S, F | Leerer Bahnsteig, Uhr springt auf 6:23, kein Zug |
-| 6 | S | Silhouetten an Fenstern, Turbine dreht |
-| 7–8 | S | Drei schnelle Bilder: Fräse steht, Dampflok steht, Busse wenden |
-| 9 | I, S | Rückblick in anderer Farbe, „SILVESTER“: Motor, Funken, Zeiger sinkt. Kein Alarm, keine Strahlenzeichen |
-| 10 | S | Zurück: Er horcht, Hand flach auf einem Motorgehäuse |
-| 11–12 | G, F | Leeres Regal; Skispuren zu einem dunklen Laden, Tür steht offen, sie tragen Brot heraus |
-| 13 | F | Fenster hell, dunkel, hell |
-| 14–15 | G, S | „15.02., 15:30“, Hubschrauber über dem Werk; Schwenk auf die Masten |
-| 16 | F | Zwei Masten senken sich in den Schnee |
-| 17 | S | Scheinwerfer in Männerhänden, Lichtkegel voller Flocken. **Stille** |
-| 18 | G | Hubschrauber setzt auf, Ablösung springt heraus |
-| 19–20 | G | Er geht durch dieselbe Tür wie in Bild 1 hinaus; Blick aus der Kanzel nach unten |
-| 21 | G | Das Werk wird kleiner, das Fenster leuchtet |
+| 1–2 | S | Tür geht auf, dichtes Schneetreiben, man sieht keinen Meter; sein Gesicht im Halbschatten. **Keine** feste Schneewand mit Türabdruck (`FAKTEN.md`, Nachgelesen) |
+| 3–4 | I, S | Werk im Sturm, „NACHT ZUM 14.02.1979“ |
+| 5–6 | S, F | Leerer Bahnsteig, Uhr springt auf 6:23, kein Zug |
+| 7 | S | Silhouetten an Fenstern, Turbine dreht |
+| 8–9 | S | Drei schnelle Bilder: Fräse steht, Dampflok steht, Busse wenden |
+| 10 | I, S | Rückblick in anderer Farbe, „SILVESTER“: Motor, Funken, Zeiger sinkt. Kein Alarm, keine Strahlenzeichen |
+| 11 | S | Zurück: Er horcht, Hand flach auf einem Motorgehäuse |
+| 12–13 | G, F | Leeres Regal; Skispuren zu einem dunklen Laden, Tür steht offen, sie tragen Brot heraus |
+| 14 | F | Fenster hell, dunkel, hell |
+| 15–16 | G, S | „15.02., 15:30“, Hubschrauber über dem Werk; Schwenk auf die Masten |
+| 17 | F | Zwei Masten senken sich in den Schnee |
+| 18 | S | Scheinwerfer in Männerhänden, Lichtkegel voller Flocken. **Stille** |
+| 19 | G | Hubschrauber setzt auf, Ablösung springt heraus |
+| 20–21 | G | Er geht durch dieselbe Tür wie in Bild 1 hinaus; Blick aus der Kanzel nach unten |
+| 22 | G | Das Werk wird kleiner, das Fenster leuchtet |
 
 ## Zugespitzt oder geschlossen, für `contrary`
 | Folge | Stelle | Was daran offen ist |
 |---|---|---|
-| 01 | „die ganze Strecke erst nach fünf Tagen“ | gerechnet vom 29.12. abends bis 03.01. spät abends; ob die Wand zur selben Strecke zählt wie der Zug, bitte prüfen |
+| 01 | „Fünf Tage, nachdem …“ | geprüft: 29.12. abends bis 03.01., 22:30 Uhr, rund 5 Tage. Gezählt wird ab dem Steckenbleiben; die OZ schreibt „über vier Tage“ ohne Zugverkehr |
+| 01 | „rund dreitausend Urlauber“ | Zahl (WP, ML) steht in ML beim 31.12., im Skript in der Nacht zum 30.12.: kleine Zusammenziehung |
 | 01 | „Dann sprengen sie“ nach „350 Kilogramm“ | Menge (ML) und Wand (OZ) stammen aus zwei Quellen |
 | 02 | „mit Düsentriebwerken aus Kampfjets“ | „in diesem Winter“ lässt die Reihenfolge offen; ob sie halfen, sagt die Folge nicht |
 | 02 | „damit er nicht im ganzen Land ausfiel“ | Zweck der Abschaltung (EM, WP), als Schlusssatz zugespitzt |
-| 02 | „läuft ein Kernkraftwerk weiter“ | bewusst ohne „mit voller Leistung“: 04 erzählt, dass an Silvester ein Reaktor gedrosselt wurde |
+| 02 | „Tut er es nicht, kann …“ | „kann“, nicht „wird“; Grundlage ist der Zweck der Abschaltung (EM, WP) |
 | 03 | Reihenfolge Hebamme, Arzt, Schlitten, Feuerwehr | aus mehreren Quellen zusammengesetzt |
-| 04 | „Dann landet die Ablösung“ | dass sie nach dem Umlegen der Masten landete, ist geschlossen |
-| 04 | „Er ahnt“, „Jetzt hofft er“ | Gedanken des Maschinisten, aus `contrary` nach BZ übernommen, von mir nicht selbst gelesen |
+| 04 | „Erst dann kann die Ablösung landen“ | geprüft: BZ „Dann erst können die Hubschrauber landen“, nach Masten und Scheinwerfern |
+| 04 | „Er ahnt“, „Jetzt hofft er“ | Gedanken des Maschinisten, steht beides in BZ, nachgelesen am 01.01. |
 | 04 | „lief die ganze Zeit weiter“ | gilt für die Februartage |
 
 **Gestrichen, nicht wieder aufnehmen:** „zum zweiten Mal“, fünf Stunden Reparatur, Kinokarten, 70 Stunden (nur Romanauszug); „Boxberg nicht geholfen“ (am 04.01. wieder über halbe Leistung).
@@ -132,4 +132,4 @@ Leitgedanke: Der Schnee sperrt alle ein, ein Licht bleibt an. Chronologisch. Tex
 ## Für den Bau
 - `studio/stile/folgen.py` kennt für die Untertitel noch keine Ziffern für neunzehnhundert achtundsiebzig, neunzehnhundert neunundsiebzig, dreihundertfünfzig, dreiundfünfzig. Ohne Ergänzung erscheinen sie als lange Wörter.
 - Wiederverwendbar: Kraftwerk mit Fenster (02, 03, 04), Hubschrauber (03, 04), Waggon (01, 02), Insel im Schnee (01, 02, 03).
-- Schwächste Folge: 01. Die Reisenden sind nach rund 40 % gerettet, danach geht es nur noch um die Strecke. Dagegen: die Schneewand riesig zeigen, Sprengung als größter Moment.
+- Schwächste Folge bleibt 01: Gerettet wird jetzt bei rund 39 %, aber sechs Sekunden später ist die ganze Insel die neue Frage. Die Schneewand riesig zeigen, Sprengung als größter Moment.

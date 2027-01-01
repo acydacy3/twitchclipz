@@ -1,21 +1,19 @@
 Der Lokführer | steckt im Schnee fest.* #.4
 Hinter ihm sitzen | rund achtzig Menschen.* #.5
-Es ist der | neunundzwanzigste Dezember | neunzehnhundert achtundsiebzig,* | ein Abend | auf der Insel Rügen. #.35
+Eine Lok | kommt zu Hilfe. #.35
+Sie fährt sich fest.* #.5
+Dann kommt | eine zweite. #.35
+Auch sie | bleibt stecken.* #.6
+Es ist der Abend | des neunundzwanzigsten Dezember | neunzehnhundert achtundsiebzig,* | auf der Insel Rügen. #.35
 Seit dem Vortag | tobt hier | ein Schneesturm.* #.4
-Zwei Loks sollen | den Zug befreien. #.4
-Beide fahren sich fest.* #.6
-Und das Schneetreiben | wird immer stärker.* #.4
 Im Zug | vergehen Stunden.* #.4
 Es wird Mitternacht. #.5
-Gegen Viertel nach zwei | holen Busse* | die Reisenden heraus. #.45
-Sie schlafen | in Gaststätten | und Schulen. #.5
+Erst gegen | Viertel nach zwei | holen Busse* | die Reisenden heraus. #.5
+Doch die ganze Insel | ist abgeschnitten,* | und mit ihr | rund dreitausend Urlauber. #.5
 Am nächsten Tag | wollen dreißig Freiwillige* | den leeren Zug | abschleppen. #.4
 Da springt | der erste Wagen | aus den Schienen.* #.5
-Am zweiten Januar | ist das erste Stück | der Strecke frei. #.35
-Doch dahinter liegt | eine Schneewand,* | dreihundert Meter lang | und bis zu | sechs Meter hoch.* #.35
-Sie ist | fest wie Beton.* #.4
+Und weiter hinten | auf der Strecke | liegt eine Schneewand,* | bis zu | sechs Meter hoch* | und fest wie Beton.* #.45
 Soldaten bringen | dreihundertfünfzig Kilogramm | Sprengstoff.* #1.2
-Dann sprengen sie | die Wand auf.* #.6
-Am dritten Januar, | spät am Abend, | rollt der erste Zug | durch.* #.45
-Die Reisenden | kamen nach Stunden frei, | die ganze Strecke | erst nach fünf Tagen.* #.5
-Doch auf anderen Gleisen | friert längst | die Kohle* | für den Strom fest. #0
+Dann sprengen sie.* #.7
+Fünf Tage,* | nachdem der Lokführer | stecken blieb, | rollt spät am Abend | der erste Zug durch.* #.6
+Doch noch während | die Strecke dicht war, | sollte ein Mann | Millionen Menschen* | den Strom abstellen.* #0
