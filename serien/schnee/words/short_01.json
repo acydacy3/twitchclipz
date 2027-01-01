@@ -1,0 +1,914 @@
+[
+ {
+  "word": "Der",
+  "start": 0.0,
+  "end": 0.12,
+  "eos": false
+ },
+ {
+  "word": "Lokführer",
+  "start": 0.12,
+  "end": 0.64,
+  "eos": false
+ },
+ {
+  "word": "steckt",
+  "start": 0.64,
+  "end": 0.88,
+  "eos": false
+ },
+ {
+  "word": "im",
+  "start": 0.88,
+  "end": 1.02,
+  "eos": false
+ },
+ {
+  "word": "Schnee",
+  "start": 1.02,
+  "end": 1.42,
+  "eos": false
+ },
+ {
+  "word": "fest",
+  "start": 1.42,
+  "end": 1.58,
+  "eos": true
+ },
+ {
+  "word": "Hinter",
+  "start": 2.12,
+  "end": 2.28,
+  "eos": false
+ },
+ {
+  "word": "ihm",
+  "start": 2.28,
+  "end": 2.46,
+  "eos": false
+ },
+ {
+  "word": "sitzen",
+  "start": 2.46,
+  "end": 2.66,
+  "eos": false
+ },
+ {
+  "word": "rund",
+  "start": 2.66,
+  "end": 2.98,
+  "eos": false
+ },
+ {
+  "word": "achtzig",
+  "start": 2.98,
+  "end": 3.38,
+  "eos": false
+ },
+ {
+  "word": "Menschen",
+  "start": 3.38,
+  "end": 3.76,
+  "eos": true
+ },
+ {
+  "word": "Eine",
+  "start": 4.31,
+  "end": 4.46,
+  "eos": false
+ },
+ {
+  "word": "Lok",
+  "start": 4.46,
+  "end": 4.68,
+  "eos": false
+ },
+ {
+  "word": "kommt",
+  "start": 4.68,
+  "end": 4.96,
+  "eos": false
+ },
+ {
+  "word": "zu",
+  "start": 4.96,
+  "end": 5.14,
+  "eos": false
+ },
+ {
+  "word": "Hilfe",
+  "start": 5.14,
+  "end": 5.36,
+  "eos": true
+ },
+ {
+  "word": "Sie",
+  "start": 5.8,
+  "end": 5.9,
+  "eos": false
+ },
+ {
+  "word": "fährt",
+  "start": 5.9,
+  "end": 6.1,
+  "eos": false
+ },
+ {
+  "word": "sich",
+  "start": 6.1,
+  "end": 6.28,
+  "eos": false
+ },
+ {
+  "word": "fest",
+  "start": 6.28,
+  "end": 6.52,
+  "eos": true
+ },
+ {
+  "word": "Dann",
+  "start": 7.02,
+  "end": 7.16,
+  "eos": false
+ },
+ {
+  "word": "kommt",
+  "start": 7.16,
+  "end": 7.42,
+  "eos": false
+ },
+ {
+  "word": "eine",
+  "start": 7.42,
+  "end": 7.6,
+  "eos": false
+ },
+ {
+  "word": "zweite",
+  "start": 7.6,
+  "end": 7.86,
+  "eos": true
+ },
+ {
+  "word": "Auch",
+  "start": 8.24,
+  "end": 8.36,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 8.36,
+  "end": 8.52,
+  "eos": false
+ },
+ {
+  "word": "bleibt",
+  "start": 8.52,
+  "end": 8.7,
+  "eos": false
+ },
+ {
+  "word": "stecken",
+  "start": 8.7,
+  "end": 9.06,
+  "eos": true
+ },
+ {
+  "word": "Es",
+  "start": 9.7,
+  "end": 9.8,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 9.8,
+  "end": 9.9,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 9.9,
+  "end": 10.04,
+  "eos": false
+ },
+ {
+  "word": "Abend",
+  "start": 10.04,
+  "end": 10.26,
+  "eos": false
+ },
+ {
+  "word": "des",
+  "start": 10.26,
+  "end": 10.46,
+  "eos": false
+ },
+ {
+  "word": "neunundzwanzigsten",
+  "start": 10.46,
+  "end": 10.9,
+  "eos": false
+ },
+ {
+  "word": "Dezember",
+  "start": 11.26,
+  "end": 11.7,
+  "eos": false
+ },
+ {
+  "word": "neunzehnhundert",
+  "start": 11.7,
+  "end": 12.14,
+  "eos": false
+ },
+ {
+  "word": "achtundsiebzig",
+  "start": 12.14,
+  "end": 12.58,
+  "eos": false
+ },
+ {
+  "word": "auf",
+  "start": 12.58,
+  "end": 13.66,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 13.66,
+  "end": 13.8,
+  "eos": false
+ },
+ {
+  "word": "Insel",
+  "start": 13.8,
+  "end": 14.06,
+  "eos": false
+ },
+ {
+  "word": "Rügen",
+  "start": 14.06,
+  "end": 14.34,
+  "eos": true
+ },
+ {
+  "word": "Seit",
+  "start": 14.72,
+  "end": 14.9,
+  "eos": false
+ },
+ {
+  "word": "dem",
+  "start": 14.9,
+  "end": 15.06,
+  "eos": false
+ },
+ {
+  "word": "Vortag",
+  "start": 15.06,
+  "end": 15.46,
+  "eos": false
+ },
+ {
+  "word": "tobt",
+  "start": 15.46,
+  "end": 15.82,
+  "eos": false
+ },
+ {
+  "word": "hier",
+  "start": 15.82,
+  "end": 15.98,
+  "eos": false
+ },
+ {
+  "word": "ein",
+  "start": 15.98,
+  "end": 16.16,
+  "eos": false
+ },
+ {
+  "word": "Schneesturm",
+  "start": 16.16,
+  "end": 16.66,
+  "eos": true
+ },
+ {
+  "word": "Im",
+  "start": 17.17,
+  "end": 17.26,
+  "eos": false
+ },
+ {
+  "word": "Zug",
+  "start": 17.26,
+  "end": 17.52,
+  "eos": false
+ },
+ {
+  "word": "vergehen",
+  "start": 17.52,
+  "end": 17.88,
+  "eos": false
+ },
+ {
+  "word": "Stunden",
+  "start": 17.88,
+  "end": 18.28,
+  "eos": true
+ },
+ {
+  "word": "Es",
+  "start": 18.72,
+  "end": 18.84,
+  "eos": false
+ },
+ {
+  "word": "wird",
+  "start": 18.84,
+  "end": 19.02,
+  "eos": false
+ },
+ {
+  "word": "Mitternacht",
+  "start": 19.02,
+  "end": 19.54,
+  "eos": true
+ },
+ {
+  "word": "Erst",
+  "start": 20.1,
+  "end": 20.26,
+  "eos": false
+ },
+ {
+  "word": "gegen",
+  "start": 20.26,
+  "end": 20.46,
+  "eos": false
+ },
+ {
+  "word": "Viertel",
+  "start": 20.46,
+  "end": 20.84,
+  "eos": false
+ },
+ {
+  "word": "nach",
+  "start": 20.84,
+  "end": 20.96,
+  "eos": false
+ },
+ {
+  "word": "zwei",
+  "start": 20.96,
+  "end": 21.22,
+  "eos": false
+ },
+ {
+  "word": "holen",
+  "start": 21.22,
+  "end": 21.52,
+  "eos": false
+ },
+ {
+  "word": "Busse",
+  "start": 21.52,
+  "end": 21.8,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 21.8,
+  "end": 21.92,
+  "eos": false
+ },
+ {
+  "word": "Reisenden",
+  "start": 21.92,
+  "end": 22.26,
+  "eos": false
+ },
+ {
+  "word": "heraus",
+  "start": 22.26,
+  "end": 22.6,
+  "eos": true
+ },
+ {
+  "word": "Doch",
+  "start": 23.16,
+  "end": 23.24,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 23.24,
+  "end": 23.4,
+  "eos": false
+ },
+ {
+  "word": "ganze",
+  "start": 23.4,
+  "end": 23.58,
+  "eos": false
+ },
+ {
+  "word": "Insel",
+  "start": 23.58,
+  "end": 23.96,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 23.96,
+  "end": 24.1,
+  "eos": false
+ },
+ {
+  "word": "abgeschnitten",
+  "start": 24.1,
+  "end": 24.64,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 24.97,
+  "end": 25.04,
+  "eos": false
+ },
+ {
+  "word": "mit",
+  "start": 25.04,
+  "end": 25.18,
+  "eos": false
+ },
+ {
+  "word": "ihr",
+  "start": 25.18,
+  "end": 25.32,
+  "eos": false
+ },
+ {
+  "word": "rund",
+  "start": 25.32,
+  "end": 25.48,
+  "eos": false
+ },
+ {
+  "word": "dreitausend",
+  "start": 25.48,
+  "end": 26.0,
+  "eos": false
+ },
+ {
+  "word": "Urlauber",
+  "start": 26.0,
+  "end": 26.58,
+  "eos": true
+ },
+ {
+  "word": "Am",
+  "start": 27.14,
+  "end": 27.24,
+  "eos": false
+ },
+ {
+  "word": "nächsten",
+  "start": 27.24,
+  "end": 27.44,
+  "eos": false
+ },
+ {
+  "word": "Tag",
+  "start": 27.44,
+  "end": 27.76,
+  "eos": false
+ },
+ {
+  "word": "wollen",
+  "start": 27.76,
+  "end": 28.04,
+  "eos": false
+ },
+ {
+  "word": "dreißig",
+  "start": 28.04,
+  "end": 28.36,
+  "eos": false
+ },
+ {
+  "word": "Freiwillige",
+  "start": 28.36,
+  "end": 29.02,
+  "eos": false
+ },
+ {
+  "word": "den",
+  "start": 29.02,
+  "end": 29.16,
+  "eos": false
+ },
+ {
+  "word": "leeren",
+  "start": 29.16,
+  "end": 29.46,
+  "eos": false
+ },
+ {
+  "word": "Zug",
+  "start": 29.46,
+  "end": 29.68,
+  "eos": false
+ },
+ {
+  "word": "abschleppen",
+  "start": 29.68,
+  "end": 30.22,
+  "eos": true
+ },
+ {
+  "word": "Da",
+  "start": 30.64,
+  "end": 30.74,
+  "eos": false
+ },
+ {
+  "word": "springt",
+  "start": 30.74,
+  "end": 31.06,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 31.06,
+  "end": 31.16,
+  "eos": false
+ },
+ {
+  "word": "erste",
+  "start": 31.16,
+  "end": 31.42,
+  "eos": false
+ },
+ {
+  "word": "Wagen",
+  "start": 31.42,
+  "end": 31.74,
+  "eos": false
+ },
+ {
+  "word": "aus",
+  "start": 31.74,
+  "end": 31.88,
+  "eos": false
+ },
+ {
+  "word": "den",
+  "start": 31.88,
+  "end": 32.04,
+  "eos": false
+ },
+ {
+  "word": "Schienen",
+  "start": 32.04,
+  "end": 32.36,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 32.89,
+  "end": 32.98,
+  "eos": false
+ },
+ {
+  "word": "weiter",
+  "start": 32.98,
+  "end": 33.28,
+  "eos": false
+ },
+ {
+  "word": "hinten",
+  "start": 33.28,
+  "end": 33.54,
+  "eos": false
+ },
+ {
+  "word": "auf",
+  "start": 33.54,
+  "end": 33.76,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 33.76,
+  "end": 33.88,
+  "eos": false
+ },
+ {
+  "word": "Strecke",
+  "start": 33.88,
+  "end": 34.22,
+  "eos": false
+ },
+ {
+  "word": "liegt",
+  "start": 34.22,
+  "end": 34.38,
+  "eos": false
+ },
+ {
+  "word": "eine",
+  "start": 34.38,
+  "end": 34.62,
+  "eos": false
+ },
+ {
+  "word": "Schneewand",
+  "start": 34.62,
+  "end": 35.14,
+  "eos": false
+ },
+ {
+  "word": "bis",
+  "start": 35.5,
+  "end": 35.56,
+  "eos": false
+ },
+ {
+  "word": "zu",
+  "start": 35.56,
+  "end": 35.76,
+  "eos": false
+ },
+ {
+  "word": "sechs",
+  "start": 35.76,
+  "end": 35.96,
+  "eos": false
+ },
+ {
+  "word": "Meter",
+  "start": 35.96,
+  "end": 36.2,
+  "eos": false
+ },
+ {
+  "word": "hoch",
+  "start": 36.2,
+  "end": 36.52,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 36.88,
+  "end": 36.98,
+  "eos": false
+ },
+ {
+  "word": "fest",
+  "start": 36.98,
+  "end": 37.28,
+  "eos": false
+ },
+ {
+  "word": "wie",
+  "start": 37.28,
+  "end": 37.48,
+  "eos": false
+ },
+ {
+  "word": "Beton",
+  "start": 37.48,
+  "end": 37.84,
+  "eos": true
+ },
+ {
+  "word": "Soldaten",
+  "start": 38.36,
+  "end": 38.72,
+  "eos": false
+ },
+ {
+  "word": "bringen",
+  "start": 38.72,
+  "end": 39.0,
+  "eos": false
+ },
+ {
+  "word": "dreihundertfünfzig",
+  "start": 39.0,
+  "end": 39.66,
+  "eos": false
+ },
+ {
+  "word": "Kilogramm",
+  "start": 39.66,
+  "end": 40.42,
+  "eos": false
+ },
+ {
+  "word": "Sprengstoff",
+  "start": 40.42,
+  "end": 40.9,
+  "eos": true
+ },
+ {
+  "word": "Dann",
+  "start": 41.87,
+  "end": 42.0,
+  "eos": false
+ },
+ {
+  "word": "sprengen",
+  "start": 42.0,
+  "end": 42.46,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 42.46,
+  "end": 42.58,
+  "eos": true
+ },
+ {
+  "word": "Fünf",
+  "start": 43.28,
+  "end": 43.48,
+  "eos": false
+ },
+ {
+  "word": "Tage",
+  "start": 43.48,
+  "end": 43.76,
+  "eos": false
+ },
+ {
+  "word": "nachdem",
+  "start": 43.76,
+  "end": 44.12,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 44.12,
+  "end": 44.26,
+  "eos": false
+ },
+ {
+  "word": "Lokführer",
+  "start": 44.26,
+  "end": 44.76,
+  "eos": false
+ },
+ {
+  "word": "stecken",
+  "start": 44.76,
+  "end": 45.0,
+  "eos": false
+ },
+ {
+  "word": "blieb",
+  "start": 45.0,
+  "end": 45.33,
+  "eos": false
+ },
+ {
+  "word": "rollt",
+  "start": 45.68,
+  "end": 45.94,
+  "eos": false
+ },
+ {
+  "word": "spät",
+  "start": 45.94,
+  "end": 46.16,
+  "eos": false
+ },
+ {
+  "word": "am",
+  "start": 46.16,
+  "end": 46.3,
+  "eos": false
+ },
+ {
+  "word": "Abend",
+  "start": 46.3,
+  "end": 46.6,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 46.6,
+  "end": 46.76,
+  "eos": false
+ },
+ {
+  "word": "erste",
+  "start": 46.76,
+  "end": 46.96,
+  "eos": false
+ },
+ {
+  "word": "Zug",
+  "start": 46.96,
+  "end": 47.22,
+  "eos": false
+ },
+ {
+  "word": "durch",
+  "start": 47.22,
+  "end": 47.48,
+  "eos": true
+ },
+ {
+  "word": "Doch",
+  "start": 48.11,
+  "end": 48.2,
+  "eos": false
+ },
+ {
+  "word": "noch",
+  "start": 48.2,
+  "end": 48.36,
+  "eos": false
+ },
+ {
+  "word": "während",
+  "start": 48.36,
+  "end": 48.62,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 48.62,
+  "end": 48.8,
+  "eos": false
+ },
+ {
+  "word": "Strecke",
+  "start": 48.8,
+  "end": 49.12,
+  "eos": false
+ },
+ {
+  "word": "dicht",
+  "start": 49.12,
+  "end": 49.26,
+  "eos": false
+ },
+ {
+  "word": "war",
+  "start": 49.26,
+  "end": 49.56,
+  "eos": false
+ },
+ {
+  "word": "sollte",
+  "start": 49.96,
+  "end": 50.16,
+  "eos": false
+ },
+ {
+  "word": "ein",
+  "start": 50.16,
+  "end": 50.4,
+  "eos": false
+ },
+ {
+  "word": "Mann",
+  "start": 50.4,
+  "end": 50.56,
+  "eos": false
+ },
+ {
+  "word": "Millionen",
+  "start": 50.56,
+  "end": 51.0,
+  "eos": false
+ },
+ {
+  "word": "Menschen",
+  "start": 51.0,
+  "end": 51.36,
+  "eos": false
+ },
+ {
+  "word": "den",
+  "start": 51.36,
+  "end": 51.54,
+  "eos": false
+ },
+ {
+  "word": "Strom",
+  "start": 51.54,
+  "end": 51.82,
+  "eos": false
+ },
+ {
+  "word": "abstellen",
+  "start": 51.82,
+  "end": 52.3,
+  "eos": true
+ }
+]

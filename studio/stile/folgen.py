@@ -5,7 +5,7 @@ python3 folgen.py zeiten NN words.json      schreibt folgeNN/zeiten.js"""
 import json,os,re,sys
 H=os.environ.get('SZENEN') or sys.exit('SZENEN fehlt: Ordner serien/<reihe>/szenen angeben'); was,nn=sys.argv[1:3]; Z=[l.strip() for l in open(f'{H}/folge{nn}/text.txt',encoding='utf-8') if l.strip()]
 ab=[re.split(r'\s+#',z) for z in Z]; grp=[[g.strip() for g in a[0].split('|')] for a in ab]
-ZIF={'NEUNZEHNHUNDERT FÜNFUNDSIEBZIG':'1975','NEUNZEHNHUNDERT DREIUNDACHTZIG':'1983','NEUNZEHNHUNDERT NEUNUNDACHTZIG':'1989','DREIHUNDERTSECHZIG':'360','ZWEITAUSENDDREI':'2003','ZWEITAUSENDZEHN':'2010','SIEBENUNDZWANZIG':'27','EINUNDDREISSIG':'31','FÜNFUNDSIEBZIG':'75','DREIUNDZWANZIGSTEN':'23.','NEUNHUNDERT':'900','EINUNDDREIßIG':'31'}
+ZIF={'NEUNZEHNHUNDERT FÜNFUNDSIEBZIG':'1975','NEUNZEHNHUNDERT ACHTUNDSIEBZIG':'1978','NEUNZEHNHUNDERT NEUNUNDSIEBZIG':'1979','DREIHUNDERTFÜNFZIG':'350','DREIUNDFÜNFZIG':'53','NEUNUNDZWANZIGSTEN':'29.','NEUNZEHNHUNDERT DREIUNDACHTZIG':'1983','NEUNZEHNHUNDERT NEUNUNDACHTZIG':'1989','DREIHUNDERTSECHZIG':'360','ZWEITAUSENDDREI':'2003','ZWEITAUSENDZEHN':'2010','SIEBENUNDZWANZIG':'27','EINUNDDREISSIG':'31','FÜNFUNDSIEBZIG':'75','DREIUNDZWANZIGSTEN':'23.','NEUNHUNDERT':'900','EINUNDDREIßIG':'31'}
 zif=lambda s:re.sub(r'\b('+'|'.join(ZIF)+r')\b',lambda m:ZIF[m[0]],s)      # nur ganze Woerter: aus ZWEITAUSENDDREIZEHN wurde sonst 2003ZEHN
 rein=lambda g:re.sub(r'\*$','',g)
 if was=='sprich':

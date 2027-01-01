@@ -7,7 +7,7 @@
    "revision": "309614a0",
    "publication_id": "f122de56-faa1-465c-820e-8757ad3338a6",
    "publish_at": "2027-01-01T20:00:00Z",
-   "status": "eingeplant",
+   "status": "online https://www.instagram.com/reel/DhqnW9CNr7x/",
    "stimme": "3"
   },
   "02": {
@@ -25,6 +25,15 @@
    "revision": "d31c80d1",
    "publication_id": "0c778423-f2d2-460c-b08e-4b4a4b849948",
    "publish_at": "2027-01-02T16:00:00Z",
+   "status": "eingeplant",
+   "stimme": "3"
+  },
+  "04": {
+   "vidiq_upload_id": "27cd59ab-9bdb-432f-9cb4-cfa223c1099b",
+   "post_id": "dfecf897-d6b8-49d9-976e-d5076c81f5b6",
+   "revision": "cf9ab6d1",
+   "publication_id": "cb74be63-45aa-4491-b75e-6e5f901d6ce0",
+   "publish_at": "2027-01-02T18:00:00Z",
    "status": "eingeplant",
    "stimme": "3"
   }

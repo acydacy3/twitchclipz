@@ -1,0 +1,956 @@
+[
+ {
+  "word": "Dieser",
+  "start": 0.0,
+  "end": 0.24,
+  "eos": false
+ },
+ {
+  "word": "Mann",
+  "start": 0.24,
+  "end": 0.42,
+  "eos": false
+ },
+ {
+  "word": "soll",
+  "start": 0.42,
+  "end": 0.64,
+  "eos": false
+ },
+ {
+  "word": "Millionen",
+  "start": 0.64,
+  "end": 0.94,
+  "eos": false
+ },
+ {
+  "word": "Menschen",
+  "start": 0.94,
+  "end": 1.46,
+  "eos": false
+ },
+ {
+  "word": "den",
+  "start": 1.46,
+  "end": 1.68,
+  "eos": false
+ },
+ {
+  "word": "Strom",
+  "start": 1.68,
+  "end": 1.96,
+  "eos": false
+ },
+ {
+  "word": "abstellen",
+  "start": 1.96,
+  "end": 2.44,
+  "eos": true
+ },
+ {
+  "word": "Tut",
+  "start": 3.05,
+  "end": 3.18,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 3.18,
+  "end": 3.34,
+  "eos": false
+ },
+ {
+  "word": "es",
+  "start": 3.34,
+  "end": 3.48,
+  "eos": false
+ },
+ {
+  "word": "nicht",
+  "start": 3.48,
+  "end": 3.62,
+  "eos": false
+ },
+ {
+  "word": "kann",
+  "start": 4.04,
+  "end": 4.14,
+  "eos": false
+ },
+ {
+  "word": "im",
+  "start": 4.14,
+  "end": 4.26,
+  "eos": false
+ },
+ {
+  "word": "ganzen",
+  "start": 4.26,
+  "end": 4.5,
+  "eos": false
+ },
+ {
+  "word": "Land",
+  "start": 4.5,
+  "end": 4.78,
+  "eos": false
+ },
+ {
+  "word": "das",
+  "start": 4.78,
+  "end": 4.98,
+  "eos": false
+ },
+ {
+  "word": "Licht",
+  "start": 4.98,
+  "end": 5.16,
+  "eos": false
+ },
+ {
+  "word": "ausgehen",
+  "start": 5.16,
+  "end": 5.6,
+  "eos": true
+ },
+ {
+  "word": "Denn",
+  "start": 6.15,
+  "end": 6.26,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 6.26,
+  "end": 6.44,
+  "eos": false
+ },
+ {
+  "word": "Kohle",
+  "start": 6.44,
+  "end": 6.7,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 6.7,
+  "end": 6.86,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 6.86,
+  "end": 6.98,
+  "eos": false
+ },
+ {
+  "word": "den",
+  "start": 6.98,
+  "end": 7.1,
+  "eos": false
+ },
+ {
+  "word": "Waggons",
+  "start": 7.1,
+  "end": 7.46,
+  "eos": false
+ },
+ {
+  "word": "festgefroren",
+  "start": 7.46,
+  "end": 8.14,
+  "eos": true
+ },
+ {
+  "word": "Der",
+  "start": 8.72,
+  "end": 8.8,
+  "eos": false
+ },
+ {
+  "word": "Befehl",
+  "start": 8.8,
+  "end": 9.12,
+  "eos": false
+ },
+ {
+  "word": "kommt",
+  "start": 9.12,
+  "end": 9.3,
+  "eos": false
+ },
+ {
+  "word": "aus",
+  "start": 9.3,
+  "end": 9.48,
+  "eos": false
+ },
+ {
+  "word": "Ost-Berlin",
+  "start": 9.48,
+  "end": 10.06,
+  "eos": false
+ },
+ {
+  "word": "am",
+  "start": 10.46,
+  "end": 10.58,
+  "eos": false
+ },
+ {
+  "word": "Neujahrstag",
+  "start": 10.58,
+  "end": 11.06,
+  "eos": false
+ },
+ {
+  "word": "neunzehnhundert",
+  "start": 11.06,
+  "end": 11.47,
+  "eos": false
+ },
+ {
+  "word": "neunundsiebzig",
+  "start": 11.47,
+  "end": 11.88,
+  "eos": true
+ },
+ {
+  "word": "Männer",
+  "start": 12.18,
+  "end": 12.28,
+  "eos": false
+ },
+ {
+  "word": "gehen",
+  "start": 12.28,
+  "end": 12.54,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 12.54,
+  "end": 12.72,
+  "eos": false
+ },
+ {
+  "word": "diesem",
+  "start": 12.72,
+  "end": 12.98,
+  "eos": false
+ },
+ {
+  "word": "Winter",
+  "start": 12.98,
+  "end": 13.26,
+  "eos": false
+ },
+ {
+  "word": "mit",
+  "start": 13.26,
+  "end": 13.44,
+  "eos": false
+ },
+ {
+  "word": "Bohrhämmern",
+  "start": 13.44,
+  "end": 13.98,
+  "eos": false
+ },
+ {
+  "word": "auf",
+  "start": 13.98,
+  "end": 14.12,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 14.12,
+  "end": 14.26,
+  "eos": false
+ },
+ {
+  "word": "Kohle",
+  "start": 14.26,
+  "end": 14.52,
+  "eos": false
+ },
+ {
+  "word": "los",
+  "start": 14.52,
+  "end": 14.72,
+  "eos": false
+ },
+ {
+  "word": "sogar",
+  "start": 15.16,
+  "end": 15.36,
+  "eos": false
+ },
+ {
+  "word": "mit",
+  "start": 15.36,
+  "end": 15.56,
+  "eos": false
+ },
+ {
+  "word": "Düsentriebwerken",
+  "start": 15.56,
+  "end": 16.32,
+  "eos": false
+ },
+ {
+  "word": "aus",
+  "start": 16.32,
+  "end": 16.46,
+  "eos": false
+ },
+ {
+  "word": "Kampfjets",
+  "start": 16.46,
+  "end": 16.94,
+  "eos": true
+ },
+ {
+  "word": "Am",
+  "start": 17.49,
+  "end": 17.6,
+  "eos": false
+ },
+ {
+  "word": "Silvesterabend",
+  "start": 17.6,
+  "end": 18.36,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 18.36,
+  "end": 18.5,
+  "eos": false
+ },
+ {
+  "word": "schon",
+  "start": 18.5,
+  "end": 18.68,
+  "eos": false
+ },
+ {
+  "word": "ein",
+  "start": 18.68,
+  "end": 18.82,
+  "eos": false
+ },
+ {
+  "word": "großes",
+  "start": 18.82,
+  "end": 19.1,
+  "eos": false
+ },
+ {
+  "word": "Kraftwerk",
+  "start": 19.1,
+  "end": 19.64,
+  "eos": false
+ },
+ {
+  "word": "ausgefallen",
+  "start": 19.64,
+  "end": 20.18,
+  "eos": true
+ },
+ {
+  "word": "Für",
+  "start": 20.69,
+  "end": 20.76,
+  "eos": false
+ },
+ {
+  "word": "den",
+  "start": 20.76,
+  "end": 20.88,
+  "eos": false
+ },
+ {
+  "word": "Notfall",
+  "start": 20.88,
+  "end": 21.28,
+  "eos": false
+ },
+ {
+  "word": "liegt",
+  "start": 21.28,
+  "end": 21.48,
+  "eos": false
+ },
+ {
+  "word": "ein",
+  "start": 21.48,
+  "end": 21.68,
+  "eos": false
+ },
+ {
+  "word": "geheimer",
+  "start": 21.68,
+  "end": 21.98,
+  "eos": false
+ },
+ {
+  "word": "Plan",
+  "start": 21.98,
+  "end": 22.28,
+  "eos": false
+ },
+ {
+  "word": "bereit",
+  "start": 22.28,
+  "end": 22.62,
+  "eos": true
+ },
+ {
+  "word": "Drei",
+  "start": 23.1,
+  "end": 23.28,
+  "eos": false
+ },
+ {
+  "word": "Bezirke",
+  "start": 23.28,
+  "end": 23.72,
+  "eos": false
+ },
+ {
+  "word": "sollen",
+  "start": 23.72,
+  "end": 23.92,
+  "eos": false
+ },
+ {
+  "word": "dunkel",
+  "start": 23.92,
+  "end": 24.26,
+  "eos": false
+ },
+ {
+  "word": "werden",
+  "start": 24.26,
+  "end": 24.52,
+  "eos": true
+ },
+ {
+  "word": "Erfurt",
+  "start": 25.06,
+  "end": 25.42,
+  "eos": false
+ },
+ {
+  "word": "Gera",
+  "start": 25.74,
+  "end": 25.96,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 25.96,
+  "end": 26.2,
+  "eos": false
+ },
+ {
+  "word": "Suhl",
+  "start": 26.2,
+  "end": 26.44,
+  "eos": true
+ },
+ {
+  "word": "Der",
+  "start": 26.95,
+  "end": 27.04,
+  "eos": false
+ },
+ {
+  "word": "Mann",
+  "start": 27.04,
+  "end": 27.24,
+  "eos": false
+ },
+ {
+  "word": "ruft",
+  "start": 27.24,
+  "end": 27.52,
+  "eos": false
+ },
+ {
+  "word": "drei",
+  "start": 27.52,
+  "end": 27.72,
+  "eos": false
+ },
+ {
+  "word": "Umspannwerke",
+  "start": 27.72,
+  "end": 28.38,
+  "eos": false
+ },
+ {
+  "word": "an",
+  "start": 28.38,
+  "end": 28.54,
+  "eos": true
+ },
+ {
+  "word": "Dort",
+  "start": 29.52,
+  "end": 29.64,
+  "eos": false
+ },
+ {
+  "word": "schalten",
+  "start": 29.64,
+  "end": 29.96,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 29.96,
+  "end": 30.12,
+  "eos": false
+ },
+ {
+  "word": "sofort",
+  "start": 30.12,
+  "end": 30.38,
+  "eos": false
+ },
+ {
+  "word": "ab",
+  "start": 30.38,
+  "end": 30.62,
+  "eos": true
+ },
+ {
+  "word": "Minuten",
+  "start": 31.26,
+  "end": 31.46,
+  "eos": false
+ },
+ {
+  "word": "später",
+  "start": 31.46,
+  "end": 31.8,
+  "eos": false
+ },
+ {
+  "word": "sind",
+  "start": 31.8,
+  "end": 32.04,
+  "eos": false
+ },
+ {
+  "word": "zweieinhalb",
+  "start": 32.04,
+  "end": 32.62,
+  "eos": false
+ },
+ {
+  "word": "Millionen",
+  "start": 32.62,
+  "end": 32.8,
+  "eos": false
+ },
+ {
+  "word": "Menschen",
+  "start": 32.8,
+  "end": 33.28,
+  "eos": false
+ },
+ {
+  "word": "ohne",
+  "start": 33.28,
+  "end": 33.66,
+  "eos": false
+ },
+ {
+  "word": "Strom",
+  "start": 33.66,
+  "end": 34.02,
+  "eos": true
+ },
+ {
+  "word": "Eine",
+  "start": 34.65,
+  "end": 34.78,
+  "eos": false
+ },
+ {
+  "word": "Mutter",
+  "start": 34.78,
+  "end": 35.0,
+  "eos": false
+ },
+ {
+  "word": "ruft",
+  "start": 35.0,
+  "end": 35.3,
+  "eos": false
+ },
+ {
+  "word": "ihn",
+  "start": 35.3,
+  "end": 35.38,
+  "eos": false
+ },
+ {
+  "word": "an",
+  "start": 35.38,
+  "end": 35.58,
+  "eos": true
+ },
+ {
+  "word": "Sie",
+  "start": 36.0,
+  "end": 36.08,
+  "eos": false
+ },
+ {
+  "word": "sitzt",
+  "start": 36.08,
+  "end": 36.3,
+  "eos": false
+ },
+ {
+  "word": "mit",
+  "start": 36.3,
+  "end": 36.52,
+  "eos": false
+ },
+ {
+  "word": "ihrem",
+  "start": 36.52,
+  "end": 36.68,
+  "eos": false
+ },
+ {
+  "word": "Säugling",
+  "start": 36.68,
+  "end": 37.12,
+  "eos": false
+ },
+ {
+  "word": "im",
+  "start": 37.12,
+  "end": 37.26,
+  "eos": false
+ },
+ {
+  "word": "elften",
+  "start": 37.26,
+  "end": 37.6,
+  "eos": false
+ },
+ {
+  "word": "Stock",
+  "start": 37.6,
+  "end": 37.92,
+  "eos": true
+ },
+ {
+  "word": "In",
+  "start": 38.44,
+  "end": 38.56,
+  "eos": false
+ },
+ {
+  "word": "Weimar",
+  "start": 38.56,
+  "end": 38.9,
+  "eos": false
+ },
+ {
+  "word": "springt",
+  "start": 38.9,
+  "end": 39.3,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 39.3,
+  "end": 39.38,
+  "eos": false
+ },
+ {
+  "word": "einem",
+  "start": 39.38,
+  "end": 39.52,
+  "eos": false
+ },
+ {
+  "word": "Krankenhaus",
+  "start": 39.52,
+  "end": 40.04,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 40.04,
+  "end": 40.18,
+  "eos": false
+ },
+ {
+  "word": "Notstrom",
+  "start": 40.18,
+  "end": 40.6,
+  "eos": false
+ },
+ {
+  "word": "erst",
+  "start": 40.6,
+  "end": 40.84,
+  "eos": false
+ },
+ {
+  "word": "nach",
+  "start": 40.84,
+  "end": 41.02,
+  "eos": false
+ },
+ {
+  "word": "Stunden",
+  "start": 41.02,
+  "end": 41.32,
+  "eos": false
+ },
+ {
+  "word": "an",
+  "start": 41.32,
+  "end": 41.6,
+  "eos": true
+ },
+ {
+  "word": "In",
+  "start": 42.13,
+  "end": 42.2,
+  "eos": false
+ },
+ {
+  "word": "den",
+  "start": 42.2,
+  "end": 42.3,
+  "eos": false
+ },
+ {
+  "word": "letzten",
+  "start": 42.3,
+  "end": 42.54,
+  "eos": false
+ },
+ {
+  "word": "Dörfern",
+  "start": 42.54,
+  "end": 42.96,
+  "eos": false
+ },
+ {
+  "word": "bleibt",
+  "start": 42.96,
+  "end": 43.2,
+  "eos": false
+ },
+ {
+  "word": "es",
+  "start": 43.2,
+  "end": 43.36,
+  "eos": false
+ },
+ {
+  "word": "tagelang",
+  "start": 43.36,
+  "end": 43.8,
+  "eos": false
+ },
+ {
+  "word": "dunkel",
+  "start": 43.8,
+  "end": 44.16,
+  "eos": true
+ },
+ {
+  "word": "Aber",
+  "start": 44.76,
+  "end": 44.88,
+  "eos": false
+ },
+ {
+  "word": "das",
+  "start": 44.88,
+  "end": 45.04,
+  "eos": false
+ },
+ {
+  "word": "Netz",
+  "start": 45.04,
+  "end": 45.22,
+  "eos": false
+ },
+ {
+  "word": "hält",
+  "start": 45.22,
+  "end": 45.48,
+  "eos": true
+ },
+ {
+  "word": "Millionen",
+  "start": 45.98,
+  "end": 46.36,
+  "eos": false
+ },
+ {
+  "word": "saßen",
+  "start": 46.36,
+  "end": 46.82,
+  "eos": false
+ },
+ {
+  "word": "ohne",
+  "start": 46.82,
+  "end": 47.04,
+  "eos": false
+ },
+ {
+  "word": "Strom",
+  "start": 47.04,
+  "end": 47.4,
+  "eos": false
+ },
+ {
+  "word": "damit",
+  "start": 47.84,
+  "end": 47.94,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 47.94,
+  "end": 48.08,
+  "eos": false
+ },
+ {
+  "word": "nicht",
+  "start": 48.08,
+  "end": 48.22,
+  "eos": false
+ },
+ {
+  "word": "im",
+  "start": 48.22,
+  "end": 48.36,
+  "eos": false
+ },
+ {
+  "word": "ganzen",
+  "start": 48.36,
+  "end": 48.54,
+  "eos": false
+ },
+ {
+  "word": "Land",
+  "start": 48.54,
+  "end": 48.78,
+  "eos": false
+ },
+ {
+  "word": "ausfiel",
+  "start": 48.78,
+  "end": 49.3,
+  "eos": true
+ },
+ {
+  "word": "Doch",
+  "start": 49.83,
+  "end": 49.92,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 49.92,
+  "end": 50.02,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 50.02,
+  "end": 50.1,
+  "eos": false
+ },
+ {
+  "word": "ersten",
+  "start": 50.1,
+  "end": 50.3,
+  "eos": false
+ },
+ {
+  "word": "Nacht",
+  "start": 50.3,
+  "end": 50.6,
+  "eos": false
+ },
+ {
+  "word": "liegt",
+  "start": 50.6,
+  "end": 50.8,
+  "eos": false
+ },
+ {
+  "word": "auf",
+  "start": 50.8,
+  "end": 50.96,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 50.96,
+  "end": 51.1,
+  "eos": false
+ },
+ {
+  "word": "Insel",
+  "start": 51.1,
+  "end": 51.36,
+  "eos": false
+ },
+ {
+  "word": "Rügen",
+  "start": 51.36,
+  "end": 51.64,
+  "eos": false
+ },
+ {
+  "word": "eine",
+  "start": 51.64,
+  "end": 51.88,
+  "eos": false
+ },
+ {
+  "word": "Frau",
+  "start": 51.88,
+  "end": 52.16,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 52.16,
+  "end": 52.32,
+  "eos": false
+ },
+ {
+  "word": "den",
+  "start": 52.32,
+  "end": 52.42,
+  "eos": false
+ },
+ {
+  "word": "Wehen",
+  "start": 52.42,
+  "end": 52.68,
+  "eos": true
+ }
+]
