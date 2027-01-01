@@ -127,15 +127,15 @@ t=>{const a=SCHNITT[13],u=t-a,j=t-B(71);welt(0);const[bx,by]=bebe(t,B(71),34);X.
  if(!raus)return;
  const vor=eo(clamp(j/.75)),arm=ss(clamp((t-B(73.2))/.45)),hu=k=>{const q=(t-B(71))/.6105+k,n=q%1;return(1-arm)*(q>0?.78*4*n*(1-n):0)+arm*.05*abs(sin((t-B(73))*5.14+k))},zz=lerp(5.6,2.75,vor);
  verlauf(-30,1380,1110,1960,(x,y)=>clamp((y-1380)/900)*.8,SW);
- const O=(w,x,k,mm)=>({x,y:hu(k),z:zz+(w=='drei'?.14:-.06)*arm,h:2.15,g:PI/2+(w=='eins'?-1:w=='zwei'?1:0)*.42*arm,a:w,t:t+k,wind:.4,offen:'VH',p:PO({r:.02,k:.03,aV:[.25,.15],aH:[.25,.15],bV:[.45*(1-arm)*min(1,hu(k)*2)+.06,-.75*(1-arm)*min(1,hu(k)*2)],bH:[-.1,-.2-.8*(1-arm)*min(1,hu(k)*2)]}),s:{aV:[2.55+.18*sin(t*9+k),2.8],aH:[2.55-.18*sin(t*9+k),2.8]},m:mm});
+ const O=(w,x,k,mm)=>({x,y:hu(k),z:zz+(w=='drei'?-.14:.08)*arm,h:2.15,g:PI/2+(w=='eins'?-1:w=='zwei'?1:0)*.42*arm,a:w,t:t+k,wind:.4,offen:'VH',p:PO({r:.02,k:.03,aV:[.25,.15],aH:[.25,.15],bV:[.45*(1-arm)*min(1,hu(k)*2)+.06,-.75*(1-arm)*min(1,hu(k)*2)],bH:[-.1,-.2-.8*(1-arm)*min(1,hu(k)*2)]}),s:{aV:[2.55+.18*sin(t*9+k),2.8],aH:[2.55-.18*sin(t*9+k),2.8]},m:mm});
  const xs=lerp(1.12,.64,arm);let e=O('eins',-xs,0,{freude:1,mund:'schrei',auf:.4,l:1,li:-1,z:0,traene:arm>.5?clamp((t-B(74))/.8):0}),z=O('zwei',xs,-.12,{freude:1,mund:'schrei',auf:.6,l:1,li:1,z:0}),d=O('drei',0,-.05,{o:1.15,z:-.9,h:.8,mund:'schrei',auf:.35,l:1,li:1,by:-.2,freude:arm>.5?1:0,traene:arm>.3?clamp((t-B(73.6))/.8):0});
  if(arm>0){const Jd=mann(mit({},d,{nur:1})).J,ziel=(o,k,q,pol)=>{const f=greif(o,k,q,pol);o.p['a'+k]=arm>.999?f.p['a'+k]:[0,1].map(i=>lerp(o.p['a'+k][i],f.p['a'+k][i],arm));o.s['a'+k]=arm>.999?f.s['a'+k]:[0,1].map(i=>lerp(o.s['a'+k][i],f.s['a'+k][i],arm));o.d=0};
   const S1=pl(Jd.aH[0],[0,.1,-.12]),S2=pl(Jd.aV[0],[0,.1,-.12]);
-  for(const[o,s]of[[e,-1],[z,1]]){const na2=s<0?(Jd.aV[0][0]<0?Jd.aV[0]:Jd.aH[0]):(Jd.aV[0][0]>0?Jd.aV[0]:Jd.aH[0]);const J=mann(mit({},o,{nur:1})).J,inn=abs(J.aV[0][0])<abs(J.aH[0][0])?'V':'H',aus=inn=='V'?'H':'V';ziel(o,inn,pl(na2,[-s*.02,.05,-.2]),[-.1,-1,.4])}
-  for(const[o,s]of[[e,-1],[z,1]]){const J=mann(mit({},o,{nur:1})).J,k=(Jd.aV[0][0]*s>0)?'V':'H',sh=abs(J.aV[0][0])<abs(J.aH[0][0])?J.aV[0]:J.aH[0];ziel(d,k,pl(sh,[s*.12,-.02,.2]),[-.2,-.6,.6])}}
+  for(const[o,s]of[[e,-1],[z,1]]){const na2=s<0?(Jd.aV[0][0]<0?Jd.aV[0]:Jd.aH[0]):(Jd.aV[0][0]>0?Jd.aV[0]:Jd.aH[0]);const J=mann(mit({},o,{nur:1})).J,inn=abs(J.aV[0][0])<abs(J.aH[0][0])?'V':'H',aus=inn=='V'?'H':'V';ziel(o,inn,pl(na2,[-s*.16,-.08,.26]),[-.1,-1,.4])}
+  for(const[o,s]of[[e,-1],[z,1]]){const J=mann(mit({},o,{nur:1})).J,k=(Jd.aV[0][0]*s>0)?'V':'H',sh=abs(J.aV[0][0])<abs(J.aH[0][0])?J.aV[0]:J.aH[0];d.s['a'+k]=[lerp(d.s['a'+k][0],2.86+.1*sin(t*8+s),arm),lerp(d.s['a'+k][1],2.95+.12*sin(t*8+s),arm)]}}
  // Helme fliegen hoch
  if(j<2.3)for(const[i,x,v0,m]of[[0,-1.5,5.6,M.sw],[1,.15,6.6,M.sw],[2,1.6,5.9,M.hell]]){const q=j-.03*i,y=2.4+v0*q-3.6*q*q,p=pr([x+.35*(i-1)*q,y,3.1]);if(y>.6)helmding([p[0],p[1]],p[3]*.21,(i-1.2)*q*2.6,m,.5*sin(q*4+i))}
- mann(d);mann(e);mann(z)},
+ mann(e);mann(z);mann(d)},
 // 15 November: Menschen auf der Mauer, ein Stueck kippt, Licht bricht durch. Endet weiss im Mauerausschnitt von Bild 1
 t=>{const a=SCHNITT[14],u=t-a,tk=B(78),TF=1.221,v=t-tk,hell=t>=B(83);welt(hell?0:1);const[b1,b2]=bebe(t,tk+TF,44);X.translate(b1,b2);grund();MAUERKAM(0);const h=3.6,x0=-.35,x1=1.05;
  const li=ss(clamp(v/1.3)),flut=ei(clamp((t-B(82))/(ENDE-B(82)))),gl=pr([(x0+x1)/2,2.2,0]);if(!hell)himmel(860,.7+.5*li);
