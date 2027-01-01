@@ -58,7 +58,7 @@ t=>{const a=SCHNITT[8],u=t-a,b=schlag(t);welt(1);grund(SW);kam([-1+.5*u,44-3.2*u
  B0.sort((p,q)=>q[1]-p[1]);for(const[x,z,h,r,i]of B0)krone(x,z,h,r,i,hash(i*2)>.55);
  for(let i=0;i<3;i++){const q=((t-.16)/1.221+i/3)%1,p=pr([FU[0],1,FU[2]]),r=20+150*q;X.strokeStyle=WS;X.lineWidth=11*(1-q);X.beginPath();X.ellipse(p[0],p[1],r,r*.72,0,0,7);X.stroke()}
  {const p=pr([FU[0],1,FU[2]]);X.save();X.translate(p[0],p[1]);const k=1+.08*b;X.scale(k,k);form(kreis(0,0,40),{f:WS,l:SW},8);X.clip(kreis(0,0,40));const N0=N,M1=M;N=0;M=MAT();form(kv([[-40,46],[-26,24],[0,17],[26,24],[40,46]]),M.grau,3);kopf([0,3],27,{r:[1,0,0],d:[0,1,0],f:[0,0,1]},'drei',{o:1.1,z:0,by:-.9},0,.2);N=N0;M=M1;X.restore()}
- const KR=w=>[.6+8.4*cos(w),17,4.2+7.2*sin(w)],w0=1.1+1.05*u,zp=KR(w0);bahn(KR,w0-2.6*clamp(.35+u/1.2),w0-.42,24,.3,WS);if(u>B(42)-a-.05)bahn(eo2,eq,min(1,eq+.75*clamp((t-B(42))/.4)),18,.26,WS);
+ const KR=w=>[1.4+8.6*cos(w),17,-.6+7.0*sin(w)],w0=.35+.95*u,zp=KR(w0);bahn(KR,w0-2.6*clamp(.35+u/1.2),w0-.42,24,.3,WS);if(u>B(42)-a-.05)bahn(eo2,eq,min(1,eq+.75*clamp((t-B(42))/.4)),18,.26,WS);
  const Fl=()=>flieger({p:E,g:-.75+.35*sin(eq*3),roll:-.28,nick:-.22*(1-eq),a:'eins',t,sitz:1}),Zw=()=>flieger({p:zp,g:-(w0+PI/2),roll:.42,nick:0,a:'zwei',t,sitz:-1});if(E[1]<zp[1]){Fl();Zw()}else{Zw();Fl()}},
 // 10 Aufsetzen, Staub; der Dritte bricht aus dem Gebuesch, die Uhr laeuft
 t=>{const a=SCHNITT[9],u=t-a,k=t-AUF,[bx,by]=bebe(t,AUF,34);welt(1);X.translate(bx,by);grund(SW);kam([.25+.1*u,1.5,-.9+.35*u],[.1,1.66,8],-.03,1180,540,700);himmel(620,.8);
@@ -100,7 +100,7 @@ t=>{const a=SCHNITT[11],u=t-a;welt(0);if(t<B(60)){const[bx,by]=bebe(t,a,56),[cx,
  // Westseite der Mauer: Zeichnungen, damit man sieht, auf welcher Seite man ist
  const g=(x,y)=>pr([x,y,.05]),li=(P,w,c=SW)=>{const q=P.map(p=>g(...p));if(!q.some(p=>p[2]<.5))ink(q,w*q[0][3],c,2)};for(const dx of[0,-12.5]){const h=[];for(let i=0;i<=24;i++){const w=i/24*TAU;h.push([-3.4+dx+.062*16*sin(w)**3,1.75+.062*(13*cos(w)-5*cos(2*w)-2*cos(3*w)-cos(4*w))])}const q=h.map(p=>g(...p));if(!q.some(p=>p[2]<.5))form(kv(q.slice(0,24)),{f:GR,l:SW},5);li([[1.2+dx,.7],[1.9+dx,2.3],[2.6+dx,.8],[3.3+dx,2.4],[4.1+dx,.9]],.16);for(const[x,k]of[[6,1],[7.1,.85]]){li([[x+dx,.5],[x+dx,1.5*k]],.12);li([[x-.5+dx,1.7*k],[x+dx,1.2*k],[x+.5+dx,1.7*k]],.11);const p=g(x+dx,1.85*k);if(p[2]>.5)form(kreis(p[0],p[1],.27*p[3]),M.hell,6)}}
  flieger({p:[3.5-.5*s,9.6-.74*s,-6.8+5.75*s],g:-PI/2-.12,roll:.3,nick:.1,a:'zwei',t:t+2,sitz:1,m:{o:.9,z:.2,mund:'grins',li:1}});
- flieger({p:[-1.0+.2*s,7.75-.5*s,-3.75+4.95*s],g:-PI/2+.16,roll:-.32+.05*sin(s*2),nick:.1,a:'eins',gast:'drei',t,sitz:1,m:{o:.9,z:.3,mund:'zu',li:1},mg:{o:1.2,z:-.6,h:.6,mund:'schrei',auf:.3,li:1}});
+ flieger({p:[-1.0+.2*s,7.75-.5*s,-3.75+4.95*s],g:-PI/2+.16,roll:-.2+.05*sin(s*2),nick:.06,a:'eins',gast:'drei',t,sitz:1,m:{o:.9,z:.3,mund:'zu',li:1},mg:{o:1.2,z:-.6,h:.6,mund:'schrei',auf:.3,li:1}});
  if(v<.35)fokus(540,560,560+900*v,90,3,SW,16);
  {const e=1+.12*exp(-v*9);X.save();X.translate(330,1570);X.scale(e,e);X.translate(-330,-1570);fuell(ek([[56,1470],[630,1455],[646,1650],[46,1668]]),SW);riesig('WEST',226,1622,170,WS);pfeilZ(143,1608+10*schlag(t,5),125,WS);X.restore()}},
 // 13 Todesstreifen von oben, still: zwei Schatten gleiten darueber; der Grenzer sitzt da wie vorher
@@ -124,9 +124,9 @@ t=>{const a=SCHNITT[13],u=t-a,j=t-B(71);welt(0);const[bx,by]=bebe(t,B(71),34);X.
  const ro=1-exp(-u*2.1),lz=lerp(12.5,7.6,ro),lz2=lerp(19,10.5,ro),hop=.12*abs(sin(u*11))*exp(-u*3),raus=j>-.02;
  flieger({p:[2.9,1.04+hop,lz2],g:PI/2+.18,roll:.02,nick:.03,a:'zwei',t:t*(j>0?0:1),sitz:-1,leer:raus?1:0,m:{o:.9,z:0,mund:'grins',li:1}});flieger({p:[-2.3,1.04+hop*.8,lz],g:PI/2-.12,roll:-.02,nick:.03,a:'eins',gast:raus?0:'drei',t:t*(j>0?0:1),sitz:1,leer:raus?1:0,m:{o:.9,z:0,mund:'grins',li:1},mg:{o:1.2,z:-.4,h:.5,mund:'schrei',auf:.3,li:1}});
  for(const[x,z]of[[-1.7,lz],[-3.1,lz],[2.2,lz2],[3.6,lz2]]){const p=pr([x,0,z]);staub(p[0],p[1],u-.02,8,x*5,p[3]*.42)}
+ verlauf(-30,1380,1110,1960,(x,y)=>clamp((y-1380)/900)*.8,SW);
  if(!raus)return;
  const vor=eo(clamp(j/.75)),arm=ss(clamp((t-B(73.2))/.45)),hu=k=>{const q=(t-B(71))/.6105+k,n=q%1;return(1-arm)*(q>0?.78*4*n*(1-n):0)+arm*.05*abs(sin((t-B(73))*5.14+k))},zz=lerp(5.6,2.75,vor);
- verlauf(-30,1380,1110,1960,(x,y)=>clamp((y-1380)/900)*.8,SW);
  const O=(w,x,k,mm)=>({x,y:hu(k),z:zz+(w=='drei'?-.14:.08)*arm,h:2.15,g:PI/2+(w=='eins'?-1:w=='zwei'?1:0)*.42*arm,a:w,t:t+k,wind:.4,offen:'VH',p:PO({r:.02,k:.03,aV:[.25,.15],aH:[.25,.15],bV:[.45*(1-arm)*min(1,hu(k)*2)+.06,-.75*(1-arm)*min(1,hu(k)*2)],bH:[-.1,-.2-.8*(1-arm)*min(1,hu(k)*2)]}),s:{aV:[2.55+.18*sin(t*9+k),2.8],aH:[2.55-.18*sin(t*9+k),2.8]},m:mm});
  const xs=lerp(1.12,.64,arm);let e=O('eins',-xs,0,{freude:1,mund:'schrei',auf:.4,l:1,li:-1,z:0,traene:arm>.5?clamp((t-B(74))/.8):0}),z=O('zwei',xs,-.12,{freude:1,mund:'schrei',auf:.6,l:1,li:1,z:0}),d=O('drei',0,-.05,{o:1.15,z:-.9,h:.8,mund:'schrei',auf:.35,l:1,li:1,by:-.2,freude:arm>.5?1:0,traene:arm>.3?clamp((t-B(73.6))/.8):0});
  if(arm>0){const Jd=mann(mit({},d,{nur:1})).J,ziel=(o,k,q,pol)=>{const f=greif(o,k,q,pol);o.p['a'+k]=arm>.999?f.p['a'+k]:[0,1].map(i=>lerp(o.p['a'+k][i],f.p['a'+k][i],arm));o.s['a'+k]=arm>.999?f.s['a'+k]:[0,1].map(i=>lerp(o.s['a'+k][i],f.s['a'+k][i],arm));o.d=0};
@@ -154,7 +154,7 @@ t=>{const a=SCHNITT[14],u=t-a,tk=B(78),TF=1.221,v=t-tk,hell=t>=B(83);welt(hell?0
  // Das Stueck wackelt, kippt nach vorn und schlaegt auf Schlag 80 auf
  if(v>-.62){const q=v/TF,w=v<0?.03*sin(t*34)*clamp((v+.62)/.5):min(1.52,1.52*pow(q,2.3)+(q>1?.05*exp(-(q-1)*6)*sin((q-1)*22):0)),F0=(x,y,d=0)=>[x,y*cos(w)+d*sin(w),-(y*sin(w))-d*cos(w)-.04],D=.26;
   const V=[F0(x0,0),F0(x1,0),F0(x1,h+.16),F0(x0,h+.16)],o=[F0(x0,h+.16),F0(x1,h+.16),F0(x1,h+.16,D),F0(x0,h+.16,D)],R=[F0(x0,0,D),F0(x1,0,D),F0(x1,h+.16,D),F0(x0,h+.16,D)];
-  if(v<0){fr(V,WS,9,SW);lin3(F0((x0+x1)/2,0),F0((x0+x1)/2,h),.05,SW)}else{const g=w>1.2?'#c9c7c2':'#55545a';fr(R,g,12,SW);if(w<=1.2)fr(R,ton(.3,SW),0);fr(o,GR,9,SW);for(const y of[.9,2.1,3.0])lin3(F0(x0+.15,y,D),F0(x1-.25,y+.12,D),.035,w>1.2?SW:GR);if(w>1.2){const e=[...Array(9)].map((_,i)=>F0(x0+.2+i*.125,1.1+.9*hash(i*3),D+.01));for(let i=0;i<8;i++)lin3(e[i],e[i+1],.03,SW)}}
+  if(v<0){const e=.05*clamp((v+.62)/.6);fr([[x0-e,0,-.03],[x1+e,0,-.03],[x1+e,h+.16,-.03],[x0-e,h+.16,-.03]],WS,0);fr(V,WS,6,SW);fr(V,ton(.62,SW),0)}else{const g=w>1.2?'#c9c7c2':WS;fr(R,g,12,SW);if(w<=1.2)fr(R,ton(.62,SW),0);fr(o,GR,9,SW);for(const y of[.9,2.1,3.0])lin3(F0(x0+.15,y,D),F0(x1-.25,y+.12,D),.035,SW);if(w>1.2){const e=[...Array(9)].map((_,i)=>F0(x0+.2+i*.125,1.1+.9*hash(i*3),D+.01));for(let i=0;i<8;i++)lin3(e[i],e[i+1],.03,SW)}}
   if(v>TF){const p=pr([x0+.1,0,-3.3]),p2=pr([x1-.1,0,-3.3]);staub(p[0]-60,min(p[1],1760),v-TF,14,3,210);staub(p2[0]+60,min(p2[1],1760),v-TF,14,8,210)}
   // Brocken fliegen beim Aufschlag
   if(v>TF&&v<TF+1)for(let i=0;i<14;i++){const e=v-TF,w2=-PI*(.15+.7*hash(i*3)),r=(500+700*hash(i))*e,x=540+(hash(i*9)-.5)*520+cos(w2)*r*.6,y=1640+sin(w2)*r+1100*e*e,s=12+22*hash(i*5),k=i+e*7;form(ek([0,1,2,3,4].map(j=>[x+s*(.7+.5*hash(i+j))*cos(k+j*1.257),y+s*(.7+.5*hash(i+j))*sin(k+j*1.257)])),M.grau,4)}}});
