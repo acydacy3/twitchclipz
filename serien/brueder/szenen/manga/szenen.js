@@ -3,13 +3,17 @@ const B=SEK,grund=c=>{fuell(ek([[-140,-140],[1220,-140],[1220,2060],[-140,2060]]
 const riesig=(s,x,y,g,f,l,w=14)=>{X.save();X.font=`${g}px Manga`;X.textAlign='left';X.textBaseline='alphabetic';X.lineJoin='miter';X.miterLimit=3;if(l){X.strokeStyle=l;X.lineWidth=w;X.strokeText(s,x,y)}if(f){X.fillStyle=f;X.fillText(s,x,y)}X.restore()};
 const pfeilZ=(x,y,g,f)=>fuell(ek([[x-g*.22,y-g],[x+g*.22,y-g],[x+g*.22,y-g*.45],[x+g*.55,y-g*.45],[x,y+g*.12],[x-g*.55,y-g*.45],[x-g*.22,y-g*.45]]),f);
 const gurte=zug=>(J,zu,q)=>{const S0=J.aV[0],S1=J.aH[0],vor=nr(pl(KA.o,mi(S0,S1,.5),-1));for(const[s,g,o]of[[S0,J.gV,S1],[S1,J.gH,S0]]){const a=pl(mi(s,o,.2),vor,.03),e=pl(pl(mi(s,o,.36),q.vr(0,1,0),-.27),vor,.05),m=mi(mi(a,e,.55),g,zug);zu(pr(g)[2]+.004,()=>{for(const[w,c]of[[.034,SW],[.021,GR]]){lin3(a,m,w,c);lin3(m,e,w,c)}})}};
+// Kamera von Bild 1; Einstellung 15 benutzt sie ohne Fahrt, damit die Schleife schliesst
+const MAUERKAM=t=>{const z=-5.2-3.55*t;kam([1.0,4.0,z],[-.5,4.45,z+10],.05,1020,540,900)};
+const schilf=(t,n,sd)=>{for(let i=0;i<n;i++){const x=-60+1200*(i+.7*hash(i+sd))/n,h=330+330*hash(i*3+sd),w=26*sin(t*1.7+i*.7)+18,q=[[x,1990],[x+w*.25,1990-h*.5],[x+w,1990-h]];ink(q,30,GR,1);ink(q,20,SW,1);if(i%3==0)form(kv([[x+w-13,1990-h],[x+w+2,1990-h-70],[x+w+15,1990-h],[x+w+3,1990-h+70]]),{f:SW,l:WS},4)}};
+const faden2=(P,w)=>{ink(P,w*2,SW,2);ink(P,w,RT,2)};
 const SZ=[
 // 0 Zwei Flieger ueber der Mauer; auf Schlag 1 kippt die Welt von West (hell) nach Ost (dunkel)
-t=>{const k=B(1),ost=t>=k,[bx,by]=bebe(t,k,22);welt(ost?1:0);X.translate(bx,by);const z=-5.2-3.55*t;kam([1.0,4.0,z],[-.5,4.45,z+10],.05,1020,540,800);grund();himmel(800);
+t=>{const k=B(1),ost=t>=k,[bx,by]=bebe(t,k,22);welt(ost?1:0);X.translate(bx,by);MAUERKAM(t);grund();himmel(860);
  riesig(ost?'OST':'WEST',ost?150:96,ost?330:300,ost?340+40*exp(-(t-k)*9):300,ost?WS:SW,ost?SW:WS,20);
  grenze(t,{turm:-15,nacht:1,lz:-7,lx:5});
- flieger({p:[3.5-.5*t,8.0-.74*t,6.8-5.75*t],g:PI/2+.12,roll:.3,nick:.1,a:'zwei',t:t+2,sitz:-1,m:{o:.9,z:.5,li:1}});
- flieger({p:[-1.0+.2*t,6.35-.5*t,3.75-4.95*t],g:PI/2-.16,roll:-.32+.05*sin(t*2),nick:.1,a:'eins',t,m:{o:.9,z:.5,li:1}});
+ flieger({p:[3.5-.5*t,9.6-.74*t,6.8-5.75*t],g:PI/2+.12,roll:.3,nick:.1,a:'zwei',t:t+2,sitz:-1,m:{o:.9,z:.5,li:1}});
+ flieger({p:[-1.0+.2*t,7.75-.5*t,3.75-4.95*t],g:PI/2-.16,roll:-.32+.05*sin(t*2),nick:.1,a:'eins',t,m:{o:.9,z:.5,li:1}});
  if(ost&&t-k<.35)fokus(540,560,560+900*(t-k),90,3,WS,16);
  if(!ost){fuell(ek([[60,1470],[560,1455],[575,1650],[50,1668]]),SW);riesig('OST',230,1622,170,WS);pfeilZ(145,1608,125,WS)}},
 // 1 Der dritte Bruder im Gebuesch: Funkgeraet, Blick hoch, Schatten gleitet ueber ihn, Stern in den Augen
@@ -22,7 +26,7 @@ t=>{const a=SCHNITT[1],u=t-a,hoch=eo(clamp((t-B(6)+.12)/.35)),auf=eo(clamp((t-B(
   extra:(J,zu,q)=>{const g=J.gV,U=nr(q.vr(.12,1,0)),R=nr(q.vr(0,.0,1)),F=nr(q.vr(1,-.12,0)),T=(x,y,z)=>[0,1,2].map(i=>g[i]+R[i]*x+U[i]*y+F[i]*z);zu(pr(g)[2]+.012,()=>{lin3(T(.02,.1,0),T(.02,.36,0),.012,WS);lin3(T(.02,.1,0),T(.02,.36,0),.006,SW);const f=pr(T(.02,.36,0));form(kreis(f[0],f[1],9),M.hell,3);fr([T(-.035,-.09,-.03),T(.035,-.09,-.03),T(.035,.11,-.03),T(-.035,.11,-.03)],SW,9,WS);for(let i=0;i<4;i++)lin3(T(-.02,.09-.02*i,-.031),T(.02,.09-.02*i,-.031),.006,WS)})}})};
  fig();
  // Fluegelschatten: scharfkantig, zieht von links nach rechts unten
- const v=(u-.75)/1.25;if(v>0&&v<1){const cx=lerp(-700,1900,v),cy=lerp(420,900,v),L=(f,r)=>[cx+f*250*.94+r*190*.34,cy+f*250*.34-r*190*.94],q=uni([],[[L(.75,-4),L(.75,4),L(-.8,4),L(-.8,-4)],[L(1,-.35),L(1,.35),L(-3.4,.16),L(-3.4,-.16)],[L(-2.9,-1.1),L(-2.9,1.1),L(-3.6,1.1),L(-3.6,-1.1)]]);X.save();X.clip(ek([[-20,560],[1100,520],[1100,2000],[-20,2000]]));X.clip(q);fuell(q,'rgba(11,10,13,.35)');fuell(q,ton(.62,SW,30));X.restore()}
+ const v=(u-.75)/1.25;if(v>0&&v<1){const cx=lerp(-700,1900,v),cy=lerp(900,1500,v),L=(f,r)=>[cx+f*250*.94+r*190*.34,cy+f*250*.34-r*190*.94],q=uni([],[[L(.75,-4),L(.75,4),L(-.8,4),L(-.8,-4)],[L(1,-.35),L(1,.35),L(-3.4,.16),L(-3.4,-.16)],[L(-2.9,-1.1),L(-2.9,1.1),L(-3.6,1.1),L(-3.6,-1.1)]]);X.save();X.clip(ek([[-20,860],[1100,840],[1100,2000],[-20,2000]]));X.clip(q);fuell(q,'rgba(11,10,13,.35)');fuell(q,ton(.62,SW,30));X.restore()}
  laub(60,1160,420,560,46,33,t,105);laub(1030,1150,400,620,46,41,t,105);laub(540,1560,1300,560,110,57,t,120);
  if(u<.62)laut('KRRK',770,560,110,.1,u-.04,WS,SW,.55);
  // Augenstreifen auf Schlag 8
@@ -44,7 +48,7 @@ t=>{const a=SCHNITT[2],u=t-a,k=B(13),dt=t-k,duck=ss(clamp((t-k+.75)/.4))*(1-ss(c
  wasser();fuell(be,ton(.42,WS));fuell(ek(EL(1.16)),ton(.55,WS));X.save();const el=ek(e1);X.clip(el);welt(0);fuell(el,WS);wasser();X.restore();welt(1);
  X.save();X.translate(lp[0],lp[1]);X.fillStyle='rgba(248,246,240,.25)';X.beginPath();X.arc(0,0,58,0,7);X.fill();form(kreis(0,0,24),M.hell,5);X.restore();
  if(u>0)M0();
- for(let i=0;i<7;i++){const p=pr([-.9+.2*i+.1*t,0,-.75-.1*(i%3)]),s=p[3]*.12;ink([[p[0]-s,p[1]],[p[0],p[1]+s*.18],[p[0]+s,p[1]]],7,WS)}},
+ for(let i=0;i<7;i++){const p=pr([-.9+.2*i+.1*t,0,-.75-.1*(i%3)]),s=p[3]*.12;ink([[p[0]-s,p[1]],[p[0],p[1]+s*.18],[p[0]+s,p[1]]],7,WS)}schilf(t,22,5)},
 // 3 1983: Dachluke. Spannen, zwei Panels, Schuss auf LOS, dann fliegt die Kamera dem Pfeil nach
 t=>{const a=SCHNITT[3],u=t-a,v=t-LOS;if(v<0){welt(1);grund();const zug=lerp(.35,1,ss(clamp(u/.75))),zi=zug*.004*sin(t*46)*clamp((u-.6)/1.2);
   kam([-.5+.03*u,.92,-1.5+.05*u],[-.2,.8,0],.03,1330,560,735);verlauf(-30,-30,1110,900,(x,y)=>clamp((y-330)/620)**1.6*.8,WS);
@@ -56,19 +60,23 @@ t=>{const a=SCHNITT[3],u=t-a,v=t-LOS;if(v<0){welt(1);grund();const zug=lerp(.35,
   // Dach mit Ziegeln
   const D=(x,s)=>[x,.44-.5*s,-.2-.62*s];fr([D(-3,.0),D(3,.0),D(3,3),D(-3,3)],SW,0);for(let j=0;j<9;j++){const s=.0+j*.16;for(let i=-9;i<9;i++){const x=i*.17+(j%2)*.085;ink([D(x,s),D(x+.02,s+.1),D(x+.085,s+.14),D(x+.15,s+.1),D(x+.17,s)].map(p=>pr(p)),5,GR,2)}}
   fr([[-.42,.4,-.2],[.44,.4,-.2],[.44,.5,-.24],[-.42,.5,-.24]],WS,8,SW);
+  // Spule mit dem roten Faden: sie fuellt das Dach und zeigt, woran der Pfeil haengt
+  {const r=150,cx=640,cy=1620;faden2([[330,1090],[380,1240],[500,1390],[cx-r*.55,cy-r*.75]].map(([x,y],i)=>[x+(i==1||i==2?8*sin(t*5+i):0),y]),13);form(kv([...Array(16)].map((_,i)=>[cx+70+r*1.12*cos(i*.3927),cy-34+r*1.12*sin(i*.3927)])),M.grau,7);form(uni([],[huell([[cx,cy,r*.86],[cx+66,cy-32,r*.86]])]),{f:RT,l:SW},7);X.save();X.clip(uni([],[huell([[cx,cy,r*.86],[cx+66,cy-32,r*.86]])]));for(let i=0;i<7;i++){X.strokeStyle=SW;X.lineWidth=4;X.stroke(kreis(cx+8+i*10,cy-4-i*5,r*.86))}X.restore();form(kreis(cx,cy,r*1.12),M.hell,8,r*.35);form(kreis(cx,cy,r*.3),M.sw,6);for(let i=0;i<5;i++){const w=i*1.2566+.35*sin(t*2.2);form(kreis(cx+cos(w)*r*.7,cy+sin(w)*r*.7,r*.14),M.sw,4)}}
   // Finger, dann Pfeilspitze
   panel([[40,830],[515,815],[495,1085],[40,1095]],t-B(16),[-700,0,-.1],()=>{welt(0);grund();fokus(280,950,190,50,3,SW,16);const w=.006*sin(t*50);kam([0,0,-1],[0,0,0],-.12,1000,300,960);lin3([.045+w,-.4,0],[.045+w,.4,0],.012,SW);pfeil([.03+w,.0,.02],[-.9,.0,.02],1.6);hand([.2,-.02,0],[-1,.1,0],[0,1,0],[0,0,-1],2.3,M.haut,6);welt(1)},{w:12,rand:WS});
   panel([[545,812],[1010,795],[1010,1072],[525,1085]],t-B(17),[700,0,.1],()=>{welt(0);grund();fokus(650,930,170,50,8,SW,16);const w=5*sin(t*44);X.save();X.translate(w*.6,w);kam([0,0,-1],[0,0,0],-.1,1000,700,935);pfeil([1.2,.02,0],[-.11,.0,0],3.1);const kn=pr([.12,.0,0]);for(let i=0;i<4;i++)ink([[kn[0]+i*13-20,kn[1]-26],[kn[0]+i*13-14,kn[1]+26]],10,RT,2);ink([[kn[0],kn[1]+20],[kn[0]+60,kn[1]+80+8*sin(t*9)],[kn[0]+200,kn[1]+110],[kn[0]+420,kn[1]+90]],9,RT,2);X.restore();welt(1)},{w:12,rand:WS});return}
- // Flug: erst schnell, dann fast still
- const s=v<.55?v*1.55:.85+(v-.55)*.46,z=lerp(-42,-3,clamp(s/1.52)),y=13.6+2.2*sin(clamp(s/1.52)*PI)*.9,[bx,by]=bebe(t,LOS,26);welt(v<.075?0:1);X.translate(bx,by);grund();
- const st=ss(clamp((v-.45)/.5));kam([.5-.12*v,y+.5,z-1.15],[-.04,y-.42,z+1.2],.06-.08*v,1180,560,720);himmel(330,.6);grenze(t,{turm:-21,nacht:1,lz:-14,ohneOst:z>-38,west:.45,lx:4,dazu:zu=>{zu(24,()=>haus(-4.2,5.4,12.4,24,36,3,{an:.55}))}});
- if(v<.6)fokus(600,330,300+500*v,90,5+floor(t*12),WS,20*(1-v/.6));
- const zi=.006*sin(t*37)*(1-st)+.0025*sin(t*23),A=[zi,y,z-.4],E=[-zi,y+.02,z+.42],P=[];for(let i=0;i<=60;i++){const k=i/60,L=k*k*11,am=.05*(1-exp(-L*2))*(.55+.45*st);P.push([.1*k+am*sin(L*4.2-t*13),y-.03-.05*L-.012*L*L+am*.7*cos(L*3.4-t*11),z+.18-L])}
- faden(P.slice(0,60),7);pfeil(A,E,1.25);const kn=pr([0,y,z+.2]);for(let i=0;i<3;i++)ink([[kn[0]+i*7-10,kn[1]-13],[kn[0]+i*7-7,kn[1]+13]],7,RT,2);
+ // Flug bis hinueber: auf Schlag 20 steckt der Pfeil im Busch hinter der Mauer, danach Ruhe bis zum Einsatz
+ const TF=B(20)-LOS,s=clamp(v/TF),imp=v-TF,ort=q=>[0,lerp(13.6,.95,q*q*.62+q*.38)+3.2*sin(q*PI),lerp(-42,7.4,q)],S=s*.72+.28*s*s,[p0,p1]=[ort(S),ort(min(1,S+.001))],y=p0[1],z=p0[2],D=nr(s<1?pl(p1,p0,-1):pl(ort(1),ort(.999),-1)),[bx,by]=bebe(t,LOS,26),[cx,cy]=bebe(t,B(20),34);welt(v<.075?0:1);X.translate(bx+cx,by+cy);grund();
+ const na=ss(clamp((s-.62)/.38)),fa=clamp(imp/.6);kam([lerp(.62,1.75-.12*fa,na),y+lerp(.5,.62,na),lerp(z-1.15,z-.75,na)],[-.04,y+lerp(-.35,.0,na),lerp(z+1.2,z+.12,na)],.06-.1*s,1180,560,lerp(720,760,na));himmel(330,.6);grenze(t,{turm:-21,nacht:1,lz:-14,ohneOst:z>-38,west:.45,lx:4,kahl:1,dazu:zu=>{for(const[x,q,h]of[[-9,9,5],[-5.5,14,6],[6.4,10,5],[9,15,7],[2.6,17,5]])zu(q,()=>baum(x,q,h,x,SW));zu(24,()=>haus(-4.2,5.4,12.4,24,36,3,{an:.55}))}});
+ if(s<1&&v<.6)fokus(600,330,300+500*v,90,5+floor(t*12),WS,20*(1-v/.6));
+ const zi=.006*sin(t*37)*(1-na)+(imp>0?.05*exp(-imp*7)*sin(imp*70):0),U=nr(pl([0,1,0],D,-D[1])),pt=(f,h,x)=>[x,p0[1]+D[1]*f+U[1]*h,p0[2]+D[2]*f+U[2]*h],A=pt(-.4,imp>0?zi:0,zi),E=pt(.42,0,0),P=[];for(let i=0;i<=60;i++){const k=i/60,L=k*k*11,am=.05*(1-exp(-L*2))*(1-.6*fa);P.push([.1*k+am*sin(L*4.2-t*13),A[1]-.03-D[1]*L*.75-.012*L*L+am*.7*cos(L*3.4-t*11),A[2]-.15-L])}
+ if(s>=1){const m=pr(E);laub(m[0]-60,m[1]+60,620,300,40,8,t+imp,86);fokus(m[0],m[1],150+420*imp,40,9,WS,14*max(0,1-imp/.4))}
+ faden(P.slice(0,60),7);pfeil(A,E,1.25);const kn=pr(pt(.2,0,0));if(s<1)for(let i=0;i<3;i++)ink([[kn[0]+i*7-10,kn[1]-13],[kn[0]+i*7-7,kn[1]+13]],7,RT,2);
+ if(s>=1){const m=pr(E);laub(m[0]-20,m[1]+170,760,190,32,31,t+imp,90);for(let i=0;i<9;i++){const w=-PI*(.1+.8*hash(i*3)),r=(260+240*hash(i))*imp,q=[m[0]+cos(w)*r,m[1]+sin(w)*r+620*imp*imp],a=i+imp*9;ink([[q[0]-26*cos(a),q[1]-26*sin(a)],[q[0]+26*cos(a),q[1]+26*sin(a)]],22,WS)}}
  if(v<.4)laut('SSST!',745,985,160,-.1,v-.03,WS,SW,.37)},
 // 4 EINSATZ: weisse Welt, dickes rotes Stahlseil, er rast auf uns zu
 t=>{const a=DROP,u=t-a,b=t-B(22),[bx,by]=bebe(t,a,46),[cx,cy]=bebe(t,B(22),30);welt(0);X.translate(bx+cx,by+cy);grund();
- const h=1.75,sy=q=>17.6-.25*(q+22),z=-22+8.8*u+.78*u*u,d=kf(u,[[0,3.7],[.58,1.62,x=>x*x*(1.6-.6*x)],[1.25,2.15],[2.3,2.0],[3.06,1.42,ei]]),kz0=z+d,ry=sy(z),sw=.16*sin(u*3.6+.4);
+ const h=1.75,sy=q=>17.6-.25*(q+22),z=-22+8.8*u+.78*u*u,d=kf(u,[[0,1.3],[.45,1.95],[1.25,1.75],[2.3,2.0],[3.06,1.42,ei]]),kz0=z+d,ry=sy(z),sw=.16*sin(u*3.6+.4);
  kam([.33+.05*sin(u*1.7),sy(kz0)-.62+.05*sin(u*9),kz0],[.02,ry-.92,z],.05+.07*sin(u*2.4),1060,540,840);
  const hy=pr([0,-1e3+1e3,kz0-900])[1];verlauf(-30,-30,1110,300,(x,y)=>clamp(.5-y/560),SW);fokus(540,720,430,130,11,SW,26);fokus(540,720,520,80,floor(t*9)+3,SW,18);
  grenze(t,{turm:8,lz:-9,lx:-5,zaun:1});
@@ -78,15 +86,15 @@ t=>{const a=DROP,u=t-a,b=t-B(22),[bx,by]=bebe(t,a,46),[cx,cy]=bebe(t,B(22),30);w
  stahl([0,ry,z],[0,sy(kz0+3),kz0+3],.055,60);},
 // 5 (Gurte: beide Faeuste ziehen je einen Schultergurt fest, nie ins Leere greifen)
 // 5 1989: beide setzen die Helme mit dem roten Stern auf, das dritte Zeichen bleibt grau
-t=>{const a=SCHNITT[5],u=t-a,ab=1-ss(clamp((t-a-.12)/(B(27)-a-.12))),[bx,by]=bebe(t,B(27),18),puls=x=>{const q=(t-B(27)-.61)%.6105;return t<B(28)-.01?0:exp(-max(0,q)*7)};welt(0);X.translate(bx,by);grund();
- const v=clamp((t-B(27))/1.9);verlauf(-30,-30,1110,1000,(x,y)=>clamp(.95-y/900)*.85,SW);if(t>B(27))fokus(540,640,520,80,6,SW,22);
+t=>{const a=SCHNITT[5],u=t-a,ab=1-ss(clamp((t-a-.2)/(B(28)-a-.2))),[bx,by]=bebe(t,B(28),18),puls=x=>{const q=(t-B(27)-.61)%.6105;return t<B(28)-.01?0:exp(-max(0,q)*7)};welt(0);X.translate(bx,by);grund();
+ const v=clamp((t-B(27))/2.4);verlauf(-30,-30,1110,1000,(x,y)=>clamp(.95-y/900)*.85,SW);if(t>B(28))fokus(540,640,520,80,6,SW,22);
  kam([0,1.1,-5.2],[0,2.1,0],0,1150,540,560);flieger({p:[0,1.62,1.6],g:PI/2,roll:.02,nick:.3,a:'eins',t:t*(1),sitz:1,leer:1});
  kam([.03*sin(u),.95,-1.8+.36*ss(v)],[0,.84,0],0,1950,540,690);
- for(const[w,x,s]of[['eins',-.2,1],['zwei',.2,-1]]){const he=ab*.62,run=ss(clamp((t-B(27)-.18)/.4)),A=armIK(mi([.035,.125+he*.094,.034],[.17,-.125,-.02],run),[lerp(.35,-.6,run),lerp(-.15,-.8,run),1]);mann({x,y:0,z:0,g:PI/2+s*.16,a:w,helm:1+he,t:t+x,wind:.15,d:0,extra:gurte(clamp((run-.8)/.2)),p:PO({r:.0,k:lerp(.0,.1,ab),aV:A.w,aH:A.w}),s:{aV:A.s,aH:A.s},w:{V:{r:[1,.2,0],s:[0,0,-1]},H:{r:[1,.2,0],s:[0,0,1]}},hv:.02,m:{o:.85,z:lerp(.65,.2,ab),mund:'zu',li:s}})}},
+ for(const[w,x,s]of[['eins',-.2,1],['zwei',.2,-1]]){const he=ab*1.0,run=ss(clamp((t-B(28)-.12)/.4)),A=armIK(mi([.035,.125+he*.094,.034],[.17,-.125,-.02],run),[lerp(.35,-.6,run),lerp(-.15,-.8,run),1]);mann({x,y:0,z:0,g:PI/2+s*.16,a:w,helm:1+he,t:t+x,wind:.15,d:0,extra:gurte(clamp((run-.8)/.2)),p:PO({r:.0,k:lerp(.0,.1,ab),aV:A.w,aH:A.w}),s:{aV:A.s,aH:A.s},w:{V:{r:[1,.2,0],s:[0,0,-1]},H:{r:[1,.2,0],s:[0,0,1]}},hv:.02,m:{o:.85,z:lerp(.65,.2,ab),mund:'zu',li:s}})}},
 ];
-const texte=t=>{TXT.forEach(([a,b,z1,z2,t2,g],i)=>{if(t<a||t>=b)return;const n=N==1,G=g?116:104,y=1180,hell=n&&i>0;tafel(z1,84,y,G,hell?SW:WS,hell?WS:SW,i==0?1:t-a,{rand:hell?SW:WS,max:840});tafel(z2,84,y+(g?142:130),G,WS,RT,t-t2,{rand:hell?SW:WS,max:862})});
+const texte=t=>{TXT.forEach(([a,b,z1,z2,t2,g],i)=>{if(t<a||t>=b)return;const n=N==1,G=g?116:104,y=1180,hell=n&&i>0||i==14;tafel(z1,84,y,G,hell?SW:WS,hell?WS:SW,i==0?1:t-a,{rand:hell?SW:WS,max:840});tafel(z2,84,y+(g?142:130),G,WS,RT,t-t2,{rand:hell?SW:WS,max:862})});
  if(t>=ORT[0]&&t<ORT[1])tafel(ORT[2],84,1392,44,WS,SW,t-ORT[0],{rand:WS,max:700});
  for(const[a,b,j]of JAHR)if(t>=a&&t<b){const u=t-a,k=ss(clamp((u-(a>16?.45:.7))/.22)),g=lerp(240,112,k);tafel(j,lerp(108,84,k),lerp(372,232,k),g,N?SW:WS,N?WS:SW,u,{rand:N?SW:WS,r:-.05})}};
-const hud=t=>{if(t<SCHNITT[2])return;const e=t-SCHNITT[2],gr=ss(clamp((t-B(27)-.1)/.4)),an=[clamp((t-8.5)/.3),clamp((t-B(24))/.3),0],q=(t-B(28))%.6105,pu=t<B(28)-.01?0:exp(-max(0,q)*6);X.save();const r=lerp(40,78,gr);zeichen(lerp(735,500,gr),lerp(192,212,gr),r*elastic(e*3+.01,1,1.2,5),an,t,{puls:pu*1.6,helm:t>B(27)});X.restore()};
+const hud=t=>{if(t<SCHNITT[2])return;const e=t-SCHNITT[2],gr=ss(clamp((t-B(27)-.1)/.4))*(1-ss(clamp((t-B(31)+.3)/.3)))+ss(clamp((t-B(71)+.25)/.25))*(1-ss(clamp((t-B(76)+.05)/.3))),an=[clamp((t-8.5)/.3),clamp((t-B(24))/.3),clamp((t-B(71))/.3)],q=(t-B(28))%.6105,pu=t<B(28)-.01||t>B(31)&&t<B(71)||t>B(76)?0:exp(-max(0,q)*6);X.save();const r=lerp(40,78,gr);zeichen(lerp(735,500,gr),lerp(192,212,gr),r*elastic(e*3+.01,1,1.2,5),an,t,{puls:pu*1.6,helm:t>B(28)&&t<B(71)});X.restore()};
 window.render=t=>{t=min(t,ENDE-.001);let i=SCHNITT.length-1;while(t<SCHNITT[i])i--;i=min(i,SZ.length-1);welt(0);X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;X.textAlign='left';X.save();SZ[i](t);X.restore();X.setTransform(1,0,0,1,0,0);hud(t);texte(t)};
 document.fonts.load('80px Manga','AÄ').then(()=>window.READY=true);

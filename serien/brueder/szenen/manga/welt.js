@@ -37,15 +37,16 @@ const flieger=o=>{const g=o.g??PI/2,cn=cos(o.nick||0),sn=sin(o.nick||0),cr=cos(o
   rohr(T(.35,du(2.6),s*2),T(.1,-.35,s*.55),.05);rohr(T(-.6,du(2.6),s*2),T(-.2,-.35,s*.55),.05)}
  // Rahmen, Leitwerk
  rohr(T(.6,H,0),T(-4.6,1.05,0),.1);rohr(T(.7,H,0),T(1.35,-.35,0),.07);rohr(T(1.35,-.35,0),T(-.4,-.35,.5));rohr(T(1.35,-.35,0),T(-.4,-.35,-.5));rohr(T(-.4,-.35,.5),T(-.6,H,0));rohr(T(-.4,-.35,-.5),T(-.6,H,0));
- zu(T(-4.5,1.1,0),()=>{fr([T(-4,1.1,-1.3),T(-4,1.1,1.3),T(-4.8,1.1,1.1),T(-4.8,1.1,-1.1)],WS,lw,N?WS:SW);fr([T(-3.9,1.1,0),T(-4.7,2.1,0),T(-4.9,1.1,0)],WS,lw,SW)});
+ zu(T(-4.5,1.1,0),()=>{fr([T(-4,1.1,-1.3),T(-4,1.1,1.3),T(-4.8,1.1,1.1),T(-4.8,1.1,-1.1)],WS,lw,N?WS:SW);fr([T(-3.7,1.1,0),T(-4.5,2.6,0),T(-5.0,2.6,0),T(-4.9,1.1,0)],WS,lw,SW);fr(rstern(T(-4.55,1.75,0),F.map(x=>x*.42),U.map(x=>x*.42)),RT,lw*.6,SW)});
  // Propeller hinter den Sitzen
  zu(T(-.9,1.1,0),()=>{const c=pr(T(-.95,1.05,0));if(c[2]<.4)return;const r=.78*c[3];X.lineWidth=lw*.8;X.strokeStyle=lin();X.stroke(kreis(c[0],c[1],r));for(let i=0;i<3;i++){const a=t*41+i*.16,x=cos(a)*r,y=sin(a)*r;ink([[c[0]-x,c[1]-y],[c[0],c[1]],[c[0]+x,c[1]+y]],r*.13,i?GR:lin())}form(kreis(c[0],c[1],r*.26),M.sw,lw)});
  // Raeder
  for(const[f,r]of[[1.35,0],[-.35,.85],[-.35,-.85]]){rohr(T(f,-.35,r*.55),T(f,-.75,r),.06);zu(T(f,-.8,r),()=>{const A=pr(T(f,-.8,r-.07)),B=pr(T(f,-.8,r+.07));if(A[2]<.4||B[2]<.4)return;const q=uni([],[huell([[A[0],A[1],.24*A[3]],[B[0],B[1],.24*B[3]]])]);form(q,{f:SW,l:WS},lw*.7);fuell(kreis((A[0]+B[0])/2,(A[1]+B[1])/2,.1*A[3]),WS)})}
  // Sitze: leerer Platz bleibt sichtbar leer
- for(const s of[1,-1]){const r=s*.4,m={f:s==(o.sitz||1)?SW:WS,l:s==(o.sitz||1)?WS:SW};zu(T(-.25,.2,r),()=>{const L=[T(-.18,-.12,r-.33),T(-.18,-.12,r+.33),T(-.42,.85,r+.3),T(-.42,.85,r-.3)];fr(L,m.f,lw*1.4,m.l);if(m.f==WS)for(let i=1;i<5;i++)lin3(mi(L[0],L[3],i/5),mi(L[1],L[2],i/5),.045,SW)},.12);zu(T(.05,-.1,r),()=>fr([T(-.18,-.14,r-.33),T(-.18,-.14,r+.33),T(.38,-.08,r+.33),T(.38,-.08,r-.33)],m.f,lw*1.4,m.l))}
+ for(const s of[1,-1]){const r=s*.4,m={f:s==(o.sitz||1)||o.gast?SW:WS,l:s==(o.sitz||1)||o.gast?WS:SW};zu(T(-.25,.2,r),()=>{const L=[T(-.18,-.12,r-.33),T(-.18,-.12,r+.33),T(-.42,.85,r+.3),T(-.42,.85,r-.3)];fr(L,m.f,lw*1.4,m.l);if(m.f==WS)for(let i=1;i<5;i++)lin3(mi(L[0],L[3],i/5),mi(L[1],L[2],i/5),.045,SW)},.12);zu(T(.05,-.1,r),()=>fr([T(-.18,-.14,r-.33),T(-.18,-.14,r+.33),T(.38,-.08,r+.33),T(.38,-.08,r-.33)],m.f,lw*1.4,m.l))}
  const h=2.15,hi=T(-.08,.04,(o.sitz||1)*.4);
  if(!o.leer)zu(T(.1,.3,(o.sitz||1)*.4),()=>mann({x:hi[0],y:hi[1]-.48*h,z:hi[2],h,g,kipp:-(o.roll||0),nick:-(o.nick||0),a:o.a,helm:1,t,p:{h:[0,.48],r:-.12,k:.1,aV:[.75,1.45],aH:[.8,1.5],bV:[1.5,.5],bH:[1.5,.42],f:[.3,.3]},s:{aV:[-.1,-.35],aH:[-.1,-.35]},w:GRIFF,m:o.m}),-.1);
+ if(o.gast){const r=-(o.sitz||1)*.4,hg=T(-.08,.04,r);zu(T(.1,.3,r),()=>mann({x:hg[0],y:hg[1]-.48*h,z:hg[2],h,g,kipp:-(o.roll||0),nick:-(o.nick||0),a:o.gast,helm:1,t:t+3,p:{h:[0,.48],r:-.12,k:.1,aV:[.75,1.45],aH:[.8,1.5],bV:[1.5,.5],bH:[1.5,.42],f:[.3,.3]},s:{aV:[-.1,-.35],aH:[-.1,-.35]},w:GRIFF,m:o.mg||o.m}),-.1);rohr(T(.62,-.35,r),T(.62,.28,r),.045)}
  const st=T(.62,.28,(o.sitz||1)*.4);rohr(T(.62,-.35,(o.sitz||1)*.4),st,.045);
  Q.sort((a,b)=>b[0]-a[0]);for(const q of Q)q[1]()};
 // Bruder-Zeichen: drei Koepfe; an 0..1 = leuchtet auf

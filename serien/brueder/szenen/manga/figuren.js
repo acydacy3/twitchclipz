@@ -2,7 +2,7 @@
 // Die drei Brueder sind ueber Tonwert UND Form getrennt: eins = schwarze Jacke, dunkles Haar, weisser Aermelstreifen;
 // zwei = weisse Jacke mit schwarzem Brustband, helles langes Haar; drei = graue Jacke, Strickmuetze. Freund = Kapuze, kein Gesicht.
 const nr=v=>{const l=hypot(...v)||1;return v.map(x=>x/l)},kz=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],pl=(a,b,k=1)=>[a[0]+b[0]*k,a[1]+b[1]*k,a[2]+b[2]*k],sk=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],mi=(a,b,u)=>a.map((x,i)=>lerp(x,b[i],u));
-const FIG={eins:{jacke:'sw',hose:'sw',haar:'dunkel',streif:1,braue:.1},zwei:{jacke:'hell',hose:'sw',haar:'hell',band:1,braue:.06},drei:{jacke:'grau',hose:'sw',haar:'muetze',braue:.07},freund:{jacke:'sw',hose:'sw',haar:'kapuze',braue:.07}};
+const FIG={eins:{jacke:'sw',hose:'sw',haar:'dunkel',streif:1,braue:.1},zwei:{jacke:'hell',hose:'sw',haar:'hell',band:1,braue:.06},drei:{jacke:'grau',hose:'sw',haar:'muetze',braue:.07},freund:{jacke:'sw',hose:'sw',haar:'kapuze',braue:.07},posten:{jacke:'sw',hose:'sw',haar:'stahlhelm',braue:.075},eins2:{jacke:'grau',hose:'sw',haar:'dunkel',braue:.08},zwei2:{jacke:'hell',hose:'sw',haar:'hell',braue:.06},drei2:{jacke:'sw',hose:'sw',haar:'dunkel',braue:.08}};
 // Haarstraehnen als eine Masse: erst alle Konturen, dann alle Fuellungen
 const straehnen=(L,w,f,l,lw,pf=1)=>{for(const[p,k]of L)ink(p,w*k+lw*2.2,l,pf);for(const[p,k]of L)ink(p,w*k,f,pf)};
 // Kopf: c Mitte, s Groesse, E Achsen im Bild (r rechts, d unten, f nach vorn), a Figur, m Mimik {o Auge, z Zorn, mund, l Laecheln, auf Kiefer, bx,by Blick, stern Spiegelung}
@@ -19,6 +19,7 @@ function kopf(c,s,E,a,m={},t=0,wind=1,helm=0){
  if(H=='hell'){const S=[];for(let i=0;i<9;i++){const x=(i-4)*.125,f=.05*sin(t*6+i*1.3);S.push([R3([[x*.9,-.35,-.42],[x*1.25,.25,-.46],[x*1.35+f-w*.16,.68,-.4],[x*1.4+f*2-w*.36,.98+.1*hash(i*3),-.36]]),1])}straehnen(S,s*.24,hf,hl,lw)}
  form(kreis(...pp(0,-.24,-.07),s*(H=='dunkel'?.555:.53)),H=='hell'?M.hell:M.sw,lw);
  const decke=()=>{ // Haar oder Muetze ueber Stirn und Seiten
+  if(H=='stahlhelm'){form(kv(R3([[-.72,-.02,-.05],[-.62,-.36,-.04],[-.42,-.82,-.08],[-.14,-1.02,-.1],[.14,-1.02,-.1],[.42,-.82,-.08],[.62,-.36,-.04],[.72,-.02,-.05],[.5,-.16,.36],[.2,-.24,.6],[-.2,-.24,.6],[-.5,-.16,.36]])),M.grau,lw*1.2,s*.22);ink(R3([[-.66,-.12,.02],[-.46,-.27,.36],[-.18,-.35,.58],[.18,-.35,.58],[.46,-.27,.36],[.66,-.12,.02]]),s*.03,SW,2);for(const o of[-1,1])ink(R3([[.5*o,-.05,.12],[.44*o,.5,.16],[.16*o,.8,.32]]),s*.045,SW,2);return}
   const v=vorn>-.35;
   if(H=='muetze'){const B=R3([[-.545,-.16,.02],[-.56,-.5,-.02],[-.4,-.8,-.04],[-.12,-.94,-.06],[.14,-.94,-.06],[.4,-.8,-.04],[.56,-.5,-.02],[.545,-.16,.02],[.3,-.28,.4],[0,-.32,.49],[-.3,-.28,.4]]);form(kv(B),M.grau,lw,s*.2);
    if(de)for(let i=-3;i<4;i++)ink(R3([[i*.15,-.46,.42-abs(i)*.07],[i*.13,-.7,.26],[i*.05,-.9,.02]]),s*.02,SW,1);
@@ -35,7 +36,8 @@ function kopf(c,s,E,a,m={},t=0,wind=1,helm=0){
    if(!v)for(let i=0;i<8;i++){const x=(i-3.5)*.15;S.push([R3([[x*.3,-.85,-.25],[x*1.1,-.3,-.58],[x*1.15,.3,-.52],[x*1.2-.15*w,.85,-.46]]),1.2])}
    straehnen(S,s*.17,WS,SW,lw*.8);if(de)for(let i=0;i<8;i++){const x=(i-3.5)*.13;ink(R3([[-.1+x*.3,-.86,.02],[x*.9-.03,-.7,.3],[x*1.1,-.48,.44-x*x]]),s*.018,SW,1)}}};
  const helmB=()=>{const he=max(0,(helm||1)-1),R0=R3,R3h=l=>R0(l.map(p=>[p[0],p[1]-he,p[2]])),f=vorn>-.3,mh=a=='zwei'?M.hell:M.sw,k=R3h([[-.6,.3,-.1],[-.64,-.1,-.05],[-.6,-.55,-.06],[-.36,-.9,-.08],[0,-1.02,-.1],[.36,-.9,-.08],[.6,-.55,-.06],[.64,-.1,-.05],[.6,.3,-.1],[.5,.2,.12],[.47,-.16,.3],[.3,-.31,.46],[0,-.35,.56],[-.3,-.31,.46],[-.47,-.16,.3],[-.5,.2,.12]]);form(kv(k),mh,lw*1.2,s*.2);
-  if(f){ink(R3h([[-.5,.2,.14],[-.48,-.16,.32],[-.3,-.31,.48],[0,-.35,.58],[.3,-.31,.48],[.48,-.16,.32],[.5,.2,.14]]),s*.06,mh.l,2);const st=ek([...Array(10)].map((_,i)=>{const w=i/10*TAU-PI/2,r=i%2?.095:.235;return pp(r*cos(w),-.66-he+r*sin(w),.42+.25*r*sin(w))}));X.lineJoin='miter';X.strokeStyle=mh.l;X.lineWidth=s*.05;X.stroke(st);fuell(st,RT);
+  if(H=='muetze'&&f&&!he){const Y=[[-.52,-.02,.1],[-.33,-.1,.42],[0,-.13,.55],[.33,-.1,.42],[.52,-.02,.1],[.52,-.2,.12],[.33,-.31,.44],[0,-.36,.57],[-.33,-.31,.44],[-.52,-.2,.12]];form(kv(R3(Y)),M.grau,lw*.7);if(de)for(let i=-5;i<6;i++){const x=i*.09,z=.55-1.3*x*x;ink(R3([[x,-.14+.02*abs(i)*.5,z],[x,-.34+.012*abs(i),z]]),s*.024,SW,2)}}
+   if(f){ink(R3h([[-.5,.2,.14],[-.48,-.16,.32],[-.3,-.31,.48],[0,-.35,.58],[.3,-.31,.48],[.48,-.16,.32],[.5,.2,.14]]),s*.06,mh.l,2);const st=ek([...Array(10)].map((_,i)=>{const w=i/10*TAU-PI/2,r=i%2?.095:.235;return pp(r*cos(w),-.66-he+r*sin(w),.42+.25*r*sin(w))}));X.lineJoin='miter';X.strokeStyle=mh.l;X.lineWidth=s*.05;X.stroke(st);fuell(st,RT);
    if(de&&!he)for(const o of[-1,1])ink(R3h([[.5*o,.2,.1],[.42*o,.52,.16],[.14*o,.78,.34]]),s*.04,SW,2)}};
  if(vorn<-.3){if(helm!=1)decke();if(helm)helmB();return}
  // Gesicht: Maske, Seiten, Profil als eine Kontur
@@ -51,12 +53,14 @@ function kopf(c,s,E,a,m={},t=0,wind=1,helm=0){
   if(m.hart)for(const k of[-1,1])fuell(ek(A([[.045*k,-.13],[.17*k,-.05],[.1*k,.04],[.05*k,.08]])),d);
   if(H=='muetze'&&!helm)fuell(kv(A([[-.5,-.4],[.5,-.4],[.46,-.13],[.2,-.17],[0,-.19],[-.2,-.17],[-.46,-.13]])),d)}
  // Augen
+ const trae=k=>{const v=m.traene,y0=.1,y1=lerp(.12,.44,clamp(v)),Q=[[.235*k,y0],[.262*k,lerp(y0,y1,.5)],[.262*k,y1]];ink(A(Q),s*.05,fm.l,2);ink(A(Q),s*.024,WS,2);const p=q(.262*k,y1),r=s*.034;form(kv([[p[0],p[1]-r*1.7],[p[0]+r,p[1]],[p[0],p[1]+r],[p[0]-r,p[1]]]),{f:WS,l:fm.l},s*.014)};
  for(const k of[-1,1]){if(vorn<.72&&k*E.r[2]<-.42)continue;const o=m.o??.8,z=m.z??.4,cl=o<.12,al=(x,y)=>[x*k,y+(x-.2)*-.28*z];
   const ob=[al(.07,.045),al(.13,-.016-.05*o),al(.21,-.036-.062*o),al(.29,-.025-.035*o),al(.345,.02)],un=[al(.31,.05+.014*o),al(.22,.056+.044*o),al(.13,.062+.014*o)];
+  if(m.freude){ink(A([[.08,.075],[.13,.0],[.205,-.035],[.28,.0],[.335,.08]].map(p=>[p[0]*k,p[1]])),s*.06,fm.l,2);ink(A([[.35,.0],[.42,-.03]].map(p=>[p[0]*k,p[1]])),s*.02,fm.l);const b=[[.05,-.16],[.16,-.24],[.28,-.24],[.38,-.16]].map(p=>[p[0]*k,p[1]]);ink(A(b),s*F.braue,SW,2);if(m.traene&&de)trae(k);continue}
   if(!cl){const w=kv(A(ob.concat(un)));fuell(w,WS);X.save();X.clip(w);const[ix0,iy]=al(.205,.012+(m.by||0)*.04),p=q(ix0+(m.bx||0)*.05,iy),r=s*(m.iris||.062);if(m.stern){fuell(kreis(p[0],p[1],r*1.18),SW);const v=m.stern,L=(a,b,c,d,w)=>ink([[p[0]+a*r*v,p[1]+b*r*v],[p[0]+c*r*v,p[1]+d*r*v]],r*w*v,WS,2);L(-.95,-.1,.95,-.3,.26);L(0,-.2,0,.42,.13);L(-.45,-.14,0,.4,.07);L(.45,-.24,0,.4,.07);fuell(kreis(p[0],p[1]+r*.2*v,r*.2*v),WS);for(const o of[-.3,.3])fuell(kreis(p[0]+o*r*v,p[1]+r*.52*v,r*.12*v),WS);fuell(kreis(p[0]-r*.62,p[1]-r*.66,r*.2),WS)}else{fuell(kreis(p[0],p[1],r),SW);if(r>4)fuell(kreis(p[0]-r*.35,p[1]-r*.4,r*.32),WS)}X.restore()}
   ink(A(ob),s*(.055+.012*z),fm.l,2);ink(A(un),s*.018,fm.l);
   if(de){ink(A(ob.slice(1).map(p=>[p[0],p[1]-.045])),s*.014,fm.l);ink(A([[.12*k,.125],[.2*k,.145],[.28*k,.12]]),s*.014,fm.l)}
-  const b=[[.045,-.075+.05*z],[.15,-.15+.01*z],[.27,-.2-.03*z],[.38,-.15-.09*z]].map(p=>[p[0]*k,p[1]-(m.h||0)*.08]);ink(A(b),s*F.braue,SW,2)}
+  const b=[[.045,-.075+.05*z],[.15,-.15+.01*z],[.27,-.2-.03*z],[.38,-.15-.09*z]].map(p=>[p[0]*k,p[1]-(m.h||0)*.08]);ink(A(b),s*F.braue,SW,2);if(m.traene&&de)trae(k)}
  if(de&&(m.z??.4)>.4)for(const k of[-1,1])ink(A([[.025*k,-.16],[.03*k,-.1],[.015*k,-.05]]),s*.02,fm.l);
  // Nase, Mund
  const L=fm.l;if(vorn>.8)ink(A([[-.02,.1,.06],[-.045,.2,.09],[-.075,.245,.02]]),s*.02,L);ink(A([[-.075,.25],[-.03,.27,.07],[0,.282,.1],[.03,.27,.07],[.075,.25]]),s*.03,L);
@@ -122,7 +126,7 @@ function mann(o){const p=o.p,h=o.h||1,g=o.g??PI/2,a=o.a||'eins',FA=FIG[a],t=o.t|
   const of=(o.offen||'').includes(k),wa=o.w&&o.w[k],G=wa?nr(vr(...wa.r)):vr(0,1,0),S2=wa&&wa.s?vr(...wa.s):vr(.35,0,-q*.9);J['g'+k]=pl(pl(w,D,.052*h),nr(S2),.024*h);
   if(px>120)zu(pr(hd)[2]-(o.hv??.06)*h,()=>hand(w,D,G,S2,h,M.haut,lw*.75,of?1:0));else glied([[w,.024],[hd,.03]],M.haut,-.02)}
  if(o.extra)o.extra(J,zu,{h,hx:su[0],hy:su[1]-.2,lok,px,lw,vr,tp,c,pr,Su,Hu,ko});
- if(o.nur)return{J};T.sort((a,b)=>b.d-a.d);for(const q of T)q.f();return{J,px,lw,ko:kc,lok,Hu,Su,vr}}
+ if(o.nur)return{J,vr};T.sort((a,b)=>b.d-a.d);for(const q of T)q.f();return{J,px,lw,ko:kc,lok,Hu,Su,vr}}
 // Pfeil: Spitze an b, Federn an a (keine roten Federn: Rot gehoert dem Faden)
 const pfeil=(a,b,k=1)=>{const D=nr(pl(b,a,-1)),w=.012*k;lin3(a,b,w*2.4,N?WS:SW);lin3(a,b,w,N?SW:WS);const A=pr(a),B=pr(b);if(A[2]<.09||B[2]<.09)return;const L=hypot(...pl(b,a,-1)),u=pr(pl(a,D,L*.22)),dx=u[0]-A[0],dy=u[1]-A[1],l=hypot(dx,dy)||1,r=.04*k*A[3],n=[-dy/l*r,dx/l*r];for(const s of[1,-1]){const f=ek([[A[0],A[1]],[A[0]-dx*.25+n[0]*s,A[1]-dy*.25+n[1]*s],[u[0]-dx*.25+n[0]*s,u[1]-dy*.25+n[1]*s],[u[0],u[1]]]);X.strokeStyle=SW;X.lineWidth=max(2,r*.2);X.lineJoin='miter';X.stroke(f);fuell(f,s>0?WS:GR);if(r>14)for(let i=1;i<5;i++){const v=i/5,x=lerp(A[0],u[0],v),y=lerp(A[1],u[1],v);ink([[x,y],[x-dx*.25+n[0]*s,y-dy*.25+n[1]*s]],max(1.5,r*.07),SW,1)}}
  const v=pr(pl(b,D,-.12*k)),dd=[B[0]-v[0],B[1]-v[1]],ll=hypot(...dd)||1,e=[-dd[1]/ll,dd[0]/ll],r2=max(.035*k*v[3],1),f=ek([[B[0],B[1]],[v[0]+e[0]*r2,v[1]+e[1]*r2],[v[0]+dd[0]*.2,v[1]+dd[1]*.2],[v[0]-e[0]*r2,v[1]-e[1]*r2]]);X.strokeStyle=SW;X.lineWidth=max(2,r2*.35);X.stroke(f);fuell(f,WS);fuell(ek([[B[0],B[1]],[v[0]+e[0]*r2,v[1]+e[1]*r2],[v[0]+dd[0]*.2,v[1]+dd[1]*.2]]),SW)};
@@ -132,3 +136,12 @@ const PO=(x={})=>mit({h:[0,.48],r:.03,k:.02,aV:[.12,.28],aH:[-.1,.1],bV:[.07,-.0
 
 // Arm so stellen, dass das Handgelenk am Ziel liegt. ziel relativ zur Schulter [vor, hoch, zur Seite], pol = Richtung des Ellbogens
 const armIK=(ziel,pol)=>{const a=.165,b=.15,L=min(hypot(...ziel),a+b-.004),D=nr(ziel),q=(a*a+L*L-b*b)/(2*L),h=sqrt(max(0,a*a-q*q)),P=nr(pl(pol,D,-sk(pol,D))),E=pl(D.map(x=>x*q),P,h),Z=D.map(x=>x*L),V=pl(Z,E,-1),w=v=>atan2(v[0],-v[1]),s=(v,l)=>Math.asin(clamp(v[2]/l,-1,1));return{w:[w(E),w(V)],s:[s(E,a),s(V,b)]}};
+
+// Hand k ('V'|'H') wirklich ans Ziel (Weltpunkt der Griffmitte) bringen: rechnet Griffversatz in drei Schritten heraus
+const greif=(o,k,ziel,pol)=>{o=mit({d:0},o,{p:mit({},o.p),s:mit({},o.s)});const q=k=='V'?1:-1,h=o.h||1;let z=ziel;for(let i=0;i<4;i++){const r=mann(mit({},o,{nur:1,extra:0}));if(!r)return o;const s=r.J['a'+k][0],v=pl(z,s,-1),A=armIK([sk(v,r.vr(1,0,0))/h,sk(v,r.vr(0,1,0))/h,sk(v,r.vr(0,0,1))*q/h],pol||[-.4,-1,.5]);o.p['a'+k]=A.w;o.s['a'+k]=A.s;const g=mann(mit({},o,{nur:1,extra:0})).J['g'+k];z=pl(z,pl(ziel,g,-1),i?.8:1)}return o};
+// Einzelner Helm mit Stern: c Mitte im Bild, s Kopfgroesse, w Drehung, a Traeger
+const helmding=(c,s,w,m,neig=0)=>{const cw=cos(w),sw=sin(w),cy=cos(neig),sy=sin(neig),pp=(x,y,z)=>{const X1=x*cy+z*sy,k=s/(1-(z*cy-x*sy)*.17);return[c[0]+k*(X1*cw-y*sw),c[1]+k*(X1*sw+y*cw)]},R=l=>l.map(p=>pp(p[0],p[1]+.35,p[2])),lw=clamp(pow(s,.62)*.18,1,9);
+ form(kv(R([[-.5,.2,.12],[-.47,-.16,.3],[-.3,-.31,.46],[0,-.35,.56],[.3,-.31,.46],[.47,-.16,.3],[.5,.2,.12],[.42,.32,-.1],[-.42,.32,-.1]])),{f:'#55545a',l:SW},lw);
+ form(kv(R([[-.6,.3,-.1],[-.64,-.1,-.05],[-.6,-.55,-.06],[-.36,-.9,-.08],[0,-1.02,-.1],[.36,-.9,-.08],[.6,-.55,-.06],[.64,-.1,-.05],[.6,.3,-.1],[.5,.2,.12],[.47,-.16,.3],[.3,-.31,.46],[0,-.35,.56],[-.3,-.31,.46],[-.47,-.16,.3],[-.5,.2,.12]])),m,lw*1.2,s*.2);
+ ink(R([[-.5,.2,.14],[-.48,-.16,.32],[-.3,-.31,.48],[0,-.35,.58],[.3,-.31,.48],[.48,-.16,.32],[.5,.2,.14]]),s*.06,m.l,2);
+ const st=ek([...Array(10)].map((_,i)=>{const a=i/10*TAU-PI/2,r=i%2?.095:.235;return R([[r*cos(a),-.66+r*sin(a),.42]])[0]}));X.lineJoin='miter';X.strokeStyle=m.l;X.lineWidth=s*.05;X.stroke(st);fuell(st,RT)};
