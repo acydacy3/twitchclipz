@@ -1,13 +1,22 @@
 {
- "_hinweis": "Auftrag Nutzer 01.01.2027: „das manga video irgendwo sinnvoll zwischen 17 und 21 uhr“.",
+ "_hinweis": "Auftrag Nutzer 01.01.2027: „das manga video irgendwo sinnvoll zwischen 17 und 21 uhr“. Neu am selben Abend: „den manga kannst du für heute auf insta neu uploaden, ich lösche ihn gleich“, „MANGA kannst du auch 20:30 machen auf insta“.",
  "instagram": {
   "01": {
+   "vidiq_upload_id": "585cf8e5-86eb-4ad4-8c96-450ab86c7aba",
+   "post_id": "182cc52f-45a1-4d66-b004-fc7ddc0869a8",
+   "revision": "2cb48e67",
+   "publication_id": "57f80d40-1237-4af4-8055-cd659fce6acd",
+   "publish_at": "2027-01-01T19:30:00Z",
+   "status": "eingeplant",
+   "stimme": null
+  },
+  "01_alt": {
    "vidiq_upload_id": "585cf8e5-86eb-4ad4-8c96-450ab86c7aba",
    "post_id": "62b65449-e0c5-4954-a773-95ee85f4e06e",
    "revision": "fc747c85",
    "publication_id": "4dda6fd3-d7b8-4f6b-aec0-21ed770aa11f",
    "publish_at": "2027-01-01T18:00:00Z",
-   "status": "online",
+   "status": "vom Nutzer gelöscht",
    "stimme": null,
    "url": "https://www.instagram.com/reel/DhqZc1DMDKh/"
   }

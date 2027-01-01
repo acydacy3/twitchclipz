@@ -136,7 +136,7 @@ wavfile.write(K+'roh.wav',SR,(o/np.abs(o).max()*.9*32767).astype(np.int16))
 if EIGEN: # feste Verstaerkung statt loudnorm: loudnorm gleicht laut und leise an und nimmt dem zweiten Einsatz die Groesse
     import re; I=lambda p:float(re.search(r'I:\s+(-?[\d.]+)',subprocess.run(['ffmpeg','-hide_banner','-i',p,'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr.split('Summary:')[1])[1]); g=-14-I(K+'roh.wav')
     for _ in range(5):
-        subprocess.run(['ffmpeg','-v','error','-y','-i',K+'roh.wav','-af','volume=%.2fdB,aresample=192000,alimiter=limit=0.80:attack=4:release=60:level=false,aresample=48000'%g,K+'ton_%s.wav'%w],check=True); i=I(K+'ton_%s.wav'%w)
+        subprocess.run(['ffmpeg','-v','error','-y','-i',K+'roh.wav','-af','volume=%.2fdB,aresample=192000,alimiter=limit=%s:attack=4:release=60:level=false,aresample=48000'%(g,'0.80' if w=='brueder' else '0.72'),K+'ton_%s.wav'%w],check=True); i=I(K+'ton_%s.wav'%w)
         if abs(i+14)<.06: break
         g+=-14-i
     print('Verstaerkung %.1f dB, %.1f LUFS'%(g,i)); sys.exit(print(K+'ton_%s.wav'%w))

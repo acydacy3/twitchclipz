@@ -1,0 +1,1010 @@
+[
+ {
+  "word": "Kurz",
+  "start": 0.0,
+  "end": 0.28,
+  "eos": false
+ },
+ {
+  "word": "vor",
+  "start": 0.28,
+  "end": 0.48,
+  "eos": false
+ },
+ {
+  "word": "dem",
+  "start": 0.48,
+  "end": 0.6,
+  "eos": false
+ },
+ {
+  "word": "Ziel",
+  "start": 0.6,
+  "end": 0.92,
+  "eos": false
+ },
+ {
+  "word": "bleibt",
+  "start": 0.92,
+  "end": 1.2,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 1.2,
+  "end": 1.38,
+  "eos": false
+ },
+ {
+  "word": "hängen",
+  "start": 1.38,
+  "end": 1.6,
+  "eos": true
+ },
+ {
+  "word": "Berlin",
+  "start": 2.3,
+  "end": 2.58,
+  "eos": false
+ },
+ {
+  "word": "März",
+  "start": 3.02,
+  "end": 3.38,
+  "eos": false
+ },
+ {
+  "word": "neunzehnhundert",
+  "start": 3.38,
+  "end": 3.75,
+  "eos": false
+ },
+ {
+  "word": "dreiundachtzig",
+  "start": 3.75,
+  "end": 4.12,
+  "eos": true
+ },
+ {
+  "word": "Am",
+  "start": 5.16,
+  "end": 5.24,
+  "eos": false
+ },
+ {
+  "word": "Stahlseil",
+  "start": 5.24,
+  "end": 5.82,
+  "eos": false
+ },
+ {
+  "word": "über",
+  "start": 5.82,
+  "end": 5.96,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 5.96,
+  "end": 6.1,
+  "eos": false
+ },
+ {
+  "word": "Grenze",
+  "start": 6.1,
+  "end": 6.48,
+  "eos": false
+ },
+ {
+  "word": "hängt",
+  "start": 6.48,
+  "end": 6.7,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 6.7,
+  "end": 6.86,
+  "eos": false
+ },
+ {
+  "word": "Zweite",
+  "start": 6.86,
+  "end": 7.12,
+  "eos": false
+ },
+ {
+  "word": "von",
+  "start": 7.12,
+  "end": 7.4,
+  "eos": false
+ },
+ {
+  "word": "drei",
+  "start": 7.4,
+  "end": 7.64,
+  "eos": false
+ },
+ {
+  "word": "Brüdern",
+  "start": 7.64,
+  "end": 8.02,
+  "eos": true
+ },
+ {
+  "word": "Er",
+  "start": 8.45,
+  "end": 8.52,
+  "eos": false
+ },
+ {
+  "word": "kommt",
+  "start": 8.52,
+  "end": 8.7,
+  "eos": false
+ },
+ {
+  "word": "aus",
+  "start": 8.7,
+  "end": 8.9,
+  "eos": false
+ },
+ {
+  "word": "dem",
+  "start": 8.9,
+  "end": 9.02,
+  "eos": false
+ },
+ {
+  "word": "Osten",
+  "start": 9.02,
+  "end": 9.36,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 9.36,
+  "end": 9.6,
+  "eos": false
+ },
+ {
+  "word": "das",
+  "start": 9.6,
+  "end": 9.76,
+  "eos": false
+ },
+ {
+  "word": "Haus",
+  "start": 9.76,
+  "end": 9.96,
+  "eos": false
+ },
+ {
+  "word": "vor",
+  "start": 9.96,
+  "end": 10.18,
+  "eos": false
+ },
+ {
+  "word": "ihm",
+  "start": 10.18,
+  "end": 10.34,
+  "eos": false
+ },
+ {
+  "word": "steht",
+  "start": 10.34,
+  "end": 10.52,
+  "eos": false
+ },
+ {
+  "word": "im",
+  "start": 10.52,
+  "end": 10.72,
+  "eos": false
+ },
+ {
+  "word": "Westen",
+  "start": 10.72,
+  "end": 11.1,
+  "eos": true
+ },
+ {
+  "word": "Es",
+  "start": 11.5,
+  "end": 11.64,
+  "eos": false
+ },
+ {
+  "word": "fehlen",
+  "start": 11.64,
+  "end": 11.88,
+  "eos": false
+ },
+ {
+  "word": "drei",
+  "start": 11.88,
+  "end": 12.1,
+  "eos": false
+ },
+ {
+  "word": "bis",
+  "start": 12.1,
+  "end": 12.26,
+  "eos": false
+ },
+ {
+  "word": "vier",
+  "start": 12.26,
+  "end": 12.48,
+  "eos": false
+ },
+ {
+  "word": "Meter",
+  "start": 12.48,
+  "end": 12.72,
+  "eos": true
+ },
+ {
+  "word": "Die",
+  "start": 13.16,
+  "end": 13.24,
+  "eos": false
+ },
+ {
+  "word": "Rolle",
+  "start": 13.24,
+  "end": 13.4,
+  "eos": false
+ },
+ {
+  "word": "bewegt",
+  "start": 13.4,
+  "end": 13.78,
+  "eos": false
+ },
+ {
+  "word": "sich",
+  "start": 13.78,
+  "end": 13.9,
+  "eos": false
+ },
+ {
+  "word": "nicht",
+  "start": 13.9,
+  "end": 14.08,
+  "eos": false
+ },
+ {
+  "word": "mehr",
+  "start": 14.08,
+  "end": 14.26,
+  "eos": true
+ },
+ {
+  "word": "Ganz",
+  "start": 14.83,
+  "end": 15.0,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 15.0,
+  "end": 15.16,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 15.16,
+  "end": 15.28,
+  "eos": false
+ },
+ {
+  "word": "Nähe",
+  "start": 15.28,
+  "end": 15.5,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 15.5,
+  "end": 15.66,
+  "eos": false
+ },
+ {
+  "word": "ein",
+  "start": 15.66,
+  "end": 15.78,
+  "eos": false
+ },
+ {
+  "word": "Posten",
+  "start": 15.78,
+  "end": 16.16,
+  "eos": true
+ },
+ {
+  "word": "Ein",
+  "start": 16.81,
+  "end": 16.94,
+  "eos": false
+ },
+ {
+  "word": "Blick",
+  "start": 16.94,
+  "end": 17.12,
+  "eos": false
+ },
+ {
+  "word": "nach",
+  "start": 17.12,
+  "end": 17.3,
+  "eos": false
+ },
+ {
+  "word": "oben",
+  "start": 17.3,
+  "end": 17.58,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 18.17,
+  "end": 18.24,
+  "eos": false
+ },
+ {
+  "word": "es",
+  "start": 18.24,
+  "end": 18.36,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 18.36,
+  "end": 18.48,
+  "eos": false
+ },
+ {
+  "word": "vorbei",
+  "start": 18.48,
+  "end": 18.78,
+  "eos": true
+ },
+ {
+  "word": "Eben",
+  "start": 19.3,
+  "end": 19.5,
+  "eos": false
+ },
+ {
+  "word": "stand",
+  "start": 19.5,
+  "end": 19.72,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 19.72,
+  "end": 19.8,
+  "eos": false
+ },
+ {
+  "word": "noch",
+  "start": 19.8,
+  "end": 19.92,
+  "eos": false
+ },
+ {
+  "word": "auf",
+  "start": 19.92,
+  "end": 20.08,
+  "eos": false
+ },
+ {
+  "word": "einem",
+  "start": 20.08,
+  "end": 20.22,
+  "eos": false
+ },
+ {
+  "word": "Dachboden",
+  "start": 20.22,
+  "end": 20.7,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 20.7,
+  "end": 20.88,
+  "eos": false
+ },
+ {
+  "word": "Ost-Berlin",
+  "start": 20.88,
+  "end": 21.36,
+  "eos": true
+ },
+ {
+  "word": "Vor",
+  "start": 21.74,
+  "end": 21.9,
+  "eos": false
+ },
+ {
+  "word": "ihm",
+  "start": 21.9,
+  "end": 22.06,
+  "eos": false
+ },
+ {
+  "word": "hing",
+  "start": 22.06,
+  "end": 22.18,
+  "eos": false
+ },
+ {
+  "word": "das",
+  "start": 22.18,
+  "end": 22.36,
+  "eos": false
+ },
+ {
+  "word": "Seil",
+  "start": 22.36,
+  "end": 22.66,
+  "eos": false
+ },
+ {
+  "word": "noch",
+  "start": 23.08,
+  "end": 23.2,
+  "eos": false
+ },
+ {
+  "word": "schlaff",
+  "start": 23.2,
+  "end": 23.5,
+  "eos": true
+ },
+ {
+  "word": "Dann",
+  "start": 23.89,
+  "end": 24.0,
+  "eos": false
+ },
+ {
+  "word": "fuhr",
+  "start": 24.0,
+  "end": 24.22,
+  "eos": false
+ },
+ {
+  "word": "drüben",
+  "start": 24.22,
+  "end": 24.48,
+  "eos": false
+ },
+ {
+  "word": "sein",
+  "start": 24.48,
+  "end": 24.64,
+  "eos": false
+ },
+ {
+  "word": "Bruder",
+  "start": 24.64,
+  "end": 24.94,
+  "eos": false
+ },
+ {
+  "word": "mit",
+  "start": 24.94,
+  "end": 25.06,
+  "eos": false
+ },
+ {
+  "word": "dem",
+  "start": 25.06,
+  "end": 25.18,
+  "eos": false
+ },
+ {
+  "word": "Auto",
+  "start": 25.18,
+  "end": 25.4,
+  "eos": false
+ },
+ {
+  "word": "an",
+  "start": 25.4,
+  "end": 25.62,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 26.04,
+  "end": 26.1,
+  "eos": false
+ },
+ {
+  "word": "das",
+  "start": 26.1,
+  "end": 26.24,
+  "eos": false
+ },
+ {
+  "word": "Seil",
+  "start": 26.24,
+  "end": 26.52,
+  "eos": false
+ },
+ {
+  "word": "wurde",
+  "start": 26.52,
+  "end": 26.68,
+  "eos": false
+ },
+ {
+  "word": "straff",
+  "start": 26.68,
+  "end": 26.99,
+  "eos": true
+ },
+ {
+  "word": "Der",
+  "start": 27.46,
+  "end": 27.52,
+  "eos": false
+ },
+ {
+  "word": "Zweite",
+  "start": 27.52,
+  "end": 27.8,
+  "eos": false
+ },
+ {
+  "word": "griff",
+  "start": 27.8,
+  "end": 28.08,
+  "eos": false
+ },
+ {
+  "word": "nach",
+  "start": 28.08,
+  "end": 28.26,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 28.26,
+  "end": 28.4,
+  "eos": false
+ },
+ {
+  "word": "Rolle",
+  "start": 28.4,
+  "end": 28.6,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 29.05,
+  "end": 29.14,
+  "eos": false
+ },
+ {
+  "word": "ließ",
+  "start": 29.14,
+  "end": 29.38,
+  "eos": false
+ },
+ {
+  "word": "den",
+  "start": 29.38,
+  "end": 29.5,
+  "eos": false
+ },
+ {
+  "word": "Osten",
+  "start": 29.5,
+  "end": 29.82,
+  "eos": false
+ },
+ {
+  "word": "los",
+  "start": 29.82,
+  "end": 30.06,
+  "eos": true
+ },
+ {
+  "word": "Jetzt",
+  "start": 30.6,
+  "end": 30.78,
+  "eos": false
+ },
+ {
+  "word": "hängt",
+  "start": 30.78,
+  "end": 31.0,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 31.0,
+  "end": 31.12,
+  "eos": false
+ },
+ {
+  "word": "still",
+  "start": 31.12,
+  "end": 31.38,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 31.75,
+  "end": 31.82,
+  "eos": false
+ },
+ {
+  "word": "rechnet",
+  "start": 31.82,
+  "end": 32.12,
+  "eos": false
+ },
+ {
+  "word": "mit",
+  "start": 32.12,
+  "end": 32.3,
+  "eos": false
+ },
+ {
+  "word": "Schüssen",
+  "start": 32.3,
+  "end": 32.64,
+  "eos": true
+ },
+ {
+  "word": "Es",
+  "start": 33.12,
+  "end": 33.26,
+  "eos": false
+ },
+ {
+  "word": "fällt",
+  "start": 33.26,
+  "end": 33.42,
+  "eos": false
+ },
+ {
+  "word": "keiner",
+  "start": 33.42,
+  "end": 33.76,
+  "eos": true
+ },
+ {
+  "word": "Der",
+  "start": 34.32,
+  "end": 34.42,
+  "eos": false
+ },
+ {
+  "word": "Posten",
+  "start": 34.42,
+  "end": 34.82,
+  "eos": false
+ },
+ {
+  "word": "rührt",
+  "start": 34.82,
+  "end": 35.04,
+  "eos": false
+ },
+ {
+  "word": "sich",
+  "start": 35.04,
+  "end": 35.18,
+  "eos": false
+ },
+ {
+  "word": "nicht",
+  "start": 35.18,
+  "end": 35.38,
+  "eos": true
+ },
+ {
+  "word": "Der",
+  "start": 35.85,
+  "end": 35.94,
+  "eos": false
+ },
+ {
+  "word": "Mann",
+  "start": 35.94,
+  "end": 36.08,
+  "eos": false
+ },
+ {
+  "word": "scheint",
+  "start": 36.08,
+  "end": 36.26,
+  "eos": false
+ },
+ {
+  "word": "zu",
+  "start": 36.26,
+  "end": 36.46,
+  "eos": false
+ },
+ {
+  "word": "schlafen",
+  "start": 36.46,
+  "end": 36.8,
+  "eos": true
+ },
+ {
+  "word": "Da",
+  "start": 37.73,
+  "end": 37.82,
+  "eos": false
+ },
+ {
+  "word": "hangelt",
+  "start": 37.82,
+  "end": 38.08,
+  "eos": false
+ },
+ {
+  "word": "sich",
+  "start": 38.08,
+  "end": 38.2,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 38.2,
+  "end": 38.34,
+  "eos": false
+ },
+ {
+  "word": "Zweite",
+  "start": 38.34,
+  "end": 38.6,
+  "eos": false
+ },
+ {
+  "word": "weiter",
+  "start": 38.6,
+  "end": 38.94,
+  "eos": false
+ },
+ {
+  "word": "Hand",
+  "start": 39.32,
+  "end": 39.48,
+  "eos": false
+ },
+ {
+  "word": "vor",
+  "start": 39.48,
+  "end": 39.68,
+  "eos": false
+ },
+ {
+  "word": "Hand",
+  "start": 39.68,
+  "end": 39.92,
+  "eos": true
+ },
+ {
+  "word": "Noch",
+  "start": 40.29,
+  "end": 40.42,
+  "eos": false
+ },
+ {
+  "word": "drei",
+  "start": 40.42,
+  "end": 40.64,
+  "eos": false
+ },
+ {
+  "word": "Meter",
+  "start": 40.64,
+  "end": 40.9,
+  "eos": true
+ },
+ {
+  "word": "Noch",
+  "start": 41.3,
+  "end": 41.46,
+  "eos": false
+ },
+ {
+  "word": "zwei",
+  "start": 41.46,
+  "end": 41.74,
+  "eos": true
+ },
+ {
+  "word": "Kein",
+  "start": 42.08,
+  "end": 42.28,
+  "eos": false
+ },
+ {
+  "word": "Ruf",
+  "start": 42.28,
+  "end": 42.58,
+  "eos": false
+ },
+ {
+  "word": "kein",
+  "start": 42.84,
+  "end": 43.02,
+  "eos": false
+ },
+ {
+  "word": "Schuss",
+  "start": 43.02,
+  "end": 43.38,
+  "eos": true
+ },
+ {
+  "word": "Dann",
+  "start": 43.78,
+  "end": 43.88,
+  "eos": false
+ },
+ {
+  "word": "erreicht",
+  "start": 43.88,
+  "end": 44.18,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 44.18,
+  "end": 44.3,
+  "eos": false
+ },
+ {
+  "word": "das",
+  "start": 44.3,
+  "end": 44.44,
+  "eos": false
+ },
+ {
+  "word": "Haus",
+  "start": 44.44,
+  "end": 44.6,
+  "eos": false
+ },
+ {
+  "word": "im",
+  "start": 44.6,
+  "end": 44.78,
+  "eos": false
+ },
+ {
+  "word": "Westen",
+  "start": 44.78,
+  "end": 45.18,
+  "eos": true
+ },
+ {
+  "word": "Acht",
+  "start": 45.8,
+  "end": 46.02,
+  "eos": false
+ },
+ {
+  "word": "Jahre",
+  "start": 46.02,
+  "end": 46.2,
+  "eos": false
+ },
+ {
+  "word": "nach",
+  "start": 46.2,
+  "end": 46.4,
+  "eos": false
+ },
+ {
+  "word": "dem",
+  "start": 46.4,
+  "end": 46.54,
+  "eos": false
+ },
+ {
+  "word": "Ersten",
+  "start": 46.54,
+  "end": 46.82,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 46.82,
+  "end": 47.04,
+  "eos": false
+ },
+ {
+  "word": "auch",
+  "start": 47.04,
+  "end": 47.22,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 47.22,
+  "end": 47.36,
+  "eos": false
+ },
+ {
+  "word": "Zweite",
+  "start": 47.36,
+  "end": 47.62,
+  "eos": false
+ },
+ {
+  "word": "frei",
+  "start": 47.62,
+  "end": 47.92,
+  "eos": true
+ },
+ {
+  "word": "Zwei",
+  "start": 48.39,
+  "end": 48.56,
+  "eos": false
+ },
+ {
+  "word": "sind",
+  "start": 48.56,
+  "end": 48.8,
+  "eos": false
+ },
+ {
+  "word": "drüben",
+  "start": 48.8,
+  "end": 49.16,
+  "eos": true
+ },
+ {
+  "word": "Beim",
+  "start": 49.6,
+  "end": 49.7,
+  "eos": false
+ },
+ {
+  "word": "Dritten",
+  "start": 49.7,
+  "end": 50.02,
+  "eos": false
+ },
+ {
+  "word": "hilft",
+  "start": 50.02,
+  "end": 50.24,
+  "eos": false
+ },
+ {
+  "word": "kein",
+  "start": 50.24,
+  "end": 50.5,
+  "eos": false
+ },
+ {
+  "word": "Seil",
+  "start": 50.5,
+  "end": 50.8,
+  "eos": false
+ },
+ {
+  "word": "mehr",
+  "start": 50.8,
+  "end": 50.92,
+  "eos": true
+ }
+]

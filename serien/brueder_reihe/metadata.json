@@ -5,7 +5,7 @@
   {
    "id": "01",
    "title": "DDR-Grenze: Er klopft das Minenfeld ab",
-   "description": "Die DDR-Grenze im Mai 1975: Ein Mann liegt auf dem Bauch und klopft mit einem Holzklotz den Boden ab, denn hier liegen Minen. Er kennt diese Grenze, denn er hat sie selbst bewacht. Hinter ihm kriecht ein Freund. Der Mann mit dem Klotz ist der Erste von drei Brüdern, und auf seiner Flucht aus der DDR darf ihn niemand sehen oder hören.\n\nWahre Geschichte, animiert erzählt. Quellen: ZDF, Al Jazeera, Spiegel.\n\n#ddr #innerdeutschegrenze #wahregeschichte",
+   "description": "Die DDR-Grenze im Mai 1975: Ein Mann liegt auf dem Bauch und klopft mit einem Holzklotz den Boden ab, denn hier liegen Minen. Er kennt diese Grenze, denn er hat sie selbst bewacht. Hinter ihm kriecht ein Freund. Der Mann mit dem Klotz ist der Erste von drei Brüdern, und auf seiner Flucht aus der DDR darf ihn niemand sehen oder hören.\n\nAls Nächstes liegt er auf der Elbe, und dort fahren Boote.\n\nWahre Geschichte, animiert erzählt. Quellen: ZDF, Al Jazeera, Spiegel.\n\n#ddr #innerdeutschegrenze #wahregeschichte",
    "tags": [
     "ddr grenze flucht",
     "ddr grenzsoldat flucht",
@@ -26,10 +26,11 @@
    ],
    "bild": "NICHTS EXPLODIERT",
    "geprueft": {
-    "fakten": "",
-    "qualitaet": "",
+    "fakten": "01.01.2027: Skript mit Quellen (PLAN.md, serien/brueder/FAKTEN.md), contrary hat gegengeprüft, berichtigt. Stimme spricht das Skript, Wortlaut geprüft.",
+    "qualitaet": "01.01.2027: Gate grün, Bildfolge (1 Bild/s) und acht auffällige Stellen groß gesichtet: Geschichte verständlich, Texte fehlerfrei, Hände greifen den Klotz. Nutzer nach dem Ansehen: „sieht gut aus“.",
     "seo": "Stand 01.01.2027, kostenlos geprüft (YouTube-Vorschläge, YouTube-API, Google Trends, eigene Analytics, kein vidIQ). Suche: „ddr flucht flugzeug brüder“, „ddr flucht doku“ und „berliner mauer flucht“ sind Vorschläge; eigene Suchaufrufe Okt. bis Dez. kommen über „doku“ (2.693) und „doku geschichte“ (904). Trend: kein Anstieg belegt, Google Trends YouTube DE „ddr flucht“ im Oktober im Mittel 15,0, im Januar 8,8 (5 Jahre); aber viele neue Shorts, „3 DDR-Kriegsschiffe“ 190.229 in rund drei Wochen. Evergreen: Jahresmittel dort 7 bis 13 seit 2021, Terra-X-Film von 2024 bei 1,73 Mio. Anlass: 26. Mai, 9. November, 3. Oktober; im Januar nur der 19. (Honecker 1989: Mauer bleibt auch in 100 Jahren, bpb), kein Jahrestag der Flucht. Konkurrenz zur ganzen Geschichte: 15 deutsche und englische Shorts aus 2026 gefunden, bester 95.503 (HIOkfkg7sZ0), Median 1.149, 13 von 15 unter 3.000. Stoff ist dicht besetzt, der Titel allein trägt nicht. Folge: „ddr grenze flucht“ und „ddr grenzsoldat flucht“ sind wörtliche Vorschläge, „minenfeld ddr“ nicht, daher kein Tag. Ähnlicher Short „Er sollte die DDR-Grenze sichern – doch dann floh er selbst“ 10.882 (0,5x)."
-   }
+   },
+   "publish_at": "2027-01-02T19:00:00Z"
   },
   {
    "id": "02",

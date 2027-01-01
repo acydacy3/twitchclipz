@@ -11,16 +11,16 @@ SZ.push(t=>{const u=t/3.21,w=.34*sin(t*2.5+.9),z=1+.05*u;X.save();X.translate(54
  himmel([N0,N2,'#3a57ad'],900);sterne(26,300,3,t);festung(-60,1140,250,960,{c:'#26306e',k:'#101742',rh:40,zi:7});
  for(const[x,y,r]of[[610,330,26],[760,345,28],[470,345,26]]){scharte(x,y,r);kanone(x,y-4,r*.7,x,y+6,r,{vorn:1})}
  wasser(880,1100,t,['#1a2660','#0c1438']);
- kanone(1120,300,120,905,500,158+4*sin(t*2),{vorn:1});kanone(-60,250,130,150,455,176+4*sin(t*2+1),{vorn:1});
+ const st=[0,1,2,3,4].reduce((s,k)=>s+(t<SEK(k)?0:elastic((t-SEK(k))*3+.02,1,1,6)),0),vr=ss(seg(t,0,.5));kanone(1120,300,120,lerp(985,905,vr)-9*st,lerp(450,478,vr)+6*st,lerp(118,140,vr)+8*st,{vorn:1});kanone(-60,250,130,lerp(70,140,vr)+7*st,lerp(410,436,vr)+6*st,lerp(130,156,vr)+8*st,{vorn:1});
  nebel(760,t,{r:110,a:.72,c:'#3d57a8',h:'#8fb4ee',sd:3,v:26});nebel(900,t,{r:130,a:.9,c:'#25377f',h:'#6f93da',sd:8,v:-20});
  // Fensterrahmen
  const ho=ma('#3a2c4c','#1f1730');for(const x of[-30,338,720,1060])form(ek([[x-22,90],[x+22,90],[x+22,980],[x-22,980]]),ho,6,10);form(ek([[-60,60],[1140,60],[1140,118],[-60,118]]),ho,6,14);form(ek([[-60,930],[1140,930],[1140,1010],[-60,1010]]),ho,6,16);recht(-60,-60,1200,124,'#171029');recht(-60,1010,1200,980,'#150f2a');for(let i=0;i<9;i++)recht(-60,1010+i*110,1200,5,'#090716');
  // Mann am Rad, ohne Hut, im Schatten
- welt('dunkel');kb(760,215,640);lage(()=>{let o={x:0,y:0,z:0,g:PI/2+.55,a:'steuer',oben:1,t,p:KP(),m:{o:.7,bx:.3},kd:[-.35+.1*sin(t),0]};o=greif(o,'V',wp(330,905,-.16),[-.1,-1,.6]);o=greif(o,'H',wp(150,905,-.16),[-.1,-1,.6]);mann(o);steuerrad(240,985,118,t*.25)},{ton:['#0b1136',.28],saum:[-5,-4,'#7fa6ee',.8]});
+ welt('dunkel');kb(760,215,640);lage(()=>{let o={x:0,y:0,z:0,g:PI/2+.55,a:'steuer',oben:1,t,p:KP(),m:{o:.7,bx:.3},kd:[-.35+.1*sin(t),0]};o=greif(o,'V',wp(330,905,-.16),[-.1,-1,.6]);o=greif(o,'H',wp(150,905,-.16),[-.1,-1,.6]);mann(o);steuerrad(240,985,118,t*.25+.5*sin(t*2.2))},{ton:['#0b1136',.28],saum:[-5,-4,'#7fa6ee',.8]});
  // er
- welt('nacht');const a=.7705,dr=eo(seg(t,a-.06,a+.16)),li=ss(seg(t,a,a+.2)),la=[250+220*sin(w)*.6,120];kb(1960,640,525);
- let o={x:0,y:0,z:0,g:PI+.50-.2*dr,a:'smalls',t,p:KP({k:-.02*dr}),hut:HU({kr:.13}),m:{o:.82,bx:-.25*dr,z:.35,schatten:lerp(.9,.42,li),l:.1}};const gk=o.g;o.kd=[lerp(-.25,1.38,dr),lerp(0,.02,dr)];o=kreuz(o,{um:1});
- lage(()=>mann(o),{ton:['#0a1038',lerp(.46,.10,li)],nach:A=>{const g=A.createRadialGradient(330,480,40,420,560,620);g.addColorStop(0,`rgba(255,205,110,${.05+.40*li})`);g.addColorStop(.5,`rgba(255,180,90,${.16*li})`);g.addColorStop(1,'rgba(255,170,80,0)');A.fillStyle=g;A.fillRect(0,0,W,HO)},saum:[[9,7,'#ffd27a',.35+.6*li],[-7,3,'#8fb8ff',.75]]});
+ welt('lampe');const a=.7705,dr=eo(seg(t,a-.06,a+.16)),li=ss(seg(t,a,a+.2)),la=[250+220*sin(w)*.6,120];kb(1960,640,525);
+ let o={x:0,y:0,z:0,g:PI+.50-.2*dr,a:'smalls',t,p:KP({k:-.02*dr}),hut:HU({kr:.13}),m:{o:.82,zu:t>1.55&&t<1.72?sin(PI*(t-1.55)/.17):0,bx:lerp(-.25*dr,.55,ss(seg(t,SEK(3)-.06,SEK(3)+.1))-ss(seg(t,SEK(4)+.1,SEK(4)+.3))),z:.35,schatten:lerp(.9,.42,li),l:.1}};const gk=o.g;o.kd=[lerp(-.25,1.38,dr),lerp(0,.02,dr)];o=kreuz(o,{um:1});
+ lage(()=>mann(o),{ton:['#101a5c',lerp(.44,.10,li)],nach:A=>{const g=A.createRadialGradient(330,480,40,420,560,620);g.addColorStop(0,`rgba(255,215,130,${.04+.22*li})`);g.addColorStop(.5,`rgba(255,180,90,${.08*li})`);g.addColorStop(1,'rgba(255,170,80,0)');A.fillStyle=g;A.fillRect(0,0,W,HO)},saum:[[9,7,'#ffd27a',.6+.38*li],[-7,3,'#8fb8ff',.75]]});
  laterne(200,70,1.15,w,1);X.restore();rahmen()});
 // 2 Drei Offiziere gehen an Land, der Hut bleibt an Bord
 SZ.push(t=>{const b=ST0[1],u=(t-b)/3.053,[sx,sy]=bebe(t,b,10);X.save();X.translate(sx,sy);lichtvon(-.6,-.7);himmel([N0,N2,'#4763b8'],820);sterne(34,420,5,t);mond(800,300,74);
@@ -30,8 +30,8 @@ SZ.push(t=>{const b=ST0[1],u=(t-b)/3.053,[sx,sy]=bebe(t,b,10);X.save();X.transla
  const q=ek([[470,1130],[940,1130],[700,690],[610,690]]);form(q,ma('#6b5068','#3f2e48'),9,0);X.save();X.clip(q);for(let i=0;i<13;i++){const v=pow(i/13,1.5);ink([[440,690+440*v],[960,690+440*v]],3+7*v,SW,2)}X.restore();for(const s of[-1,1]){ink([[655+s*46,690],[705+s*236,1130]],7,SW,2);for(const v of[.05,.3,.62,1])ink([[lerp(655+s*46,705+s*236,v),lerp(690,1130,v)],[lerp(655+s*46,705+s*236,v),lerp(690,1130,v)-60-120*v]],5+5*v,SW,2);ink([[655+s*46,630],[705+s*236,950]],8,'#c9a86a',2)}
  // Maenner
  welt('nacht');kam([0,1.55,-3.2],[0,.45,3.2],0,1500,640,800);const gg=(x,z,i)=>{const ph=(t*1/.6105+i*.37)*PI,sw=sin(ph)*.42,ho=i==1;return{x,y:.02*abs(cos(ph)),z,g:-PI/2+.06*i,a:'offz',t,p:PO({r:.03,k:.02,bV:[sw+.06,sw-.18*max(0,-cos(ph))],bH:[-sw+.06,-sw-.18*max(0,cos(ph))],aV:[-sw*.6,-sw*.6+.3],aH:ho?[.2,.5]:[sw*.6,sw*.6+.3]}),kd:[i==0?.5*sin(t*1.6):i==2?-.6:0,0]}};
- const zz=u*2.6;lage(()=>{for(const[x,z,i]of[[.52,1.3,2],[-.34,.7,0],[.12,-.1,1]].sort((a,b)=>b[1]-a[1]))mann(gg(x*.9,z+zz*(1+.05*i),i))},{saum:[[-5,-4,'#ffd98a',.9],[5,-3,'#9fc0ff',.8]]});
- const lp=pr([.33,.34+.02*sin(t*9),-.1+zz*1.05]);laterne(lp[0],lp[1]-20,lp[3]/900,.14*sin(t*5),1);
+ const zz=u*3.1;lage(()=>{for(const[x,z,i]of[[.50,.5,2],[-.30,.1,0],[.13,-.75,1]].sort((a,b)=>b[1]-a[1]))mann(gg(x*.9,z+zz*(1+.05*i),i))},{saum:[[-5,-4,'#ffd98a',.9],[5,-3,'#9fc0ff',.8]]});
+ const lp=pr([.36,.34+.02*sin(t*9),-.75+zz*1.05]);laterne(lp[0],lp[1]-20,lp[3]/900,.14*sin(t*5),1);
  // Kiste mit Hut im Vordergrund
  const k=ma('#5b4358','#33253c');form(ek([[-40,1000],[520,960],[600,1060],[600,2000],[-40,2000]]),k,11,40);form(ek([[-40,1000],[520,960],[600,1050],[-40,1110]]),ma('#7a5b66','#4f3a4a'),9,0);for(let i=1;i<6;i++)ink([[-40,1110+i*150],[600,1050+i*152]],8,SW,2);
  recht(600,1130,480,800,grad(0,1130,0,1920,['#2a2150','#120c28']));for(let i=0;i<8;i++)ink([[600,1150+i*105],[1080,1150+i*105]],7,'#0c0819',2);form(ek([[590,1118],[1100,1118],[1100,1150],[590,1150]]),k,7,8);

@@ -46,7 +46,7 @@ const gischt=(x,y,u,n,sd,r,c='#dff0ff')=>{if(u<0)return;for(let i=0;i<n;i++){con
 const SEGL=ma('#dfeeff','#8fb4dc'),RU=ma('#3d5f92','#223a66');
 const masten=(x,y0,h,t,o={})=>{const c=o.c||'#2b4470';for(let i=0;i<3;i++){const a=x+(i-1)*(o.b||330),hh=h*[.86,1,.82][i];ink([[a-10,y0],[a,y0-hh]],26*(o.k||1),c,2);for(const[u,w]of[[.40,1],[.64,.78],[.84,.5]]){const y=y0-hh*u,l=(o.w||150)*w;ink([[a-l,y+6],[a,y],[a+l,y+6]],15*(o.k||1),c,2);if(o.segel)form(kv([[a-l*.95,y+4],[a-l*.5,y+30],[a,y+18],[a+l*.5,y+30],[a+l*.95,y+4],[a,y-4]]),o.segel,4,8)}for(const s of[-1,1])for(const u of[.4,.64]){ink([[a+s*(o.b||330)*.42,y0],[a+s*4,y0-hh*u]],4*(o.k||1),c,2)}}};
 const pforte=(x,y,b,h,a,o={})=>{const q=ek([[x-b/2,y-h/2],[x+b/2,y-h/2],[x+b/2,y+h/2],[x-b/2,y+h/2]]);X.strokeStyle=SW;X.lineWidth=12;X.stroke(q);fuell(q,a>.02?'#060a1c':RU.s);if(a>.02){X.save();X.clip(ek([[x-b/2-60,y-h/2],[x+b/2+60,y-h/2],[x+b/2+60,y+h/2+60],[x-b/2-60,y+h/2+60]]));const v=eo(clamp(a*1.2-.2));if(v>0)kanone(x,y-h*.05,b*.2,x,y+h*.06+10*v,b*(.16+.16*v)*(o.g||1),{vorn:1,m:ma('#46557f','#1d2747'),saum:'#cfe6ff'});X.restore()}
- const k=cos(clamp(a)*2.3),d=form(ek([[x-b/2,y-h/2],[x+b/2,y-h/2],[x+b/2*(1+.12*sin(a*2.3)),y-h/2+h*k],[x-b/2*(1+.12*sin(a*2.3)),y-h/2+h*k]]),ma(a>.5?'#a33a3f':'#4a6da3',a>.5?'#6b1f2c':'#2c4677'),7,8)};
+ const k=cos(clamp(a)*2.3),d=form(ek([[x-b/2,y-h/2],[x+b/2,y-h/2],[x+b/2*(1+.12*sin(a*2.3)),y-h/2+h*k],[x-b/2*(1+.12*sin(a*2.3)),y-h/2+h*k]]),ma(a>.5?'#cfe6ff':'#4a6da3',a>.5?'#8fb4dc':'#2c4677'),7,8)};
 // Falten im Laken
 const laken=(P,t,o={})=>{const q=kv(P);form(q,ma('#fffdf6','#c3cfe6'),o.lw||10,o.d||46);X.save();X.clip(q);(o.f||[]).forEach(([p,w],i)=>ink(p,w,i%2?'#aebcdc':'#d5dff0',0));X.restore()};
 // Tuch, zusammengelegt

@@ -9,6 +9,15 @@
    "publish_at": "2027-01-01T20:00:00Z",
    "status": "eingeplant",
    "stimme": "3"
+  },
+  "02": {
+   "vidiq_upload_id": "c2f7bda1-6e59-4698-940c-065131bbfc49",
+   "post_id": "cbdd5b4f-99c4-49ba-ad8b-5fbee5e3fa32",
+   "revision": "449c808e",
+   "publication_id": "b44c9f2c-2199-4277-bcb6-4eb1fef6e16a",
+   "publish_at": "2027-01-02T11:30:00Z",
+   "status": "eingeplant",
+   "stimme": "3"
   }
  }
 }
