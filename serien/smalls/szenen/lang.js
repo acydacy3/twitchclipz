@@ -17,7 +17,7 @@ const TX=[ // Zeile1, Zeile2 (Akzent), Schlag der Zeile 2, gross, optional Schla
  ['DOCH DORT HÄLT MAN SIE','FÜR DEN FEIND.',52,0,56],
  ['EIN WEISSES BETTLAKEN','RETTET SIE ALLE.',60,1],
  ['SEINE FRAU','HATTE ES MITGEBRACHT.',65,0],
- ['SIE SIND FREI. DEN HUT','BRAUCHT ER NICHT MEHR.',71,0],
+ ['SIE SIND FREI.','ER NIMMT DEN HUT AB.',72,0],
  ['SPÄTER KAUFT ER DAS HAUS','SEINES FRÜHEREN BESITZERS.',78,1]];
 const TXT=TX.map(([a,b,k,g,e],i)=>[SCHNITT[i],e?SEK(e):SCHNITT[i+1]||ENDE,a,b,SEK(k),g]);
 const ORT=[SEK(5),SEK(10),'WAHRE GESCHICHTE · USA, 1862'];
