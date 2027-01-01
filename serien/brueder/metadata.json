@@ -1,5 +1,5 @@
 {
- "_stand": "Entwurf 01.01.2027, nicht freigegeben, nicht hochgeladen. Einzelvideo ohne Stimme. Termin, fakten und qualitaet trägt der Orchestrator ein.",
+ "_stand": "Endfassung fertig, Nutzer 01.01.2027: „manga ist sehr toll geworden“. Upload wartet auf sein Ja.",
  "shorts": [
   {
    "id": "01",
@@ -25,8 +25,8 @@
    ],
    "bild": "IHR BRUDER WARTET",
    "geprueft": {
-    "fakten": "",
-    "qualitaet": "",
+    "fakten": "01.01.2027: FAKTEN.md mit Quellen, contrary hat Drehbuch gegengeprüft, Abweichungen berichtigt (Posten, Flugzeuge, Tränen entfernt).",
+    "qualitaet": "01.01.2027: Bildfolge (2 Bilder/s) und Auffälliges groß gesichtet: Geschichte ohne Ton verständlich, Texte fehlerfrei, Einsatz auf dem Schnitt, Hände bei 28 und 34 s korrigiert und nachgesehen. Gate grün.",
     "seo": "Stand 01.01.2027, kostenlos geprüft (YouTube-Vorschläge, YouTube-API, Google Trends, eigene Analytics, kein vidIQ). Suche: „ddr flucht flugzeug brüder“, „ddr flucht doku“ und „berliner mauer flucht“ sind Vorschläge; eigene Suchaufrufe Okt. bis Dez. kommen über „doku“ (2.693) und „doku geschichte“ (904). Trend: kein Anstieg belegt, Google Trends YouTube DE „ddr flucht“ im Oktober im Mittel 15,0, im Januar 8,8 (5 Jahre); aber viele neue Shorts, „3 DDR-Kriegsschiffe“ 190.229 in rund drei Wochen. Evergreen: Jahresmittel dort 7 bis 13 seit 2021, Terra-X-Film von 2024 bei 1,73 Mio. Anlass: 26. Mai, 9. November, 3. Oktober; im Januar nur der 19. (Honecker 1989: Mauer bleibt auch in 100 Jahren, bpb), kein Jahrestag der Flucht. Konkurrenz zur ganzen Geschichte: 15 deutsche und englische Shorts aus 2026 gefunden, bester 95.503 (HIOkfkg7sZ0), Median 1.149, 13 von 15 unter 3.000. Stoff ist dicht besetzt, der Titel allein trägt nicht. Titel: Suchwort „Berliner Mauer“ vorn, wörtlich nah am ersten Satz. Ein Short mit ähnlichem Titel („Sie flogen über die Mauer – nach Osten“, j-xjlcVGDMk) blieb bei 320."
    }
   }
