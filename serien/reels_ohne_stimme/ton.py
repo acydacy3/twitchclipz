@@ -1,9 +1,9 @@
-# ton.py scarlett|stroh|brueder|smalls -> output/reels/ton_<name>.wav (52,05 s, -14 LUFS). Musik aus Bloecken auf dem Schlag verlaengert, Effekte nach Bild.
+# ton.py scarlett|stroh|brueder|smalls|ralston -> output/reels/ton_<name>.wav (52,05 s, -14 LUFS). Musik aus Bloecken auf dem Schlag verlaengert, Effekte nach Bild.
 # Neue Geschichte: eigenen Zweig mit W (Schlag, Lautstaerke der Wischer) anlegen; Musikbau bleibt, oder eigener Bogen wie bei brueder (Pegel je Abschnitt in SZ). Raster gilt NUR fuer diesen Sound. Sound holen: REZEPT.md
 import os,subprocess,sys; os.environ['DAUER']='52.05'; H=os.path.dirname(os.path.abspath(__file__))+'/../../'; sys.path.insert(0,H+'studio/stile')
 from tonlib import *
 from scipy.signal import butter,sosfiltfilt
-K=H+'output/reels/'; w=sys.argv[1]; EIGEN=w in('brueder','smalls'); assert EIGEN or w in('scarlett','stroh'),'Name hier UND eigener Zweig mit W weiter unten fehlen'
+K=H+'output/reels/'; w=sys.argv[1]; EIGEN=w in('brueder','smalls','ralston'); assert EIGEN or w in('scarlett','stroh'),'Name hier UND eigener Zweig mit W weiter unten fehlen'
 sr,m=wavfile.read(K+'sound_voll.wav'); assert sr==SR,(sr,SR); m=m.astype(float)/32768
 z=lambda k:.16+.6105*k; X=int(.012*SR); o=np.zeros((N+SR,2))
 def block(a,b,ziel,g=1,lp=None):
@@ -127,6 +127,50 @@ elif w=='smalls': # Bogen: Maschine pocht, ausgeduennt, erster Einsatz, unter De
     for i,k in enumerate((80.25,80.9,81)): q=T(.12); f(norm(sum(np.sin(2*np.pi*a*q+j)*np.exp(-q*(60+20*j)) for j,a in enumerate((1650,2900,4300)))+.6*NB(.12,2000,8000)*np.exp(-q*150)),z(k),.30,-.3) # Schluessel
     f(holz(95),z(82)-.03,.45,-.3); f(creak(.8,38),z(82)+.03,.22,-.3); f(NB(1.4,1500,9000)*np.sin(np.pi*T(1.4)/1.4)**2,z(82),.10)
     W=[(5,.14),(10,.2),(31,.25),(64,.18),(76,.2)]
+elif w=='ralston': # Bogen: Stein mahlt, tief, Metall auf Fels, erster Einsatz, bricht ab, Herz wird langsamer und lauter, Kinderschritte, nur Atem, grosser warmer Einsatz, fast still, Befreiung, Schleife
+    f2=lambda x,k,f,n=2: sosfiltfilt(butter(n,f,k,fs=SR,output='sos'),x,axis=0); sat=lambda x,d:np.tanh(x*d)/np.tanh(d); o=np.zeros((N+SR,2)); db=lambda x:10**(x/20)
+    def st(a,b,ziel,g=1,f=None,zeit=None): # Stueck des Sounds ab Schlag a auf Schlag ziel, wahlweise gefiltert
+        i,j=(max(int(z(a)*SR)-X,0) if a or ziel else 0),int(z(b)*SR)+X; s=m[i:j].copy(); s=f(s) if f else s; c=np.linspace(0,np.pi/2,2*X)[:,None]
+        if i: s[:2*X]*=np.sin(c)
+        s[-2*X:]*=np.cos(c); p=int(((z(ziel) if zeit is None else zeit)-z(a))*SR)+i; s=s[:len(o)-p]; o[p:p+len(s)]+=s*g
+    leg=lambda x,t0,g: o.__setitem__(slice(int(t0*SR),int(t0*SR)+len(x)),o[int(t0*SR):int(t0*SR)+len(x)]+x[:,None]*g); tp=lambda f:lambda s:f2(s,'low',f); hoch=lambda f:lambda s:f2(s,'high',f)
+    st(0,5,0,1.25); st(29,34,0,.35,tp(220)); st(5,8,5,.9,tp(1800)); st(8,10,8,.9); st(8,13,10)             # Block, Hochebene, Ziehen und Druecken
+    st(0,5.4,15,.8,tp(900)); st(29,34.4,15,.4,tp(200)); st(13,18,21)                                     # Messer; erster Einsatz
+    st(18,23,31,.8,tp(420)); st(23,28,36,.8,tp(560)); st(28,33,41,.9,tp(800)); [leg(heart(),z(k),.20) for k in (28.9,29.9,30.9,31.9,32.9,34,35.1,36.3,37.5,38.8,40.1,41.5,42.9,44.4)] # Herz wird langsamer, die Musik darunter oeffnet sich
+    st(28,32,46); st(0,6,50,1,tp(600)); st(13,19,58); st(0,5,64,.8,hoch(260)); [leg(heart(),z(64+1.25*i),.12) for i in range(4)]
+    st(11,13,69); st(13,18,71); st(0,6.3,76,1,hoch(160)); st(5,7.76,82,1.2,None,52.0417+.16-3*.6105)         # Schritt ins Licht, Wiese, Schleife in den Anfang
+    n=int(6*.6105*SR); i=int(z(58)*SR); v=o[i:i+n].copy(); q=f2(sat(v*3.2,1.4),'band',[130,4200]); d=int(.011*SR); q[d:,1]=q[:-d,1].copy(); o[i:i+n]+=q*.24+.55*f2(sat(f2(v,'low',130)*3,2.5),'band',[110,400]) # zweiter Einsatz breiter und waermer
+    o=o[:N]; kl=lambda x:f2(x,'high',60)+.58*f2(x,'high',1500); pg=lambda x:20*np.log10(np.sqrt((kl(x)**2).mean())+1e-9)
+    SZ=[(0,5,-3.8),(5,10,-6.5),(10,15,-4.5),(15,20.7,-8),(21,26,-2),(28.9,31,-20),(31,36,-12),(36,41,-11),(41,45.9,-9.5),(46,50,-4),(50,56,-14),(58,64,.9),(64,69,-15),(69,70.9,-6),(71,76,-1.5),(76,82,-6),(82,85,-5)]; P=[] # Lautstaerke je Abschnitt (Schlag bis Schlag)
+    for a,b,g in SZ: i,j=(int(z(a)*SR) if a else 0),min(int(z(b)*SR),N); g+=-14-pg(o[i:j]); P+=[((z(a) if a else 0)+(0 if a in(21,58,71) else .05),g),(z(b)-.01,g)]
+    o*=db(np.interp(t,[a for a,_ in P],[b for _,b in P]))[:,None]; ruhe=np.ones(N)
+    for a,b in((z(20)+.05,z(21)),(z(26)-.02,z(28.9)),(z(55.95),z(58))): ruhe*=1-np.clip((t-a)/.10,0,1)*(t<b)*.997 # Stille: er lauscht, keine Antwort, nur Atem
+    o*=ruhe[:,None]; f=lambda x,t0,g,p=0:fx.add(x,t0,g*.62,p); NB=lambda d,lo,hi:norm(flt(nz(d),'band',[lo,hi])); L=lambda *P:np.interp(t,[a for a,_ in P],[b for _,b in P])
+    stein=lambda a=70,d=.5:(lambda q:norm(np.sin(2*np.pi*a*q)*np.exp(-q*17)+.7*NB(d,180,2400)*np.exp(-q*24)+.25*NB(d,1500,6000)*np.exp(-q*60)))(T(d))
+    stahl=lambda a=2350:(lambda q:norm(np.sin(2*np.pi*a*q)*np.exp(-q*30)+.6*np.sin(2*np.pi*a*1.53*q+1)*np.exp(-q*42)+.35*np.sin(2*np.pi*a*2.41*q)*np.exp(-q*60)+.9*NB(.4,1400,9000)*np.exp(-q*95)+.7*np.sin(2*np.pi*130*q)*np.exp(-q*35)))(T(.4))
+    wind=NB(D+.1,160,900)[:N]*(1+.5*np.sin(2*np.pi*.19*t))*(1+.3*np.sin(2*np.pi*.47*t+1)); f(wind*L((0,.3),(3.2,.3),(4.3,1),(6.2,.9),(6.3,.25),(12.4,.35),(12.95,.1),(16,.15),(16.2,.55),(19,.4),(25,.3),(28.3,.35),(30.6,.3),(30.8,.12),(34.2,.05),(34.4,0),(39.2,0),(39.5,.35),(42.3,.3),(46.5,.5),(50.5,.5),(52.05,.3)),0,.10)
+    mahl=f2(NB(D+.1,70,620)[:N],'low',700)*(.35+.65*np.abs(f2(nz(D)[:N],'low',14)*28).clip(0,1)); f(norm(mahl)*L((0,1),(.70,1.15),(.78,.2),(1.2,.35),(1.38,.9),(1.7,.25),(1.98,.9),(2.3,.25),(2.6,1),(3.0,.5),(3.2,0),(6.25,0),(6.35,.7),(6.85,.5),(6.9,1),(7.9,.6),(8.1,1.1),(8.9,.7),(9.2,0),(50.6,0),(51.5,.5),(52.05,1)),0,.50) # Stein mahlt, am Schluss wieder
+    f(stein(52,.8),z(1),.85); f(sat(boom(1.2,40,4),1.6),z(1),.6); [f(stein(150,.2),z(1)+.25+.28*i,.12,(-.5,.3)[i%2]) for i in range(7)]
+    f(whoosh(1.1,200,2600),z(5)-.05,.30); f(whoosh(.5,500,5000),4.12,.26); [f(stein(64+6*i,.5),z(k),.5,-.25) for i,k in enumerate((10,11,13))]; f(creak(.9,40),z(13)+.1,.16,-.3)
+    for i,k in enumerate(range(15,20)): f(stahl(2250+90*(i%3)),z(k),.95,-.2); f(stein(118,.3),z(k),.34,-.2); [f(stein(300,.12),z(k)+.12+.09*j,.07,-.3) for j in range(3)]
+    f(breath(True,.8),z(20)+.02,.22); f(NB(2.2,2500,13000)*np.exp(-T(2.2)*2),z(21),.26); f(sat(boom(2.2,40,2.2),2),z(21),.85); [f(whoosh(.5,350,2600),z(k)-.10,.20) for k in(22,23,24,25)]
+    for a in(26.55,26.75,27.1,27.25,27.6): f(paper(.16),z(a),.13,.35)                                      # Rascheln
+    f(stein(190,.25),z(28),.16); [f(stein(420+40*(i%3),.08),z(28.6)+.05*i,.17*(1-.05*i),.2+.06*i) for i in range(11)]; f(creak(.8,58),z(29.1),.16,.2); f(breath(False,1.0),z(29.5),.14)  # Ratte weg, Gurt knarzt
+    for i,k in enumerate((31,32,33,34)): f(bubbles(.34,5,420,1100),z(k),.24,-.1); f(whoosh(.3,300,2400),z(k)-.1,.12)
+    q=T(.5); dr=norm(np.sin(2*np.pi*np.cumsum(900+1500*np.exp(-q*40)+260*q)/SR)*np.exp(-q*19)); [f(dr,z(35)+.14*i,.5*.45**i,(0,.5,-.5,.3)[i]) for i in range(4)] # letzter Tropfen mit Hall
+    q=T(.07); [f(np.sin(2*np.pi*a*q)*np.hanning(len(q)),z(k)+d,.13) for a,k,d in((1850,36,.02),(1850,36,.14),(1400,40.7,0))]; [f(NB(.22,700,2200)*np.hanning(len(T(.22))),z(k),.13) for k in(37,39)]; f(breath(False,1.2),z(38.9),.15)
+    for i,k in enumerate(range(41,46)): q=T(.44); f(norm(NB(.44,1900,7500)*(.5+.5*np.abs(np.sin(2*np.pi*(21+4*i)*q)))*np.sin(np.pi*q/.44)**.5+.4*NB(.44,300,900)*np.exp(-q*12)),z(k),.34,-.25+.12*i); f(stahl(2600),z(k),.16,-.25+.12*i)
+    q=T(.10); [f(norm(np.sin(2*np.pi*2048*q)+.3*np.sin(2*np.pi*4096*q))*np.hanning(len(q))**.4,z(47)+d,.26) for d in(0,.16)]; f(boom(1.3,42,3.6),z(47),.45); f(breath(True,.55),z(48)-.02,.34); f(breath(False,1.2),z(49),.28) # 0:00 Uhr, er atmet
+    k=z(50)
+    while k<z(56)-.05: # Kinderschritte, je Sprung naeher; 12 rad/s wie im Bild
+        g=(.07,.15,.28,.46)[sum(k>=z(a)-.01 for a in(51,53,55))]; q=T(.13); f(norm(np.sin(2*np.pi*165*q)*np.exp(-q*45)+.8*NB(.13,500,4200)*np.exp(-q*55)),k,g,(-.2,.2)[int(round((k-z(50))/.2618))%2]); k+=.2618
+    f(breath(False,1.0),z(56)+.12,.34); f(breath(True,.55),z(57)+.12,.20)
+    f(NB(2.8,3000,15000)*np.exp(-T(2.8)*1.6),z(58),.30); f(sat(boom(2.6,38,2),2),z(58),1.0); f(whoosh(.5,400,5000),z(58)-.03,.34); [f(stein(90+30*(i%4),.4),z(58)+.05+.11*i,.20*(1-.08*i),(-.7,.7)[i%2]) for i in range(8)] # Waende weichen
+    for k in np.arange(65,69,.5): q=T(.06); f(norm(np.sin(2*np.pi*1500*q)*np.exp(-q*110)+.5*NB(.06,2500,8000)*np.exp(-q*200)),z(k),.10,.15)
+    f(breath(False,1.5),z(64)+.1,.20); f(stein(74,.5),z(69)+.50,.55,-.1); f(stein(82,.4),z(70)+.25,.4,.1); f(whoosh(.5,300,3500),z(69)-.05,.24); f(NB(2.4,3000,14000)*np.exp(-T(2.4)*1.9),z(71),.24); f(sat(boom(2,40,2.4),2),z(71),.7); f(breath(False,1.6),z(73.2),.26)
+    for a,b,g,p in((76.3,3300,1,.5),(76.55,3900,.8,.5),(77.9,2900,.8,-.6),(78.1,3500,1,-.6),(78.3,3100,.7,-.6),(80.2,3600,.6,.4),(80.45,4100,.5,.4)): q=T(.11); f(np.sin(2*np.pi*np.cumsum(b+700*np.sin(2*np.pi*q/.11))/SR)*np.hanning(len(q)),z(a),.07*g,p) # Voegel
+    f(whoosh(.5,500,4500),z(76)-.05,.30); f(paper(.3),z(76)+.1,.10); f(whoosh(1.2,2400,200,False),z(82),.24)
+    W=[(10,.14),(15,.14),(31,.14),(36,.16),(46,.18),(64,.14)]
 else: sys.exit('Zweig mit W fuer %s fehlt'%w)
 for k,g in W: fx.add(whoosh(.45,250,4000),z(k)-.12,g)
 for k,g in((21,.3),(58,.42)) if not EIGEN else((21,.12),): fx.add(boom(1.6,38,3.4),z(k),g)
