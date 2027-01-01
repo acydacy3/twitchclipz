@@ -1,4 +1,5 @@
 # Vorrat: Themen für Reihen (3 bis 7 Folgen, die Prüfung entscheidet)
+**Auswahl und Stil: Übersicht oben in `reels_ohne_stimme/IDEEN.md`. Hier stehen die Belege.**
 Recherche vom 30.12.2026, kostenlos, von einem Agenten; Zahlen und Fakten noch ohne `contrary`. „x“ = Vielfaches des Kanalmedians. Wahl trifft der Nutzer. Der Bogen der drei Brüder steht in `brueder/PLAN.md`.
 
 **Tragfähige Folgen, vom Playbook-Agenten streng gezählt (01.01.2027, Urteil, ohne `contrary`; Reels dazu in `reels_ohne_stimme/IDEEN.md`)**, in Rangfolge:

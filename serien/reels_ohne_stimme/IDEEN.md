@@ -1,4 +1,24 @@
-# Vorrat: Geschichten für Reels ohne Stimme
+# Vorrat: Geschichten für B-Videos (ganze Geschichte) und Reihen
+**Nur diese Übersicht gilt für die Auswahl (Stand 01.01.2027, abends).** Sie fasst die Urteile von `seo` und `playbook` zusammen; alles darunter und `../REIHEN_IDEEN.md` sind Belege und Einzelheiten. Stil ist Empfehlung, vor dem Bau prüfen `playbook` und `contrary`. Der Nutzer will diese Liste sehen, **wenn die Schnee-Reihe fertig ist**: „nach der schnee story will ich nochmal alle relevanten content ideen sehen mit stil empfehlung“.
+**In Arbeit:** Ralston-B (PS2), Koepcke-B (Comic), Insel (Pixel, Drehbuch fertig), Brüder-Reihe, Schnee-Reihe. **Online oder eingeplant:** Katze, Strohsoldaten, Brüder-Manga, Smalls.
+| Geschichte | Form | Stil, warum | SEO | Playbook | Termin, Haken |
+|---|---|---|---|---|---|
+| Spartacus | B, Reihe mit 3 möglich | Manga: Seile, Abgrund, Nacht, harte Kontraste | Ja | Ja | keiner |
+| Wien 1683 | B, Reihe offen | 3D-Schlacht („großartig“): Reiterangriff braucht Masse | Ja | offen | erst `contrary` |
+| Nome, Hunde und Serum 1925 | B Seppala, Reihe mit 4 | Tusche: weißes Meereis, wenige Linien | Ja | Ja, beste Reihe | 27.01. bis 02.02.; Abstand zum Schnee |
+| Meixner, Sportwagen 1963 | B | PS2: wirkt wie ein Rennspiel | Ja | Ja, Platz 1 im alten Vorrat | Abstand zu den Brüdern |
+| Vesna Vulović, Sturz 1972 | B | Comic mit Panels | Ja | offen | 55 Jahre am 26.01.; viele Tote, erst `contrary` |
+| Mathias Rust 1987 | B | Pixel: Flugspiel mit Anzeige | Ja | offen | lebt, keine Ähnlichkeit; erst `contrary` |
+| Tilly Smith, Tsunami 2004 | B | Comic, warm | Ja, größte Zahl | offen | war ein Kind, viele Tote; erst `contrary` |
+| Leonidas | B | Schattentheater wie griechische Vasenbilder | Ja | offen | sehr bekannt; erst `contrary` |
+| Yi Sun-sin 1597 | B, Reihe mit 3 möglich | Tusche: Ostasien, Meer | Ja | Ja | ähnlich zu den Strohsoldaten |
+| Lady Nithsdale 1716 | B | Schattentheater: Verkleidung als Schatten | Ja | Ja | „Stimme“ ohne Ton zeigen |
+| Cochrane 1801 | B, Reihe mit 3 möglich | 3D-Schlacht auf See | Versuch | Ja | keiner |
+| Geburt im Panzer 1979 | B | Comic, Baukasten der Schnee-Reihe | nicht geprüft | nicht geprüft | 15.02.; Fakten in `../schnee/FAKTEN.md` Zeile G |
+**Uneinig:** Winton und Balduin (SEO Ja, Playbook Nein), Ada Blackjack (Playbook beste Reihe, SEO Nein). **Nur mit Ja des Nutzers:** Karapetjan. **Raus:** alles Übrige unten mit „Nein“.
+
+---
+# Belege und Einzelheiten
 Nur Ideen, der Nutzer wählt. Zahlen vom 30.12.2026, von Agenten erhoben (kostenlos, YouTube-API und Websuche), Videos nur als Metadaten gesehen, von mir nicht einzeln nachgeprüft. „x“ = Vielfaches des Kanalmedians. Fakten vor dem Bau erneut prüfen, dann `contrary`.
 
 ## Aus der Suche nach aktuellen Gewinnern
