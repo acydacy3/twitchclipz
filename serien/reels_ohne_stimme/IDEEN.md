@@ -1,20 +1,22 @@
 # Vorrat: Geschichten für B-Videos (ganze Geschichte) und Reihen
 **Nur diese Übersicht gilt für die Auswahl (Stand 01.01.2027, abends).** Sie fasst die Urteile von `seo` und `playbook` zusammen; alles darunter und `../REIHEN_IDEEN.md` sind Belege und Einzelheiten. Stil ist Empfehlung, vor dem Bau prüfen `playbook` und `contrary`. Der Nutzer will diese Liste sehen, **wenn die Schnee-Reihe fertig ist**: „nach der schnee story will ich nochmal alle relevanten content ideen sehen mit stil empfehlung“.
 **In Arbeit:** Ralston-B (PS2), Koepcke-B (Comic), Insel (Pixel, Drehbuch fertig), Brüder-Reihe, Schnee-Reihe. **Online oder eingeplant:** Katze, Strohsoldaten, Brüder-Manga, Smalls.
-| Geschichte | Form | Stil, warum | SEO | Playbook | Termin, Haken |
+**Ziel des Nutzers (01.01.2027):** „idealerweise entsteht aus jeder ein extrem virales B video und eine reihe an A videos“. Trägt der Stoff keine drei guten Folgen, steht das ehrlich da; nicht strecken.
+| Geschichte | B-Video, Stil und warum | A-Reihe | SEO | Playbook | Termin, Haken |
 |---|---|---|---|---|---|
-| Spartacus | B, Reihe mit 3 möglich | Manga: Seile, Abgrund, Nacht, harte Kontraste | Ja | Ja | keiner |
-| Wien 1683 | B, Reihe offen | 3D-Schlacht („großartig“): Reiterangriff braucht Masse | Ja | offen | erst `contrary` |
-| Nome, Hunde und Serum 1925 | B Seppala, Reihe mit 4 | Tusche: weißes Meereis, wenige Linien | Ja | Ja, beste Reihe | 27.01. bis 02.02.; Abstand zum Schnee |
-| Meixner, Sportwagen 1963 | B | PS2: wirkt wie ein Rennspiel | Ja | Ja, Platz 1 im alten Vorrat | Abstand zu den Brüdern |
-| Vesna Vulović, Sturz 1972 | B | Comic mit Panels | Ja | offen | 55 Jahre am 26.01.; viele Tote, erst `contrary` |
-| Mathias Rust 1987 | B | Pixel: Flugspiel mit Anzeige | Ja | offen | lebt, keine Ähnlichkeit; erst `contrary` |
-| Tilly Smith, Tsunami 2004 | B | Comic, warm | Ja, größte Zahl | offen | war ein Kind, viele Tote; erst `contrary` |
-| Leonidas | B | Schattentheater wie griechische Vasenbilder | Ja | offen | sehr bekannt; erst `contrary` |
-| Yi Sun-sin 1597 | B, Reihe mit 3 möglich | Tusche: Ostasien, Meer | Ja | Ja | ähnlich zu den Strohsoldaten |
-| Lady Nithsdale 1716 | B | Schattentheater: Verkleidung als Schatten | Ja | Ja | „Stimme“ ohne Ton zeigen |
-| Cochrane 1801 | B, Reihe mit 3 möglich | 3D-Schlacht auf See | Versuch | Ja | keiner |
-| Geburt im Panzer 1979 | B | Comic, Baukasten der Schnee-Reihe | nicht geprüft | nicht geprüft | 15.02.; Fakten in `../schnee/FAKTEN.md` Zeile G |
+| Spartacus | Manga: Seile, Abgrund, Nacht, harte Kontraste | 3 Folgen | Ja | Ja | keiner |
+| Nome, Serum und Hunde 1925 | Tusche: weißes Meereis, wenige Linien | 4 Folgen | Ja | Ja | 27.01. bis 02.02.; Abstand zum Schnee |
+| Meixner, Sportwagen 1963 | PS2: wirkt wie ein Rennspiel | 4 als „Fluchten in den Westen“ (Sportwagen, Seil, Ballon zweimal) | Ja | Ja | Abstand zu den Brüdern; Seil und Ballon prüfen |
+| Yi Sun-sin 1597 | Tusche: Ostasien, Meer | 3 Folgen | Ja | Ja | ähnlich zu den Strohsoldaten |
+| Cochrane 1801 | 3D-Schlacht auf See | 3 Folgen | Versuch | Ja | keiner |
+| Wien 1683 | 3D-Schlacht („großartig“): Reiterangriff braucht Masse | möglich, Zahl prüfen | Ja | offen | erst `contrary` |
+| Leonidas | Schattentheater wie griechische Vasenbilder | prüfen | Ja | offen | sehr bekannt; erst `contrary` |
+| Vesna Vulović, Sturz 1972 | Comic mit Panels | prüfen | Ja | offen | 55 Jahre am 26.01.; viele Tote, erst `contrary` |
+| Mathias Rust 1987 | Pixel: Flugspiel mit Anzeige | prüfen | Ja | offen | lebt, keine Ähnlichkeit; erst `contrary` |
+| Tilly Smith, Tsunami 2004 | Comic, warm | prüfen | Ja, größte Zahl | offen | war ein Kind, viele Tote; erst `contrary` |
+| Lady Nithsdale 1716 | Schattentheater: Verkleidung als Schatten | nein, nur B | Ja | Ja | „Stimme“ ohne Ton zeigen |
+| Geburt im Panzer 1979 | Comic, Baukasten der Schnee-Reihe | die Schnee-Reihe ist schon die Reihe dazu | nicht geprüft | nicht geprüft | 15.02.; `../schnee/FAKTEN.md` Zeile G |
+| Smalls | schon fertig (Comic) | 3 Folgen möglich | Ja | Ja | erst sehen, wie das B-Video läuft |
 **Uneinig:** Winton und Balduin (SEO Ja, Playbook Nein), Ada Blackjack (Playbook beste Reihe, SEO Nein). **Nur mit Ja des Nutzers:** Karapetjan. **Raus:** alles Übrige unten mit „Nein“.
 
 ---
