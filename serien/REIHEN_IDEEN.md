@@ -1,4 +1,4 @@
-# Vorrat: Themen für Reihen (5 bis 7 Folgen)
+# Vorrat: Themen für Reihen (Folgenzahl je nach Stoff, nie vorab festlegen)
 Recherche vom 30.12.2026, kostenlos, von einem Agenten; Zahlen und Fakten noch ohne `contrary`. „x“ = Vielfaches des Kanalmedians. Wahl trifft der Nutzer. Der Bogen der drei Brüder steht in `brueder/PLAN.md`.
 
 **Schneekatastrophe 1978/79** (Rang 1 des Agenten, nach Nachfrage)
