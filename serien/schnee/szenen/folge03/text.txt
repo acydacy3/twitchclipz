@@ -1,20 +1,18 @@
-Seine Schicht | ist vorbei.* #.4
-Doch niemand | löst ihn ab.* #.5
-An Silvester | neunzehnhundert achtundsiebzig* | hat sie begonnen, | im Kernkraftwerk Lubmin | an der Ostsee. #.35
-Draußen kommt keiner | mehr durch den Schnee.* #.35
-Rund hundertfünfzig Menschen* | sitzen fest, | so erinnert sich | der Schichtleiter. #.4
-Dabei läuft Lubmin | als einziges großes Kraftwerk* | noch mit voller Leistung. #.5
-Dann brennt | ein Motor durch.* #.6
-Er treibt | eine Pumpe | für das Kühlwasser an. #.3
-Ohne sie | muss die Schicht | einen Reaktorblock drosseln.* #.4
-Das heißt: | weniger Strom,* | ausgerechnet jetzt. #.45
-Nebenan steht | ein Block, | der noch nicht | fertig ist.* #.35
-Dort holen sie | einen anderen Motor.* #.4
-Fünf Stunden lang* | arbeiten sie daran, | mitten im Sturm. #1.2
-Dann läuft | die Pumpe wieder.* #.6
-Aber die Ablösung | fehlt noch immer.* #.45
-Der Schichtleiter erzählt, | dass sie | mit gestempelten Kinokarten* | bezahlten. #.4
-Ein Tag vergeht, | dann der nächste. #.5
-Am Abend | des dritten Januar | kommt endlich | die Ablösung, | mit dem Hubschrauber.* #.5
-Nach über siebzig Stunden* | ist seine Schicht | wirklich vorbei. #.5
-Doch für | das ganze Land | hat der Strom | nicht gereicht.* #0
+Bei dieser Frau | haben die Wehen begonnen.* #.45
+Doch der Weg | ins Krankenhaus | ist zugeschneit.* #.5
+Es ist Anfang Januar | neunzehnhundert neunundsiebzig,* | auf der Insel Rügen. #.35
+Die Hebamme | kämpft sich | mit ihrem Mann | durch den Sturm.* #.35
+Die beiden | binden sich | mit einem Seil* | aneinander. #.5
+Ein Arzt kommt | auf Skiern.* #.5
+Aber die Frau | muss ins Krankenhaus, | also geht es weiter | auf einem Pferdeschlitten.* #.4
+Feuerwehrleute schaufeln | ihr den Weg frei.* #.4
+In Putbus | soll sie | ein Hubschrauber holen.* #.45
+Der Pilot kann | nur rund dreißig Meter* | weit sehen. #.4
+Der Strom | ist ausgefallen, | darum brennen | auf dem Sportplatz | Fackeln.* #.6
+Auf den letzten | zehn Metern | sieht der Pilot | nichts mehr.* #1.2
+Dann setzt er auf.* #.6
+Noch in der Nacht | fliegt er die Frau | nach Stralsund. #.4
+Eine halbe Stunde | nach der Landung | ist das Kind da:* | ein Mädchen, gesund.* #.6
+Später wird | das Hubschraubergeschwader | sein Pate.* #.5
+Seil, Skier, | Schlitten, Fackeln:* | So kam sie | durch den Schnee. #.5
+Doch sechs Wochen später | kommt der Schnee zurück,* | und im Kernkraftwerk | an der Küste | sitzt eine ganze Schicht | fest.* #0

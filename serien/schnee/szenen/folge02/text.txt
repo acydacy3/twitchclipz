@@ -1,17 +1,19 @@
-Dieser Mann | taut Kohle | mit einem Düsentriebwerk auf.* #.5
-Das Triebwerk steht | auf einem Lastwagen | und stammt | aus einem Kampfjet.* #.5
-Im Winter | neunzehnhundert achtundsiebzig* | friert in der DDR | die Kohle | in den Waggons fest.* #.4
-Aus dieser Kohle | soll Strom werden.* #.5
-Am Silvesterabend | fällt ein großes Kraftwerk | aus: Boxberg.* #.6
-Es braucht | hunderttausend Tonnen Kohle,* | jeden Tag. #.45
-In diesem Winter | versuchen sie alles.* #.35
-Sie gehen | mit Bohrhämmern* | auf das Eis los. #.35
-Fünfhundert Stück | kommen aus dem Westen, | vom Versandhaus Otto.* #.45
-Und sie holen | die Düsentriebwerke.* #.6
-Ein Strahl, | der sonst | ein Flugzeug antreibt, | trifft auf | gefrorene Kohle.* #.5
-Das Eis taut,* | aber dabei nehmen | auch die Waggons | Schaden.* #.45
-Zwei Triebwerke | gehen nach Boxberg. #.35
-Zwei Triebwerke | gegen hunderttausend Tonnen* | am Tag. #1.2
-Es reicht nicht.* #.6
-Selbst Triebwerke | aus Kampfjets | haben Boxberg | nicht geholfen.* #.5
-Am Silvesterabend | läuft nur noch | ein großes Kraftwerk* | mit voller Leistung, | und dort sitzt | eine Schicht | im Schnee fest.* #0
+Dieser Mann soll | Millionen Menschen* | den Strom abstellen.* #.5
+Der Befehl | kommt aus Ost-Berlin, | am Neujahrstag | neunzehnhundert neunundsiebzig,* | gegen fünfzehn Uhr. #.4
+Die Kohle | ist in den Waggons | festgefroren.* #.35
+Männer gehen | in diesem Winter | mit Bohrhämmern | auf sie los, | sogar mit Düsentriebwerken* | aus Kampfjets. #.5
+Am Silvesterabend | ist schon | ein großes Kraftwerk | ausgefallen.* #.45
+Bricht jetzt | das Netz zusammen,* | ist überall | der Strom weg. #.5
+Für diesen Fall | liegt ein geheimer Plan* | bereit. #.5
+Drei Bezirke | werden abgeschaltet:* | Erfurt, Gera | und Suhl. #.45
+Der Mann ruft | drei Umspannwerke an.* #1.2
+Dort schalten sie | sofort ab.* #.5
+Minuten später | sind zweieinhalb Millionen* | Menschen ohne Strom. #.6
+Eine Mutter | ruft ihn an.* #.35
+Sie sitzt | mit ihrem Säugling* | im elften Stock. #.5
+In Weimar | springt in einem Krankenhaus | der Notstrom | erst nach Stunden an.* #.45
+Oben an der Ostsee | läuft ein Kernkraftwerk | weiter.* #.4
+Und das Netz hält.* #.6
+In den letzten Dörfern | bleibt es | tagelang dunkel.* #.4
+Millionen saßen | ohne Strom, | damit er nicht | im ganzen Land* | ausfiel. #.5
+Doch schon | in der ersten Nacht | liegt auf Rügen | eine Frau | in den Wehen.* #0

@@ -1,18 +1,21 @@
-Dieser Mann soll | Millionen Menschen* | den Strom abstellen.* #.5
-Der Befehl | kommt aus Berlin, | am Neujahrstag | neunzehnhundert neunundsiebzig,* | gegen fünfzehn Uhr. #.4
-Im Schneewinter | fehlt den Kraftwerken | die Kohle.* #.35
-Bricht das Netz zusammen,* | ist überall | der Strom weg. #.5
-Für diesen Fall | liegt ein geheimer Plan* | bereit. #.6
-Drei Bezirke | werden abgeschaltet:* | Erfurt, Gera | und Suhl. #.4
-Der Rest soll | dafür weiter | Strom haben. #.5
-Der Mann | schaltet ab.* #1.2
-Innerhalb von Minuten | sind zweieinhalb Millionen* | Menschen ohne Strom. #.6
-Eine Mutter | ruft an.* #.35
-Sie sitzt | mit ihrem Säugling* | im elften Stock. #.5
-In Weimar | hat ein Krankenhaus | Notstrom, aber er | springt nicht an.* #.5
-Erst nach Stunden | läuft er.* #.45
-Oben an der Ostsee | arbeitet eine | eingeschneite Schicht* | im Kernkraftwerk | immer weiter. #.45
-Und das Netz hält.* #.6
-Nach und nach | kommt der Strom zurück, | in die letzten Dörfer | erst nach Tagen.* #.45
-Millionen saßen | ohne Strom, | damit nicht | das ganze Land* | dunkel wurde. #.5
-Doch schon | in der ersten Nacht | liegt auf Rügen | eine Frau | in den Wehen.* #0
+Dieser Mann | öffnet die Tür | und sieht nur | eine Wand aus Schnee.* #.45
+Er ahnt: | Am Morgen kommt er | nicht nach Hause.* #.5
+Am dreizehnten Februar | neunzehnhundert neunundsiebzig* | hat um zweiundzwanzig Uhr | seine Nachtschicht begonnen, | im Kernkraftwerk Lubmin. #.35
+Um sechs Uhr dreiundzwanzig | soll der Frühzug kommen. #.5
+Er kommt nicht.* #.6
+Hunderte sitzen | im Werk fest,* | und die Reaktoren | müssen weiterlaufen. #.45
+Eine Schneefräse | bleibt stecken,* | eine Dampflok auch. #.35
+Ein Konvoi | aus Bussen | muss umkehren.* #.5
+An Silvester | ist hier ein Motor | durchgebrannt,* | ein Reaktor | musste gedrosselt werden. #.4
+Jetzt hofft er, | dass bloß | nichts passiert.* #.5
+Das Essen | wird knapp.* #.35
+Einige fahren | auf Skiern los* | und brechen | in einen Laden ein.* #.5
+Fast zwei Tage | vergehen.* #.5
+Am fünfzehnten Februar, | um halb vier nachmittags, | kommen die | ersten Hubschrauber.* #.45
+Doch Lichtmasten | stehen im Weg.* #.4
+Also legen sie | zwei um. #.45
+Abgebaute Traktorscheinwerfer* | leuchten | ins Schneetreiben. #1.2
+Dann landet | die Ablösung.* #.6
+Nach dreiundfünfzig Stunden* | ist die Schicht | zu Ende. #.5
+Im letzten Flug | sitzt auch er.* #.5
+Und das Kraftwerk | lief die ganze Zeit | weiter.* #0

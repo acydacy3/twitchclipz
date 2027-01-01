@@ -2,19 +2,20 @@ Der Lokführer | steckt im Schnee fest.* #.4
 Hinter ihm sitzen | rund achtzig Menschen.* #.5
 Es ist der | neunundzwanzigste Dezember | neunzehnhundert achtundsiebzig,* | ein Abend | auf der Insel Rügen. #.35
 Seit dem Vortag | tobt hier | ein Schneesturm.* #.4
-Eine zweite Lok | kommt dazu. #.4
-Auch sie | fährt sich fest.* #.6
-Auf den Schienen | geht jetzt nichts mehr. #.35
-Also fahren | dreißig Freiwillige* los, | mitten in den Sturm. #.4
+Zwei Loks sollen | den Zug befreien. #.4
+Beide fahren sich fest.* #.6
+Und das Schneetreiben | wird immer stärker.* #.4
 Im Zug | vergehen Stunden.* #.4
 Es wird Mitternacht. #.5
-Gegen Viertel nach zwei | holen Busse* | die Reisenden heraus. #.4
-Sie schlafen | in Gaststätten | und Schulen. #.45
-Als der leere Zug | abgeschleppt werden soll, | springt der erste Wagen | aus den Schienen.* #.45
-Und auf der Strecke | liegt eine Schneewand,* | dreihundert Meter lang | und bis zu | sechs Meter hoch.* #.35
+Gegen Viertel nach zwei | holen Busse* | die Reisenden heraus. #.45
+Sie schlafen | in Gaststätten | und Schulen. #.5
+Am nächsten Tag | wollen dreißig Freiwillige* | den leeren Zug | abschleppen. #.4
+Da springt | der erste Wagen | aus den Schienen.* #.5
+Am zweiten Januar | ist das erste Stück | der Strecke frei. #.35
+Doch dahinter liegt | eine Schneewand,* | dreihundert Meter lang | und bis zu | sechs Meter hoch.* #.35
 Sie ist | fest wie Beton.* #.4
 Soldaten bringen | dreihundertfünfzig Kilogramm | Sprengstoff.* #1.2
-Dann fliegt die Wand | in die Luft.* #.6
-Erst am zweiten Januar | ist die Strecke frei. #.4
-Der leere Zug | steckte tagelang* | im Schnee, | seine Reisenden | nur ein paar Stunden.* #.5
-Doch auf anderen Gleisen | gefriert jetzt | die Kohle* | für den Strom. #0
+Dann sprengen sie | die Wand auf.* #.6
+Am dritten Januar, | spät am Abend, | rollt der erste Zug | durch.* #.45
+Die Reisenden | kamen nach Stunden frei, | die ganze Strecke | erst nach fünf Tagen.* #.5
+Doch auf anderen Gleisen | friert längst | die Kohle* | für den Strom fest. #0
