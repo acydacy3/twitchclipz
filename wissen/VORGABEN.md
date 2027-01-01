@@ -12,7 +12,7 @@ Seine Worte, seine Entscheidungen. **Nie erneut fragen, nie neu erklären lassen
 
 **Inhalt und Bild**
 - Immer familienfreundlich, „niemals gore“. Erlaubt: offene Cartoon-Wunde wie in Koepcke Folge 5 (Benzin). Ein roter Tropfen bei einem Strichmännchen ist kein Gore (29.12.2026). Nie im Bild: Abschneiden, Verstümmeln. Dafür eine Lösung finden.
-- Stil passend zur Geschichte. Am meisten gelobt: PS2-Stiltest (Okene, dazu „auch extrem gut“ bei den Brüdern, 30.12.2026), Comic mit Panels, Pixel mit Textkasten, **Manga** („extrem gut“, 29.12. bei den Strohsoldaten und 30.12.2026 bei den Brüdern). Auch weitere Reels im **Tusche-Stil** der Strohsoldaten, „weil die mit der dramatischen musik auf den beat und schnitt super stark funktioniert“ (01.01.2027). Kleine grafische Elemente in Vielfalt, keines ist Pflicht.
+- Stil passend zur Geschichte. Am meisten gelobt: PS2-Stiltest (Okene, dazu „auch extrem gut“ bei den Brüdern, 30.12.2026), Comic mit Panels, Pixel mit Textkasten, **Manga** („extrem gut“, 29.12. bei den Strohsoldaten und 30.12.2026 bei den Brüdern). Kleine grafische Elemente in Vielfalt, keines ist Pflicht.
 - Hände in normaler Größe; wer greift, greift wirklich.
 
 **Stimme**
@@ -23,7 +23,7 @@ Seine Worte, seine Entscheidungen. **Nie erneut fragen, nie neu erklären lassen
 - Erst kurze Stiltests, er wählt, dann ein finaler Testclip (Logik, Stimme, Musik, Optik), dann Produktion.
 - Anmerkungen zu Tests vermerken und in der Produktion beachten, Tests nicht neu rendern.
 - Vor **jeder** Produktion, Reel wie Reihe, die acht Punkte „Vor dem Bau“ in `serien/reels_ohne_stimme/REZEPT.md` durchgehen: „am besten merken was beachtet wurde vor produktion“ (30.12.2026, zum Manga-Clip der Brüder).
-- **Hauptlinie (01.01.2027):** „viele virale und ganze geschichten produzieren, die alle seo agenten und playbook absegnen und nebenbei oder sogar aus diesen viralen reels ganze reihen“ produzieren oder hochladen.
+- **Hauptlinie (01.01.2027):** „viele virale und ganze geschichten produzieren, die alle seo agenten und playbook absegnen und nebenbei oder sogar aus diesen viralen reels ganze reihen“ produzieren oder hochladen. Gern mehr **von der Art der Strohsoldaten-Geschichte** (wenige gegen eine Übermacht, gerettet durch eine List), „weil die mit der dramatischen musik auf den beat und schnitt super stark funktioniert“. Gemeint: „nicht den tusche stil sondern die geschichte“; der Stil bleibt je Geschichte offen.
 - Mehr als 2–3 Folgen, nicht zwingend zehn, logische Mindestlänge. Dazu ein Langvideo mit 2–4 Minuten.
 - Trends, Hooks, Titel und Beschreibung laufen automatisch mit, ohne dass er es erwähnt, bei Einzelvideos genauso wie bei Reihen (29.12.2026). SEO umfasst dabei immer „alles erdenkliche“: Konkurrenz, Trend, Evergreen „etc pp“ (30.12.2026). Jeder YouTube-Upload mit SEO-Expertise bei Titel, Keywords, Beschreibung und Tags, dafür immer kostenlose Recherche (YouTube-API oder vidIQ ohne Credits).
 
