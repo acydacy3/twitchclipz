@@ -2,14 +2,17 @@
 // Hubschrauber nach Mi-8 (Marinehubschraubergeschwader 18, Umruestung laut Chronik vor dem Winter 1978 abgeschlossen): Raeder, fuenf Blaetter, runde Fenster. Keine Aufschrift.
 const B3=(a,b,c,k=1)=>[a[0]+b[0]*k+c[0],a[1]+b[1]*k+c[1],a[2]+b[2]*k+c[2]],ebene=(x0,z0,x1,z1,y=0)=>[[x0,y,z0],[x1,y,z0],[x1,y,z1],[x0,y,z1]],qd=(x0,y0,x1,y1,z)=>[[x0,y0,z],[x1,y0,z],[x1,y1,z],[x0,y1,z]];
 const voll=f=>fuell(ek([[-300,-300],[1380,-300],[1380,2220],[-300,2220]]),f);
-const RING=[...Array(8)].map((_,i)=>{const a=-PI/2+.42+i/8*TAU;return[12.6*cos(a),12.6*sin(a)]}),FOLGE=[0,7,1,6,2,5,3,4]; // vorn zuerst
+const RING=[...Array(8)].map((_,i)=>{const a=-PI/2+.42+i/8*TAU;return[12.6*cos(a),12.6*sin(a)]}),FOLGE=[0,3,4,2,5,1,7,6]; // Reihenfolge des Anzuendens
 // Schneeflocken als Striche im Raum: Wind v, Kasten b um die Kamera
 const flocken=(t,n,v,b,sd,w,col,len=.05)=>{const q=(x,m)=>((x%m)+m)%m;for(let i=0;i<n;i++){const p=[0,1,2].map(j=>b[j][0]+q(hash(i*(3.1+j*2.3)+sd)*(b[j][1]-b[j][0])+v[j]*t*(.8+.4*hash(i*1.7+sd)),b[j][1]-b[j][0])),e=p.map((x,j)=>x-v[j]*len*(.6+.8*hash(i+sd)));const a=pr(p);if(a[2]<.35)continue;const c=pr(e);if(c[2]<.3)continue;ink([[a[0],a[1]],[c[0],c[1]]],clamp(w*a[3]*(.6+.8*hash(i*7+sd)),1.6,26),col,0)}};
-// Schneeballen, hinten zuerst; jeder deckt die Kante des vorigen
-const ballen=(L,lw=10,k=0)=>{for(const[x,y,r]of L){if(r<2)continue;const q=kreis(x,y,r);X.strokeStyle=C.wl;X.lineWidth=min(lw,r*.25)*2;X.globalAlpha=1-k;if(k<1)X.stroke(q);X.globalAlpha=1;fuell(q,C.w0);if(k<1&&r>14){X.globalAlpha=1-k;ink([...Array(9)].map((_,i)=>{const a=PI*(.08+.66*i/8);return[x+cos(a)*r*.74,y+sin(a)*r*.74]}),r*.2,C.wr,0);X.globalAlpha=1}}};
+// Schneewolke: drei Lagen, je Lage eine gemeinsame Kontur, dazu wenige Federboegen. L: [x,y,r,tiefe]
+const ballen=(L,lw=9,k=0)=>{const n=L.length,G=[L.slice(0,n/3|0),L.slice(n/3|0,2*n/3|0),L.slice(2*n/3|0)];G.forEach((g,gi)=>{const q=new Path2D,V=g.filter(b=>b[2]>=3);if(!V.length)return;for(const[x,y,r]of V)for(let i=0;i<5;i++){const a=i*1.2566+x*.01,d=r*.42,e=r*(.55+.22*hash(i*3+floor(r)*0+n+gi*7));q.moveTo(x+cos(a)*d*1.25+e,y+sin(a)*d*.8);q.arc(x+cos(a)*d*1.25,y+sin(a)*d*.8,e,0,7)}
+ if(k<1){X.globalAlpha=1-k;X.lineJoin='round';X.strokeStyle=C.wl;X.lineWidth=lw*1.6;X.stroke(q)}X.globalAlpha=1;fuell(q,C.w0);if(k<1){X.save();X.clip(q);X.globalAlpha=1-k;V.forEach(([x,y,r],i)=>{if(r<12)return;X.save();X.translate(x,y);X.scale(1.3,.85);if(i%2==0)ink([...Array(7)].map((_,j)=>{const a=PI*(.12+.5*j/6);return[cos(a)*r*.7,sin(a)*r*.7]}),r*.3,C.wr,0);if(i%3==0)ink([...Array(6)].map((_,j)=>{const a=PI*(1.15+.45*j/5);return[cos(a)*r*.6,sin(a)*r*.6]}),max(2,lw*.55),C.wl,0);X.restore()});X.restore();X.globalAlpha=1}})};
 // Fackel: Fuss des Stiels, Richtung, Flamme mit Wind (Bildraum), an 0..1
-const fackel=(a,d,an,t,o={})=>{const l=o.l||.62,D=nr(d),k=pl(a,D,l),A=pr(a),K=pr(k),s=K[3],lw=clamp(s*.012,1.5,8);if(A[2]<.2)return;lin3(a,k,.05,C.stl);lin3(a,k,.03,C.st);const kn=pl(k,D,-.16);lin3(kn,pl(k,D,.02),.105,C.stl);lin3(kn,pl(k,D,.01),.08,C.kopf);
+const fackel=(a,d,an,t,o={})=>{const l=o.l||.62,D=nr(d),k=pl(a,D,l),A=pr(a),K=pr(k),s=max(K[3],o.ms||0),lw=clamp(s*.012,1.5,8);if(A[2]<.2)return;lin3(a,k,.05,C.stl);lin3(a,k,.03,C.st);const kn=pl(k,D,-.16);lin3(kn,pl(k,D,.02),.105,C.stl);lin3(kn,pl(k,D,.01),.08,C.kopf);
  if(an<=.02)return;const fl=.10*vn(t*9+(o.sd||0)*7),w=(o.wind??.25)+fl,h=s*(o.g||.36)*an*(1+.14*vn(t*13+(o.sd||0)*3)),b=s*.10*(.6+.4*an)*(o.b||1),F=(m,c,ln)=>{const P=[[-.9,.15],[-1.05,-.25],[-.62,-.95],[-.3,-1.35],[.12,-2.0],[.3,-1.35],[.75,-.95],[1.02,-.2],[.75,.2],[0,.42]].map(([x,y],i)=>{const u=max(0,-y)/2;return[K[0]+(x*b+.35*b*vn(t*11+i*2.1+(o.sd||0))*u*2)*m+w*h*u*u*1.5*m+.12*b,K[1]+y*h*.5*m*(1-.45*min(1,abs(w))*u)]});const q=kv(P);if(ln){X.lineJoin='round';X.strokeStyle=ln;X.lineWidth=lw*2.4;X.stroke(q)}fuell(q,c)};F(1,C.f0,C.fl);F(.68,C.f1);F(.36,C.f2)};
+// Bildpunkt -> Ort auf dem Boden (null ueber dem Horizont)
+const grundpunkt=(x,y)=>{const A=(x-KA.cx)/KA.f,B=-(y-KA.cy)/KA.f,a=A*KA.cr+B*KA.sr,b=-A*KA.sr+B*KA.cr,v=b*KA.cn+KA.sn,c=-b*KA.sn+KA.cn;if(v>-.004)return null;const k=-KA.o[1]/v;return[KA.o[0]+k*(a*KA.cg+c*KA.sg),KA.o[2]+k*(-a*KA.sg+c*KA.cg)]};
 // Lichtkreis auf dem Schnee
 const kreis3=(x,z,r,y=.01,n=26)=>[...Array(n)].map((_,i)=>[x+r*cos(i/n*TAU),y,z+r*sin(i/n*TAU)]);
 const lichtung=(x,z,r,an)=>{if(an>.02)C.pool(x,z,r*(.4+.6*an),an)};
@@ -66,20 +69,20 @@ const schlitten=(p,t,o={})=>{const e=pr(p),s=e[3],m=(x,y)=>[e[0]+x*s,e[1]-y*s],q
  X.restore()};
 // Helfer mit Fackel: steht auf dem Ring, haelt den Stiel wirklich fest
 const HELF={};const helfer=(x,z,t,an,sd,o={})=>{const g=o.g??atan2(z,-x)+.0,h=1.75,F=[cos(g),0,-sin(g)],R=[-sin(g),0,-cos(g)],zi=pl(pl([x,1.3,z],F,.42),R,.13),d=[.12*F[0],1,.12*F[2]];let b=HELF[x+'_'+z+'_'+g];if(!b)b=HELF[x+'_'+z+'_'+g]=greif({x,y:0,z,g,h,a:'helfer',p:PO({r:.05,k:-.18}),s:{},w:{V:{r:d}}},'V',zi,[-.3,-1,.3]);
- const J=pr([x,1,z]);if(J[2]<.6)return;if(J[3]*h<70){const q=mann(mit({},b,{t,w:{V:{r:d}},m:{o:.5}}));fackel(pl(zi,d,-.18),d,an,t,{sd,wind:o.wind,g:o.fg||.5,b:1.6});return}mann(mit({},b,{t,wind:o.wi??.6,w:{V:{r:d}},hv:.06,m:{o:.5,z:.3,by:-.4},extra:(J,zu)=>zu(pr(J.gV)[2]+.02,()=>fackel(pl(J.gV,d,-.2),d,an,t,{sd,wind:o.wind,g:o.fg||.5}))}))};
+ const J=pr([x,1,z]);if(J[2]<.6)return;if(J[3]*h<70){const q=mann(mit({},b,{t,w:{V:{r:d}},m:{o:.5}}));fackel(pl(zi,d,-.18),d,an,t,{sd,wind:o.wind,g:o.fg||.5,b:1.6,ms:o.ms});return}mann(mit({},b,{t,wind:o.wi??.6,w:{V:{r:d}},hv:.06,m:{o:.5,z:.3,by:-.4},extra:(J,zu)=>zu(pr(J.gV)[2]+.02,()=>fackel(pl(J.gV,d,-.2),d,an,t,{sd,wind:o.wind,g:o.fg||.5}))}))};
 // Sportplatz bei Nacht: Haeuser ohne Licht, tote Flutlichtmasten, Tor
 const platz=(t,an,o={})=>{const Q=[],zu=(p,f,b=0)=>Q.push([kd(p[0]-KA.o[0],p[1]-KA.o[1],p[2]-KA.o[2])[2]+b,f]);C.himmel(pr([KA.o[0]+1e3*sin(0),KA.o[1],KA.o[2]+1e3])[1]);fr(ebene(-220,-60,220,260),C.boden);C.bodenton();
  for(let i=0;i<8;i++){const x=-62+i*17+4*hash(i),z=46+10*hash(i*3),h=5+3*hash(i*5),b=10+4*hash(i*7);zu([x,0,z],()=>{fr(qd(x,0,x+b,h,z),C.haus,C.hw,C.hk);fr([[x-.5,h,z],[x+b+.5,h,z],[x+b-1,h+3.4,z+3],[x+1,h+3.4,z+3]],C.dach,C.hw,C.hk);for(let k=0;k<3;k++)fr(qd(x+1.4+k*b/3.3,1.7,x+2.7+k*b/3.3,3.3,z-.05),C.fe0,C.hw*.6,C.hk)})}
  for(let i=0;i<4;i++){const x=i%2?19:-19,z=i<2?-6:20;zu([x,0,z],()=>{lin3([x,0,z],[x,15,z],.3,C.hk);lin3([x,0,z],[x,15,z],.16,C.mast);const r=x>0?-1:1;fr([[x-1.3,14.6,z],[x+1.3,14.6,z],[x+1.3,16.4,z],[x-1.3,16.4,z]],C.mast,C.hw,C.hk);for(let k=0;k<6;k++)fr(qd(x-1.1+(k%3)*.78,14.8+floor(k/3)*.8,x-.55+(k%3)*.78,15.35+floor(k/3)*.8,z-.06),C.tot,0)})}
  zu([0,0,27],()=>{for(const[a,b]of[[[-3.66,0,27],[-3.66,2.44,27]],[[3.66,0,27],[3.66,2.44,27]],[[-3.66,2.44,27],[3.66,2.44,27]],[[-3.66,2.44,27],[-3.66,0,29]],[[3.66,2.44,27],[3.66,0,29]]])lin3(a,b,.16,C.tor)});
  RING.forEach(([x,z],i)=>{const k=FOLGE.indexOf(i);lichtung(x*.95,z*.95,o.pr||4.4,an[k])});if(o.wasBoden)o.wasBoden();
- if(!o.ohneLeute)RING.forEach(([x,z],i)=>{const k=FOLGE.indexOf(i);if(!o.nur||o.nur(i))zu([x,0,z],()=>helfer(x,z,t,an[k],i,{wind:o.wind??.35,fg:o.fg}))});
+ if(!o.ohneLeute)RING.forEach(([x,z],i)=>{const k=FOLGE.indexOf(i);if(!o.nur||o.nur(i))zu([x,0,z],()=>helfer(x,z,t,an[k],i,{wind:o.wind??.35,fg:o.fg,ms:o.ms}))});
  if(o.dazu)o.dazu(zu);Q.sort((a,b)=>b[0]-a[0]);for(const q of Q)q[1]()};
 // Kanzel von innen, der Pilot von hinten, rechte Hand am Steuerknueppel, linke am Hebel. w = 0 Nacht .. 1 alles weiss
-const PILZ=[.17,.86,.5],PILL=[-.34,.72,.28];
-const pilot=(t,o={})=>{const z=o.zitter||0,zi=[PILZ[0]+.012*sin(t*3.1)+z*.006*sin(t*47),PILZ[1],PILZ[2]+.014*sin(t*2.3+1)],b0={x:0,y:-.32,z:0,g:-PI/2,h:1.75,a:'pilot',oben:1,p:PO({r:.05,k:.04+.03*sin(t*1.7)}),s:{},kd:[o.dreh||0,0],w:{V:{r:[.1,1,0],s:[0,0,-1]},H:{r:[1,.35,0],s:[0,-1,0]}}};let b=greif(b0,'V',zi,[-.5,-1,.55]);b=greif(b,'H',PILL,[-.5,-1,.5]);
+const PILZ=[.17,.99,.47],PILL=[-.34,.72,.28];
+const pilot=(t,o={})=>{const z=o.zitter||0,zi=[PILZ[0]+.012*sin(t*3.1)+z*.006*sin(t*47),PILZ[1],PILZ[2]+.014*sin(t*2.3+1)],b0={x:0,y:-.32,z:0,g:-PI/2,h:1.75,a:'pilot',oben:1,p:PO({r:.05,k:.04+.03*sin(t*1.7)}),s:{},kd:[o.dreh||0,0],w:{V:{r:[.1,1,0],s:[0,0,-1]},H:{r:[1,.35,0],s:[0,-1,0]}}};let b=greif(b0,'V',zi,[-.35,-.8,.9]);b=greif(b,'H',PILL,[-.5,-1,.5]);
  // Knueppel laeuft durch die Faust
- const Kn=[.12,.18,.62],st=(a,b,w)=>{lin3(a,b,w*1.6,C.kl);lin3(a,b,w,C.kn)};b.hv=.1;b.t=t;b.helm=1;b.wind=0;b.extra=(J,zu)=>{const g=J.gV,d=nr(pl(g,Kn,-1)),e=pr(g)[2];zu(e+.03,()=>{st(Kn,pl(g,d,.1),.045)});const l=J.gH;zu(pr(l)[2]+.03,()=>st([-.34,.42,-.02],pl(l,nr(pl(l,[-.34,.42,-.02],-1)),.1),.045))};
+ const Kn=[.12,.18,.62],st=(a,b,w)=>{lin3(a,b,w*1.6,C.kl);lin3(a,b,w,C.kn)};b.hv=.1;b.t=t;b.helm=1;b.wind=0;b.extra=(J,zu,q)=>{zu(pr(q.Su)[2]-.22,()=>{const a=pr(pl(q.Su,[-.085,.05,-.03])),e=pr(pl(q.Su,[.085,.05,-.03])),r=.075*a[3];form(uni([],[huell([[a[0],a[1],r],[(a[0]+e[0])/2,(a[1]+e[1])/2+r*.35,r*1.1],[e[0],e[1],r]])]),C.kragen,C.kw*1.4,r*.5)});const g=J.gV,d=nr(pl(g,Kn,-1)),e=pr(g)[2];zu(e+.03,()=>{st(Kn,pl(g,d,.085),.045);const k=pr(pl(g,d,.085));form(kreis(k[0],k[1],.034*k[3]),{f:C.kn,l:C.kl},C.kw*.7)});const l=J.gH;zu(pr(l)[2]+.03,()=>st([-.34,.42,-.02],pl(l,nr(pl(l,[-.34,.42,-.02],-1)),.1),.045))};
  return{b,sitz:()=>{const P=[[-.25,.2,-.2],[.25,.2,-.2],[.235,1.0,-.27],[.15,1.1,-.28],[-.15,1.1,-.28],[-.235,1.0,-.27]];fr(P,C.sitz,C.kw*1.6,C.kl);const I=[[-.19,.28,-.205],[.19,.28,-.205],[.175,.96,-.272],[-.175,.96,-.272]];fr(I,C.sitz2||C.sitz,C.kw*.6,C.kl)}}};
 const kanzel=(t,w,o={})=>{voll(C.innen);X.save();
  // draussen

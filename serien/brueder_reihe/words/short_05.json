@@ -1,0 +1,998 @@
+[
+ {
+  "word": "In",
+  "start": 0.0,
+  "end": 0.14,
+  "eos": false
+ },
+ {
+  "word": "diesem",
+  "start": 0.14,
+  "end": 0.32,
+  "eos": false
+ },
+ {
+  "word": "Umzugswagen",
+  "start": 0.32,
+  "end": 1.0,
+  "eos": false
+ },
+ {
+  "word": "stecken",
+  "start": 1.0,
+  "end": 1.3,
+  "eos": false
+ },
+ {
+  "word": "zwei",
+  "start": 1.3,
+  "end": 1.54,
+  "eos": false
+ },
+ {
+  "word": "Flugzeuge",
+  "start": 1.54,
+  "end": 2.16,
+  "eos": true
+ },
+ {
+  "word": "Neunzehnhundert",
+  "start": 2.66,
+  "end": 2.92,
+  "eos": false
+ },
+ {
+  "word": "neunundachtzig",
+  "start": 2.92,
+  "end": 3.18,
+  "eos": false
+ },
+ {
+  "word": "West-Berlin",
+  "start": 4.19,
+  "end": 4.82,
+  "eos": true
+ },
+ {
+  "word": "Zwei",
+  "start": 5.47,
+  "end": 5.68,
+  "eos": false
+ },
+ {
+  "word": "von",
+  "start": 5.68,
+  "end": 5.88,
+  "eos": false
+ },
+ {
+  "word": "drei",
+  "start": 5.88,
+  "end": 6.1,
+  "eos": false
+ },
+ {
+  "word": "Brüdern",
+  "start": 6.1,
+  "end": 6.44,
+  "eos": false
+ },
+ {
+  "word": "haben",
+  "start": 6.44,
+  "end": 6.66,
+  "eos": false
+ },
+ {
+  "word": "ihn",
+  "start": 6.66,
+  "end": 6.8,
+  "eos": false
+ },
+ {
+  "word": "bestellt",
+  "start": 6.8,
+  "end": 7.14,
+  "eos": true
+ },
+ {
+  "word": "Die",
+  "start": 7.58,
+  "end": 7.64,
+  "eos": false
+ },
+ {
+  "word": "Flugzeuge",
+  "start": 7.64,
+  "end": 8.18,
+  "eos": false
+ },
+ {
+  "word": "sind",
+  "start": 8.18,
+  "end": 8.34,
+  "eos": false
+ },
+ {
+  "word": "winzig",
+  "start": 8.34,
+  "end": 8.72,
+  "eos": true
+ },
+ {
+  "word": "Dafür",
+  "start": 9.27,
+  "end": 9.48,
+  "eos": false
+ },
+ {
+  "word": "haben",
+  "start": 9.48,
+  "end": 9.7,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 9.7,
+  "end": 9.84,
+  "eos": false
+ },
+ {
+  "word": "ihre",
+  "start": 9.84,
+  "end": 10.02,
+  "eos": false
+ },
+ {
+  "word": "Kneipe",
+  "start": 10.02,
+  "end": 10.32,
+  "eos": false
+ },
+ {
+  "word": "verkauft",
+  "start": 10.32,
+  "end": 10.68,
+  "eos": true
+ },
+ {
+  "word": "Beide",
+  "start": 11.14,
+  "end": 11.4,
+  "eos": false
+ },
+ {
+  "word": "sind",
+  "start": 11.4,
+  "end": 11.54,
+  "eos": false
+ },
+ {
+  "word": "vor",
+  "start": 11.54,
+  "end": 11.68,
+  "eos": false
+ },
+ {
+  "word": "Jahren",
+  "start": 11.68,
+  "end": 11.96,
+  "eos": false
+ },
+ {
+  "word": "aus",
+  "start": 11.96,
+  "end": 12.16,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 12.16,
+  "end": 12.28,
+  "eos": false
+ },
+ {
+  "word": "DDR",
+  "start": 12.28,
+  "end": 12.5,
+  "eos": false
+ },
+ {
+  "word": "geflohen",
+  "start": 12.5,
+  "end": 13.04,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 13.37,
+  "end": 13.44,
+  "eos": false
+ },
+ {
+  "word": "im",
+  "start": 13.44,
+  "end": 13.56,
+  "eos": false
+ },
+ {
+  "word": "Westen",
+  "start": 13.56,
+  "end": 13.9,
+  "eos": false
+ },
+ {
+  "word": "sind",
+  "start": 13.9,
+  "end": 14.02,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 14.02,
+  "end": 14.16,
+  "eos": false
+ },
+ {
+  "word": "sicher",
+  "start": 14.16,
+  "end": 14.4,
+  "eos": true
+ },
+ {
+  "word": "Und",
+  "start": 15.01,
+  "end": 15.1,
+  "eos": false
+ },
+ {
+  "word": "jetzt",
+  "start": 15.1,
+  "end": 15.32,
+  "eos": false
+ },
+ {
+  "word": "wollen",
+  "start": 15.32,
+  "end": 15.54,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 15.54,
+  "end": 15.68,
+  "eos": false
+ },
+ {
+  "word": "zurück",
+  "start": 15.68,
+  "end": 15.95,
+  "eos": true
+ },
+ {
+  "word": "Über",
+  "start": 16.41,
+  "end": 16.54,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 16.54,
+  "end": 16.66,
+  "eos": false
+ },
+ {
+  "word": "Mauer",
+  "start": 16.66,
+  "end": 16.96,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 17.44,
+  "end": 17.52,
+  "eos": false
+ },
+ {
+  "word": "den",
+  "start": 17.52,
+  "end": 17.62,
+  "eos": false
+ },
+ {
+  "word": "Osten",
+  "start": 17.62,
+  "end": 17.98,
+  "eos": true
+ },
+ {
+  "word": "Denn",
+  "start": 18.68,
+  "end": 18.82,
+  "eos": false
+ },
+ {
+  "word": "in",
+  "start": 18.82,
+  "end": 19.04,
+  "eos": false
+ },
+ {
+  "word": "Ost-Berlin",
+  "start": 19.04,
+  "end": 19.68,
+  "eos": false
+ },
+ {
+  "word": "lebt",
+  "start": 19.68,
+  "end": 20.02,
+  "eos": false
+ },
+ {
+  "word": "noch",
+  "start": 20.02,
+  "end": 20.18,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 20.18,
+  "end": 20.32,
+  "eos": false
+ },
+ {
+  "word": "Dritte",
+  "start": 20.32,
+  "end": 20.64,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 21.04,
+  "end": 21.14,
+  "eos": false
+ },
+ {
+  "word": "ihn",
+  "start": 21.14,
+  "end": 21.28,
+  "eos": false
+ },
+ {
+  "word": "wollen",
+  "start": 21.28,
+  "end": 21.46,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 21.46,
+  "end": 21.62,
+  "eos": false
+ },
+ {
+  "word": "holen",
+  "start": 21.62,
+  "end": 21.95,
+  "eos": true
+ },
+ {
+  "word": "Der",
+  "start": 22.42,
+  "end": 22.5,
+  "eos": false
+ },
+ {
+  "word": "Erste",
+  "start": 22.5,
+  "end": 22.76,
+  "eos": false
+ },
+ {
+  "word": "nahm",
+  "start": 22.76,
+  "end": 23.02,
+  "eos": false
+ },
+ {
+  "word": "den",
+  "start": 23.02,
+  "end": 23.12,
+  "eos": false
+ },
+ {
+  "word": "Fluss",
+  "start": 23.12,
+  "end": 23.44,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 23.9,
+  "end": 23.98,
+  "eos": false
+ },
+ {
+  "word": "Zweite",
+  "start": 23.98,
+  "end": 24.3,
+  "eos": false
+ },
+ {
+  "word": "nahm",
+  "start": 24.3,
+  "end": 24.66,
+  "eos": false
+ },
+ {
+  "word": "ein",
+  "start": 24.66,
+  "end": 24.8,
+  "eos": false
+ },
+ {
+  "word": "Seil",
+  "start": 24.8,
+  "end": 25.14,
+  "eos": true
+ },
+ {
+  "word": "Für",
+  "start": 25.54,
+  "end": 25.62,
+  "eos": false
+ },
+ {
+  "word": "den",
+  "start": 25.62,
+  "end": 25.74,
+  "eos": false
+ },
+ {
+  "word": "Dritten",
+  "start": 25.74,
+  "end": 26.02,
+  "eos": false
+ },
+ {
+  "word": "bleibt",
+  "start": 26.02,
+  "end": 26.26,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 26.26,
+  "end": 26.5,
+  "eos": false
+ },
+ {
+  "word": "Luft",
+  "start": 26.5,
+  "end": 26.63,
+  "eos": true
+ },
+ {
+  "word": "Ein",
+  "start": 27.09,
+  "end": 27.24,
+  "eos": false
+ },
+ {
+  "word": "winziges",
+  "start": 27.24,
+  "end": 27.64,
+  "eos": false
+ },
+ {
+  "word": "Flugzeug",
+  "start": 27.64,
+  "end": 28.2,
+  "eos": false
+ },
+ {
+  "word": "hat",
+  "start": 28.2,
+  "end": 28.32,
+  "eos": false
+ },
+ {
+  "word": "sie",
+  "start": 28.32,
+  "end": 28.42,
+  "eos": false
+ },
+ {
+  "word": "darauf",
+  "start": 28.42,
+  "end": 28.6,
+  "eos": false
+ },
+ {
+  "word": "gebracht",
+  "start": 28.6,
+  "end": 28.94,
+  "eos": true
+ },
+ {
+  "word": "Einer",
+  "start": 29.36,
+  "end": 29.56,
+  "eos": false
+ },
+ {
+  "word": "soll",
+  "start": 29.56,
+  "end": 29.7,
+  "eos": false
+ },
+ {
+  "word": "drüben",
+  "start": 29.7,
+  "end": 30.02,
+  "eos": false
+ },
+ {
+  "word": "landen",
+  "start": 30.02,
+  "end": 30.46,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 30.89,
+  "end": 30.98,
+  "eos": false
+ },
+ {
+  "word": "andere",
+  "start": 30.98,
+  "end": 31.18,
+  "eos": false
+ },
+ {
+  "word": "soll",
+  "start": 31.18,
+  "end": 31.36,
+  "eos": false
+ },
+ {
+  "word": "kreisen",
+  "start": 31.36,
+  "end": 31.8,
+  "eos": true
+ },
+ {
+  "word": "Dann",
+  "start": 32.23,
+  "end": 32.34,
+  "eos": false
+ },
+ {
+  "word": "einsteigen",
+  "start": 32.34,
+  "end": 32.98,
+  "eos": false
+ },
+ {
+  "word": "abheben",
+  "start": 33.59,
+  "end": 34.0,
+  "eos": false
+ },
+ {
+  "word": "weg",
+  "start": 34.3,
+  "end": 34.45,
+  "eos": true
+ },
+ {
+  "word": "Am",
+  "start": 35.0,
+  "end": 35.1,
+  "eos": false
+ },
+ {
+  "word": "elften",
+  "start": 35.1,
+  "end": 35.36,
+  "eos": false
+ },
+ {
+  "word": "Mai",
+  "start": 35.54,
+  "end": 35.66,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 35.66,
+  "end": 35.86,
+  "eos": false
+ },
+ {
+  "word": "es",
+  "start": 35.86,
+  "end": 35.98,
+  "eos": false
+ },
+ {
+  "word": "so",
+  "start": 35.98,
+  "end": 36.14,
+  "eos": false
+ },
+ {
+  "word": "weit",
+  "start": 36.14,
+  "end": 36.36,
+  "eos": true
+ },
+ {
+  "word": "In",
+  "start": 36.87,
+  "end": 36.96,
+  "eos": false
+ },
+ {
+  "word": "Ost-Berlin",
+  "start": 36.96,
+  "end": 37.56,
+  "eos": false
+ },
+ {
+  "word": "hockt",
+  "start": 37.56,
+  "end": 37.9,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 37.9,
+  "end": 38.04,
+  "eos": false
+ },
+ {
+  "word": "Dritte",
+  "start": 38.04,
+  "end": 38.32,
+  "eos": false
+ },
+ {
+  "word": "im",
+  "start": 38.32,
+  "end": 38.48,
+  "eos": false
+ },
+ {
+  "word": "Gebüsch",
+  "start": 38.48,
+  "end": 38.86,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 38.86,
+  "end": 39.0,
+  "eos": false
+ },
+ {
+  "word": "wartet",
+  "start": 39.0,
+  "end": 39.32,
+  "eos": true
+ },
+ {
+  "word": "In",
+  "start": 39.74,
+  "end": 39.88,
+  "eos": false
+ },
+ {
+  "word": "West-Berlin",
+  "start": 39.88,
+  "end": 40.44,
+  "eos": false
+ },
+ {
+  "word": "im",
+  "start": 40.58,
+  "end": 40.66,
+  "eos": false
+ },
+ {
+  "word": "Park",
+  "start": 40.66,
+  "end": 40.86,
+  "eos": false
+ },
+ {
+  "word": "Hasenheide",
+  "start": 40.86,
+  "end": 41.54,
+  "eos": false
+ },
+ {
+  "word": "stehen",
+  "start": 42.08,
+  "end": 42.2,
+  "eos": false
+ },
+ {
+  "word": "seine",
+  "start": 42.2,
+  "end": 42.4,
+  "eos": false
+ },
+ {
+  "word": "Brüder",
+  "start": 42.4,
+  "end": 42.76,
+  "eos": false
+ },
+ {
+  "word": "bei",
+  "start": 42.76,
+  "end": 42.92,
+  "eos": false
+ },
+ {
+  "word": "den",
+  "start": 42.92,
+  "end": 43.04,
+  "eos": false
+ },
+ {
+  "word": "Flugzeugen",
+  "start": 43.04,
+  "end": 43.64,
+  "eos": true
+ },
+ {
+  "word": "Zwischen",
+  "start": 44.11,
+  "end": 44.38,
+  "eos": false
+ },
+ {
+  "word": "ihnen",
+  "start": 44.38,
+  "end": 44.56,
+  "eos": false
+ },
+ {
+  "word": "steht",
+  "start": 44.56,
+  "end": 44.8,
+  "eos": false
+ },
+ {
+  "word": "nur",
+  "start": 44.8,
+  "end": 44.96,
+  "eos": false
+ },
+ {
+  "word": "noch",
+  "start": 44.96,
+  "end": 45.08,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 45.08,
+  "end": 45.22,
+  "eos": false
+ },
+ {
+  "word": "Mauer",
+  "start": 45.22,
+  "end": 45.48,
+  "eos": true
+ },
+ {
+  "word": "Da",
+  "start": 46.4,
+  "end": 46.48,
+  "eos": false
+ },
+ {
+  "word": "kommt",
+  "start": 46.48,
+  "end": 46.66,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 46.66,
+  "end": 46.78,
+  "eos": false
+ },
+ {
+  "word": "Polizei",
+  "start": 46.78,
+  "end": 47.12,
+  "eos": true
+ },
+ {
+  "word": "Nicht",
+  "start": 47.75,
+  "end": 47.9,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 47.9,
+  "end": 48.08,
+  "eos": false
+ },
+ {
+  "word": "aus",
+  "start": 48.08,
+  "end": 48.24,
+  "eos": false
+ },
+ {
+  "word": "dem",
+  "start": 48.24,
+  "end": 48.38,
+  "eos": false
+ },
+ {
+  "word": "Osten",
+  "start": 48.38,
+  "end": 48.78,
+  "eos": false
+ },
+ {
+  "word": "sondern",
+  "start": 49.27,
+  "end": 49.42,
+  "eos": false
+ },
+ {
+  "word": "die",
+  "start": 49.42,
+  "end": 49.6,
+  "eos": false
+ },
+ {
+  "word": "aus",
+  "start": 49.6,
+  "end": 49.72,
+  "eos": false
+ },
+ {
+  "word": "dem",
+  "start": 49.72,
+  "end": 49.86,
+  "eos": false
+ },
+ {
+  "word": "Westen",
+  "start": 49.86,
+  "end": 50.29,
+  "eos": true
+ },
+ {
+  "word": "Der",
+  "start": 50.8,
+  "end": 50.9,
+  "eos": false
+ },
+ {
+  "word": "Flug",
+  "start": 50.9,
+  "end": 51.12,
+  "eos": false
+ },
+ {
+  "word": "fällt",
+  "start": 51.12,
+  "end": 51.3,
+  "eos": false
+ },
+ {
+  "word": "aus",
+  "start": 51.3,
+  "end": 51.56,
+  "eos": true
+ },
+ {
+  "word": "Die",
+  "start": 52.06,
+  "end": 52.14,
+  "eos": false
+ },
+ {
+  "word": "Kneipe",
+  "start": 52.14,
+  "end": 52.44,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 52.44,
+  "end": 52.6,
+  "eos": false
+ },
+ {
+  "word": "weg",
+  "start": 52.6,
+  "end": 52.84,
+  "eos": false
+ },
+ {
+  "word": "und",
+  "start": 53.38,
+  "end": 53.44,
+  "eos": false
+ },
+ {
+  "word": "der",
+  "start": 53.44,
+  "end": 53.58,
+  "eos": false
+ },
+ {
+  "word": "Bruder",
+  "start": 53.58,
+  "end": 53.8,
+  "eos": false
+ },
+ {
+  "word": "ist",
+  "start": 53.8,
+  "end": 53.92,
+  "eos": false
+ },
+ {
+  "word": "noch",
+  "start": 53.92,
+  "end": 54.04,
+  "eos": false
+ },
+ {
+  "word": "drüben",
+  "start": 54.04,
+  "end": 54.36,
+  "eos": true
+ },
+ {
+  "word": "Im",
+  "start": 55.07,
+  "end": 55.16,
+  "eos": false
+ },
+ {
+  "word": "Gebüsch",
+  "start": 55.16,
+  "end": 55.48,
+  "eos": false
+ },
+ {
+  "word": "wartet",
+  "start": 55.48,
+  "end": 55.78,
+  "eos": false
+ },
+ {
+  "word": "er",
+  "start": 55.78,
+  "end": 55.96,
+  "eos": true
+ },
+ {
+  "word": "Niemand",
+  "start": 56.61,
+  "end": 56.84,
+  "eos": false
+ },
+ {
+  "word": "kommt",
+  "start": 56.84,
+  "end": 57.06,
+  "eos": true
+ }
+]
