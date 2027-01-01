@@ -58,10 +58,10 @@ t=>{const a=SCHNITT[8],u=t-a,b=schlag(t);welt(1);grund(SW);kam([-1+.5*u,42-2.2*u
  B0.sort((p,q)=>q[1]-p[1]);for(const[x,z,h,r,i]of B0)krone(x,z,h,r,i,hash(i*2)>.55);
  for(let i=0;i<3;i++){const q=((t-.16)/1.221+i/3)%1,p=pr([FU[0],1,FU[2]]),r=20+150*q;X.strokeStyle=WS;X.lineWidth=11*(1-q);X.beginPath();X.ellipse(p[0],p[1],r,r*.72,0,0,7);X.stroke()}
  {const p=pr([FU[0],1,FU[2]]);X.save();X.translate(p[0],p[1]);const k=1+.08*b;X.scale(k,k);form(kreis(0,0,40),{f:WS,l:SW},8);X.clip(kreis(0,0,40));const N0=N,M1=M;N=0;M=MAT();form(kv([[-40,46],[-26,24],[0,17],[26,24],[40,46]]),M.grau,3);kopf([0,3],27,{r:[1,0,0],d:[0,1,0],f:[0,0,1]},'drei',{o:1.1,z:0,by:-.9},0,.2);N=N0;M=M1;X.restore()}
- const KR=w=>[.4+7.4*cos(w),15,-2.9+6.0*sin(w)],w0=.1+1.05*u,zp=KR(w0);bahn(KR,w0-2.6*clamp(.35+u/1.2),w0-.42,24,.3,WS);if(u>B(42)-a-.05)bahn(eo2,eq,min(1,eq+.75*clamp((t-B(42))/.4)),18,.26,WS);
+ const KR=w=>[.4+7.4*cos(w),15,-3.9+4.9*sin(w)],w0=.1+1.05*u,zp=KR(w0);bahn(KR,w0-2.6*clamp(.35+u/1.2),w0-.42,24,.3,WS);if(u>B(42)-a-.05)bahn(eo2,eq,min(1,eq+.75*clamp((t-B(42))/.4)),18,.26,WS);
  const Fl=()=>flieger({p:E,g:-.75+.35*sin(eq*3),roll:-.28,nick:-.22*(1-eq),a:'eins',t,sitz:1}),Zw=()=>flieger({p:zp,g:-(w0+PI/2),roll:.42,nick:0,a:'zwei',t,sitz:-1});if(E[1]<zp[1]){Fl();Zw()}else{Zw();Fl()}},
 // 10 Der Dritte rennt gross auf uns zu (Schritt auf jedem halben Schlag), neben ihm setzt die Maschine auf; die Uhr laeuft
-t=>{const a=SCHNITT[9],u=t-a,k=t-AUF,[bx,by]=bebe(t,AUF,34),ph=(t-.16)/.30525*PI;welt(1);X.translate(bx,by+5*abs(cos(ph)));grund(SW);const cz=-4.6*u,dist=lerp(2.95,2.3,ss(clamp(u/2.4)));kam([.1,1.02,cz],[.1,1.02,cz+5],-.05+.012*sin(ph),1180,540,790);himmel(720,1);
+t=>{const a=SCHNITT[9],u=t-a,k=t-AUF,[bx,by]=bebe(t,AUF,34),ph=(t-.16)/.30525*PI+PI/2;welt(1);X.translate(bx,by+5*abs(cos(ph)));grund(SW);const cz=-4.6*u,dist=lerp(2.95,2.3,ss(clamp(u/2.4)));kam([.1,1.02,cz],[.1,1.02,cz+5],-.05+.012*sin(ph),1180,540,790);himmel(720,1);
  for(let i=0;i<18;i++)baum(-24+i*3,19+4*hash(i),6+3.5*hash(i*3),i,SW);fr(bodenF(-60,cz-2,60,18.5),SW,6,GR);
  // Gras zieht unter ihm weg
  const G=[];for(let i=0;i<420;i++){const z=-15+34*hash(i*3.7),d=z-cz;if(d<.5||d>18)continue;G.push([(hash(i*7)-.5)*(2.5+d*1.5),z,i])}G.sort((p,q)=>q[1]-p[1]);for(const[x,z,i]of G){const p=pr([x,0,z]),s=min(150,p[3]*.17),c=i%3?GR:WS;ink([[p[0]-s*.3,p[1]],[p[0]-s*.7,p[1]-s]],max(2,s*.16),c,1);ink([[p[0],p[1]],[p[0]+s*.45,p[1]-s*1.25]],max(2,s*.16),c,1)}
@@ -73,7 +73,7 @@ t=>{const a=SCHNITT[9],u=t-a,k=t-AUF,[bx,by]=bebe(t,AUF,34),ph=(t-.16)/.30525*PI
  for(const[x,d]of[[-1.15,0],[-2.85,0],[-2.0,.05]]){const p=pr([x,0,pz+(d?-1.2:.4)]);staub(p[0],p[1],k-d,13,x*7,p[3]*.42)}
  // der Laeufer
  const s1=sin(ph),c1=cos(ph),bein=(s,c)=>{const o=.42+1.02*s;return[o,o-.35-1.35*max(0,c)-.25*max(0,s)]},arm=s=>[-.1-.85*s,-.1-.85*s+.8+.35*s],lz=cz+dist,lx=lerp(.62,.30,ss(clamp(u/2.4)));
- for(let i=0;i<8;i++){const ts=.16+(floor((t-.16)/.30525)-i+.5)*.30525,v=t-ts;if(ts<a||v<0)continue;const c2=-4.6*(ts-a),p=pr([lx+(i%2?.12:-.12),0,c2+lerp(2.95,2.3,ss(clamp((ts-a)/2.4)))]);if(p[2]>.4)staub(p[0],p[1],v*1.3,8,i*9+3,min(150,p[3]*.17))}
+ for(let i=0;i<8;i++){const ts=.16+(floor((t-.16)/.30525+.001)-i)*.30525,v=t-ts;if(ts<a-.01||v<0)continue;const c2=-4.6*(ts-a),p=pr([lx+(i%2?.12:-.12),0,c2+lerp(2.95,2.3,ss(clamp((ts-a)/2.4)))]);if(p[2]>.4)staub(p[0],p[1],v*1.3,8,i*9+3,min(150,p[3]*.17))}
  mann({x:lx,y:.07*abs(s1),z:lz,h:2.15,g:PI/2+.62,a:'drei',p:{h:[0,.48],r:.36,k:-.36,bV:bein(s1,c1),bH:bein(-s1,-c1),aV:arm(s1),aH:arm(-s1),f:[.25+.5*max(0,s1),.25+.5*max(0,-s1)]},s:{aV:[.34,-.1],aH:[.34,-.1]},t,wind:.8,offen:'VH',m:{o:1.25,z:-.45,h:.7,mund:'schrei',auf:.4,bx:-.5,li:-1}});
  // Blaetter fliegen an uns vorbei
  for(let i=0;i<34;i++){const v=(u*1.5+hash(i*3))%1,ab=hash(i*7)*TAU,rr=160+1150*v*v,x=600+cos(ab)*rr,y=720+sin(ab)*rr*1.1,g=14+70*v*v,w=i+u*8*(hash(i)-.5);if(abs(x-560)<230&&y>250&&y<1150)continue;form(kv([[x-g*cos(w),y-g*sin(w)],[x-g*.34*sin(w),y+g*.34*cos(w)],[x+g*cos(w),y+g*sin(w)],[x+g*.34*sin(w),y-g*.34*cos(w)]]),i%3?M.grau:M.hell,3)}
@@ -125,7 +125,7 @@ t=>{const a=SCHNITT[12],u=t-a;welt(1);grund(SW);kam([-5+.5*u,25,-43],[0+.5*u,0,-
  for(let x=-36;x<37;x+=3){lin3([x,0,-25.5],[x,2.6,-25.5],.2,WS);lin3([x,2.6,-25.5],[x+.5,3.1,-25.8],.16,WS)}for(const y of[.6,1.2,1.8,2.4])lin3([-60,y,-25.5],[60,y,-25.5],.07,GR);
  mauer(-30,2.9,0);fr(bodenF(-160,-46,160,-30),SW);for(let i=0;i<9;i++)krone(-26+i*6.2,-35.5-1.5*hash(i),3.5,2.6+hash(i*3),i,i%2);
  // Breiter Kasten ueber den Haeusern: derselbe Grenzer, kein Stern mehr im Fenster
- const e=t-B(66);panel([[40,262],[1040,246],[1040,504],[40,528]],e,[0,-420,.03],()=>{const bz=e>.75&&e<.9;posten(t,{f:1500,cx:540,cy:396,m:{o:bz?.05:.62,by:.95}})},{w:14,rand:WS})},
+ const e=t-B(66);panel([[40,262],[1040,246],[1040,504],[40,528]],e,[0,-420,.03],()=>{const bz=e>.75&&e<.9;posten(t,{f:1380,cx:540,cy:408,m:{o:bz?.05:.62,by:.95}})},{w:14,rand:WS})},
 // 14 Wiese vor dem Reichstag: ausrollen, auf Schlag 71 springen alle drei hoch, dann liegen sie sich in den Armen
 t=>{const a=SCHNITT[13],u=t-a,j=t-B(71);welt(0);const[bx,by]=bebe(t,B(71),34);X.translate(bx,by);grund();const nah=ss(clamp((t-B(73.4))/.7));
  kam([.0+.15*sin(u*.6),lerp(1.5,1.72,nah),lerp(-.9,.3,nah)],[0,lerp(2.1,1.95,nah),8],0,1120,540,lerp(760,700,nah));fokus(540,470,360+30*schlag(t,5),64,2,SW,17);verlauf(-30,-30,1110,300,(x,y)=>clamp(.75-y/360)*.8,SW);
