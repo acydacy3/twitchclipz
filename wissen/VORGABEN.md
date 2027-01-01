@@ -23,6 +23,7 @@ Seine Worte, seine Entscheidungen. **Nie erneut fragen, nie neu erklären lassen
 - Erst kurze Stiltests, er wählt, dann ein finaler Testclip (Logik, Stimme, Musik, Optik), dann Produktion.
 - Anmerkungen zu Tests vermerken und in der Produktion beachten, Tests nicht neu rendern.
 - Vor **jeder** Produktion, Reel wie Reihe, die acht Punkte „Vor dem Bau“ in `serien/reels_ohne_stimme/REZEPT.md` durchgehen: „am besten merken was beachtet wurde vor produktion“ (30.12.2026, zum Manga-Clip der Brüder).
+- **Hauptlinie (01.01.2027):** „viele virale und ganze geschichten produzieren, die alle seo agenten und playbook absegnen und nebenbei oder sogar aus diesen viralen reels ganze reihen“ produzieren oder hochladen.
 - Mehr als 2–3 Folgen, nicht zwingend zehn, logische Mindestlänge. Dazu ein Langvideo mit 2–4 Minuten.
 - Trends, Hooks, Titel und Beschreibung laufen automatisch mit, ohne dass er es erwähnt, bei Einzelvideos genauso wie bei Reihen (29.12.2026). SEO umfasst dabei immer „alles erdenkliche“: Konkurrenz, Trend, Evergreen „etc pp“ (30.12.2026). Jeder YouTube-Upload mit SEO-Expertise bei Titel, Keywords, Beschreibung und Tags, dafür immer kostenlose Recherche (YouTube-API oder vidIQ ohne Credits).
 
