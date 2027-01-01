@@ -30,7 +30,7 @@ def mische(MU,FX,stimme,bild,ziel,MV=0):                                   # ers
     for w in W:
         if S and w['start']-S[-1][1]<.22: S[-1][1]=w['end']
         else: S.append([w['start'],w['end']])
-    k=_db(-20-np.median([_pg(vo[int(a*SR):int(c*SR)]) for a,c in S])); vo*=k; mu=MUS+np.stack([MU.l[:_M],MU.r[:_M]],1)*.3*k; fx=np.stack([FX.l[:_M],FX.r[:_M]],1)*.62*k; mu=mu+.5*_f(_sat(_f(mu,'low',130)*3,2.5),'band',[150,420]); P=[]
+    k=_db(-20-np.median([_pg(vo[int(a*SR):int(c*SR)]) for a,c in S])); vo*=k; mu=MUS+np.stack([MU.l[:_M],MU.r[:_M]],1)*.3*k; fx=np.stack([FX.l[:_M],FX.r[:_M]],1)*1.05*k; mu=mu+.5*_f(_sat(_f(mu,'low',130)*3,2.5),'band',[150,420]); P=[]
     for a,c,g in PEGEL: q=-17.5+g-_pg(mu[int(a*SR):int(c*SR)]); q=min(q,30); P+=[(a if g>=-3 else a+.05,q),(c-.01,q)]
     if P: mu*=_db(np.interp(t,[a for a,_ in P],[g for _,g in P]))[:,None]
     ruhe=np.ones(_M)
