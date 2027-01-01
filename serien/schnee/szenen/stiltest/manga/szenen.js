@@ -31,10 +31,10 @@ t=>{const u=t-SC[4],k=ss(clamp(u/.9));N=1;M=MAT();kam([.68-.02*u,1.80,-1.10+.10*
 // Einsatz: das Rad trifft den Schnee
 t=>{N=1;M=MAT();const u=t-DROP,k=eio(clamp((u-.28)/.75)),[bx,by]=bebe(t,DROP,42);X.translate(bx,by);kam([lerp(3.6,-.5,k),lerp(.62,2.1,k),lerp(-4.3,-13.6,k)],[lerp(1.7,-.5,k),lerp(.95,2.3,k),lerp(.2,0,k)],lerp(.06,-.015,k),lerp(900,1330,k),lerp(520,540,k),lerp(760,930,k));
  const an=aus(1),s0=clamp(u/.9);
- platz(t,an,{wind:lerp(1.5,1.0,clamp(u/1.6)),fg:.85,nur:i=>i!=0&&i!=7,dazu:zu=>{zu([-4,0,.6],()=>schlitten([-1.25,0,.6],t),0);zu([0,0,0],()=>heli({p:[3.5*k,-.07+.10*exp(-u*5)*cos(u*16),2.6*k],g:PI-1.2,roll:.02*exp(-u*3)*sin(u*18),t,v:7.4}))}});
- const L=[];for(let i=0;i<90;i++){const a=hash(i*3.3)*TAU,R=.5+9*eo(clamp(u/1.3))*(.35+.75*hash(i*5)),x=2.1+2*k+R*cos(a),z=-.6+2.6*k+R*sin(a)*.8,r=(.12+.5*eo(clamp(u/.8)))*(.5+.7*hash(i*9))*(1-.8*clamp((u-.7)/1.1)),e=pr([x,r*.3+.9*sin(PI*clamp(u/1.1))*hash(i*11),z]);if(e[2]<2.6||r<.05)continue;L.push([e[0],e[1],min(150,r*e[3]),e[2]])}ballen(L.sort((a,b)=>b[3]-a[3]),9);
+ platz(t,an,{wind:lerp(1.5,1.0,clamp(u/1.6)),fg:.85,nur:i=>i!=0&&i!=7,wasBoden:()=>k>.55&&lichtung(.42,-7.2,3.6,1),dazu:zu=>{zu([-4,0,.6],()=>schlitten([-1.25,0,.6],t),0);zu([0,0,0],()=>heli({p:[3.5*k,-.07+.10*exp(-u*5)*cos(u*16),2.6*k],g:PI-1.2,roll:.02*exp(-u*3)*sin(u*18),t,v:7.4}))}});
+ const L=[];for(let i=0;i<90;i++){const a=hash(i*3.3)*TAU,R=.5+9*eo(clamp(u/1.3))*(.35+.75*hash(i*5)),x=2.1+2*k+R*cos(a),z=-.6+2.6*k+R*sin(a)*.8,r=(.12+.5*eo(clamp(u/.8)))*(.5+.7*hash(i*9))*(1-clamp((u-.75)/.6)),e=pr([x,r*.3+.9*sin(PI*clamp(u/1.1))*hash(i*11),z]);if(e[2]<2.6||r<.05)continue;L.push([e[0],e[1],min(150,r*e[3]),e[2]])}ballen(L.sort((a,b)=>b[3]-a[3]),9);
  if(u<.5){const p=pr([2.1,.25,.2]);fokus(p[0],p[1],300+900*u,80,6,WS,22*(1-u*1.6));X.globalAlpha=1}
- if(k>.55){X.save();helfer(2.05,-7.2,t,1,9,{g:PI*.62,wind:1.1,fg:.8,wi:1.2});X.restore()}
+ if(k>.55){X.save();helfer(.42,-7.2,t,1,9,{g:PI*.62,wind:1.1,fg:.8,wi:1.2});X.restore()}
  if(k>.3){const L=[],h=420*(1-eo(clamp((u-.6)/.6)));for(let i=0;i<30;i++)L.push([-60+1200*hash(i*3),h+1640+60*sin(i*1.3)+(i/30)*300,110+60*hash(i*7),0]);ballen(L,6)}
  flocken(t,110,[-12,-1,1],[[-9,9],[0,7],[KA.o[2]+1.5,KA.o[2]+20]],8,.03,WS,.05);tempo(.06,12,18,t,2400,WS,10)}];
 const texte=t=>{const q=TXT.find(q=>t>=q[0]&&t<q[1]);if(!q)return;const[a,,Z]=q,i=TXT.indexOf(q),hell=i==4,g=Z.length>1?118:128;Z.forEach((s,j)=>tafel(s,82,(Z.length>1?1352:1440)+j*140,g,hell?WS:SW,hell?SW:WS,i?t-a-j*.3:1,{rand:hell?WS:SW,max:842}))};

@@ -23,7 +23,7 @@ Von `playbook` überarbeitet, 01.01.2027; `contrary` prüft vor dem Bau. Texte u
 
 **Geändert gegenüber dem Entwurf:** Stimmen auf den ersten Einsatz, damit dort Hoffnung kippt statt Staub fällt · Ratte als Antwort darauf (`PLAN.md`: Die Stimmen waren eine Ratte) · neu „DER APRIL GEHT VORBEI“, größter Umschwung vor der Ruhe · Hubschrauber gestrichen, er kam erst Stunden später und gut 10 km entfernt.
 **Belege:** Das Kind als Hilfe ist seine eigene Aussage: „He helped save my life in that canyon.“ ([NBC](https://www.nbcnews.com/news/amp/wbna34325633)). Der Sohn kam 2010 zur Welt, sieben Jahre danach.
-**Für `contrary`:** „ER IST SICHER“ (aus Folge 06; bei NBC vorsichtiger: „I certainly feel … perhaps“). Ersatz: ER GLAUBT: DAS IST SEIN SOHN.
+**`contrary` 01.01.2027:** hält. „ER IST SICHER“ belegt (Outside: „I know the boy is my own“). Offen: Uhrzeit der Vision, vielleicht vor Mitternacht; der Text behauptet keine Reihenfolge, deshalb so gelassen.
 **Weggelassen:** Flaschenzug, Suche der Mutter, Auto, Familie, Gipfel. Der Junge trägt den Bogen allein.
 **Andere Einstiege:** Umkehr „EIN KIND RETTET IHN. / ES IST NOCH NICHT GEBOREN.“ (stark, nimmt aber den großen Einsatz vorweg, deshalb im Titel) · Lücke „ER WOLLTE EINEN TAG WEG. / ER KOMMT NICHT ZURÜCK.“ · Fundstück „IN DIESER WAND STEHT, / WANN ER STERBEN WIRD.“ (Inschrift im Lichtkegel).
 **Zuerst bauen:** 0, 1, 13, 26, 35,6 und 50 s, dann alle Hände in voller Größe.

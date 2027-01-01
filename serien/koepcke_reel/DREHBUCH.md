@@ -12,7 +12,7 @@ Von `playbook` überarbeitet, 01.01.2027; `contrary` prüft vor dem Bau. Texte u
 | 4 | 15 | SIE FÄLLT DREI KILOMETER. / DANN WIRD ALLES SCHWARZ. | Blick nach unten an ihren Füßen vorbei, Kronen füllen das Bild | Je Schlag ein Sprung näher, ab 20 schwarz und still |
 | 5 | **21** | AM NÄCHSTEN MORGEN / LEBT SIE NOCH. | **Erster Einsatz:** ein Auge ganz groß, darin Grün; das andere bleibt zu | Das Auge öffnet sich genau auf 21, auf 23 Zoom heraus: Schlamm, Regen, sie unter der Bank |
 | 6 | 26 | DER PLATZ NEBEN IHR / IST LEER. | Ihre Hand auf dem leeren Sitz, offener Gurt | Hand tastet, schließt sich um nichts. Regen |
-| 7 | 31 | FLUGZEUGE SUCHEN SIE. / KEINES KANN SIE SEHEN. | Geteilt: oben nur Blätterdach, unten sie, winkend | Flugzeugschatten gleitet über die Kronen und weg, ihr Arm sinkt |
+| 7 | 31 | FLUGZEUGE SUCHEN SIE. / KEINES KANN SIE SEHEN. | Geteilt: oben nur Blätterdach, unten sie, den Kopf nach oben, sie lauscht | Flugzeugschatten gleitet über die Kronen und weg, ihr Kopf sinkt (nicht winken, sie hörte sie nur) |
 | 8 | 36 | WASSER FÜHRT ZU MENSCHEN, / HAT IHR VATER GESAGT. | Tropfen auf einem Blatt, darin kopfüber ihr Gesicht; kleines Panel: Vater und Kind am Bach | Tropfen fällt auf 36, auf 38 läuft er als hellblaues Rinnsal los |
 | 9 | 41 | ALSO FOLGT SIE DEM BACH. / MIT NUR EINEM SCHUH. | Nah: Füße im Bach, der Schuh voran, der andere Fuß nackt | Ein Schritt je Schlag, der Bach wird breiter |
 | 10 | 46 | DOCH DA IST KEIN MENSCH. / NUR KAIMANE. | Großer Fluss, sie treibt klein darin | Auf 47, 48, 49 je ein Augenpaar. Sie weichen ihr aus, kein Angriff |
@@ -23,7 +23,7 @@ Von `playbook` überarbeitet, 01.01.2027; `contrary` prüft vor dem Bau. Texte u
 | 15 | 76 | DER WALD HAT SIE GERETTET. / HEUTE SCHÜTZT SIE IHN. | Ausschnitt wie Bild 1, jetzt ruhig: dieselben Kronen, der hellblaue Fluss; sie als Frau davor | Sie streicht über ein Blatt, Kamera steigt auf die Höhe von Bild 1, Schleife |
 
 **Geklärt:** „Schützt ihn heute“ ist belegt: Laut [panguana.de](https://panguana.de/) leitet sie die Stiftung mit Station und Schutzgebiet (abgerufen 01.01.2027), Schutzgebiet seit 2011 ([New York Times](https://panguana.de/wp-content/uploads/2023/09/Panguana-and-Juliane-Diller-in-NYT.pdf)). „Genau diesen Wald“ war falsch: Die Station liegt nach unserer Folge 02 rund 50 km von der Absturzstelle, es ist derselbe Regenwald. „Der Wald hat sie gerettet“ ist ihr eigenes Bild („Der Dschungel hat mich aufgefangen“, Folge 06).
-**Für `contrary`:** „am zehnten Tag kaum noch stehen“ (BBC, heute gesperrt, in Folge 04 steht es ohne Tag). Ersatz, falls nicht gedeckt: AM ZEHNTEN TAG / BLEIBT SIE AM UFER LIEGEN.
+**`contrary` 01.01.2027:** hält, angenommen. „By the 10th day I couldn’t stand properly“ (BBC, Volltext gelesen). Winken in 7 war nicht belegt, gestrichen.
 **Weggelassen:** Maden, Tote im Wald, Bonbons, Legende.
 **Andere Einstiege:** Unmöglichkeit „SIE FÄLLT DREI KILOMETER. / UND SIE ÜBERLEBT.“ (verrät zu viel, Wortlaut vieler Kanäle) · Lücke „AN BORD SIND 92 MENSCHEN. / AM ABEND FEHLEN SIE ALLE.“ · Fundstück „EIN TROPFEN WASSER / BRINGT SIE NACH HAUSE.“ (Tropfen fällt). Gewählt ist der Widerspruch, den das erste Bild sofort belegt.
 **Zuerst bauen:** 0, 1, 13, 17, 35,6 und 45 s, dann alle Hände in voller Größe.
