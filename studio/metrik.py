@@ -31,7 +31,7 @@ SERIEN = [  # neue Serie = neue Zeile (Veroeffentlichungsfenster)
     ("V7 Prosperi", "2026-09-04", "2026-09-07"), ("V8 Ralston", "2026-09-08", "2026-09-11"),
 ]
 INHALT = {"SvXnWcMrNZs": "V4 Okene", "5qk-QMcP6TI": "V4 Okene", "UrJzdBXZ9XU": "V5 Lengede"}  # erschienen am letzten Tag der Vorreihe: Inhalt zaehlt, nicht Datum
-NEU = {"Koepcke neu": "koepcke", "Okene neu": "okene", "Ralston neu": "ralston", "Erasto": "erasto", "Concordia": "concordia", "Katze (ohne Stimme)": "scarlett", "Stroh (ohne Stimme)": "strohsoldaten", "Brüder Manga (ohne Stimme)": "brueder", "Brüder PS2": "brueder_reihe", "Smalls (ohne Stimme)": "smalls"}  # laufen parallel: IDs aus upload_log.json, neue Reihe = neuer Eintrag
+NEU = {"Koepcke neu": "koepcke", "Okene neu": "okene", "Ralston neu": "ralston", "Erasto": "erasto", "Concordia": "concordia", "Katze (ohne Stimme)": "scarlett", "Stroh (ohne Stimme)": "strohsoldaten", "Brüder Manga (ohne Stimme)": "brueder", "Brüder PS2": "brueder_reihe", "Smalls (ohne Stimme)": "smalls", "Ralston ganz (ohne Stimme)": "ralston_reel"}  # laufen parallel: IDs aus upload_log.json, neue Reihe = neuer Eintrag
 
 
 def ids(serie):
