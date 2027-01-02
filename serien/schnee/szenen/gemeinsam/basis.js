@@ -3,6 +3,7 @@
 const LI0='#fff3cf',LI1='#ffcf6b',LI2='#ff9a3c',LI3='#b5542c'; // Lichtfarben, innen nach aussen
 // Schneefarben: h Licht, m Flaeche, s Schatten, d tiefer Schatten. schneefarbe('tag') schaltet um
 const SNOW={nacht:{h:'#e3edff',m:'#a9c2f2',s:'#6180cb',d:'#33478f'},tag:{h:'#ffffff',m:'#dde8fa',s:'#9fb7e2',d:'#6a86c0'},licht:{h:'#fff6df',m:'#c9d3f0',s:'#7688cc',d:'#3a4a92'},dunkel:{h:'#8fa9e4',m:'#5f7cc8',s:'#36509f',d:'#1f2f72'}};let S=SNOW.nacht;const schneefarbe=n=>{S=SNOW[n]};
+const hexm=(a,b,u)=>{const p=s=>[1,3,5].map(i=>parseInt(s.substr(i,2),16)),A=p(a),B=p(b);u=clamp(u);return'#'+A.map((x,i)=>Math.round(lerp(x,B[i],u)).toString(16).padStart(2,'0')).join('')};
 // Winterkleidung
 {const T=mit(TAG(),{bahn:ma('#3b4a78','#202a50'),mant1:ma('#6d5a4c','#43362f'),mant2:ma('#4f6b5e','#2e443c'),mant3:ma('#7d4a4a','#4d2b30'),mant4:ma('#5d6a8c','#38425f'),mant5:ma('#8a7a5c','#574b38'),feld:ma('#6d7a64','#434d41'),dunkelh:ma('#3a3b48','#22222e'),pulli:ma('#9a5a58','#623639'),pulli2:ma('#5f8a86','#3a5b5a'),decke:ma('#b9a48c','#7f6b5c'),grauh:ma('#9a9aa6','#6a6a78'),braunh:ma('#5a3c2c','#38241b'),blondh:ma('#c79a5c','#8c6536'),fell:ma('#a59a8c','#6c6259'),hemdw:ma('#e6ebf5','#a9b4cc')});
  mit(WELT,{tag:T,nacht:faerbe(T,'#6f92ee',.66),lampe:faerbe(T,'#ffcf8a',.30),dunkel:faerbe(T,'#2c46a8',.85),grau:faerbe(T,'#a9c6f4',.45)});M=WELT.tag}
