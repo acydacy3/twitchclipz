@@ -7,7 +7,7 @@ const IK=([l,b])=>[(l-13.41)*65,(b-54.44)*111],iw=(l,b,y=0)=>{const[x,z]=IK([l,b
 // Orte auf der Insel (Lichter): Stadt Bergen, Binz, Sassnitz, Sellin, Goehren, Putbus, Garz, Breege, Samtens, Glowe
 const ORTL=[[13.43,54.418],[13.605,54.402],[13.635,54.517],[13.69,54.378],[13.735,54.344],[13.475,54.352],[13.35,54.318],[13.36,54.615],[13.29,54.352],[13.47,54.565]],ZUGORT=[13.375,54.395];
 // insel: Kamera vorher mit kam (Einheit km). o {wege 1 offen..0 zu, licht(i) 0..1, t}
-const insel=(t,o={})=>{voll3('#101a4a');const P=pts=>pts.map(p=>iw(p[0],p[1])),fl=(pts,f,w,l)=>fr(P(pts),f,w,l),hz=pr([KA.o[0],0,KA.o[2]+4e3])[1];if(hz>-200)recht(-80,-400,W+160,hz+400,grad(0,-200,0,hz,NACHT));
+const insel=(t,o={})=>{voll3('#101a4a');const P=pts=>{const n=pts.length,g=i=>pts[(i+n)%n],R=[];for(let i=0;i<n;i++)for(let k=0;k<4;k++){const u=k/4,v=u*u,z=v*u,a=g(i-1),b=g(i),c=g(i+1),d=g(i+2);R.push([0,1].map(j=>.5*(2*b[j]+(c[j]-a[j])*u+(2*a[j]-5*b[j]+4*c[j]-d[j])*v+(3*b[j]-a[j]-3*c[j]+d[j])*z)))}return R.map(p=>iw(p[0],p[1]))},fl=(pts,f,w,l)=>fr(P(pts),f,w,l),hz=pr([KA.o[0],0,KA.o[2]+4e3])[1];if(hz>-200)recht(-80,-400,W+160,hz+400,grad(0,-200,0,hz,NACHT));
  fr([[-300,0,-200],[300,0,-200],[300,0,600],[-300,0,600]],grad(0,max(0,hz),0,HO,['#18245e','#0f1846','#0a1036']));
  // Treibeis und Wellen
  for(let i=0;i<70;i++){const x=(hash(i*3)-.5)*110,z=(hash(i*7)-.5)*110,r=.5+1.3*hash(i*5),q=[...Array(6)].map((_,k)=>{const a=k/6*TAU+i;return[x+.25*sin(t+i)+cos(a)*r*(.7+.5*hash(i+k)),0,z+sin(a)*r*.7]});if(i%2)fr(q,i%4==1?'#4a62ae':'#3a509a',3);else{const a=pr([x-r,0,z]),b=pr([x+r,0,z+.1*sin(t*2+i)]);if(a[2]>1)ink([[a[0],a[1]],[(a[0]+b[0])/2,a[1]-4*sin(t*2+i)-3],[b[0],b[1]]],4,'#5f7cc8',0)}}

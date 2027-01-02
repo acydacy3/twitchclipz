@@ -31,3 +31,5 @@ const schaufler=(sc,cx,fy,t,a,ph,o={})=>{const li=o.li||1,g=li>0?0:PI,w=[.0,.18,
  kb(sc,cx,fy-.885*sc);const Wq=(p,z)=>[li*p[0],p[1],z],A=Wq(un,-.07),B=Wq(ob,-.03),d=achse(B,A);let F;const last=ph>.2&&ph<.60;
  figur(sc,cx,fy-.885*sc,t,mit({a,g,p:PO({r,k:.10,h:[-.02,.47],bV:[.34,.06],bH:[-.22,-.42]}),m:{o:.7,z:.6,by:.3},hv:.05,extra:(J,zu)=>{const z=pr(J.gV)[2];zu(z+.02,()=>{const k=schaufelblatt(J,'gH','gV');if(last&&!o.leer){const n=[k.b[0],k.b[1]-.03*k.s];schneelast(n[0],n[1],.10*k.s,3+a.length)}})}},o.o),{V:{w:A,r:d,s:[.2,1,-.2],e:[-.3,-1,.6]},H:{w:B,r:d,s:[.2,1,.2],e:[-.6,-.6,.8]}});
  if(ph>.56&&ph<.98&&!o.leer){const u=(ph-.56)/.42,x=cx+li*(.62+.75*u)*sc,y=fy-(.95+.55*u-1.5*u*u)*sc;for(let i=0;i<7;i++)brocken(x+(hash(i*3)-.5)*.22*sc*(1+u),y+(hash(i*7)-.5)*.2*sc*(1+u),.045*sc*(.4+hash(i*5))*(1-u*.5),u*5+i,i)}};
+// Haende noch einmal ueber einen Gegenstand zeichnen (Decke, Griff), damit die Finger sichtbar zugreifen. r = Rueckgabe von figur, o.w Griffe wie dort (oertlich)
+const haende=(r,a,w,ks=['V','H'])=>{for(const k of ks){const[,e,h]=r.J['a'+k],D=nr(pl(h,e,-1));hand(h,D,nr(r.vr(...w[k].r)),r.vr(...w[k].s),.78,M[FIG[a].haut],r.lw*.75,0)}};

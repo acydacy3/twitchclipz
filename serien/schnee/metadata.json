@@ -26,10 +26,11 @@
    ],
    "bild": "6 METER SCHNEE",
    "geprueft": {
-    "fakten": "",
-    "qualitaet": "",
+    "fakten": "01.01.2027: FAKTEN.md mit Quellen, Skript gegengeprüft, Stimme spricht das Skript, Wortlaut geprüft. Einblendungen (Daten, 2:15 Uhr, 350 kg, 22:30 Uhr) stammen aus FAKTEN.md.",
+    "qualitaet": "02.01.2027: Gate grün, 24 Bilder des fertigen Videos gesichtet: verständlich, Texte fehlerfrei, kein Gore. Reste: Einsteigende blenden bei 22 s aus, Untertitel verdeckt teils Beine. Ton nur gemessen. Nutzer hat das Einplanen ohne vorheriges Ansehen erlaubt.",
     "seo": "Stand 01.01.2027, kostenlos geprüft (YouTube-Vorschläge, YouTube-API nur Einzelvideos und Kanäle, Websuche, Google Trends, eigene Analytics, kein vidIQ; das Tageslimit der API-Suche war aufgebraucht, die Liste der Konkurrenz ist darum unvollständig). Suche: „schneekatastrophe 1978/79 ddr“, „winter 1978/79 rügen“ und „schneekatastrophe 1978/79 doku“ sind wörtliche Vorschläge; eigene Suchaufrufe kommen seit August vor allem über „doku“ (5.137) und „dokumentation deutsch“ (2.202), über Schnee bisher keine unter den ersten 25. Trend: Google Trends YouTube DE, „schneekatastrophe“ seit 18.12. täglich 4 bis 13, am 01.01. bei 5, also klein, aber nicht null. Evergreen: nur im Winter, 5 Jahre im Mittel Dezember 5,6, Januar 6,0 (fast nur der Ausschlag Anfang Januar 2026), Februar 0,35, Juni bis September 0; lange NDR-Doku von 2021 bei 1,39 Mio. Anlass: 28.12. bis 03.01. und 13. bis 18.02., 48 Jahre, kein runder Jahrestag; der Februar brachte in fünf Jahren kaum Suche, warten lohnt dafür nicht. Konkurrenz: sieben deutsche Shorts aus 2026, 4.535 (XcjmtB6EY10, 3x Kanalmedian) bis 330.327 (YIo3tyM1dEw, 146x), Median 84.216; unter dem Kanalmedian lag keiner, gefunden aber über Suche, die Gewinner bevorzugt. Folge: „schneesturm 1978/79“, „winter 1978/79 rügen“ und „zug im schneesturm“ sind wörtliche Vorschläge. Direkte Konkurrenz „Der verschwundene Zug“ 73.642 in drei Tagen (yPPULKt4XA0, 44x), anderer Zug (D 814), darum kein Titel mit „verschwunden“."
-   }
+   },
+   "publish_at": "2027-01-04T15:30:00Z"
   },
   {
    "id": "02",

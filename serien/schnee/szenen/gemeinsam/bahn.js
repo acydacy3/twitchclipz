@@ -12,7 +12,7 @@ const lokvorn=(x,y,s,t,o={})=>bei(x,y,s,o.r||0,()=>{const f=BL(),lw=o.lw??clamp(
  form(ek([[-150,-92],[150,-92],[150,-60],[-150,-60]]),f.d,lw,8);for(const k of[-1,1]){form(kreis(k*88,-76,27),f.u,lw,7);fuell(kreis(k*88,-79,13),'#55649a')}form(ek([[-10,-96],[10,-96],[14,-40],[-14,-40]]),f.u,lw*.8);
  form(ek([[-112,-424],[112,-424],[86,-446],[0,-456],[-86,-446]]),ma(S.h,S.s),lw,8);
  for(const k of[-1,1])scheinwerfer(k*104,-142,19,an,o.g);scheinwerfer(0,-392,15,an,o.g);
- if(o.sn>0){const h=o.sn*300;const P=kurve([[-330,20],[-210,-h*.35],[-120,-h*.92],[-40,-h*.80],[30,-h*1.05],[110,-h*.72],[200,-h*.5],[330,20]]);form(ek([...P,[330,80],[-330,80]]),ma(S.h,S.s),lw*1.2,36);ink(P.slice(8,24).map(p=>[p[0],p[1]+h*.22]),lw*1.6,S.s,0);ink(P.slice(14,34).map(p=>[p[0]-10,p[1]+h*.45]),lw*1.6,S.s,0)}});
+ if(o.sn>0){const h=o.sn*300;const P=kurve([[-330,20],[-210,-h*.35],[-120,-h*.92],[-40,-h*.80],[30,-h*1.05],[110,-h*.72],[200,-h*.5],[330,20]]);const q=ek([...P,...kurve([[330,20],[120,66],[-140,70],[-330,20]],6)]);ink(P,lw*2.6,SW,2);fuell(q,grad(0,-h,0,60,[S.h,S.m]));X.save();X.clip(q);fuell(ek([...P.slice(20),[330,80],[120,80],[70,-h*.35]]),S.s);X.restore();ink(P.slice(8,24).map(p=>[p[0],p[1]+h*.22]),lw*1.6,S.s,0);ink(P.slice(14,34).map(p=>[p[0]-10,p[1]+h*.45]),lw*1.6,S.s,0)}});
 // Drehgestell von der Seite
 const gestell=(x,f,lw,t,v=0)=>{form(ek([[x-150,-66],[x+150,-66],[x+120,-34],[x-120,-34]]),f.u,lw,8);for(const k of[-1,1]){const w=t*v;form(kreis(x+k*88,-44,45),ma('#55628f','#2a3358'),lw,12);form(kreis(x+k*88,-44,17),f.b,lw*.7);for(let i=0;i<4;i++)ink([[x+k*88+16*cos(w+i*PI/2),-44+16*sin(w+i*PI/2)],[x+k*88+38*cos(w+i*PI/2),-44+38*sin(w+i*PI/2)]],7,'#1b2242',2)}};
 // Lok von der Seite, 1400 lang, Nase rechts (li=-1: links). Ursprung Mitte

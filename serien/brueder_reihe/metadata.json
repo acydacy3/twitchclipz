@@ -125,7 +125,7 @@
   {
    "id": "05",
    "title": "Im Umzugswagen stecken zwei Flugzeuge",
-   "description": "West-Berlin, Frühjahr 1989, rund ein halbes Jahr vor dem Mauerfall: In einem Umzugswagen stecken zwei winzige Flugzeuge. Zwei Brüder, beide vor Jahren aus der DDR geflohen, haben dafür ihre Kneipe verkauft. Jetzt wollen sie über die Berliner Mauer zurück in den Osten, denn dort lebt noch der dritte Bruder. Am elften Mai hockt er im Gebüsch und wartet.\n\nWahre Geschichte, animiert erzählt. Quellen: Volksstimme, Al Jazeera, Spiegel, ZDF.\n\n#berlinermauer #ddr #wahregeschichte",
+   "description": "West-Berlin, Frühjahr 1989, rund ein halbes Jahr vor dem Mauerfall: In einem Umzugswagen stecken zwei winzige Flugzeuge. Zwei Brüder, beide vor Jahren aus der DDR geflohen, haben dafür ihre Kneipe verkauft. Jetzt wollen sie über die Berliner Mauer zurück in den Osten, denn dort lebt noch der dritte Bruder. Am elften Mai hockt er im Gebüsch und wartet.\n\nFünfzehn Tage später wartet er wieder im Gebüsch. Wer wissen will, ob diesmal jemand kommt, kann den Kanal abonnieren.\n\nWahre Geschichte, animiert erzählt. Quellen: Volksstimme, Al Jazeera, Spiegel, ZDF.\n\n#berlinermauer #ddr #wahregeschichte",
    "tags": [
     "ddr flucht flugzeug brüder",
     "ddr flucht flugzeug",
@@ -146,10 +146,11 @@
    ],
    "bild": "KNEIPE VERKAUFT",
    "geprueft": {
-    "fakten": "",
-    "qualitaet": "",
+    "fakten": "01.01.2027: Skript mit Quellen (PLAN.md, serien/brueder/FAKTEN.md), contrary hat gegengeprüft, berichtigt. Stimme spricht das Skript, Wortlaut geprüft.",
+    "qualitaet": "02.01.2027: Gate grün, 24 Bilder des fertigen Videos gesichtet: Geschichte verständlich, Texte fehlerfrei, Hände greifen. Rest: Geisterbild bei 32 bis 34 s unruhig. Ton nur gemessen. Nutzer hat das Einplanen ohne vorheriges Ansehen erlaubt.",
     "seo": "Stand 01.01.2027, kostenlos geprüft (YouTube-Vorschläge, YouTube-API, Google Trends, eigene Analytics, kein vidIQ). Suche: „ddr flucht flugzeug brüder“, „ddr flucht doku“ und „berliner mauer flucht“ sind Vorschläge; eigene Suchaufrufe Okt. bis Dez. kommen über „doku“ (2.693) und „doku geschichte“ (904). Trend: kein Anstieg belegt, Google Trends YouTube DE „ddr flucht“ im Oktober im Mittel 15,0, im Januar 8,8 (5 Jahre); aber viele neue Shorts, „3 DDR-Kriegsschiffe“ 190.229 in rund drei Wochen. Evergreen: Jahresmittel dort 7 bis 13 seit 2021, Terra-X-Film von 2024 bei 1,73 Mio. Anlass: 26. Mai, 9. November, 3. Oktober; im Januar nur der 19. (Honecker 1989: Mauer bleibt auch in 100 Jahren, bpb), kein Jahrestag der Flucht. Konkurrenz zur ganzen Geschichte: 15 deutsche und englische Shorts aus 2026 gefunden, bester 95.503 (HIOkfkg7sZ0), Median 1.149, 13 von 15 unter 3.000. Stoff ist dicht besetzt, der Titel allein trägt nicht. Folge: Den gescheiterten Versuch nennt keiner der 15 Titel. Flugzeug-Fluchten liefen fremd mit 247.412 (Trabant-Motor, Vergangenwerk) und 13.357 (n0WSp5fMNSo, 0,6x)."
-   }
+   },
+   "publish_at": "2027-01-04T11:30:00Z"
   },
   {
    "id": "06",
