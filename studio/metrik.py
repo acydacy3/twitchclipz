@@ -126,6 +126,7 @@ def reichweite(yt, ya):
             continue
         U = json.load(open(u, encoding="utf-8"))
         for k, x in json.load(open(a, encoding="utf-8")).items():
+            if k not in U: continue      # Folge noch nicht hochgeladen
             t = dt.datetime.fromisoformat(U[k]["publish_at"].replace("Z", "+00:00"))
             if -36 <= (t - jetzt).total_seconds() / 3600 <= 24:
                 print(f"  {r} {k}, {t.astimezone(ZoneInfo('Europe/Berlin')):%d.%m. %H:%M} Uhr, {U[k]['video_id']}: {x['pin']}")
